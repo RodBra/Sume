@@ -148,6 +148,20 @@ foreach ($r in $results) {
   $fresh.Add($r)
 }
 
+# ---------------------------------------------------------------- itens do digest de hoje
+# Com execução de hora em hora, o digest do dia é regenerado com TUDO que entrou na edição de hoje
+# (execuções anteriores + novidades desta), em vez de criar um arquivo extra por execução.
+$today = (Get-Date).ToString('yyyy-MM-dd')
+$digestItems = New-Object System.Collections.Generic.List[object]
+if (-not $NoState) {
+  foreach ($a in @(Read-JsonFile $ArchivePath)) {
+    if (-not $a -or $a.edition -ne $today) { continue }
+    $digestItems.Add([pscustomobject]@{ Group = $a.group; Source = $a.source; Title = $a.title; Link = $a.link
+      Date = ConvertTo-UtcDate $a.published; Summary = $a.summary; Tags = @($a.tags) })
+  }
+}
+foreach ($r in $fresh) { $digestItems.Add($r) }
+
 # ---------------------------------------------------------------- render Markdown
 $groups = [ordered]@{
   'kev'        = '🔴 CISA KEV — exploração ativa em tooling de IA'
@@ -157,14 +171,13 @@ $groups = [ordered]@{
 }
 
 $sb = New-Object Text.StringBuilder
-$today = (Get-Date).ToString('yyyy-MM-dd')
 [void]$sb.AppendLine("# Digest de segurança em IA — $today")
 [void]$sb.AppendLine()
-[void]$sb.AppendLine("> $($fresh.Count) itens novos · janela de $LookbackDays dias · gerado $((Get-Date).ToString('yyyy-MM-dd HH:mm'))")
+[void]$sb.AppendLine("> $($digestItems.Count) itens na edição de hoje ($($fresh.Count) novos na última execução) · janela de $LookbackDays dias · atualizado $((Get-Date).ToString('yyyy-MM-dd HH:mm'))")
 [void]$sb.AppendLine()
 
 $tagCounts = @{}
-foreach ($r in $fresh) { foreach ($t in $r.Tags) { $tagCounts[$t] = 1 + [int]$tagCounts[$t] } }
+foreach ($r in $digestItems) { foreach ($t in $r.Tags) { $tagCounts[$t] = 1 + [int]$tagCounts[$t] } }
 if ($tagCounts.Count) {
   $line = ($tagCounts.GetEnumerator() | Sort-Object Value -Descending | ForEach-Object { "``$($_.Key)`` ×$($_.Value)" }) -join ' · '
   [void]$sb.AppendLine("**Categorias:** $line")
@@ -172,7 +185,7 @@ if ($tagCounts.Count) {
 }
 
 foreach ($g in $groups.Keys) {
-  $items = @($fresh | Where-Object Group -eq $g | Sort-Object { if ($_.Date) { $_.Date } else { [DateTime]::MinValue } } -Descending)
+  $items = @($digestItems | Where-Object Group -eq $g | Sort-Object { if ($_.Date) { $_.Date } else { [DateTime]::MinValue } } -Descending)
   if (-not $items.Count) { continue }
   [void]$sb.AppendLine("## $($groups[$g]) ($($items.Count))")
   [void]$sb.AppendLine()
@@ -193,7 +206,7 @@ foreach ($g in $groups.Keys) {
   [void]$sb.AppendLine()
 }
 
-if (-not $fresh.Count) { [void]$sb.AppendLine('_Nada novo desde o último digest._'); [void]$sb.AppendLine() }
+if (-not $digestItems.Count) { [void]$sb.AppendLine('_Nada novo hoje até agora._'); [void]$sb.AppendLine() }
 
 [void]$sb.AppendLine('---')
 [void]$sb.AppendLine('<details><summary>Fontes</summary>')
@@ -210,11 +223,9 @@ if ($failures.Count) {
 # ---------------------------------------------------------------- escrita
 New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
 $outFile = Join-Path $OutDir "$today.md"
-if (Test-Path $outFile) {
-  # já existe a edição de hoje: só cria uma extra se houver novidade
-  $outFile = if ($fresh.Count) { Join-Path $OutDir ("$today-" + (Get-Date).ToString('HHmm') + '.md') } else { $null }
-}
-if ($outFile) { [IO.File]::WriteAllText($outFile, $sb.ToString(), $Utf8NoBom) } else { $outFile = '(sem novidades; edição de hoje mantida)' }
+# um arquivo por dia, reescrito a cada execução (só quando há novidade ou ainda não existe)
+if ($fresh.Count -or -not (Test-Path $outFile)) { [IO.File]::WriteAllText($outFile, $sb.ToString(), $Utf8NoBom) }
+else { $outFile = "$outFile (sem novidades nesta execução)" }
 
 if (-not $NoState) {
   # estado de dedup

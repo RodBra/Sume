@@ -21,7 +21,7 @@ por coletores em PowerShell e servidos como um site estático (sem backend, sem 
 cd pilar1-intel
 .\Run-Hub.ps1            # coleta tudo e gera site\data\*.js (~1 min)
 .\Serve-Site.ps1         # http://localhost:8787/
-.\Register-IntelTask.ps1 # opcional: agenda execução diária às 08:00
+.\Register-IntelTask.ps1 # opcional: agenda de hora em hora (-Daily -At 08:00 p/ 1x ao dia)
 ```
 
 Requer apenas Windows PowerShell 5.1 (nativo) ou PowerShell 7+ (Linux/macOS). Sem Python, Node ou dependências externas.
@@ -30,7 +30,7 @@ Requer apenas Windows PowerShell 5.1 (nativo) ou PowerShell 7+ (Linux/macOS). Se
 
 O workflow [`.github/workflows/hub.yml`](.github/workflows/hub.yml) roda os coletores, commita os
 dados novos (`site/data`, `pilar1-intel/digests`, `pilar1-intel/state`) e publica `site/` no
-GitHub Pages. **No momento ele só roda manualmente**; para execução diária às 08:00 (Brasília),
+GitHub Pages. **No momento ele só roda manualmente**; para execução de hora em hora,
 descomente o bloco `schedule` no arquivo.
 
 1. Faça um fork (ou crie o repositório e dê push).

@@ -5,7 +5,7 @@ name: Atualizar hub
 on:
   workflow_dispatch:             # botão "Run workflow" no GitHub
   # schedule:
-  #   - cron: "0 11 * * *"       # 08:00 em Brasília (UTC-3)
+  #   - cron: "7 * * * *"        # de hora em hora (minuto 7: foge do pico da hora cheia no Actions)
   # push:
   #   branches: [main]
   #   paths: ["site/index.html", "site/assets/**"]   # mudança só de interface: republica sem coletar
@@ -45,7 +45,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Sem mudanças nos dados."
           else
-            git commit -m "data: atualização $(date -u +%F)"
+            git commit -m "data: atualização $(date -u '+%F %H:%M') UTC"
             git push
           fi
 
