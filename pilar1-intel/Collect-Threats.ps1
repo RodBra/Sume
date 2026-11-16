@@ -34,7 +34,7 @@ $failures = New-Object System.Collections.Generic.List[string]
 $stats    = [ordered]@{}
 
 $sectorRx = [ordered]@{}
-foreach ($p in $cfg.sectors.PSObject.Properties) { $sectorRx[$p.Name] = New-Object regex ($p.Value, 'IgnoreCase') }
+foreach ($p in $cfg.sectors.PSObject.Properties) { if ($p.Name -notlike '_*') { $sectorRx[$p.Name] = New-Object regex ($p.Value, 'IgnoreCase') } }
 # atribuição: exige frase de atribuição perto do país ("attributed to Russia", "China-nexus", "Iran's"),
 # senão "targets China" viraria origem China
 $originRx = [ordered]@{}
@@ -50,16 +50,65 @@ foreach ($p in $cfg.ccTLD.PSObject.Properties) { $ccMap[$p.Name] = $p.Value }
 
 function Get-Sectors([string]$text) { @($sectorRx.Keys | Where-Object { $sectorRx[$_].IsMatch($text) }) }
 
+# Entre vários padrões, vence o que casa MAIS CEDO no texto (empate: o trecho mais longo).
+# Evita o viés de ordem do config ("offshore construction ... oil and gas" não vira Construção só por vir antes na lista).
+function Find-EarliestKey($rxMap, [string]$text) {
+  if (-not $text) { return $null }
+  $best = $null; $bi = [int]::MaxValue; $bl = 0
+  foreach ($k in $rxMap.Keys) {
+    $m = $rxMap[$k].Match($text)
+    if ($m.Success -and ($m.Index -lt $bi -or ($m.Index -eq $bi -and $m.Length -gt $bl))) { $best = $k; $bi = $m.Index; $bl = $m.Length }
+  }
+  return $best
+}
+
+# Rótulos estruturados que alguns leak sites publicam: "Industry: X", "Category: X", "Country: X"
+$labelRx = @{
+  sector  = New-Object regex ('\b(?:industry|category|sector|field of activity)\s*[:：]\s*([^|\r\n·;]{2,80})', 'IgnoreCase')
+  country = New-Object regex ('\bcountry\s*[:：]\s*([^|\r\n·;]{2,60})', 'IgnoreCase')
+}
+
+function Get-Sector([string]$title, [string]$desc) {
+  $lm = $labelRx.sector.Match($desc)
+  if ($lm.Success) { $s = Find-EarliestKey $sectorRx $lm.Groups[1].Value; if ($s) { return $s } }
+  # descrição antes do título: nomes de marca ("X Technologies", "Y Capital") enganam mais que a descrição
+  $s = Find-EarliestKey $sectorRx $desc; if ($s) { return $s }
+  return Find-EarliestKey $sectorRx $title
+}
+
 $countryRx = [ordered]@{}
-if ($cfg.countryNames) { foreach ($p in $cfg.countryNames.PSObject.Properties) { $countryRx[$p.Name] = New-Object regex ($p.Value, 'None') } }
+if ($cfg.countryNames) { foreach ($p in $cfg.countryNames.PSObject.Properties) { if ($p.Name -notlike '_*') { $countryRx[$p.Name] = New-Object regex ($p.Value, 'None') } } }
+
+# domínio com ccTLD. No título aceita máscara (t***ho**al.**.kr) mas só se o domínio for o título inteiro
+# ou vier com www. ("San.ve Tic. A.Ş." não é .ve); na descrição exige minúsculas e fim de token,
+# pra não ler "operations.In 2020" como Índia.
+$domTitleRx = New-Object regex ('(?:(?:^\s*|\bwww\.)[A-Za-z0-9*-]+(?:\.[A-Za-z0-9*-]+)*|(?<=\s)[a-z0-9*-]+(?:\.[a-z0-9*-]+)*)\.(?:(?i:com|co|org|net|gov|gob|edu|ac)\.)?([A-Za-z]{2})(?=\s*$|[/\s])')
+$domDescRx  = New-Object regex ('\b[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:(?:com|co|org|net|gov|gob|gouv|edu|ac)\.)?([a-z]{2})(?=[/\s),;]|$)')
+
+function Get-CcCountry($rx, [string]$text) {
+  foreach ($m in $rx.Matches($text)) {
+    $cc = $m.Groups[1].Value.ToLower(); if ($cc -eq 'gb') { $cc = 'uk' }
+    # .co solto é muito usado como TLD genérico; só conta como Colômbia em com.co/gov.co etc.
+    if ($cc -eq 'co' -and $m.Value -notmatch '(?i)\.(com|gov|edu|org|net)\.co$') { continue }
+    if ($ccMap[$cc]) { return $ccMap[$cc] }
+  }
+  return $null
+}
 
 function Get-Country([string]$title, [string]$desc) {
-  # 1) sufixo "(US)"  2) ccTLD do domínio no título  3) nome de país/estado/forma societária no texto
+  # 1) rótulo "Country: X"  2) sufixo "(US)"  3) ccTLD no título  4) ccTLD na descrição
+  # 5) nome de país/estado/cidade/forma societária — o que aparecer primeiro no texto
+  $lm = $labelRx.country.Match($desc)
+  if ($lm.Success) {
+    $v = $lm.Groups[1].Value.Trim()
+    if ($v -match '^[A-Za-z]{2}$' -and $ccMap[$v.ToLower()]) { return $ccMap[$v.ToLower()] }
+    $c = Find-EarliestKey $countryRx ([Globalization.CultureInfo]::InvariantCulture.TextInfo.ToTitleCase($v.ToLower()) + " $v")
+    if ($c) { return $c }
+  }
   if ($title -match '\(([A-Z]{2})\)\s*$') { $cc = $Matches[1].ToLower(); if ($ccMap[$cc]) { return $ccMap[$cc] } }
-  $m = [regex]::Match($title, '(?i)\b[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:(?:com|co|org|net|gov|edu|ac)\.)?([a-z]{2})\b')
-  if ($m.Success) { $cc = $m.Groups[1].Value.ToLower(); if ($cc -eq 'gb') { $cc = 'uk' }; if ($ccMap[$cc]) { return $ccMap[$cc] } }
-  foreach ($k in $countryRx.Keys) { if ($countryRx[$k].IsMatch("$title $desc")) { return $k } }
-  return $null
+  $c = Get-CcCountry $domTitleRx $title; if ($c) { return $c }
+  $c = Get-CcCountry $domDescRx $desc;   if ($c) { return $c }
+  return Find-EarliestKey $countryRx "$title $desc"
 }
 
 function Get-TopCounts($values, [int]$n = 5) {
@@ -87,12 +136,11 @@ try {
     if (-not $d -or -not $p.group_name) { continue }
     $title = Get-CleanText $p.post_title 140
     $desc  = Get-CleanText $p.description 1500
-    $sec   = @(Get-Sectors "$title $desc")
     [pscustomobject]@{
       Group   = ([string]$p.group_name).Trim()
       Date    = $d
       Victim  = $title
-      Sector  = $(if ($sec.Count) { $sec[0] } else { $null })
+      Sector  = Get-Sector $title $desc
       Country = Get-Country $p.post_title $desc
     }
   }
