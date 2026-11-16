@@ -1,4 +1,6 @@
-# AI Security Hub
+# Sume
+
+> AI Security Hub
 
 Newsletter diária de **segurança em IA** e painel de **atividade de grupos de ameaça**, gerados
 por coletores em PowerShell e servidos como um site estático (sem backend, sem build).
