@@ -13,6 +13,7 @@
   .\Register-IntelTask.ps1                    # de hora em hora
   .\Register-IntelTask.ps1 -EveryHours 3      # a cada 3 horas
   .\Register-IntelTask.ps1 -Daily -At '08:00' # uma vez por dia
+  .\Register-IntelTask.ps1 -NoCommit          # sem commit/push automático dos dados
   .\Register-IntelTask.ps1 -Unregister
 #>
 param(
@@ -20,6 +21,7 @@ param(
   [switch]$Daily,
   [string]$At = '08:00',
   [string]$TaskName = 'Sume-Security-HUB Digest',
+  [switch]$NoCommit,          # padrão: commita e faz push só dos dados a cada execução (ver Run-Hub.ps1)
   [switch]$Unregister
 )
 $ErrorActionPreference = 'Stop'
@@ -34,7 +36,8 @@ $here   = Split-Path -Parent $MyInvocation.MyCommand.Path
 $script = Join-Path $here 'Run-Hub.ps1'
 $log    = Join-Path $here 'state\last-run.log'
 
-$psArgs  = "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command `"& '$script' *> '$log'`""
+$runArgs = if ($NoCommit) { '' } else { ' -Commit' }
+$psArgs  = "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command `"& '$script'$runArgs *> '$log'`""
 $conhost = Join-Path $env:SystemRoot 'System32\conhost.exe'
 if (Test-Path $conhost) {
   $action = New-ScheduledTaskAction -Execute $conhost -Argument "--headless powershell.exe $psArgs" -WorkingDirectory $here

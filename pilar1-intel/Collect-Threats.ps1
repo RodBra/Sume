@@ -144,6 +144,9 @@ try {
       Country = Get-Country $p.post_title $desc
     }
   }
+  # posts já classificados → state\ransom-posts.json (transitório, fora do git) para o Update-History acumular
+  Write-JsonFile (Join-Path $StateDir 'ransom-posts.json') @($parsed | ForEach-Object {
+    [ordered]@{ discovered = Format-IsoDate $_.Date; group = $_.Group; victim = $_.Victim; sector = $_.Sector; country = $_.Country } }) 3
   $cur  = @($parsed | Where-Object { $_.Date -ge $WinFrom })
   $prev = @($parsed | Where-Object { $_.Date -ge $PrevFrom -and $_.Date -lt $WinFrom })
   $prevByGroup = @{}
