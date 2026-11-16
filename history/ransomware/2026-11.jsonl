@@ -724,3 +724,6 @@
 {"id":"923469ff9cb3a0b9","discovered":"2026-11-01T11:25:40Z","group":"qilin","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-11-16"}
 {"id":"279987fd28db22b2","discovered":"2026-11-01T00:27:57Z","group":"qilin","victim":"","sector":null,"country":null,"first_seen":"2026-11-16"}
 {"id":"542d112748e75858","discovered":"2026-11-16T20:48:32Z","group":"the gentlemen","victim":"","sector":"Educação","country":"EUA","first_seen":"2026-11-16"}
+{"id":"802eeeafadb06e87","discovered":"2026-11-16T21:18:57Z","group":"qilin","victim":"","sector":"Construção","country":null,"first_seen":"2026-11-16"}
+{"id":"45c585f525f19878","discovered":"2026-11-16T21:18:56Z","group":"qilin","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-16"}
+{"id":"9d07073afda974eb","discovered":"2026-11-16T21:18:55Z","group":"qilin","victim":"","sector":"Governo","country":null,"first_seen":"2026-11-16"}
