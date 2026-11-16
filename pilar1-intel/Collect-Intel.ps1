@@ -1,0 +1,256 @@
+﻿<#
+.SYNOPSIS
+  Coletor do Pilar 1 — newsletter diária de segurança em IA (Markdown + dados do site).
+
+.DESCRIPTION
+  Lê sources.json, busca feeds RSS/Atom, arXiv API e o catálogo CISA KEV, filtra por keywords de IA,
+  deduplica contra state\seen.json, marca categorias OWASP LLM / classes de bug e escreve:
+    - digests\AAAA-MM-DD.md            (edição em Markdown)
+    - state\news-archive.json          (histórico das edições, 90 dias)
+    - ..\site\data\news.js             (dados da interface web)
+
+.EXAMPLE
+  .\Collect-Intel.ps1
+  .\Collect-Intel.ps1 -NoState -LookbackDays 14 -OutDir $env:TEMP   # teste sem tocar no estado
+#>
+[CmdletBinding()]
+param(
+  [string]$ConfigPath,
+  [string]$OutDir,
+  [string]$StateDir,
+  [string]$SiteDir,
+  [int]   $LookbackDays = 7,
+  [int]   $StateRetentionDays = 120,
+  [int]   $ArchiveDays = 90,
+  [switch]$NoState
+)
+
+$here = Split-Path -Parent $MyInvocation.MyCommand.Path
+. (Join-Path $here 'lib/Common.ps1')
+if (-not $ConfigPath) { $ConfigPath = Join-Path $here 'sources.json' }
+if (-not $OutDir)     { $OutDir     = Join-Path $here 'digests' }
+if (-not $StateDir)   { $StateDir   = Join-Path $here 'state' }
+if (-not $SiteDir)    { $SiteDir    = Join-Path (Split-Path $here) 'site' }
+$StatePath   = Join-Path $StateDir 'seen.json'
+$ArchivePath = Join-Path $StateDir 'news-archive.json'
+
+$NowUtc = [DateTime]::UtcNow
+$Cutoff = $NowUtc.AddDays(-$LookbackDays)
+
+# ---------------------------------------------------------------- config + estado
+$config     = Read-JsonFile $ConfigPath
+$kwRegex    = New-WordRegex $config.keywords
+$kevRegex   = New-WordRegex $config.kevKeywords
+$tagRegexes = [ordered]@{}
+foreach ($p in $config.tags.PSObject.Properties) { $tagRegexes[$p.Name] = New-Object regex ($p.Value, 'IgnoreCase') }
+
+$seen = @{}
+if (-not $NoState -and (Test-Path $StatePath)) {
+  foreach ($p in (Read-JsonFile $StatePath).PSObject.Properties) { $seen[$p.Name] = $p.Value }
+}
+
+function Get-Tags([string]$text) {
+  @($tagRegexes.Keys | Where-Object { $tagRegexes[$_].IsMatch($text) })
+}
+
+# ---------------------------------------------------------------- coleta
+$results  = New-Object System.Collections.Generic.List[object]
+$failures = New-Object System.Collections.Generic.List[string]
+$stats    = [ordered]@{}
+
+foreach ($src in $config.sources) {
+  if ($src.enabled -eq $false) { $stats[$src.name] = 'desativada'; continue }
+  $count = 0
+  try {
+    switch ($src.type) {
+
+      'kev' {
+        $kev = ConvertFrom-JsonSafe (Get-RemoteText $src.url)
+        foreach ($v in $kev.vulnerabilities) {
+          $added = [DateTime]::ParseExact($v.dateAdded, 'yyyy-MM-dd', $Inv)
+          if ($added -lt $Cutoff.Date) { continue }
+          $hay = "$($v.vendorProject) $($v.product) $($v.vulnerabilityName) $($v.shortDescription)"
+          if (-not $kevRegex.IsMatch($hay)) { continue }
+          $results.Add([pscustomobject]@{
+            Key     = "kev:$($v.cveID)"
+            Group   = 'kev'
+            Source  = $src.name
+            Title   = "$($v.cveID) — $($v.vendorProject) $($v.product): $($v.vulnerabilityName)"
+            Link    = "https://nvd.nist.gov/vuln/detail/$($v.cveID)"
+            Date    = $added
+            Summary = "$($v.shortDescription) Prazo federal: $($v.dueDate). Ransomware: $($v.knownRansomwareCampaignUse)."
+            Tags    = Get-Tags $hay
+          })
+          $count++
+        }
+      }
+
+      'arxiv' {
+        $q   = [Uri]::EscapeDataString($src.query)
+        $url = "https://export.arxiv.org/api/query?search_query=$q&sortBy=submittedDate&sortOrder=descending&max_results=$($src.max)"
+        foreach ($it in (ConvertFrom-FeedXml (Get-RemoteText $url))) {
+          if ($it.Date -and $it.Date -lt $Cutoff) { continue }
+          $authors = @($it.Authors)
+          $byline  = if ($authors.Count -gt 3) { ($authors[0..2] -join ', ') + ' et al.' } else { $authors -join ', ' }
+          $results.Add([pscustomobject]@{
+            Key     = "url:" + ($it.Link -replace 'v\d+$', '')
+            Group   = 'research'
+            Source  = $src.name
+            Title   = ($it.Title -replace '\s+', ' ')
+            Link    = $it.Link
+            Date    = $it.Date
+            Summary = $(if ($byline) { "[$byline] " } else { '' }) + $it.Summary
+            Tags    = Get-Tags "$($it.Title) $($it.Summary)"
+          })
+          $count++
+        }
+        Start-Sleep -Seconds 3  # etiqueta da API do arXiv
+      }
+
+      default {
+        foreach ($it in (ConvertFrom-FeedXml (Get-RemoteText $src.url))) {
+          if ($it.Date -and $it.Date -lt $Cutoff) { continue }
+          $text = "$($it.Title) $(Get-CleanText $it.Summary 2000)"
+          if ($src.filter -and -not $kwRegex.IsMatch($text)) { continue }
+          if ($src.mustMatch -and $text -notmatch $src.mustMatch) { continue }
+          $results.Add([pscustomobject]@{
+            Key     = "url:$($it.Link)"
+            Group   = $src.group
+            Source  = $src.name
+            Title   = $it.Title
+            Link    = $it.Link
+            Date    = $it.Date
+            Summary = $it.Summary
+            Tags    = Get-Tags $text
+          })
+          $count++
+        }
+      }
+    }
+    $stats[$src.name] = $count
+  } catch {
+    $failures.Add("$($src.name): $($_.Exception.Message)")
+    $stats[$src.name] = 'falhou'
+  }
+}
+
+# ---------------------------------------------------------------- dedup
+$fresh = New-Object System.Collections.Generic.List[object]
+$batchKeys = @{}
+foreach ($r in $results) {
+  $k = $r.Key.ToLowerInvariant().TrimEnd('/')
+  if ($seen.ContainsKey($k) -or $batchKeys.ContainsKey($k)) { continue }
+  $batchKeys[$k] = $true
+  $fresh.Add($r)
+}
+
+# ---------------------------------------------------------------- render Markdown
+$groups = [ordered]@{
+  'kev'        = '🔴 CISA KEV — exploração ativa em tooling de IA'
+  'research'   = '📄 Pesquisa (arXiv)'
+  'primary'    = '🧭 Fontes primárias'
+  'aggregator' = '📰 Agregadores / comunidade'
+}
+
+$sb = New-Object Text.StringBuilder
+$today = (Get-Date).ToString('yyyy-MM-dd')
+[void]$sb.AppendLine("# Digest de segurança em IA — $today")
+[void]$sb.AppendLine()
+[void]$sb.AppendLine("> $($fresh.Count) itens novos · janela de $LookbackDays dias · gerado $((Get-Date).ToString('yyyy-MM-dd HH:mm'))")
+[void]$sb.AppendLine()
+
+$tagCounts = @{}
+foreach ($r in $fresh) { foreach ($t in $r.Tags) { $tagCounts[$t] = 1 + [int]$tagCounts[$t] } }
+if ($tagCounts.Count) {
+  $line = ($tagCounts.GetEnumerator() | Sort-Object Value -Descending | ForEach-Object { "``$($_.Key)`` ×$($_.Value)" }) -join ' · '
+  [void]$sb.AppendLine("**Categorias:** $line")
+  [void]$sb.AppendLine()
+}
+
+foreach ($g in $groups.Keys) {
+  $items = @($fresh | Where-Object Group -eq $g | Sort-Object { if ($_.Date) { $_.Date } else { [DateTime]::MinValue } } -Descending)
+  if (-not $items.Count) { continue }
+  [void]$sb.AppendLine("## $($groups[$g]) ($($items.Count))")
+  [void]$sb.AppendLine()
+  foreach ($r in $items) {
+    $title = Get-SafeMd (Get-CleanText $r.Title 200)
+    $url   = Get-SafeUrl $r.Link
+    $head  = if ($url) { "[$title]($url)" } else { $title }
+    $meta  = @($r.Source)
+    if ($r.Date) { $meta += $r.Date.ToString('yyyy-MM-dd') }
+    $tags  = if ($r.Tags.Count) { ' · ' + (($r.Tags | ForEach-Object { "``$_``" }) -join ' ') } else { '' }
+    [void]$sb.AppendLine("- **$head**  ")
+    [void]$sb.AppendLine("  <sub>$(Get-SafeMd ($meta -join ' · '))$tags</sub>")
+    $sum = Get-SafeMd (Get-CleanText $r.Summary 300)
+    if ($sum) { [void]$sb.AppendLine("  $sum") }
+  }
+  [void]$sb.AppendLine()
+}
+
+if (-not $fresh.Count) { [void]$sb.AppendLine('_Nada novo desde o último digest._'); [void]$sb.AppendLine() }
+
+[void]$sb.AppendLine('---')
+[void]$sb.AppendLine('<details><summary>Fontes</summary>')
+[void]$sb.AppendLine()
+foreach ($k in $stats.Keys) { [void]$sb.AppendLine("- $k — $($stats[$k])") }
+if ($failures.Count) {
+  [void]$sb.AppendLine()
+  [void]$sb.AppendLine('**Falhas:**')
+  foreach ($f in $failures) { [void]$sb.AppendLine("- $(Get-SafeMd $f)") }
+}
+[void]$sb.AppendLine()
+[void]$sb.AppendLine('</details>')
+
+# ---------------------------------------------------------------- escrita
+New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
+$outFile = Join-Path $OutDir "$today.md"
+if (Test-Path $outFile) {
+  # já existe a edição de hoje: só cria uma extra se houver novidade
+  $outFile = if ($fresh.Count) { Join-Path $OutDir ("$today-" + (Get-Date).ToString('HHmm') + '.md') } else { $null }
+}
+if ($outFile) { [IO.File]::WriteAllText($outFile, $sb.ToString(), $Utf8NoBom) } else { $outFile = '(sem novidades; edição de hoje mantida)' }
+
+if (-not $NoState) {
+  # estado de dedup
+  $stamp = $NowUtc.ToString('yyyy-MM-dd')
+  foreach ($k in $batchKeys.Keys) { $seen[$k] = $stamp }
+  $keep = [ordered]@{}
+  $minKeep = $NowUtc.AddDays(-$StateRetentionDays).ToString('yyyy-MM-dd')
+  foreach ($k in $seen.Keys) { if ([string]$seen[$k] -ge $minKeep) { $keep[$k] = $seen[$k] } }
+  Write-JsonFile $StatePath $keep 2
+
+  # arquivo de edições (newsletter)
+  $archive = New-Object System.Collections.Generic.List[object]
+  $old = Read-JsonFile $ArchivePath
+  if ($old) { foreach ($i in @($old)) { $archive.Add($i) } }
+  foreach ($r in $fresh) {
+    $archive.Add([ordered]@{
+      edition   = $today
+      group     = $r.Group
+      source    = $r.Source
+      title     = Get-CleanText $r.Title 220
+      link      = Get-SafeUrl $r.Link
+      published = Format-IsoDate $r.Date
+      summary   = Get-CleanText $r.Summary 420
+      tags      = @($r.Tags)
+    })
+  }
+  $minEdition = (Get-Date).AddDays(-$ArchiveDays).ToString('yyyy-MM-dd')
+  $archive = @($archive | Where-Object { $_.edition -ge $minEdition })
+  Write-JsonFile $ArchivePath $archive
+
+  # dados do site
+  $runs = [ordered]@{}
+  foreach ($k in $stats.Keys) { $runs[$k] = [string]$stats[$k] }
+  Write-JsData (Join-Path $SiteDir 'data/news.js') 'HUB_NEWS' ([ordered]@{
+    generated = Format-IsoDate $NowUtc
+    groups    = $groups
+    sources   = $runs
+    failures  = @($failures)
+    items     = $archive
+  })
+}
+
+Write-Host "Digest: $outFile ($($fresh.Count) itens novos)"
+foreach ($k in $stats.Keys) { Write-Host ("  {0,-45} {1}" -f $k, $stats[$k]) }
+if ($failures.Count) { Write-Warning ("Falhas:`n  " + ($failures -join "`n  ")) }

@@ -1,0 +1,60 @@
+{
+  "keywords": [
+    "LLMs?", "large language models?", "GenAI", "generative AI", "AI agents?", "agentic", "AI security",
+    "AI red team(ing)?", "red teaming", "prompt injection", "jailbreak(s|ing)?", "system prompt",
+    "MCP", "Model Context Protocol", "RAG", "retrieval[- ]augmented", "embedding",
+    "model poisoning", "data poisoning", "adversarial (ML|machine learning|examples?)",
+    "ChatGPT", "OpenAI", "Anthropic", "Claude", "Gemini", "Copilot", "Llama", "Hugging ?Face",
+    "Langflow", "LangChain", "LiteLLM", "n8n", "MLflow", "Ollama", "vLLM", "Flowise", "Dify", "ComfyUI",
+    "Open WebUI", "Gradio", "Ray", "AI gateway", "MITRE ATLAS", "OWASP .*LLM"
+  ],
+  "kevKeywords": [
+    "Langflow", "LiteLLM", "n8n", "Ray", "Anyscale", "MLflow", "Ollama", "vLLM", "Flowise", "Dify",
+    "ComfyUI", "Open WebUI", "Gradio", "Hugging ?Face", "Transformers", "LangChain", "LlamaIndex",
+    "Triton", "TorchServe", "PyTorch", "TensorFlow", "Jupyter", "Kubeflow", "MCP", "Model Context Protocol",
+    "AI", "LLM", "machine learning"
+  ],
+  "tags": {
+    "LLM01 Prompt Injection": "prompt injection|jailbreak|indirect injection|crescendo",
+    "LLM02 Sensitive Info Disclosure": "data leak|leakage|\\bPII\\b|exfiltrat|sensitive (data|information)",
+    "LLM03 Supply Chain": "supply[- ]chain|malicious (model|package)|pickle|typosquat",
+    "LLM04 Data/Model Poisoning": "poisoning|backdoor",
+    "LLM05 Improper Output Handling": "output handling|\\bXSS\\b|markdown (image|injection)",
+    "LLM06 Excessive Agency": "excessive agency|tool[- ]calling|function[- ]calling|agentic|\\bMCP\\b|Model Context Protocol|AI agents?",
+    "LLM07 System Prompt Leakage": "system prompt|metaprompt",
+    "LLM08 Vector/Embedding": "\\bRAG\\b|retrieval[- ]augmented|embedding|vector (db|database|store)",
+    "LLM09 Misinformation": "hallucinat|misinformation",
+    "LLM10 Unbounded Consumption": "denial of wallet|resource exhaustion|model extraction|model theft",
+    "Infra: RCE": "remote code execution|\\bRCE\\b|code injection|command injection|OS command",
+    "Infra: SSRF": "\\bSSRF\\b|server[- ]side request forgery",
+    "Infra: SQLi": "SQL injection|\\bSQLi\\b",
+    "Infra: Auth bypass": "auth(entication)? bypass|missing authentication|unauthenticated"
+  },
+  "sources": [
+    { "name": "CISA KEV", "type": "kev", "group": "kev",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json" },
+
+    { "name": "arXiv (cs.CR)", "type": "arxiv", "group": "research", "max": 60,
+      "query": "cat:cs.CR AND (abs:\"prompt injection\" OR abs:jailbreak OR abs:\"red teaming\" OR abs:\"Model Context Protocol\" OR abs:\"MCP server\" OR abs:\"LLM agent security\")" },
+
+    { "name": "OWASP GenAI Security Project", "type": "feed", "group": "primary", "filter": false,
+      "url": "https://genai.owasp.org/feed/" },
+    { "name": "MITRE ATLAS (releases)", "type": "feed", "group": "primary", "filter": false,
+      "url": "https://github.com/mitre-atlas/atlas-data/releases.atom" },
+    { "name": "NVIDIA Technical Blog", "type": "feed", "group": "primary", "filter": true,
+      "mustMatch": "(?i)secur|attack|vulnerab|red team|exploit|adversar|jailbreak|injection|guardrail",
+      "url": "https://developer.nvidia.com/blog/feed/" },
+    { "name": "SecuRing", "type": "feed", "group": "primary", "filter": true,
+      "url": "https://www.securing.pl/feed/" },
+    { "name": "Cloud Security Alliance", "type": "feed", "group": "primary", "filter": true,
+      "url": "https://cloudsecurityalliance.org/feed/" },
+
+    { "name": "Security Boulevard (ai-penetration-testing)", "type": "feed", "group": "aggregator", "filter": false,
+      "enabled": false, "note": "403 para clientes automatizados (bloqueio anti-bot); ler manualmente",
+      "url": "https://securityboulevard.com/tag/ai-penetration-testing/feed/" },
+    { "name": "InfoSec Write-ups", "type": "feed", "group": "aggregator", "filter": true,
+      "url": "https://infosecwriteups.com/feed" },
+    { "name": "Help Net Security", "type": "feed", "group": "aggregator", "filter": true,
+      "url": "https://www.helpnetsecurity.com/feed/" }
+  ]
+}

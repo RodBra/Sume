@@ -1,0 +1,419 @@
+/* AI Security Hub — interface estática.
+   Todos os dados vêm de feeds de terceiros (não-confiáveis): renderizados só via textContent,
+   links restritos a http(s). Nada de innerHTML com dados. */
+(function () {
+  'use strict';
+
+  var NEWS = window.HUB_NEWS || null;
+  var THR  = window.HUB_THREATS || null;
+
+  // ------------------------------------------------------------ utils
+  function h(tag, attrs) {
+    var el = document.createElement(tag);
+    if (attrs) for (var k in attrs) {
+      var v = attrs[k];
+      if (v == null || v === false) continue;
+      if (k === 'class') el.className = v;
+      else if (k === 'style') el.style.cssText = v;   // via CSSOM: permitido pela CSP sem 'unsafe-inline'
+      else if (k === 'text') el.textContent = v;
+      else if (k.slice(0, 2) === 'on') el.addEventListener(k.slice(2), v);
+      else el.setAttribute(k, v === true ? '' : v);
+    }
+    for (var i = 2; i < arguments.length; i++) add(el, arguments[i]);
+    return el;
+  }
+  function add(el, c) {
+    if (c == null || c === false) return;
+    if (Array.isArray(c)) { c.forEach(function (x) { add(el, x); }); return; }
+    el.appendChild(typeof c === 'string' || typeof c === 'number' ? document.createTextNode(String(c)) : c);
+  }
+  function safeUrl(u) { return (typeof u === 'string' && /^https?:\/\//i.test(u)) ? u : null; }
+  function link(url, text, cls) {
+    var u = safeUrl(url);
+    return u ? h('a', { href: u, target: '_blank', rel: 'noopener noreferrer', class: cls, text: text }) : h('span', { class: cls, text: text });
+  }
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  function s(tag, attrs) { var el = document.createElementNS(SVGNS, tag); for (var k in attrs) el.setAttribute(k, attrs[k]); return el; }
+
+  function parseDate(iso) { var d = iso ? new Date(iso) : null; return d && !isNaN(d) ? d : null; }
+  function fmtDate(iso, opts) {
+    var d = parseDate(iso); if (!d) return '';
+    opts = opts || { day: '2-digit', month: 'short', year: 'numeric' };
+    return opts.timeStyle ? d.toLocaleString('pt-BR', opts) : d.toLocaleDateString('pt-BR', opts);
+  }
+  function fmtEdition(ed) { // 'AAAA-MM-DD' sem fuso
+    var p = ed.split('-'); var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    return d.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  }
+  function fmtShort(ed) { var p = ed.split('-'); return p[2] + '/' + p[1]; }
+  function ago(iso) {
+    var d = parseDate(iso); if (!d) return '';
+    var m = Math.round((Date.now() - d) / 60000);
+    if (m < 60) return 'há ' + Math.max(m, 1) + ' min';
+    var hh = Math.round(m / 60); if (hh < 48) return 'há ' + hh + ' h';
+    return 'há ' + Math.round(hh / 24) + ' dias';
+  }
+  function nf(n) { return (n || 0).toLocaleString('pt-BR'); }
+  function pct(a, b) { return b ? Math.round((a / b) * 100) : 0; }
+  function cap(sv) { return sv ? sv.replace(/\b\w/g, function (c) { return c.toUpperCase(); }) : sv; }
+
+  // ------------------------------------------------------------ tooltip
+  var tip = document.getElementById('tooltip');
+  function showTip(text, x, y) {
+    tip.textContent = text; tip.hidden = false;
+    var r = tip.getBoundingClientRect();
+    var left = Math.min(window.innerWidth - r.width - 8, Math.max(8, x + 12));
+    var top = y - r.height - 12; if (top < 8) top = y + 16;
+    tip.style.left = left + 'px'; tip.style.top = top + 'px';
+  }
+  function hideTip() { tip.hidden = true; }
+
+  // ------------------------------------------------------------ tema
+  var root = document.documentElement;
+  try { var saved = localStorage.getItem('hub-theme'); if (saved) root.setAttribute('data-theme', saved); } catch (e) {}
+  document.getElementById('themeBtn').addEventListener('click', function () {
+    var cur = root.getAttribute('data-theme') ||
+      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('hub-theme', next); } catch (e) {}
+  });
+
+  // ------------------------------------------------------------ charts
+  function daysLabels(fromIso, n) {
+    var d0 = parseDate(fromIso) || new Date(Date.now() - (n - 1) * 864e5);
+    return Array.from({ length: n }, function (_, i) {
+      var d = new Date(d0.getTime() + i * 864e5);
+      return d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', timeZone: 'UTC' });
+    });
+  }
+
+  function sparkline(series) {
+    var w = 104, ht = 26, n = series.length, max = Math.max.apply(null, series.concat([1]));
+    var pts = series.map(function (v, i) { return [(i / Math.max(n - 1, 1)) * (w - 2) + 1, ht - 2 - (v / max) * (ht - 4)]; });
+    var d = pts.map(function (p, i) { return (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join(' ');
+    var svg = s('svg', { class: 'spark', viewBox: '0 0 ' + w + ' ' + ht, 'aria-hidden': 'true' });
+    svg.appendChild(s('path', { class: 'area', d: d + ' L' + (w - 1) + ' ' + ht + ' L1 ' + ht + ' Z' }));
+    svg.appendChild(s('path', { class: 'line', d: d }));
+    return svg;
+  }
+
+  function bigSpark(series, labels, unit) {
+    var w = 600, ht = 70, n = series.length, max = Math.max.apply(null, series.concat([1]));
+    var x = function (i) { return (i / Math.max(n - 1, 1)) * (w - 8) + 4; };
+    var y = function (v) { return ht - 4 - (v / max) * (ht - 12); };
+    var d = series.map(function (v, i) { return (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1); }).join(' ');
+    var svg = s('svg', { class: 'big-spark', viewBox: '0 0 ' + w + ' ' + ht, preserveAspectRatio: 'none', role: 'img',
+      'aria-label': 'Série diária: total ' + series.reduce(function (a, b) { return a + b; }, 0) + ' ' + unit });
+    svg.appendChild(s('line', { class: 'axis', x1: 0, x2: w, y1: ht - 4, y2: ht - 4 }));
+    svg.appendChild(s('path', { class: 'area', d: d + ' L' + x(n - 1) + ' ' + (ht - 4) + ' L' + x(0) + ' ' + (ht - 4) + ' Z' }));
+    svg.appendChild(s('path', { class: 'line', d: d, 'vector-effect': 'non-scaling-stroke' }));
+    var dot = s('circle', { class: 'dot', r: 4, cx: -10, cy: -10, 'vector-effect': 'non-scaling-stroke' });
+    svg.appendChild(dot);
+    var step = w / n;
+    series.forEach(function (v, i) {
+      var r = s('rect', { class: 'hit', x: i * step, y: 0, width: step, height: ht });
+      r.addEventListener('mousemove', function (e) {
+        dot.setAttribute('cx', x(i)); dot.setAttribute('cy', y(v));
+        showTip(labels[i] + ' — ' + v + ' ' + unit, e.clientX, e.clientY);
+      });
+      r.addEventListener('mouseleave', function () { hideTip(); dot.setAttribute('cx', -10); });
+      svg.appendChild(r);
+    });
+    var wrap = h('div');
+    wrap.appendChild(svg);
+    wrap.appendChild(h('div', { class: 'axis-labels' }, h('span', { text: labels[0] }), h('span', { text: labels[n - 1] })));
+    return wrap;
+  }
+
+  function miniBars(rows, total, unit) {
+    if (!rows || !rows.length) return h('p', { class: 'muted small', text: 'Sem dados suficientes.' });
+    var max = Math.max.apply(null, rows.map(function (r) { return r.count; }));
+    return h('ul', { class: 'minibars' }, rows.map(function (r) {
+      var li = h('li', null,
+        h('span', { text: r.name }),
+        h('span', { class: 'mtrack' }, h('span', { class: 'mbar', style: 'width:' + (r.count / max * 100) + '%' })),
+        h('span', { class: 'mval', text: nf(r.count) }));
+      li.addEventListener('mousemove', function (e) { showTip(r.name + ': ' + nf(r.count) + ' ' + unit + (total ? ' (' + pct(r.count, total) + '%)' : ''), e.clientX, e.clientY); });
+      li.addEventListener('mouseleave', hideTip);
+      return li;
+    }));
+  }
+
+  // ------------------------------------------------------------ NEWSLETTER
+  var newsState = { edition: null, tag: null, q: '' };
+
+  function renderNewsletter() {
+    var view = document.getElementById('view-newsletter');
+    view.textContent = '';
+    if (!NEWS || !NEWS.items) { view.appendChild(h('div', { class: 'card empty', text: 'Sem dados. Rode pilar1-intel/Run-Hub.ps1.' })); return; }
+
+    var byEd = {};
+    NEWS.items.forEach(function (it) { (byEd[it.edition] = byEd[it.edition] || []).push(it); });
+    var editions = Object.keys(byEd).sort().reverse();
+    if (!newsState.edition || !byEd[newsState.edition]) newsState.edition = editions[0];
+
+    var side = h('aside', { class: 'editions' }, h('h3', { text: 'Edições' }),
+      h('ol', null, editions.map(function (ed) {
+        return h('li', null, h('button', {
+          type: 'button', 'aria-pressed': String(ed === newsState.edition),
+          onclick: function () { newsState.edition = ed; newsState.tag = null; renderNewsletter(); window.scrollTo(0, 0); }
+        }, h('span', { text: fmtShort(ed) }), h('span', { class: 'muted num', text: String(byEd[ed].length) })));
+      })));
+
+    var items = byEd[newsState.edition] || [];
+    var tags = {};
+    items.forEach(function (it) { (it.tags || []).forEach(function (t) { tags[t] = (tags[t] || 0) + 1; }); });
+
+    var main = h('div');
+    main.appendChild(h('div', { class: 'view-head' },
+      h('div', null,
+        h('p', { class: 'muted small', text: 'Edição de ' + fmtEdition(newsState.edition) }),
+        h('h1', { text: 'Segurança em IA — o que mudou' }),
+        h('p', { class: 'muted', text: items.length + ' itens · OWASP LLM Top 10 + classes de bug de infra' }))));
+
+    var search = h('input', { class: 'search', type: 'search', placeholder: 'Filtrar por palavra…', value: newsState.q, 'aria-label': 'Filtrar itens' });
+    search.addEventListener('input', function () { newsState.q = search.value; renderList(); });
+    var tagNames = Object.keys(tags).sort(function (a, b) { return tags[b] - tags[a]; });
+    main.appendChild(h('div', { class: 'toolbar' }, search));
+    if (tagNames.length) main.appendChild(h('div', { class: 'chips', role: 'group', 'aria-label': 'Categorias' }, tagNames.map(function (t) {
+      return h('button', { type: 'button', class: 'chip', 'aria-pressed': String(newsState.tag === t),
+        onclick: function () { newsState.tag = newsState.tag === t ? null : t; renderNewsletter(); } },
+        t, h('span', { class: 'n', text: String(tags[t]) }));
+    })));
+
+    var listHost = h('div');
+    main.appendChild(listHost);
+
+    function renderList() {
+      var qq = newsState.q.toLowerCase();
+      var list = items.filter(function (it) {
+        if (newsState.tag && (it.tags || []).indexOf(newsState.tag) < 0) return false;
+        if (qq && (it.title + ' ' + it.summary + ' ' + it.source).toLowerCase().indexOf(qq) < 0) return false;
+        return true;
+      });
+      listHost.textContent = '';
+      if (!list.length) { listHost.appendChild(h('div', { class: 'card empty', text: items.length ? 'Nenhum item com esse filtro.' : 'Nada novo nesta edição.' })); return; }
+      var groups = NEWS.groups || {};
+      Object.keys(groups).forEach(function (g) {
+        var gi = list.filter(function (it) { return it.group === g; });
+        if (!gi.length) return;
+        gi.sort(function (a, b) { return (b.published || '').localeCompare(a.published || ''); });
+        listHost.appendChild(h('section', { class: 'news-group' + (g === 'kev' ? ' kev' : '') },
+          h('h2', null, groups[g], h('span', { class: 'count', text: '(' + gi.length + ')' })),
+          h('div', null, gi.map(function (it) {
+            return h('article', { class: 'item' },
+              link(it.link, it.title, 'item-title'),
+              h('div', { class: 'item-meta' },
+                h('span', { text: it.source }),
+                it.published ? h('span', { text: fmtDate(it.published) }) : null,
+                (it.tags || []).map(function (t) { return h('span', { class: 'chip', text: t }); })),
+              it.summary ? h('p', { text: it.summary }) : null);
+          }))));
+      });
+    }
+    renderList();
+
+    view.appendChild(h('div', { class: 'grid-news' }, side, main));
+  }
+
+  // ------------------------------------------------------------ AMEAÇAS
+  function renderThreats() {
+    var view = document.getElementById('view-ameacas');
+    view.textContent = '';
+    if (!THR) { view.appendChild(h('div', { class: 'card empty', text: 'Sem dados. Rode pilar1-intel/Run-Hub.ps1.' })); return; }
+    var R = THR.ransomware, A = THR.apt, W = THR.windowDays;
+    var labels = daysLabels(THR.windowFrom, W);
+
+    view.appendChild(h('div', { class: 'view-head' },
+      h('div', null,
+        h('p', { class: 'muted small', text: 'Últimos ' + W + ' dias · atualizado ' + ago(THR.generated) }),
+        h('h1', { text: 'Quem está atacando — e quem são os alvos' }),
+        h('p', { class: 'muted', text: 'Ransomware medido por vítimas publicadas em leak sites; grupos ATT&CK medidos por menções em notícias e relatórios de threat intel.' }))));
+
+    // KPIs
+    if (R) {
+      var delta = R.prevTotal ? Math.round((R.total - R.prevTotal) / R.prevTotal * 100) : null;
+      view.appendChild(h('div', { class: 'kpis' },
+        kpi('Vítimas publicadas', nf(R.total), delta == null ? 'sem base anterior' :
+          h('span', { class: delta > 0 ? 'delta-up' : 'delta-down', text: (delta > 0 ? '▲ ' : '▼ ') + Math.abs(delta) + '% vs. ' + W + ' dias anteriores' })),
+        kpi('Grupos de ransomware ativos', nf(R.groupsActive), 'publicaram ao menos 1 vítima'),
+        kpi('Grupo mais ativo', R.top[0] ? cap(R.top[0].name) : '—', R.top[0] ? nf(R.top[0].count) + ' vítimas (' + pct(R.top[0].count, R.total) + '%)' : ''),
+        kpi('Menções a grupos ATT&CK', nf(A ? A.mentionsInWindow : 0), A && A.trackedSince ? 'rastreando desde ' + fmtDate(A.trackedSince) : '')));
+    }
+
+    // Ranking ransomware
+    if (R && R.top && R.top.length) {
+      var max = R.top[0].count;
+      var sec = h('section', { class: 'section' },
+        h('div', { class: 'section-title' }, h('h2', { text: 'Top 10 ransomware' }), h('span', { class: 'muted', text: 'vítimas publicadas · clique para detalhes' })));
+      var ol = h('ol', { class: 'rank card', 'aria-label': 'Ranking de grupos de ransomware' });
+      R.top.forEach(function (g, idx) {
+        var row = h('li', { class: 'rank-row' });
+        var detailId = 'rd-' + idx;
+        var btn = h('button', { class: 'rank-btn', type: 'button', 'aria-expanded': 'false', 'aria-controls': detailId },
+          h('span', { class: 'rank-pos', text: String(g.rank) }),
+          h('span', { class: 'rank-name', text: g.name }),
+          h('span', { class: 'bar-track' }, h('span', { class: 'bar-area' },
+            h('span', { class: 'bar', style: 'width:' + (g.count / max * 100) + '%' }),
+            h('span', { class: 'bar-val', style: 'left:' + (g.count / max * 100) + '%', text: nf(g.count) }))),
+          sparkline(g.daily),
+          h('span', { class: 'chev', 'aria-hidden': 'true', text: '›' }));
+        btn.addEventListener('mousemove', function (e) {
+          var d = g.prevCount ? Math.round((g.count - g.prevCount) / g.prevCount * 100) : null;
+          showTip(cap(g.name) + ': ' + nf(g.count) + ' vítimas' + (d == null ? ' (novo na janela)' : ' (' + (d > 0 ? '+' : '') + d + '% vs. período anterior)'), e.clientX, e.clientY);
+        });
+        btn.addEventListener('mouseleave', hideTip);
+        var detail = h('div', { class: 'detail', id: detailId, hidden: true });
+        btn.addEventListener('click', function () {
+          var open = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!open));
+          detail.hidden = open;
+          if (!open && !detail.firstChild) fillRansomDetail(detail, g, labels);
+        });
+        row.appendChild(btn); row.appendChild(detail);
+        ol.appendChild(row);
+      });
+      sec.appendChild(ol);
+      view.appendChild(sec);
+
+      // alvos globais
+      view.appendChild(h('section', { class: 'section' },
+        h('div', { class: 'section-title' }, h('h2', { text: 'Principais alvos' }), h('span', { class: 'muted', text: 'todas as vítimas da janela · estimativa automática' })),
+        h('div', { class: 'split' },
+          h('div', { class: 'card pad' }, h('h3', { text: 'Setores' }), h('div', { style: 'height:10px' }),
+            miniBars(R.sectors, R.total, 'vítimas'),
+            h('p', { class: 'coverage', text: 'Setor identificado em ' + pct(R.sectorCoverage, R.total) + '% das vítimas.' })),
+          h('div', { class: 'card pad' }, h('h3', { text: 'Países' }), h('div', { style: 'height:10px' }),
+            miniBars(R.countries, R.total, 'vítimas'),
+            h('p', { class: 'coverage', text: 'País identificado em ' + pct(R.countryCoverage, R.total) + '% das vítimas (domínio, sufixo ou texto).' })))));
+    }
+
+    // Grupos ATT&CK
+    if (A) {
+      var aptSec = h('section', { class: 'section' },
+        h('div', { class: 'section-title' }, h('h2', { text: 'Top 10 grupos mais citados' }),
+          h('span', { class: 'muted', text: 'MITRE ATT&CK × ' + (A.newsSources || []).length + ' fontes de notícias/threat intel' })));
+      if (!A.top.length) aptSec.appendChild(h('div', { class: 'card empty', text: 'Ainda sem menções suficientes — o histórico cresce a cada execução diária.' }));
+      else {
+        if (A.mentionsInWindow < 40) aptSec.appendChild(h('p', { class: 'note', text: 'Histórico ainda curto (' + A.mentionsInWindow + ' menções). O ranking fica mais representativo conforme a coleta diária acumula notícias.' }));
+        aptSec.appendChild(h('div', { style: 'height:10px' }));
+        aptSec.appendChild(h('div', { class: 'apt-grid' }, A.top.map(aptCard)));
+      }
+      view.appendChild(aptSec);
+    }
+
+    // Atividade recente
+    if (R && R.recent && R.recent.length) {
+      view.appendChild(h('section', { class: 'section' },
+        h('div', { class: 'section-title' }, h('h2', { text: 'Atividade recente' }), h('span', { class: 'muted', text: 'últimos posts em leak sites' })),
+        h('div', { class: 'card table-wrap' }, h('table', null,
+          h('thead', null, h('tr', null, ['Quando', 'Grupo', THR.showVictimNames ? 'Vítima (alegada)' : null, 'Setor', 'País'].filter(Boolean).map(function (t) { return h('th', { scope: 'col', text: t }); }))),
+          h('tbody', null, R.recent.map(function (p) {
+            return h('tr', null,
+              h('td', { class: 'num', title: fmtDate(p.date, { dateStyle: 'medium', timeStyle: 'short' }), text: ago(p.date) }),
+              h('td', { class: 'grp', text: p.group }),
+              THR.showVictimNames ? h('td', { class: 'victim', text: p.victim || '' }) : null,
+              h('td', { text: p.sector || '—' }),
+              h('td', { text: p.country || '—' }));
+          }))))));
+    }
+  }
+
+  function kpi(label, value, sub) {
+    return h('div', { class: 'card kpi' }, h('div', { class: 'label', text: label }), h('div', { class: 'value', text: value }), h('div', { class: 'sub' }, sub));
+  }
+
+  function fillRansomDetail(el, g, labels) {
+    var left = h('div', null,
+      h('div', { class: 'block' }, h('h4', { text: 'Vítimas por dia' }), bigSpark(g.daily, labels, 'vítimas')),
+      g.profile ? h('div', { class: 'block' }, h('h4', { text: 'Perfil' }), h('p', { text: g.profile })) : null,
+      h('div', { class: 'block' }, h('h4', { text: 'Últimas atividades' }),
+        h('ul', { class: 'list-plain' }, (g.latest || []).map(function (p) {
+          var bits = [p.sector, p.country].filter(Boolean).join(' · ');
+          return h('li', null, h('span', { class: 'when', text: fmtDate(p.date, { day: '2-digit', month: '2-digit' }) }),
+            p.victim || 'vítima', bits ? h('span', { class: 'muted', text: ' — ' + bits }) : null);
+        }))),
+      (g.news && g.news.length) ? h('div', { class: 'block' }, h('h4', { text: 'Na mídia' }),
+        h('ul', { class: 'list-plain' }, g.news.map(function (n) {
+          return h('li', null, h('span', { class: 'when', text: fmtDate(n.date, { day: '2-digit', month: '2-digit' }) }), link(n.link, n.title), h('span', { class: 'muted', text: ' — ' + n.source }));
+        }))) : null);
+    var right = h('div', null,
+      h('div', { class: 'block' }, h('h4', { text: 'Setores mais atingidos' }), miniBars(g.sectors, g.count, 'vítimas'),
+        h('p', { class: 'coverage', text: 'identificado em ' + pct(g.sectorCoverage, g.count) + '% das vítimas' })),
+      h('div', { class: 'block' }, h('h4', { text: 'Países' }), miniBars(g.countries, g.count, 'vítimas'),
+        h('p', { class: 'coverage', text: 'identificado em ' + pct(g.countryCoverage, g.count) + '% das vítimas' })),
+      h('p', { class: 'small' }, link(g.url, 'Ver no RansomLook →')));
+    el.appendChild(left); el.appendChild(right);
+  }
+
+  var KIND = { apt: ['APT / espionagem', 'apt-k'], ransomware: ['Ransomware', 'ransom-k'], cybercrime: ['Cibercrime', ''] };
+
+  function aptCard(g) {
+    var k = KIND[g.kind] || KIND.apt;
+    return h('article', { class: 'card apt' },
+      h('div', { class: 'apt-head' },
+        h('span', { class: 'pos', text: g.rank + '.' }),
+        h('h3', null, link(g.url, g.name)),
+        h('span', { class: 'count', text: g.count + (g.count === 1 ? ' menção' : ' menções') })),
+      h('div', { class: 'chips' },
+        h('span', { class: 'badge ' + k[1], text: k[0] }),
+        h('span', { class: 'badge mono', text: g.id }),
+        g.origin ? h('span', { class: 'badge', text: 'Atribuição: ' + g.origin }) : null),
+      g.aliases && g.aliases.length ? h('p', { class: 'small muted', text: 'Também: ' + g.aliases.join(', ') }) : null,
+      (g.sectors && g.sectors.length) ? h('div', { class: 'chips' }, h('span', { class: 'small muted', text: 'Alvos históricos:' }),
+        g.sectors.slice(0, 6).map(function (x) { return h('span', { class: 'chip', text: x }); })) : null,
+      h('ul', { class: 'list-plain' }, (g.news || []).map(function (n) {
+        return h('li', null, h('span', { class: 'when', text: fmtDate(n.date, { day: '2-digit', month: '2-digit' }) }), link(n.link, n.title), h('span', { class: 'muted', text: ' — ' + n.source }));
+      })),
+      g.description ? h('details', { class: 'more' }, h('summary', { text: 'Perfil (ATT&CK)' }), h('p', { text: g.description })) : null);
+  }
+
+  // ------------------------------------------------------------ FONTES
+  function renderSources() {
+    var view = document.getElementById('view-fontes');
+    view.textContent = '';
+    view.appendChild(h('div', { class: 'view-head' }, h('div', null, h('h1', { text: 'Fontes e saúde da coleta' }),
+      h('p', { class: 'muted', text: 'Status da última execução de cada coletor.' }))));
+    function table(title, obj, fails, gen) {
+      var keys = obj ? Object.keys(obj) : [];
+      return h('section', { class: 'section' },
+        h('div', { class: 'section-title' }, h('h2', { text: title }), gen ? h('span', { class: 'muted', text: 'execução ' + fmtDate(gen, { dateStyle: 'medium', timeStyle: 'short' }) }) : null),
+        h('div', { class: 'card table-wrap' }, h('table', null,
+          h('thead', null, h('tr', null, h('th', { text: 'Fonte' }), h('th', { text: 'Resultado' }))),
+          h('tbody', null, keys.map(function (k) {
+            var v = String(obj[k]);
+            return h('tr', null, h('td', { text: k }), h('td', { class: /falhou/.test(v) ? 'delta-up' : '', text: v }));
+          })))),
+        fails && fails.length ? h('p', { class: 'note', text: 'Falhas: ' + fails.join(' · ') }) : null);
+    }
+    view.appendChild(table('Newsletter (IA)', NEWS && NEWS.sources, NEWS && NEWS.failures, NEWS && NEWS.generated));
+    view.appendChild(table('Grupos de ameaça', THR && THR.sources, THR && THR.failures, THR && THR.generated));
+    view.appendChild(h('section', { class: 'section' }, h('div', { class: 'card pad' },
+      h('h2', { text: 'Metodologia' }),
+      h('ul', null,
+        h('li', { text: 'Ransomware: posts de vítimas em leak sites coletados pelo RansomLook. São alegações dos criminosos — não confirmações.' }),
+        h('li', { text: 'Setor e país: heurística por palavras-chave, domínio (ccTLD) e texto do post; a cobertura é mostrada junto de cada gráfico.' }),
+        h('li', { text: 'Grupos ATT&CK: nome e aliases do MITRE ATT&CK buscados no texto de notícias e blogs de threat intel; atribuição de origem extraída da descrição do ATT&CK.' }),
+        h('li', { text: 'Newsletter: feeds RSS/Atom, arXiv (cs.CR) e CISA KEV filtrados por termos de IA; categorias OWASP LLM por regex.' })))));
+  }
+
+  // ------------------------------------------------------------ roteamento
+  var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources };
+  var rendered = {};
+  function route() {
+    var v = (location.hash || '#newsletter').slice(1);
+    if (!views[v]) v = 'newsletter';
+    Object.keys(views).forEach(function (k) { document.getElementById('view-' + k).hidden = k !== v; });
+    document.querySelectorAll('.tabs a').forEach(function (a) {
+      if (a.getAttribute('data-view') === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    if (!rendered[v]) { views[v](); rendered[v] = true; }
+    hideTip();
+  }
+  window.addEventListener('hashchange', route);
+
+  var gens = [NEWS && NEWS.generated, THR && THR.generated].filter(Boolean).sort();
+  document.getElementById('footGen').textContent = gens.length ? 'Dados atualizados em ' + fmtDate(gens[gens.length - 1], { dateStyle: 'long', timeStyle: 'short' }) + '.' : '';
+  route();
+})();

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Security Hub</title>
+  <meta name="description" content="Newsletter diária de segurança em IA e painel de atividade de grupos de ameaça.">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#newsletter" aria-label="AI Security Hub — início">
+        <span class="brand-mark" aria-hidden="true">◆</span>
+        <span class="brand-name">AI Security Hub</span>
+      </a>
+      <nav class="tabs" aria-label="Seções">
+        <a href="#newsletter" data-view="newsletter">Newsletter</a>
+        <a href="#ameacas" data-view="ameacas">Grupos de ameaça</a>
+        <a href="#fontes" data-view="fontes">Fontes</a>
+      </nav>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
+    </div>
+  </header>
+
+  <main class="wrap" id="app">
+    <section id="view-newsletter" class="view" hidden></section>
+    <section id="view-ameacas" class="view" hidden></section>
+    <section id="view-fontes" class="view" hidden></section>
+  </main>
+
+  <footer class="wrap footer">
+    <p id="footGen"></p>
+    <p>Dados de ransomware: <a href="https://www.ransomlook.io" rel="noopener">RansomLook</a> (CC BY 4.0).
+       Perfis de grupos: <a href="https://attack.mitre.org/groups/" rel="noopener">MITRE ATT&amp;CK®</a> © The MITRE Corporation.
+       Vulnerabilidades: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" rel="noopener">CISA KEV</a>.
+       Pesquisa: obrigado ao <a href="https://arxiv.org" rel="noopener">arXiv</a> pelo acesso aberto.
+       Setor e país de vítimas são estimativas automáticas.</p>
+  </footer>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+  <script src="data/news.js"></script>
+  <script src="data/threats.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

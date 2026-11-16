@@ -1,0 +1,115 @@
+{
+  "windowDays": 30,
+  "showVictimNames": true,
+
+  "ransomlook": {
+    "postsUrl": "https://www.ransomlook.io/api/last/{days}",
+    "groupApi": "https://www.ransomlook.io/api/group/{name}",
+    "groupPage": "https://www.ransomlook.io/group/{name}"
+  },
+
+  "attack": {
+    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json",
+    "refreshDays": 7
+  },
+
+  "news": [
+    { "name": "The Hacker News",   "url": "https://feeds.feedburner.com/TheHackersNews" },
+    { "name": "BleepingComputer",  "url": "https://www.bleepingcomputer.com/feed/" },
+    { "name": "The Record",        "url": "https://therecord.media/feed" },
+    { "name": "SecurityWeek",      "url": "https://www.securityweek.com/feed/" },
+    { "name": "Dark Reading",      "url": "https://www.darkreading.com/rss.xml" },
+    { "name": "Help Net Security", "url": "https://www.helpnetsecurity.com/feed/" },
+    { "name": "Unit 42",           "url": "https://unit42.paloaltonetworks.com/feed/" },
+    { "name": "Securelist",        "url": "https://securelist.com/feed/" },
+    { "name": "ESET WeLiveSecurity", "url": "https://www.welivesecurity.com/en/rss/feed/" },
+    { "name": "Cisco Talos",       "url": "https://blog.talosintelligence.com/rss/" },
+    { "name": "Google Threat Intelligence", "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/" },
+    { "name": "Microsoft Security", "url": "https://www.microsoft.com/en-us/security/blog/feed/" },
+    { "name": "Check Point Research", "url": "https://research.checkpoint.com/feed/" }
+  ],
+
+  "countryNames": {
+    "EUA": "United States|\\bUSA\\b|\\bU\\.S\\.|American|California|Texas|Florida|New York|Ohio|Illinois|Pennsylvania|Michigan|Georgia, US|New Jersey|Virginia|Massachusetts|Washington State|North Carolina|Colorado|Arizona|Minnesota|Wisconsin|Indiana|Missouri|Tennessee|Oregon",
+    "Canadá": "Canada|Canadian|Ontario|Quebec|Alberta|British Columbia",
+    "Reino Unido": "United Kingdom|\\bUK\\b|England|Scotland|Wales|British|London",
+    "Alemanha": "Germany|German\\b|Deutschland|GmbH",
+    "França": "France|French|\\bSAS\\b",
+    "Itália": "Italy|Italian|S\\.p\\.A|\\bS\\.r\\.l",
+    "Espanha": "Spain|Spanish|\\bS\\.L\\.",
+    "Brasil": "Brazil|Brasil|Brazilian|Ltda",
+    "México": "Mexico|Mexican",
+    "Austrália": "Australia|Australian|Pty Ltd",
+    "Índia": "\\bIndia\\b|Indian|Pvt\\.? Ltd",
+    "Japão": "Japan|Japanese",
+    "Holanda": "Netherlands|Dutch|\\bB\\.V\\.",
+    "Suíça": "Switzerland|Swiss",
+    "Taiwan": "Taiwan",
+    "Israel": "Israel",
+    "Turquia": "Turkey|Türkiye|Turkish",
+    "Tailândia": "Thailand|Thai\\b",
+    "Argentina": "Argentina",
+    "Colômbia": "Colombia",
+    "Chile": "\\bChile\\b"
+  },
+
+  "aliasMinLength": 4,
+  "aliasStoplist": [
+    "Tick", "Silence", "Inception", "Machete", "Patchwork", "Equation", "Frankenstein", "Sharpshooter",
+    "Gold", "Indigo", "Moonstone", "Ember", "Storm", "Blizzard", "Typhoon", "Sandstorm", "Tempest",
+    "Rocke", "Windshift", "Whitefly", "Volatile", "Promethium", "Neodymium", "Mercury", "Copper",
+    "Group5", "Orangeworm", "Strider", "Daggerfly", "Velvet", "Play", "Royal", "Medusa", "Hive", "Black Basta"
+  ],
+  "extraAliases": {
+    "G1040": ["Play ransomware", "PlayCrypt"],
+    "G0032": ["Lazarus"],
+    "G0007": ["Fancy Bear", "APT 28"],
+    "G0016": ["Cozy Bear", "APT 29", "Midnight Blizzard"],
+    "G0034": ["Sandworm"],
+    "G0138": ["Andariel"]
+  },
+
+  "origins": {
+    "Rússia":          "\\b(Russia|Russian|GRU|FSB|SVR|Kremlin)\\b",
+    "China":           "\\b(China|Chinese|PRC|People's Republic of China|MSS)\\b",
+    "Coreia do Norte": "\\b(North Korea|North Korean|DPRK|Pyongyang)\\b",
+    "Irã":             "\\b(Iran|Iranian|IRGC|MOIS)\\b",
+    "Paquistão":       "\\b(Pakistan|Pakistani)\\b",
+    "Índia":           "\\b(India-based|Indian state)\\b",
+    "Vietnã":          "\\b(Vietnam|Vietnamese)\\b",
+    "Bielorrússia":    "\\b(Belarus|Belarusian)\\b",
+    "Coreia do Sul":   "\\b(South Korea-based)\\b",
+    "Líbano":          "\\b(Lebanon|Lebanese|Hezbollah)\\b",
+    "Turquia":         "\\b(Turkey|Turkish|Türkiye)\\b",
+    "Emirados Árabes": "\\b(UAE|United Arab Emirates)\\b"
+  },
+
+  "sectors": {
+    "Saúde":             "hospital|health|clinic|medical|pharma|hospice|dental|surgery|laborator|care center|biotech",
+    "Educação":          "school|universit|college|academy|education|campus|\\.edu\\b|k-12",
+    "Governo":           "government|city of|county|municipal|ministry|state of|council|\\.gov\\b|public sector|embass|diplomat",
+    "Indústria":         "manufactur|industrial|steel|plastics|machinery|factory|metal|automotive|chemical",
+    "Financeiro":        "bank|financ|insurance|credit union|capital|invest|accounting|cpa\\b|crypto|fintech",
+    "Jurídico":          "law firm|legal|attorneys?|llp\\b|lawyers?|notar",
+    "Construção":        "construction|builders?|engineering|architect|contractor|real estate|property",
+    "Varejo/Consumo":    "retail|store|shop|fashion|apparel|food|restaurant|beverage|consumer|e-commerce",
+    "Tecnologia/TI":     "software|technolog|IT services|systems|telecom|cloud|SaaS|data center|managed services",
+    "Logística":         "logistic|transport|shipping|freight|trucking|airline|aviation|maritime|port\\b",
+    "Energia/Utilities": "energy|oil|gas\\b|power|utilit|electric|water|nuclear|mining",
+    "Defesa":            "defen[cs]e|military|aerospace|armed forces",
+    "Agro":              "agricultur|farm|agro|dairy|seed",
+    "Mídia":             "media|news|broadcast|publishing|entertainment",
+    "Hotelaria/Turismo": "hotel|resort|travel|tourism|hospitality"
+  },
+
+  "ccTLD": {
+    "br": "Brasil", "ar": "Argentina", "mx": "México", "cl": "Chile", "co": "Colômbia", "pe": "Peru",
+    "us": "EUA", "ca": "Canadá", "uk": "Reino Unido", "de": "Alemanha", "fr": "França", "it": "Itália",
+    "es": "Espanha", "pt": "Portugal", "nl": "Holanda", "be": "Bélgica", "ch": "Suíça", "at": "Áustria",
+    "se": "Suécia", "no": "Noruega", "dk": "Dinamarca", "fi": "Finlândia", "pl": "Polônia", "cz": "Tchéquia",
+    "ro": "Romênia", "gr": "Grécia", "tr": "Turquia", "il": "Israel", "ae": "Emirados Árabes", "sa": "Arábia Saudita",
+    "in": "Índia", "cn": "China", "jp": "Japão", "kr": "Coreia do Sul", "tw": "Taiwan", "sg": "Singapura",
+    "my": "Malásia", "th": "Tailândia", "id": "Indonésia", "ph": "Filipinas", "vn": "Vietnã", "au": "Austrália",
+    "nz": "Nova Zelândia", "za": "África do Sul", "ng": "Nigéria", "eg": "Egito", "ie": "Irlanda", "hu": "Hungria"
+  }
+}

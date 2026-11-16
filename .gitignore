@@ -1,0 +1,14 @@
+# --- Privado: planos do projeto (pilares 2 e 3 incluem alvos de pesquisa ainda não divulgados — CVD)
+AI-PENTEST-HUB.md
+CLAUDE.md
+.claude/
+
+# --- Estado local / regenerável
+pilar1-intel/state/last-run.log
+pilar1-intel/state/attack-groups.json
+
+# --- SO / editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
