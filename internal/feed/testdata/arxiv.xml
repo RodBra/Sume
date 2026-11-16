@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-16"?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/no4NsgFHurq+fkBzLNmP36yuEIg</id>
+  <title>arXiv Query: search_query=cat:cs.CR AND abs:"prompt injection"&amp;id_list=&amp;start=0&amp;max_results=5</title>
+  <updated>2026-11-16T22:12:32Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.CR+AND+abs:%22prompt+injection%22&amp;start=0&amp;max_results=5&amp;id_list=" type="application/atom+xml" />
+  <opensearch:itemsPerPage>5</opensearch:itemsPerPage>
+  <opensearch:totalResults>794</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.17115v1</id>
+    <title>CapLite: Prompt-Injection Defense for Small Language Model Agents without Model-Written Security Artifacts</title>
+    <updated>2026-11-12T17:07:22Z</updated>
+    <link href="https://arxiv.org/abs/2611.17115v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2611.17115v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>Enforcement defenses against prompt injection, such as CaMeL, Progent, IPIGuard and DRIFT, ask the agent's own model to write a security artifact (a program, a privilege policy, a dependency graph or a constraint list) that code then enforces. We ask whether small language model (SLM) agents can be trusted to write these artifacts. Across 15 open-weight models, 13 of them between 1.7B and 12B parameters, they cannot: the policies, graphs and constraints that the agent's model writes admit attacks on 14 (Progent), 13 (IPIGuard) and 11 (DRIFT) of the models, and CaMeL's programs fail to run in up to 68% of episodes. We present CapLite, which derives its policy from the tool schemas, commits the write calls before any tool result is read, and admits a write only if every argument that decides whom or what it affects is stated in the user's request. This guarantees write integrity: injected text cannot add a write, and no write reaches a recipient, amount, object or destination that the user did not state. No attack succeeds in 13,935 attacked AgentDojo episodes. CapLite reaches utility under attack comparable to CaMeL's (29.0% vs. 27.2%) with fewer tokens than every other enforcement defense and than the undefended agent: 17.1k per episode, 18% of CaMeL's, and the highest utility per token of all enforcement defenses.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom" />
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom" />
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom" />
+    <published>2026-11-12T17:07:22Z</published>
+    <arxiv:comment>19 pages, 11 figures, 9 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI" />
+    <author>
+      <name>Zimo Xu</name>
+    </author>
+    <author>
+      <name>Wenzhuo Liu</name>
+    </author>
+    <author>
+      <name>Hideki Nakayama</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.16122v1</id>
+    <title>Intent-Aware Protection for AI Agents</title>
+    <updated>2026-11-12T00:17:31Z</updated>
+    <link href="https://arxiv.org/abs/2611.16122v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2611.16122v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>AI agents increasingly access enterprise data, invoke powerful tools, and act with limited human oversight. Existing security defenses primarily detect prompt injection, harmful outputs, or suspicious behavior, but do not determine whether an agent remains faithful to the purpose for which it was deployed. An action may contain no attack pattern and stay within granted permissions while still violating the agent's role, organizational constraints, or purpose. We introduce Intent- Aware Security, a framework that treats trusted agent intent as a first-class security object. We define Intent Preservation and Intent Drift, and operationalize them through an Intent Profile: an agent-specific representation extracted from organizational, role, and developer intent. We further introduce an Intent-Aware benchmark of 887 validated samples across 35 agents, built by a generation procedure that fixes ground-truth labels before LLM realization, and four Intent Profile-based protections: pre-execution detection, post-execution detection, input alignment, and system-prompt hardening. Across all evaluations, Intent Profile-based protection outperforms all profile-free baselines on the primary metric. On our benchmark, it raises four-class acro-F1 from 45% to 79% (Out-of-Scope F1 from 8% to 76%). On more than 10,000 executed AgentDojo trajectories, where ground truth comes from environment state, profile-based post-execution detection reaches 0.949 AUROC versus AlignmentCheck 0.909, 0.897 with raw agent configuration and 0.843 without context. Profile-based input alignment improves protection success by 7 points over DataFilter with a comparable benign utility. These results suggest that an agent's intended purpose can serve as a useful security reference for detecting and mitigating deviations from its deployed role and operational boundaries.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom" />
+    <published>2026-11-12T00:17:31Z</published>
+    <arxiv:primary_category term="cs.CR" />
+    <author>
+      <name>Fady Copty</name>
+    </author>
+    <author>
+      <name>Neta Haiby</name>
+    </author>
+    <author>
+      <name>Max Braitmaiere</name>
+    </author>
+    <author>
+      <name>Julia Korsunsky</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.12386v1</id>
+    <title>Say Shibboleth: Fingerprinting the LLMs and Harnesses Behind Agentic Attacks</title>
+    <updated>2026-11-09T13:27:13Z</updated>
+    <link href="https://arxiv.org/abs/2611.12386v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2611.12386v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>We study the fingerprinting of agentic cyberattacks. Our objective is to reliably infer information about the attacker's configuration, such as LLM version and harness, from telemetry. To achieve this, we introduce a technique we call shibboleth traps: modular honeypot services designed to elicit discriminative behaviors from agentic attackers. The traps make informative interactions a condition for obtaining resources the agent seeks, eliciting model declarations and characteristic writing without requiring a successful prompt injection.
+  To achieve harness fingerprinting, we introduce general mechanisms to indirectly probe peculiar execution behaviors of harnesses. These probes reveal how a harness masks secrets in tool output, enforces command time limits, and schedules tool calls, using only the effects visible in subsequent requests.
+  We show that combined declarative and behavioral inference distinguishes among 15 candidate models with an average 90% top-1 accuracy, with behavioral classifiers evaluated on held-out harnesses or task families. In a separate experiment across four harnesses, fixed probe rules identify the correct harness with 92% accuracy. When instructed to conceal their identity, agents still leave useful behavioral evidence even as their declarations become uninformative.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom" />
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom" />
+    <published>2026-11-09T13:27:13Z</published>
+    <arxiv:comment>v0.1</arxiv:comment>
+    <arxiv:primary_category term="cs.CR" />
+    <author>
+      <name>Dario Pasquini</name>
+    </author>
+    <author>
+      <name> Reworr</name>
+    </author>
+    <author>
+      <name>Giuseppe Ateniese</name>
+    </author>
+    <author>
+      <name>Manish Bhatt</name>
+    </author>
+    <author>
+      <name>Sergej Epp</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.11971v1</id>
+    <title>Harness Matters: Measuring and Dissecting Security Resilience in Web Agents</title>
+    <updated>2026-11-09T06:53:04Z</updated>
+    <link href="https://arxiv.org/abs/2611.11971v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2611.11971v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>Web agents extend LLMs from text generation to real-world web interaction by relying on execution harnesses that interpret user goals, perceive webpages, plan actions, and ground model decisions into browser operations. While prior work has recognized that agent security depends on more than the backend model alone, how harness design quantitatively shapes web-agent security remains insufficiently measured.
+  To systematically study web-agent harness security, we first characterize web-agent harnesses as a four-stage execution workflow covering goal interpretation, webpage perception, reasoning and planning, and action execution. Based on this abstraction, we build WebTrap Farm, a systematic and extensible evaluation framework covering three representative attack categories: malicious user prompts, malicious prompt injection, and deceptive web design. To avoid conflating security with task capability, we use paired usability calibration tasks to separate genuine defensive behavior from capability limitations.
+  Our evaluation shows that existing web-agent harnesses remain vulnerable to typical attacks, with some unsafe behaviors occurring even without explicit attack content, revealing harness-intrinsic security failures (RQ1). Statistical analysis further shows that both harness and backend model significantly affect security outcomes, indicating that deployed-agent security is jointly shaped by the harness and backend model (RQ2). Finally, we localize where defensive behavior emerges across workflow stages and identify more secure design mechanisms, providing actionable guidance for building more robust web agents (RQ3). These findings highlight the web-agent harness as an important security boundary and motivate moving beyond model-centric defenses toward harness-level security design.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom" />
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom" />
+    <published>2026-11-09T06:53:04Z</published>
+    <arxiv:primary_category term="cs.CR" />
+    <author>
+      <name>Xinyi Wu</name>
+    </author>
+    <author>
+      <name>Jiagui Chen</name>
+    </author>
+    <author>
+      <name>JiaYi Dong</name>
+    </author>
+    <author>
+      <name>Geng Hong</name>
+    </author>
+    <author>
+      <name>Xudong Pan</name>
+    </author>
+    <author>
+      <name>Jiarun Dai</name>
+    </author>
+    <author>
+      <name>Mingxuan Liu</name>
+    </author>
+    <author>
+      <name>Min Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.11861v1</id>
+    <title>Scaling Adaptive Prompt Injection Attacks with Agent Swarms</title>
+    <updated>2026-11-09T04:34:14Z</updated>
+    <link href="https://arxiv.org/abs/2611.11861v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2611.11861v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>Prompt injections have emerged as one of the top security risks faced by AI agents today. Early work in prompt injection attacks looked at simple tool-call agents and static attack payloads, and were saturated since mid-2025. As of Fall 2026, human red-teaming may be nearing saturation, especially on the Gemini family of models. In this work, we argue that despite this apparent plateau, prompt injection attacks are still possible and continued effort into prompt injection defense is needed.
+  We design a new synthetic evaluation dataset which uses random non-malicious actions as adversarial goals. Such dataset design helps us to evaluate prompt injection robustness as a model ability to respect instruction hierarchy, and disentangle this ability from model knowledge of security practices. We show that an agentic attacker of increased capabilities can reliably trick model to follow instructions in tool output in our evaluation, even for models previously considered robust on public prompt injection benchmarks such as GraySwan Arena. This shows that current frontier defenses may require proactive, automated red-teaming to remain resilient to increasingly capable adversaries.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom" />
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom" />
+    <published>2026-11-09T04:34:14Z</published>
+    <arxiv:comment>15 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CR" />
+    <author>
+      <name>Alexey Kurakin</name>
+    </author>
+    <author>
+      <name>Vishal Karande</name>
+    </author>
+    <author>
+      <name>Alex Bie</name>
+    </author>
+    <author>
+      <name>Chongyang Shi</name>
+    </author>
+    <author>
+      <name>Shuang Song</name>
+    </author>
+    <author>
+      <name>Saeed Mahloujifar</name>
+    </author>
+    <author>
+      <name>Abdullatif Köksal</name>
+    </author>
+    <author>
+      <name>Jamie Hayes</name>
+    </author>
+    <author>
+      <name>Juliette Pluto</name>
+    </author>
+    <author>
+      <name>Yinghao Sun</name>
+    </author>
+    <author>
+      <name>Kamalika Chaudhuri</name>
+    </author>
+  </entry>
+</feed>

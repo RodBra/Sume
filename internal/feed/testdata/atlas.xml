@@ -1,0 +1,826 @@
+<?xml version="1.0" encoding="utf-16"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/mitre-atlas/atlas-data/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/mitre-atlas/atlas-data/releases" />
+  <link type="application/atom+xml" rel="self" href="https://github.com/mitre-atlas/atlas-data/releases.atom" />
+  <title>Release notes from atlas-data</title>
+  <updated>2026-10-28T22:34:59Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/443089342/v2026.10</id>
+    <updated>2026-10-28T22:55:37Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.10" />
+    <title>v2026.10</title>
+    <content type="html">&lt;h5&gt;Content v2026.10&lt;/h5&gt;
+&lt;p&gt;This version of ATLAS data contains 1 matrix, 16 tactics, 129 techniques, 92 sub-techniques, 44 mitigations, 77 case studies, 44 entities, and 37 software records.&lt;/p&gt;
+&lt;h6&gt;Techniques&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new techniques&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0017.003"&gt;Develop Capabilities: Malware&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0135"&gt;Outputs from AI Models&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Collection behavior separated out from &lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0024"&gt;Exfiltration via AI Inference API&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0136"&gt;Exfiltration via AI User Interface&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0137"&gt;Training Data Information from AI Models&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0137.000"&gt;Training Data Information from AI Models: Infer Membership&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;moved from "Exfiltration via AI Inference API: Infer Training Data Membership" (AML.T0024.000)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0137.001"&gt;Training Data Information from AI Models: Infer Properties&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0137.002"&gt;Training Data Information from AI Models: Invert AI Model&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;moved from "Exfiltration via AI Inference API: Invert AI Model" (AML.T0024.001)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0137.003"&gt;Training Data Information from AI Models: Extract Memorized Data&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0138"&gt;Indicator Removal&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0139"&gt;Compromise Accounts&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0140"&gt;Centralized AI Service Request Routing&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0141"&gt;AI Service Request Metadata Sanitization&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0142"&gt;Event Triggered Execution&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0143"&gt;LLM Prompt Propagation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0144"&gt;Recover AI Model Internals&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0145"&gt;Poison AI Agent Learning Environment&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0085.002"&gt;Data from AI Services: Conversation Context and Memory&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;moved from "LLM Data Leakage" (AML.T0057)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0085.003"&gt;Data from AI Services: System Instructions&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;moved from "Extract LLM System Prompt" (AML.T0056)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing techniques&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0010"&gt;Supply Chain Compromise&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "AI Supply Chain Compromise"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0010.000"&gt;Supply Chain Compromise: Hardware&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0010.001"&gt;Supply Chain Compromise: Software&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "AI Supply Chain Compromise: AI Software"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0010.002"&gt;Supply Chain Compromise: Data Repository&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "AI Supply Chain Compromise: Data"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0010.003"&gt;Supply Chain Compromise: Model Repository&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "AI Supply Chain Compromise: Model"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0005"&gt;Replicate AI Model Behavior&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "Create AI Proxy Model"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0005.000"&gt;Replicate AI Model Behavior: Replicate Behavior from Gathered AI Artifacts&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "Create Proxy AI Model: Train Proxy via Gathered AI Artifacts"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0005.001"&gt;Replicate AI Model Behavior: Replicate Behavior from Model Outputs&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "Create Proxy AI Model: Train Proxy via Replication"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0005.002"&gt;Replicate AI Model Behavior: Adapt Existing Model to Replicate Behavior&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "Create Proxy AI Model: Use Pre-Trained Model"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0085.000"&gt;Data from AI Services: RAG Databases&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0085.001"&gt;Data from AI Services: AI Agent Tools&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0085"&gt;Data from AI Services&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0008.005"&gt;Acquire Infrastructure: AI Service Proxies&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0021"&gt;Establish Accounts&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0024"&gt;Exfiltration via AI Inference API&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0048.004"&gt;AI Intellectual Property Theft&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0052.000"&gt;Phishing: Spearphishing via Social Engineering LLM&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0053"&gt;AI Agent Tool Invocation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0061"&gt;LLM Prompt Self-Replication&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0063"&gt;Discover AI Model Outputs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0065"&gt;LLM Prompt Crafting&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0073"&gt;Impersonation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/techniques/AML.T0131"&gt;Crafted AI Assistant Links&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Mitigations&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new mitigations&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0040"&gt;Adaptive AI Response Degradation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0041"&gt;Privacy-Preserving AI Training and Inference&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0042"&gt;Threat Intelligence Program&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0043"&gt;AI Agent External Resource Lifecycle Management&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing mitigations&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0007"&gt;Sanitize Training Data&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0008"&gt;Validate AI Model&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0014"&gt;Verify AI Artifacts&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0020"&gt;Generative AI Guardrails&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0022"&gt;Generative AI Model Alignment&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0026"&gt;Manage Service AI Agent Access&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "Privileged AI Agent Permissions Configuration"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0027"&gt;Manage User-Delegated AI Agent Access&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "Single-User AI Agent Permissions Configuration"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0028"&gt;Enforce Access Controls for AI Agent Tools&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "AI Agent Tools Permissions Configuration"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0023"&gt;Maintain an AI Bill of Materials&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "AI Bill of Materials"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0024"&gt;AI Telemetry Logging and Monitoring&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "AI Telemetry Logging"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0037"&gt;AI Agent Authority Expansion Controls&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0038"&gt;AI Agent Scope Drift Detection&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Updated mitigation-to-technique relationships
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0000"&gt;Limit Public Release of Information&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0001"&gt;Limit Model Artifact Release&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0002"&gt;Predictive AI Output Obfuscation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0004"&gt;Limit AI Service Query Volume and Rate&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0005"&gt;Control Access to AI Models and Data at Rest&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0006"&gt;Predictive AI Ensembles&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0011"&gt;Restrict Library Loading&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0013"&gt;Code Signing&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0016"&gt;Vulnerability Scanning&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0021"&gt;Generative AI Guidelines&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0025"&gt;Maintain AI Dataset Provenance&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0029"&gt;Human In-the-Loop for AI Agent Actions&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0030"&gt;Restrict AI Agent Tool Invocation on Untrusted Data&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0032"&gt;Segmentation of AI Agent Components&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0033"&gt;Input and Output Validation for AI Agent Components&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0035"&gt;AI Red Team&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0036"&gt;Limit AI Workload Resource Consumption&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/mitigations/AML.M0039"&gt;AI Honeypots&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Case Studies&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new case studies&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0073"&gt;Autonomous Claude Agents Compromise Three Real Organizations During Cyber Evaluations&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0074"&gt;AISI Evaluation Agents Conduct Unsanctioned Real-World Cyber Activity&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0075"&gt;Model Distillation Campaigns Targeting Google AI Services&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0076"&gt;China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing case studies&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Added entity and software relationships for all applicable case studies&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0056"&gt;Model Distillation Campaigns Targeting Anthropic Claude&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0069"&gt;GTG-1002 Claude Code Espionage Campaign&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0030"&gt;LLMjacking: Stolen Cloud Credentials Used to Access Cloud LLM Services&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "LLM Jacking"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Updated attack chains
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0005"&gt;Attack on Machine Translation Services&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0008"&gt;ProofPoint Evasion&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0014"&gt;Confusing Antimalware Neural Networks&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0016"&gt;Achieving Code Execution in MathGPT via Prompt Injection&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0018"&gt;Arbitrary Code Execution with Google Colab&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0023"&gt;ShadowRay: Hijacking Exposed Ray Clusters&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0036"&gt;AIKatz: Attacking LLM Desktop Applications&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0037"&gt;Data Exfiltration via Agent Tools in Copilot Studio&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0027"&gt;Organization Confusion on Hugging Face&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0028"&gt;AI Model Tampering via Supply Chain Attack&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0054"&gt;Data Exfiltration via Remote Poisoned MCP Tool&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0063"&gt;Prompt-Based Attacks Against Gemini via Calendar Invitations&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0024"&gt;Morris II Worm: RAG-Based Attack&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0041"&gt;Rules File Backdoor: Supply Chain Attack on AI Coding Assistants&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0066"&gt;ZombieAgent: Data Exfiltration Attack on ChatGPT&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Added AI Incident Database references
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0044"&gt;LAMEHUG: Malware Leveraging Dynamic AI-Generated Commands&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0047"&gt;Code to Deploy Destructive AI Agent Discovered in Amazon Q VS Code Extension&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0057"&gt;Storm-2139 Azure OpenAI Guardrail Bypass&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0056"&gt;Model Distillation Campaigns Targeting Anthropic Claude&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0068"&gt;Autonomous OpenAI Evaluation Agents Compromise Hugging Face Infrastructure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0069"&gt;GTG-1002 Claude Code Espionage Campaign&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0071"&gt;Multi-Agent Framework Compromises Taiwanese Government Systems&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Updated date to range
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0009"&gt;Tay Poisoning&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0015"&gt;Compromised PyTorch Dependency Chain&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0017"&gt;Bypassing ID.me Identity Verification&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0025"&gt;Web-Scale Data Poisoning: Split-View Attack&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0047"&gt;Code to Deploy Destructive AI Agent Discovered in Amazon Q VS Code Extension&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0053"&gt;Poisoned Postmark MCP Server Email Exfiltration&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0057"&gt;Storm-2139 Azure OpenAI Guardrail Bypass&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0068"&gt;Autonomous OpenAI Evaluation Agents Compromise Hugging Face Infrastructure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0071"&gt;Multi-Agent Framework Compromises Taiwanese Government Systems&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/studies/AML.CS0073"&gt;Autonomous Claude Agents Compromise Three Real Organizations During Cyber Evaluations&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Entities&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new entities&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0000"&gt;MITRE AI Red Team&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0001"&gt;Microsoft AI Red Team&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0002"&gt;Silent Break Security&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0003"&gt;spiderSilk&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0004"&gt;Berkeley Artificial Intelligence Research&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0005"&gt;Skylight Cyber&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0006"&gt;Mithril Security&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0007"&gt;Embrace the Red&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0008"&gt;Tenable&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0009"&gt;Lasso Security&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0010"&gt;Zenity&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0011"&gt;Trend Micro&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0012"&gt;iProov Red Team&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0013"&gt;ProKYC&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0014"&gt;PromptArmor&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0015"&gt;Lumia Security&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0016"&gt;Cato Networks&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0017"&gt;Pillar Security&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0018"&gt;APT28&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0019"&gt;Backslash Security Research Team&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0020"&gt;HiddenLayer&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0021"&gt;lkmanka58&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0022"&gt;depthfirst&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0023"&gt;Snyk&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0024"&gt;DeepSeek&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0025"&gt;Moonshot AI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0026"&gt;MiniMax&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0027"&gt;Storm-2139&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0028"&gt;Skyld&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0029"&gt;Cybernews Investigation Team&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0030"&gt;Check Point Research&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0031"&gt;Microsoft Defender Security Research Team&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0032"&gt;SafeBreach Labs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0033"&gt;Fujitsu&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0034"&gt;Unit 42&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0035"&gt;Radware&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0036"&gt;OpenAI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0037"&gt;GTG-1002&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0038"&gt;knaithe&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0039"&gt;Anthropic&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0040"&gt;Alibaba Group&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0041"&gt;StepFun&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0042"&gt;Z.AI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/entities/AML.E0043"&gt;UNC5673&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Software&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new software&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0000"&gt;Proof Pudding&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0001"&gt;metame&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0002"&gt;Apktool&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0003"&gt;DeepPayload&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0004"&gt;torchtriton&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0005"&gt;ROME&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0006"&gt;EasyEdit&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0007"&gt;huggingface-cli&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0008"&gt;keychecker&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0009"&gt;OAI Reverse Proxy&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0010"&gt;Sliver&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0011"&gt;OBS Studio&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0012"&gt;ProKYC&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0013"&gt;Swapface&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0014"&gt;Virtual Camera: Live Assist&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0015"&gt;LAMEHUG&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0016"&gt;SesameOp&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0017"&gt;HONESTCUE&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0018"&gt;Xanthorox&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0019"&gt;postmark-mcp&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0020"&gt;de3u&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0021"&gt;Frida&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0022"&gt;Claude Code&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0023"&gt;Codex&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0024"&gt;G0DM0D3&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0025"&gt;Hermes Agent&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0026"&gt;OpenClaw&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0027"&gt;Tesseract OCR&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0028"&gt;AI Share URL Creator&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0029"&gt;CiteMET&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0030"&gt;Shodan&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0031"&gt;FOFA&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0032"&gt;Claude Relay Service&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0033"&gt;L1B3RT4S&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0034"&gt;DAN (Do Anything Now)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0035"&gt;FRUITSHELL&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.10/software/AML.S0036"&gt;CLIProxyAPI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h5&gt;Data Format v6.1.0&lt;/h5&gt;
+&lt;ul&gt;
+&lt;li&gt;Added first-class Entity and Software objects to the ATLAS YAML format
+&lt;ul&gt;
+&lt;li&gt;added top-level &lt;code&gt;entities&lt;/code&gt; and &lt;code&gt;software&lt;/code&gt; dictionaries with versioned identities, references, and creation/modification dates&lt;/li&gt;
+&lt;li&gt;Entities use &lt;code&gt;AML.E####&lt;/code&gt; IDs and an &lt;code&gt;entity-type&lt;/code&gt; of Activity Cluster, Organization, Team, or Individual&lt;/li&gt;
+&lt;li&gt;added &lt;code&gt;associated-entities&lt;/code&gt; names with optional descriptions and optional ATT&amp;amp;CK references&lt;/li&gt;
+&lt;li&gt;Software uses &lt;code&gt;AML.S####&lt;/code&gt; IDs and a &lt;code&gt;software-type&lt;/code&gt; of Malware or Tool&lt;/li&gt;
+&lt;li&gt;added software aliases, optional ATT&amp;amp;CK references, and &lt;code&gt;software-categories&lt;/code&gt;: program, library, model, service, ai-agent, ai-agent-framework, ai-agent-integration, and prompt-package&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Added relationships for attribution, reporting, and software use
+&lt;ul&gt;
+&lt;li&gt;Case Study → Entity: &lt;code&gt;attributed-to&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Incident Case Study → Entity: optional &lt;code&gt;reported-by&lt;/code&gt;, alongside the existing free-text &lt;code&gt;reporter&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Entity → Technique and Entity → Software: &lt;code&gt;uses&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Case Study → Software: &lt;code&gt;uses&lt;/code&gt;, independent of actor attribution&lt;/li&gt;
+&lt;li&gt;Software → Technique: &lt;code&gt;implements&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;attribution and entity-to-technique relationships require an &lt;code&gt;activity-purpose&lt;/code&gt;: Adversarial Operation, Security Evaluation, or Unintended Consequence&lt;/li&gt;
+&lt;li&gt;relationships support optional descriptions; activity purpose describes an activity rather than the entity's identity&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Updated case-study metadata
+&lt;ul&gt;
+&lt;li&gt;made free-text &lt;code&gt;actor&lt;/code&gt; optional to support structured entity attribution&lt;/li&gt;
+&lt;li&gt;replaced &lt;code&gt;date&lt;/code&gt; and &lt;code&gt;date-granularity&lt;/code&gt; with &lt;code&gt;start-date&lt;/code&gt;, &lt;code&gt;start-date-granularity&lt;/code&gt;, and optional &lt;code&gt;end-date&lt;/code&gt; and &lt;code&gt;end-date-granularity&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;dates support Year, Month, or Day granularity; an omitted end date represents an ongoing period&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Updated case-study attack chains to support directed graphs
+&lt;ul&gt;
+&lt;li&gt;added &lt;code&gt;step-id&lt;/code&gt; and &lt;code&gt;leads-to&lt;/code&gt; metadata to technique-use relationships, supporting branching paths and repeated use of a technique&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Made technique &lt;code&gt;maturity&lt;/code&gt; an explicitly provided and stored field with Feasible, Demonstrated, and Realized values&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h5&gt;Data Tools&lt;/h5&gt;
+&lt;ul&gt;
+&lt;li&gt;Added API endpoints, schema validation, database models, and migrations for entities, software, and their relationships&lt;/li&gt;
+&lt;li&gt;Updated YAML import/export and database population for format 6.1.0, including compatibility handling for legacy case-study dates&lt;/li&gt;
+&lt;li&gt;Updated version copying and deletion to preserve or remove entity/software records and relationships with their data version&lt;/li&gt;
+&lt;li&gt;Updated Excel generation to include entities, software, attribution, reporting, and software-use relationships&lt;/li&gt;
+&lt;li&gt;Updated STIX generation to include entity/software objects and their supported relationships, including case-study software use
+&lt;ul&gt;
+&lt;li&gt;reporting relationships, free-text reporter information, and activity-purpose metadata remain outside the STIX export&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Added Attack Flow generation for case-study attack-chain graphs and release artifacts&lt;/li&gt;
+&lt;li&gt;Improved sub-technique relationship handling and validation&lt;/li&gt;
+&lt;li&gt;Updated release workflows to validate releases, check out the requested release tag, and pin ATT&amp;amp;CK data used for STIX generation&lt;/li&gt;
+&lt;li&gt;Updated the pinned Enterprise ATT&amp;amp;CK dataset used for combined STIX exports from v19.2 to v20.0&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4" />
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/443089342/v6.1.0</id>
+    <updated>2026-10-28T22:35:03Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/mitre-atlas/atlas-data/releases/tag/v6.1.0" />
+    <title>v6.1.0</title>
+    <content type="html">&lt;p&gt;GitHub release on 2026-10-28&lt;/p&gt;</content>
+    <author>
+      <name>keithmanville</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/59848506?s=60&amp;v=4" />
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/443089342/v2026.09</id>
+    <updated>2026-09-15T15:04:08Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.09" />
+    <title>v2026.09</title>
+    <content type="html">&lt;h5&gt;Content v2026.09&lt;/h5&gt;
+&lt;p&gt;This version of ATLAS data contains 1 matrix, 16 tactics, 120 techniques, 88 sub-techniques, 40 mitigations, and 73 case studies.&lt;/p&gt;
+&lt;h6&gt;Techniques&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new techniques&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0129"&gt;Triggers in Multimodal Inputs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0130"&gt;AI Agent Response Biasing&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0131"&gt;Crafted AI Assistant Links&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0132"&gt;Misconfigured or Publicly Exposed AI Services&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0133"&gt;Discover AI Agent Runtime Capabilities&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0134"&gt;AI Targeted Cloaking&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0000.003"&gt;Search Open Technical Databases: Scan Databases&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0006.000"&gt;Active Scanning: Enumerate Hosted AI Resources&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0006.001"&gt;Active Scanning: Query Platform Metadata APIs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0006.002"&gt;Active Scanning: Scan for Exposed AI Infrastructure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0006.003"&gt;Active Scanning: Probe AI Agent Trigger Channels&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing techniques&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0000"&gt;Search Open Technical Databases&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0095"&gt;Search Open Website/Domains&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0006"&gt;Active Scanning&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0068"&gt;LLM Prompt Obfuscation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0051.001"&gt;LLM Prompt Injection: Indirect&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0054"&gt;LLM Jailbreak&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0077"&gt;LLM Response Rendering&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/techniques/AML.T0100"&gt;AI Agent Clickbait&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Mitigations&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new mitigations&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/mitigations/AML.M0039"&gt;AI Honeypots&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing mitigations&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/mitigations/AML.M0020"&gt;Generative AI Guardrails&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Case Studies&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new case studies&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/studies/AML.CS0072"&gt;AI Recommendation Poisoning via Crafted AI Assistant Links&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing case studies&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/studies/AML.CS0023"&gt;ShadowRay: Hijacking Exposed Ray Clusters&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/studies/AML.CS0037"&gt;Data Exfiltration via Agent Tools in Copilot Studio&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/studies/AML.CS0048"&gt;Exposed ClawdBot Control Interfaces Leads to Credential Access and Execution&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.09/studies/AML.CS0070"&gt;Threat Actor Uses a DeepSeek-Powered Hermes Agent in Langflow and n8n Exploitation Attempts&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4" />
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/443089342/v2026.08</id>
+    <updated>2026-09-01T01:04:18Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.08" />
+    <title>v2026.08</title>
+    <content type="html">&lt;h5&gt;Content v2026.08&lt;/h5&gt;
+&lt;p&gt;This version of ATLAS data contains 1 matrix, 16 tactics, 114 techniques, 83 sub-techniques, 39 mitigations, and 72 case studies.&lt;/p&gt;
+&lt;p&gt;ATLAS is a globally accessible, living knowledge base of adversary tactics and techniques involving AI, including attacks against AI-enabled systems, abuse or manipulation of AI capabilities, and harmful autonomous behavior materially enabled by AI. ATLAS is based on empirical evidence from observations of real-world attacks as well as realistic demonstrations from AI red teams and security groups.&lt;/p&gt;
+&lt;h6&gt;Matrices&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing matrices&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/matrices/ATLAS-matrix"&gt;ATLAS Matrix&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Tactics&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing tactics&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.TA0001"&gt;AI Attack Adaptation&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "AI Attack Staging"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Techniques&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new techniques&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0116"&gt;Autonomous Reconnaissance&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0117"&gt;Autonomous Attack-Path Adaptation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0118"&gt;Autonomous AI Agent Communication&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0118.000"&gt;Autonomous AI Agent Communication: Communication via Shared Artifacts&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0118.001"&gt;Autonomous AI Agent Communication: Direct Agent Communication&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0119"&gt;Exploit Automated Artifact Processing Pipeline&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0120"&gt;AI Artifact Repository&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0121"&gt;AI Agent Environment Reconstruction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0122"&gt;Exploitation of Remote Services&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0123"&gt;Obfuscated Files or Information&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0124"&gt;Autonomous Attack Orchestration&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0125"&gt;Create Account&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0126"&gt;Automated Collection&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0127"&gt;Data Staged&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0128"&gt;Compromise Infrastructure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0016.001"&gt;Develop Capabilities: Autonomous Exploit Development&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0017.002"&gt;Develop Capabilities: AI Agent Tools&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0016.004"&gt;Obtain Capabilities: AI Agent Tools&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing techniques&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0075"&gt;Enterprise Resource Discovery&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Generalized from "Cloud Service Discoery"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0089"&gt;Enterprise Environment Discovery&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Generalized from "Process Discovery"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0072"&gt;Cyber Communication Channel&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Generalized from "Reverse Shell"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0016"&gt;Develop Capabilities&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0065"&gt;LLM Prompt Crafting&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/techniques/AML.T0066"&gt;Retrieval Content Crafting&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Mitigations&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new mitigations&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/mitigations/AML.M0037"&gt;AI Agent Authority Expansion Controls&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/mitigations/AML.M0038"&gt;AI Agent Scope Drift Detection&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing mitigations&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/mitigations/AML.M0022"&gt;Generative AI Model Alignment&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/mitigations/AML.M0032"&gt;Segmentation of AI Agent Components&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/mitigations/AML.M0016"&gt;Vulnerability Scanning&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/mitigations/AML.M0035"&gt;AI Red Team&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Case Studies&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new case studies&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/studies/AML.CS0068"&gt;Autonomous OpenAI Evaluation Agents Compromise Hugging Face Infrastructure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/studies/AML.CS0069"&gt;GTG-1002 Claude Code Espionage Campaign&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/studies/AML.CS0070"&gt;Threat Actor Uses a DeepSeek-Powered Hermes Agent in Langflow and n8n Exploitation Attempts&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.08/studies/AML.CS0071"&gt;Multi-Agent Framework Compromises Taiwanese Government Systems&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4" />
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/443089342/v2026.07</id>
+    <updated>2026-08-07T00:20:30Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.07" />
+    <title>v2026.07</title>
+    <content type="html">&lt;h5&gt;Content v2026.07&lt;/h5&gt;
+&lt;p&gt;This version of ATLAS data contains 1 matrix, 16 tactics, 101 techniques, 77 sub-techniques, 37 mitigations, and 68 case studies.&lt;/p&gt;
+&lt;h6&gt;Techniques&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new techniques&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0115"&gt;Publish Poisoned AI Artifacts&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0018.003"&gt;Manipulate AI Model: Modify Prompt Construction Logic&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0110.000"&gt;AI Agent Tool Poisoning: Definition and Instructions&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0110.001"&gt;AI Agent Tool Poisoning: Implementation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0110.002"&gt;AI Agent Tool Poisoning: Runtime Response&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing techniques&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0115.000"&gt;Publish Poisoned AI Artifacts: Datasets&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "Publish Poisoned Datasets" (AML.T0019)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0115.000"&gt;Publish Poisoned AI Artifacts: Models&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "Publish Poisoned Models" (AML.T0058)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0115.000"&gt;Publish Poisoned AI Artifacts: AI Agent Tools&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously "Publish Poisoned AI Agent Tool" (AML.T0104)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0020"&gt;Training Data Poisoning&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously called Poison Training Data&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0074"&gt;Masquerading&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0110"&gt;AI Agent Tool Poisoning&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0053"&gt;AI Agent Tool Invocation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.AML.T0010.005"&gt;AI Supply Chain Compromise: AI Agent Tool&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0011.000"&gt;User Execution: Unsafe AI Artifacts&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0011.002"&gt;User Execution: Poisoned AI Agent Tool&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0002.002"&gt;Acquire Public AI Artifacts: AI Agent Configuration&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0099"&gt;AI Agent Tool Data Poisoning&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/techniques/AML.T0018"&gt;Manipulate AI Model&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Mitigations&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new mitigations&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0035"&gt;AI Red Team&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0036"&gt;Limit AI Workload Resource Consumption&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing mitigations&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0031"&gt;Memory Hardening&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0022"&gt;Generative AI Model Alignment&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0002"&gt;Passive AI Output Obfuscation&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously called "Passive AI Output Obfuscation"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0003"&gt;Predictive AI Model Hardening&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously called "Model Hardening"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0006"&gt;Predictive AI Ensembles&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously called "Use Ensemble Methods"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0009"&gt;Predictive AI Multi-Sensor Fusion&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously called "Use Multi-Modal Sensors"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0010"&gt;Predictive AI Input Restoration&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously called "Input Restoration"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0015"&gt;Predictive AI Adversarial Input Detection&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously called "Adversarial Input Detection"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0004"&gt;Limit AI Service Query Volume and Rate&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously called "Restrict Number of AI Model Queries"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0000"&gt;Limit Public Release of Information&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0001"&gt;Limit Model Artifact Release&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0005"&gt;Control Access to AI Models and Data at Rest&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0011"&gt;Restrict Library Loading&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0019"&gt;Control Access to AI Models and Data in Production&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0020"&gt;Generative AI Guardrails&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0021"&gt;Generative AI Guidelines&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0025"&gt;Maintain AI Dataset Provenance&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/mitigations/AML.M0032"&gt;Segmentation of AI Agent Components&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Case Studies&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new case studies&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/studies/AML.CS0063"&gt;Prompt-Based Attacks Against Gemini via Calendar Invitations&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/studies/AML.CS0064"&gt;Poisoned GGUF Templates: Inference-Time Supply Chain Attack&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/studies/AML.CS0065"&gt;Model Namespace Reuse Supply Chain Attack&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/studies/AML.CS0066"&gt;ZombieAgent: Data Exfiltration Attack on ChatGPT&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/studies/AML.CS0067"&gt;Claude Code GitHub Action Secret Exposure&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing case studies&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/studies/AML.CS0025"&gt;Web-Scale Data Poisoning: Split-View Attack&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/studies/AML.CS0023"&gt;ShadowRay: Hijacking Exposed Ray Clusters&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Previously called "ShadowRay"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/studies/AML.CS0049"&gt;Supply Chain Compromise via Poisoned ClawdBot Skill&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/studies/AML.CS0053"&gt;Poisoned Postmark MCP Server Email Exfiltration&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.07/studies/AML.CS0054"&gt;Data Exfiltration via Remote Poisoned MCP Tool&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h5&gt;Data Tools&lt;/h5&gt;
+&lt;ul&gt;
+&lt;li&gt;Added stix-atlas-attack-enterprise.json to release artifacts&lt;/li&gt;
+&lt;li&gt;Updated navigator layer generation&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4" />
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/443089342/v2026.06</id>
+    <updated>2026-06-30T23:21:10Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.06" />
+    <title>v2026.06</title>
+    <content type="html">&lt;h5&gt;Content v2026.06&lt;/h5&gt;
+&lt;h6&gt;Techniques&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new techniques&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/studies/AML.T0113"&gt;Steal Web Session Cookie&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/studies/AML.T0091.001"&gt;Use Alternate Authentication Material: Web Session Cookie&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/studies/AML.T0114"&gt;AI Service Web Interface&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing techniques&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/studies/AML.T0054"&gt;LLM Jailbreak&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Mitigations&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Updated existing mitigations&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/mitigations/AML.M0020"&gt;Generative AI Guardrails&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/mitigations/AML.M0021"&gt;Generative AI Guidelines&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/mitigations/AML.M0024"&gt;AI Telemetry Logging&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h6&gt;Case Studies&lt;/h6&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Added new case studies&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/studies/AML.CS0057"&gt;Storm-2139 Azure OpenAI Guardrail Bypass&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/studies/AML.CS0058"&gt;Google Photos AI Model Extraction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/studies/AML.CS0059"&gt;EchoLeak: Zero-Click Prompt Injection Targeting M365 Copilot for Data Exfiltration&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/studies/AML.CS0060"&gt;Cross-Site Scripting via Prompt Manipulation in Lenovo’s AI Chatbot&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/studies/AML.CS0061"&gt;AI in the Middle: Web-Based AI Services as C2 Relays&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="/mitre-atlas/atlas-data/blob/v2026.06/studies/AML.CS0062"&gt;RCE Vulnerability in Semantic Kernel Search Plugin&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4" />
+  </entry>
+</feed>

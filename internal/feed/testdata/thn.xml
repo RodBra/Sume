@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-16" standalone="no"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" version="2.0">
+  <channel>
+    <title>The Hacker News</title>
+    <link>https://thehackernews.com</link>
+    <description>Most trusted, widely-read independent cybersecurity news source for everyone; supported by hackers and IT professionals — Send TIPs to admin@thehackernews.com</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 17 Nov 2026 02:06:24 +0530</lastBuildDate>
+    <sy:updatePeriod>hourly</sy:updatePeriod>
+    <sy:updateFrequency>1</sy:updateFrequency>
+    <atom:link href="https://feeds.feedburner.com/TheHackersNews" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches</title>
+      <description><![CDATA[Google on Monday revealed that adversarial use of artificial intelligence (AI) by threat actors has gone beyond manual prompting to deploying autonomous multi-agent offensive frameworks like ARTEX, CAIRN, CyberStrikeAI, and PentAGI to execute multi-stage intrusions at greater operational velocity.
+
+In tandem, threat actors are leveraging the power and capabilities of large language models (LLMs)]]></description>
+      <link>https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html</guid>
+      <pubDate>Mon, 16 Nov 2026 19:30:00 +0530</pubDate>
+      <author>info@thehackernews.com (The Hacker News)</author>
+      <enclosure length="12216320" type="image/jpeg" url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpEBmKLWFpEn8sSoJLtj1ZR7FPMd8GxxKN2v4IzyBkydma_g4gXzaWEEkK5CTPwidrBPw6QPdoByiEC14ufVP2pvezWKtH_dmqHttARDKzDOopkw0vzUdTYZubCh9Qy76nlmVSbhtTSvDOuT1c70E4TVPw8T4hUhMdR-saHjQPW1S9IZNmg2_RfsMsmJLb/s1600/google.jpg" />
+    </item>
+    <item>
+      <title>⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days</title>
+      <description><![CDATA[A default password opened doors it never should have. A trusted update delivered malware. Even a security feature became a way to break in. Different stories, same problem: the things meant to protect us aren't always doing their job.
+
+Meanwhile, AI is making bug hunting faster, old flaws are still paying off, and attackers keep finding easy ways in. Some attacks take real skill. Others barely]]></description>
+      <link>https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html</guid>
+      <pubDate>Mon, 16 Nov 2026 18:57:20 +0530</pubDate>
+      <author>info@thehackernews.com (The Hacker News)</author>
+      <enclosure length="12216320" type="image/jpeg" url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMhM3PBYlJasSU7OztYuQsJDnDRFYwqV1-X9Nt1mTlAhFe0YQXSr0XrdCfo47u2DGAE8qSNw32LuPlMxoeTOBjakeXiHpHjFSXw7rsy8FdCldY2E6MuX9uKGM2McoGsaXUGDY2MYBsRAGXUDMGqzkT4wWlEezGDQho_f7d6MYNG2HAeW9FKeldRJrh0kj3/s1600/recaps.jpg" />
+    </item>
+    <item>
+      <title>Six Unpatched Danfoss Refrigeration Controller Flaws Could Allow Remote Takeover Without Login</title>
+      <description><![CDATA[Six flaws in Danfoss AK-SM800A refrigeration controllers could let a remote attacker take over a controller without logging in, Dutch security consultancy Midnight Blue said earlier this week.
+
+No patch is available, and the researchers say the newest firmware, version 5.4.0, does not fix the flaws.
+
+Government cybersecurity agencies in Belgium, Ireland and Germany told operators this week to]]></description>
+      <link>https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html</guid>
+      <pubDate>Mon, 16 Nov 2026 18:04:21 +0530</pubDate>
+      <author>info@thehackernews.com (The Hacker News)</author>
+      <enclosure length="12216320" type="image/jpeg" url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_1GngZ38pRRizZTrhUgdWx49U1Dk8N_Y1Wkfll2kXIjAeYMmX2R69d6OBvA9k-zb6rnYbNOZyouN9yj59QIlT8XxiTzmmhLTmwmEdU2bqiGc_XoSMlvKKN1qZtH3o73YN1miGEhR4vkDniji2WkWOHjSPPIn69ysWKPkFzr504FsViG2NQYxPDkD7sgw/s1600/flaws.jpg" />
+    </item>
+    <item>
+      <title>Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware</title>
+      <description><![CDATA[Cybersecurity researchers have disclosed details of a new variant of CoffeeLoader, a malware designed to deliver additional payloads to infected machines.
+
+"On launch, the NSIS-based installer executable dropped a file named '7z.dll' into a temporary directory and ran it through rundll32.exe," Kaspersky said in an analysis published today.
+
+"The '7z.dll' file was a patched version of the]]></description>
+      <link>https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html</guid>
+      <pubDate>Mon, 16 Nov 2026 18:03:18 +0530</pubDate>
+      <author>info@thehackernews.com (The Hacker News)</author>
+      <enclosure length="12216320" type="image/jpeg" url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxRuwbdQU-KyBsSrFlIZp4oczr_tJu53WrfB3nM6QYrO7kFgGAZO1NMSi7mziUOUaTrzq5C4KzCJqvYOf0Ry19ypJac-9mBYzYiqiTNl462i1uYo7DF9aAHxiVU_IOaByH3NtNlrF0hUhZtpItADKJauPVzWrz8r6YOQEHQrt_YiAmPba4CIOsSjZA2Wy_/s1600/hacker-code.jpg" />
+    </item>
+    <item>
+      <title>SANSAR Linux Cryptomining Malware Uses Modified NVIDIA Library to Hide GPU Activity</title>
+      <description><![CDATA[A financially motivated threat activity cluster tracked as REF3364 has been attributed to a Linux-focused cryptocurrency mining operation that tampers with the readings used to detect high GPU workloads.
+
+Central to the intrusion is a toolkit called SANSAR, a Rust-based orchestrator that receives commands over the TOR anonymity network to manage CPU and GPU miners. The activity was observed in]]></description>
+      <link>https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html</guid>
+      <pubDate>Mon, 16 Nov 2026 15:02:57 +0530</pubDate>
+      <author>info@thehackernews.com (The Hacker News)</author>
+      <enclosure length="12216320" type="image/jpeg" url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmpR04waLSDZNCb2048kfy5iSlIXa_Ek3PI5qLRaBksxvyI9k_8Z6bwl6Og4Mc-AGqmHcpL7YlYVd48895FJtKlOoaqgi658-H3FZTxdjf_w32w5eJYzm_BUdXlH7M7Vb40uPUI73CDbXtQCdZAEkFruSBXvc0_B84hCQ-em0ZQk2uTIIHxRdGCxQ6bx1C/s1600/nv.jpg" />
+    </item>
+    <item>
+      <title>Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys</title>
+      <description><![CDATA[Attackers' AI agents have been hunting for weak spots in internet-exposed AI apps such as LiteLLM, One API, and Dify to steal the AI provider keys stored inside, according to the agents' own records.
+
+The records, which Amazon's threat intelligence team captured with decoy servers, describe stolen keys being used to run the AI models that powered the search for more keys.
+
+The team said this]]></description>
+      <link>https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</link>
+      <guid isPermaLink="false">https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</guid>
+      <pubDate>Mon, 16 Nov 2026 13:04:21 +0530</pubDate>
+      <author>info@thehackernews.com (The Hacker News)</author>
+      <enclosure length="12216320" type="image/jpeg" url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigoyCtEKcD7TM_5vDkKiZYFdk_l4-js7HNuvMXzZbVqUbEgq1nnD2vEZgZ0kL9CdmOkITC0Rbd-ebTkSX-R4NPKwWZXzUD6zS0g9nEfnlXw3njm3oW2Se97qbT7lIfZEL56X3IIaZAildTni9-zQJu5sa4Lhvi_mVlbTeZFyFtezOMHJ_bDhJWfG7KQ8eh/s1600/amazon.jpg" />
+    </item>
+  </channel>
+</rss>

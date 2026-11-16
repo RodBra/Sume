@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-16"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+  <channel>
+    <title>Help Net Security</title>
+    <atom:link href="https://www.helpnetsecurity.com/feed/" rel="self" type="application/rss+xml" />
+    <link>https://www.helpnetsecurity.com/</link>
+    <description>Daily information security news with a focus on enterprise security.</description>
+    <lastBuildDate>Mon, 16 Nov 2026 13:03:56 +0000</lastBuildDate>
+    <language>en-US</language>
+    <sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+    <sy:updateFrequency>
+	1	</sy:updateFrequency>
+    <generator>https://wordpress.org/?v=7.0.8</generator>
+    <image>
+      <url>https://img.helpnetsecurity.com/wp-content/uploads/2019/09/09093400/cropped-hns2-32x32.png</url>
+      <title>Help Net Security</title>
+      <link>https://www.helpnetsecurity.com/</link>
+      <width>32</width>
+      <height>32</height>
+    </image>
+    <item>
+      <title>Criminal marketplace sells infostealer logs with AI-written profiles of their owners</title>
+      <link>https://www.helpnetsecurity.com/2026/11/16/ai-powered-infostealer-marketplace-victim-profiles/</link>
+      <dc:creator><![CDATA[Sinisa Markovic]]></dc:creator>
+      <pubDate>Mon, 16 Nov 2026 13:03:56 +0000</pubDate>
+      <category><![CDATA[Don't miss]]></category>
+      <category><![CDATA[Hot stuff]]></category>
+      <category><![CDATA[News]]></category>
+      <category><![CDATA[AI]]></category>
+      <category><![CDATA[cybercrime]]></category>
+      <category><![CDATA[Hudson Rock]]></category>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391376</guid>
+      <description><![CDATA[<p>A criminal marketplace advertised on cybercrime forums is selling data stolen from computers infected with infostealer malware, along with AI-written profiles of their owners, Hudson Rock has discovered. Marketplace advertisement (Source: Hudson Rock) Each profile describes who appears to own the machine, where that person works and which of their accounts are worth buying. The service, which the security company does not name, lets buyers search these descriptions in plain language through a tab marked &#8230; <a href="https://www.helpnetsecurity.com/2026/11/16/ai-powered-infostealer-marketplace-victim-profiles/" rel="nofollow">More <span class="meta-nav">&#8594;</span></a></p>
+<p>The post <a href="https://www.helpnetsecurity.com/2026/11/16/ai-powered-infostealer-marketplace-victim-profiles/">Criminal marketplace sells infostealer logs with AI-written profiles of their owners</a> appeared first on <a href="https://www.helpnetsecurity.com">Help Net Security</a>.</p>
+]]></description>
+    </item>
+    <item>
+      <title>Microsoft previews remote lock for lost or stolen Windows devices</title>
+      <link>https://www.helpnetsecurity.com/2026/11/16/microsoft-remote-lock-feature-preview/</link>
+      <dc:creator><![CDATA[Anamarija Pogorelec]]></dc:creator>
+      <pubDate>Mon, 16 Nov 2026 11:57:54 +0000</pubDate>
+      <category><![CDATA[News]]></category>
+      <category><![CDATA[cybersecurity]]></category>
+      <category><![CDATA[identity management]]></category>
+      <category><![CDATA[identity protection]]></category>
+      <category><![CDATA[Microsoft]]></category>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391367</guid>
+      <description><![CDATA[<p>Microsoft’s Remote lock allows IT administrators to lock a lost, stolen or compromised Windows device through Intune without wiping it. The feature is currently in preview for devices running Windows 11, Windows 10, Windows Server 2022, Windows Server 2019 and Windows Server 2016. Source: Microsoft Remote lock signs out all active sessions, hides sign-in options and displays a lock screen. The lock persists across restarts and while the device is offline. Users can resume work &#8230; <a href="https://www.helpnetsecurity.com/2026/11/16/microsoft-remote-lock-feature-preview/" rel="nofollow">More <span class="meta-nav">&#8594;</span></a></p>
+<p>The post <a href="https://www.helpnetsecurity.com/2026/11/16/microsoft-remote-lock-feature-preview/">Microsoft previews remote lock for lost or stolen Windows devices</a> appeared first on <a href="https://www.helpnetsecurity.com">Help Net Security</a>.</p>
+]]></description>
+    </item>
+    <item>
+      <title>Unpatched GeoVision camera software gave cryptojackers a side door into 13 organizations</title>
+      <link>https://www.helpnetsecurity.com/2026/11/16/geovision-camera-software-vulnerabilities/</link>
+      <dc:creator><![CDATA[Sinisa Markovic]]></dc:creator>
+      <pubDate>Mon, 16 Nov 2026 10:07:57 +0000</pubDate>
+      <category><![CDATA[Don't miss]]></category>
+      <category><![CDATA[Hot stuff]]></category>
+      <category><![CDATA[News]]></category>
+      <category><![CDATA[cybercrime]]></category>
+      <category><![CDATA[Huntress]]></category>
+      <category><![CDATA[security cameras]]></category>
+      <category><![CDATA[surveillance]]></category>
+      <category><![CDATA[vulnerability]]></category>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391330</guid>
+      <description><![CDATA[<p>Attackers used GeoVision camera management software to break into Windows machines at 13 organizations and turn them into cryptocurrency miners, Huntress warned in a threat advisory. GeoVision is a Taiwanese surveillance and access control company with customers in 110 countries. The victims work in various industries, and most of the intrusions happened between November 8 and 10. Every time, the activity started with a service that belongs to GeoVision’s software, and a Shodan search of &#8230; <a href="https://www.helpnetsecurity.com/2026/11/16/geovision-camera-software-vulnerabilities/" rel="nofollow">More <span class="meta-nav">&#8594;</span></a></p>
+<p>The post <a href="https://www.helpnetsecurity.com/2026/11/16/geovision-camera-software-vulnerabilities/">Unpatched GeoVision camera software gave cryptojackers a side door into 13 organizations</a> appeared first on <a href="https://www.helpnetsecurity.com">Help Net Security</a>.</p>
+]]></description>
+    </item>
+    <item>
+      <title>Rspamd 4.3.0 stops forwarded mail from softening DMARC rejects</title>
+      <link>https://www.helpnetsecurity.com/2026/11/16/rspamd-4-3-0-released/</link>
+      <dc:creator><![CDATA[Anamarija Pogorelec]]></dc:creator>
+      <pubDate>Mon, 16 Nov 2026 09:27:24 +0000</pubDate>
+      <category><![CDATA[News]]></category>
+      <category><![CDATA[content filtering]]></category>
+      <category><![CDATA[DMARC]]></category>
+      <category><![CDATA[open source]]></category>
+      <category><![CDATA[security update]]></category>
+      <category><![CDATA[software]]></category>
+      <category><![CDATA[spam]]></category>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391329</guid>
+      <description><![CDATA[<p>Rspamd 4.3.0 fixes bugs that let an unauthenticated attacker crash the spam filter’s workers or slip forged authentication results through it. The worst crash took one HTTP request. A header line without a colon was enough to stop a worker, and an empty Deliver-To header could crash workers again and again. Sites running the milter proxy, the part that connects Rspamd to the mail server, have a separate bug. From 4.0.0 through 4.2.3, the proxy &#8230; <a href="https://www.helpnetsecurity.com/2026/11/16/rspamd-4-3-0-released/" rel="nofollow">More <span class="meta-nav">&#8594;</span></a></p>
+<p>The post <a href="https://www.helpnetsecurity.com/2026/11/16/rspamd-4-3-0-released/">Rspamd 4.3.0 stops forwarded mail from softening DMARC rejects</a> appeared first on <a href="https://www.helpnetsecurity.com">Help Net Security</a>.</p>
+]]></description>
+    </item>
+    <item>
+      <title>You can now self-host Kitesurf, Cloudflare’s open-source browser for AI agents</title>
+      <link>https://www.helpnetsecurity.com/2026/11/16/cloudflare-kitesurf-open-source/</link>
+      <dc:creator><![CDATA[Mirko Zorz]]></dc:creator>
+      <pubDate>Mon, 16 Nov 2026 07:00:02 +0000</pubDate>
+      <category><![CDATA[News]]></category>
+      <category><![CDATA[agentic AI]]></category>
+      <category><![CDATA[Cloudflare]]></category>
+      <category><![CDATA[open source]]></category>
+      <category><![CDATA[software]]></category>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391308</guid>
+      <description><![CDATA[<p>Kitesurf is Cloudflare&#8217;s browser for AI agents, built to load web pages and run their JavaScript on Cloudflare Workers without starting up a full desktop browser. Cloudflare has published its source code so developers can inspect it, modify it, test it on their own machines, and deploy a copy to their Cloudflare account. A browser without Chromium Kitesurf needs no browser container, and it can return screenshots of the pages it loads. It supports the &#8230; <a href="https://www.helpnetsecurity.com/2026/11/16/cloudflare-kitesurf-open-source/" rel="nofollow">More <span class="meta-nav">&#8594;</span></a></p>
+<p>The post <a href="https://www.helpnetsecurity.com/2026/11/16/cloudflare-kitesurf-open-source/">You can now self-host Kitesurf, Cloudflare&#8217;s open-source browser for AI agents</a> appeared first on <a href="https://www.helpnetsecurity.com">Help Net Security</a>.</p>
+]]></description>
+    </item>
+    <item>
+      <title>Google Project Zero will disclose bugs after 90 days, fixed or not</title>
+      <link>https://www.helpnetsecurity.com/2026/11/16/google-project-zero-disclosure-policy/</link>
+      <dc:creator><![CDATA[Mirko Zorz]]></dc:creator>
+      <pubDate>Mon, 16 Nov 2026 06:30:02 +0000</pubDate>
+      <category><![CDATA[Don't miss]]></category>
+      <category><![CDATA[News]]></category>
+      <category><![CDATA[cybersecurity]]></category>
+      <category><![CDATA[Google]]></category>
+      <category><![CDATA[LLMs]]></category>
+      <category><![CDATA[vulnerability disclosure]]></category>
+      <guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391294</guid>
+      <description><![CDATA[<p>Google&#8217;s Project Zero will disclose the vulnerabilities it finds 90 days after reporting them to a vendor, whether or not the vendor has shipped a fix. The deadline drops to 60 days on February 2, 2027, and to 30 days on January 3, 2028. Project Zero calls the new policy &#8220;Full X,&#8221; where X is the number of days. The change ends the &#8220;90 + 30&#8221; rule the team has followed since 2021. That rule &#8230; <a href="https://www.helpnetsecurity.com/2026/11/16/google-project-zero-disclosure-policy/" rel="nofollow">More <span class="meta-nav">&#8594;</span></a></p>
+<p>The post <a href="https://www.helpnetsecurity.com/2026/11/16/google-project-zero-disclosure-policy/">Google Project Zero will disclose bugs after 90 days, fixed or not</a> appeared first on <a href="https://www.helpnetsecurity.com">Help Net Security</a>.</p>
+]]></description>
+    </item>
+  </channel>
+</rss>
