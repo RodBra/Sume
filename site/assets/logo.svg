@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Sumé">
+  <!-- Marca Sumé: Cruzeiro do Sul (constelação da bandeira; guia/orientação = sabedoria) sobre selo verde→azul -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00843d"/>
+      <stop offset="1" stop-color="#0a2f7a"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#g)"/>
+  <g fill="#ffce3a">
+    <circle cx="16" cy="5.6" r="1.9"/>   <!-- Gacrux -->
+    <circle cx="15.2" cy="26.2" r="2.4"/><!-- Acrux -->
+    <circle cx="7.4" cy="14.6" r="2.1"/> <!-- Mimosa -->
+    <circle cx="24.4" cy="12.6" r="1.6"/><!-- Delta Crucis -->
+    <circle cx="20.6" cy="19.8" r="1.05"/><!-- Intrometida -->
+  </g>
+</svg>
