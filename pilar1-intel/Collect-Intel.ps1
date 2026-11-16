@@ -43,6 +43,7 @@ $Cutoff = $NowUtc.AddDays(-$LookbackDays)
 $config     = Read-JsonFile $ConfigPath
 $kwRegex    = New-WordRegex $config.keywords
 $kevRegex   = New-WordRegex $config.kevKeywords
+$excludeRx  = if ($config.excludeTitle) { New-Object regex ($config.excludeTitle, 'IgnoreCase') } else { $null }
 $tagRegexes = [ordered]@{}
 foreach ($p in $config.tags.PSObject.Properties) { $tagRegexes[$p.Name] = New-Object regex ($p.Value, 'IgnoreCase') }
 $teamRules = New-TeamRules $config.teams
@@ -110,10 +111,79 @@ foreach ($src in $config.sources) {
         Start-Sleep -Seconds 3  # etiqueta da API do arXiv
       }
 
+      'osv' {
+        # Avisos de segurança (GitHub Advisories e outros, via OSV.dev) dos pacotes de IA listados.
+        # Pacote com mais de collapseOver avisos novos vira UMA notícia (lote), para não inundar a capa.
+        $cutOsv   = if ($src.lookbackDays) { $NowUtc.AddDays(-[int]$src.lookbackDays) } else { $Cutoff }
+        $collapse = if ($src.collapseOver) { [int]$src.collapseOver } else { 3 }
+        $sevPt    = @{ CRITICAL = 'crítica'; HIGH = 'alta'; MODERATE = 'média'; MEDIUM = 'média'; LOW = 'baixa' }
+        $sevRank  = @{ CRITICAL = 4; HIGH = 3; MODERATE = 2; MEDIUM = 2; LOW = 1 }
+        $pkgFail  = 0
+        foreach ($pk in $src.packages) {
+          try {
+            $body = @{ package = @{ name = $pk.name; ecosystem = $pk.ecosystem } } | ConvertTo-Json -Compress
+            $resp = Invoke-RestMethod -Uri 'https://api.osv.dev/v1/query' -Method Post -Body $body -ContentType 'application/json' `
+                      -UserAgent $script:UserAgent -TimeoutSec 30
+          } catch { $pkgFail++; continue }
+          $vulns = @(@($resp.vulns) | Where-Object { $_ -and $_.published -and -not $_.withdrawn } |
+                     Where-Object { (ConvertTo-UtcDate $_.published) -ge $cutOsv } |
+                     Where-Object { -not $seen.ContainsKey("osv:$($_.id)".ToLowerInvariant()) })
+          if (-not $vulns.Count) { continue }
+          $short = if ($pk.label) { [string]$pk.label } else { [string]$pk.name }   # nome de exibição (ex.: 'MCP TypeScript SDK')
+          $clean = { param($s) Get-CleanText (([string]$s) -replace '(?m)^\s*#{1,6}[^\r\n]*', ' ') 1500 }   # tira '### Summary' etc. do Markdown do GHSA
+          $info = foreach ($v in $vulns) {
+            $sev = [string]$v.database_specific.severity
+            [pscustomobject]@{ V = $v; Sev = $sev.ToUpper(); Rank = [int]$sevRank[$sev.ToUpper()]; Date = ConvertTo-UtcDate $v.published
+              Cves = @(@($v.aliases) | Where-Object { $_ -like 'CVE-*' }); Text = "$($v.summary) $(& $clean $v.details)" }
+          }
+          if ($vulns.Count -gt $collapse) {
+            $top = @($info | Sort-Object Rank, Date -Descending)
+            $bySev = ($top | Group-Object Sev | Sort-Object { -[int]$sevRank[$_.Name] } | ForEach-Object { "$($_.Count) $(if ($sevPt[$_.Name]) { $sevPt[$_.Name] } else { 'sem severidade' })" }) -join ', '
+            $examples = ($top | Select-Object -First 3 | ForEach-Object { "$($_.V.id): $(Get-CleanText $_.V.summary 90)" }) -join ' · '
+            $results.Add([pscustomobject]@{
+              Key       = "osv-batch:$($pk.ecosystem):$($pk.name):" + (($top | ForEach-Object { $_.V.id } | Sort-Object) -join ',')
+              ExtraKeys = @($top | ForEach-Object { "osv:$($_.V.id)" })
+              Group     = $src.group
+              Source    = 'GitHub Advisory / OSV'
+              Title     = "${short}: $($vulns.Count) novos avisos de segurança"
+              Link      = "https://osv.dev/list?q=$([Uri]::EscapeDataString($pk.name))&ecosystem=$([Uri]::EscapeDataString($pk.ecosystem))"
+              Date      = ($top | Sort-Object Date -Descending | Select-Object -First 1).Date
+              Summary   = "$($pk.ecosystem)/$($pk.name) — $bySev. Mais graves: $examples"
+              Tags      = Get-Tags (($top | ForEach-Object Text) -join ' ')
+            })
+            $count++
+          } else {
+            foreach ($x in $info) {
+              $title = [string]$x.V.summary
+              if (-not $title) { $title = $x.V.id }
+              # prefixa o nome do pacote só se o título do aviso não trouxer o produto ("Produto: problema")
+              $hasProduct = $title -match '^[^:]{2,60}:\s' -or $title -match "(?i)$([regex]::Escape($short))|$([regex]::Escape(($pk.name -split '/')[-1]))"
+              if (-not $hasProduct) { $title = "${short}: $title" }
+              $meta = @(); if ($sevPt[$x.Sev]) { $meta += "Severidade $($sevPt[$x.Sev])" }; if ($x.Cves.Count) { $meta += ($x.Cves -join ', ') }
+              $meta += "$($pk.ecosystem)/$($pk.name)"
+              $results.Add([pscustomobject]@{
+                Key     = "osv:$($x.V.id)"
+                Group   = $src.group
+                Source  = 'GitHub Advisory / OSV'
+                Title   = $title
+                Link    = "https://osv.dev/vulnerability/$($x.V.id)"
+                Date    = $x.Date
+                Summary = ($meta -join ' · ') + '. ' + (Get-CleanText (& $clean $x.V.details) 320)
+                Tags    = Get-Tags $x.Text
+              })
+              $count++
+            }
+          }
+          Start-Sleep -Milliseconds 150
+        }
+        if ($pkgFail) { $failures.Add("$($src.name): $pkgFail pacote(s) sem resposta") }
+      }
+
       default {
         foreach ($it in (ConvertFrom-FeedXml (Get-RemoteText $src.url))) {
           if ($it.Date -and $it.Date -lt $Cutoff) { continue }
           $text = "$($it.Title) $(Get-CleanText $it.Summary 2000)"
+          if ($excludeRx -and $excludeRx.IsMatch($it.Title)) { continue }   # resumos semanais, webinars, patrocinados
           if ($src.filter -and -not $kwRegex.IsMatch($text)) { continue }
           if ($src.mustMatch -and $text -notmatch $src.mustMatch) { continue }
           $results.Add([pscustomobject]@{
@@ -145,6 +215,7 @@ foreach ($r in $results) {
   $k = $r.Key.ToLowerInvariant().TrimEnd('/')
   if ($seen.ContainsKey($k) -or $batchKeys.ContainsKey($k)) { continue }
   $batchKeys[$k] = $true
+  foreach ($ek in @($r.ExtraKeys)) { if ($ek) { $batchKeys[$ek.ToLowerInvariant()] = $true } }   # lote OSV: marca cada aviso como visto
   $fresh.Add($r)
 }
 
@@ -165,6 +236,7 @@ foreach ($r in $fresh) { $digestItems.Add($r) }
 # ---------------------------------------------------------------- render Markdown
 $groups = [ordered]@{
   'kev'        = '🔴 CISA KEV — exploração ativa em tooling de IA'
+  'advisory'   = '🛡️ Avisos de segurança — pacotes de IA (GHSA/OSV)'
   'research'   = '📄 Pesquisa (arXiv)'
   'primary'    = '🧭 Fontes primárias'
   'aggregator' = '📰 Agregadores / comunidade'

@@ -6,8 +6,11 @@
     "model poisoning", "data poisoning", "adversarial (ML|machine learning|examples?)",
     "ChatGPT", "OpenAI", "Anthropic", "Claude", "Gemini", "Copilot", "Llama", "Hugging ?Face",
     "Langflow", "LangChain", "LiteLLM", "n8n", "MLflow", "Ollama", "vLLM", "Flowise", "Dify", "ComfyUI",
-    "Open WebUI", "Gradio", "Ray", "AI gateway", "MITRE ATLAS", "OWASP .*LLM"
+    "Open WebUI", "Gradio", "Ray", "AI gateway", "MITRE ATLAS", "OWASP .*LLM",
+    "AI", "A\\.I\\.", "artificial intelligence", "AI-(written|generated|powered|driven|assisted|enabled)", "machine learning",
+    "deepfakes?", "chatbots?", "copilots?", "Grok", "Cursor", "vibe[- ]coding", "model weights", "open-weight"
   ],
+  "excludeTitle": "\\b(weekly recap|threatsday|week in review|webinar|podcast|sponsored|giveaway|deal|discount)\\b",
   "kevKeywords": [
     "Langflow", "LiteLLM", "n8n", "Ray", "Anyscale", "MLflow", "Ollama", "vLLM", "Flowise", "Dify",
     "ComfyUI", "Open WebUI", "Gradio", "Hugging ?Face", "Transformers", "LangChain", "LlamaIndex",
@@ -43,7 +46,7 @@
       "url": "https://github.com/mitre-atlas/atlas-data/releases.atom" },
     { "name": "NVIDIA Technical Blog", "type": "feed", "group": "primary", "filter": true,
       "mustMatch": "(?i)secur|attack|vulnerab|red team|exploit|adversar|jailbreak|injection|guardrail",
-      "url": "https://developer.nvidia.com/blog/feed/" },
+      "url": "https://developer.nvidia.com/blog/category/cybersecurity/feed/" },
     { "name": "SecuRing", "type": "feed", "group": "primary", "filter": true,
       "url": "https://www.securing.pl/feed/" },
     { "name": "Cloud Security Alliance", "type": "feed", "group": "primary", "filter": true,
@@ -55,12 +58,46 @@
     { "name": "InfoSec Write-ups", "type": "feed", "group": "aggregator", "filter": true,
       "url": "https://infosecwriteups.com/feed" },
     { "name": "Help Net Security", "type": "feed", "group": "aggregator", "filter": true,
-      "url": "https://www.helpnetsecurity.com/feed/" }
+      "url": "https://www.helpnetsecurity.com/feed/" },
+
+    { "name": "Embrace The Red", "type": "feed", "group": "primary", "filter": false,
+      "url": "https://embracethered.com/blog/index.xml" },
+    { "name": "Simon Willison (prompt injection)", "type": "feed", "group": "primary", "filter": false,
+      "url": "https://simonwillison.net/tags/prompt-injection.atom" },
+    { "name": "Trail of Bits", "type": "feed", "group": "primary", "filter": true,
+      "url": "https://blog.trailofbits.com/feed/" },
+    { "name": "Google Security Blog", "type": "feed", "group": "primary", "filter": true,
+      "url": "https://security.googleblog.com/feeds/posts/default" },
+    { "name": "The Hacker News", "type": "feed", "group": "aggregator", "filter": true,
+      "url": "https://feeds.feedburner.com/TheHackersNews" },
+    { "name": "BleepingComputer", "type": "feed", "group": "aggregator", "filter": true,
+      "url": "https://www.bleepingcomputer.com/feed/" },
+    { "name": "Dark Reading", "type": "feed", "group": "aggregator", "filter": true,
+      "url": "https://www.darkreading.com/rss.xml" },
+    { "name": "SecurityWeek (IA)", "type": "feed", "group": "aggregator", "filter": true,
+      "url": "https://www.securityweek.com/category/artificial-intelligence/feed/" },
+
+    { "name": "Avisos de pacotes de IA (GHSA/OSV)", "type": "osv", "group": "advisory", "collapseOver": 3, "lookbackDays": 30,
+      "packages": [
+        { "ecosystem": "PyPI", "name": "litellm", "label": "LiteLLM"  },    { "ecosystem": "PyPI", "name": "langchain", "label": "LangChain"  },
+        { "ecosystem": "PyPI", "name": "langchain-core", "label": "LangChain Core"  }, { "ecosystem": "PyPI", "name": "langchain-community", "label": "LangChain Community"  },
+        { "ecosystem": "PyPI", "name": "llama-index", "label": "LlamaIndex"  }, { "ecosystem": "PyPI", "name": "llama-index-core", "label": "LlamaIndex Core"  },
+        { "ecosystem": "PyPI", "name": "vllm", "label": "vLLM"  },       { "ecosystem": "PyPI", "name": "transformers", "label": "Transformers"  },
+        { "ecosystem": "PyPI", "name": "gradio", "label": "Gradio"  },     { "ecosystem": "PyPI", "name": "mlflow", "label": "MLflow"  },
+        { "ecosystem": "PyPI", "name": "ray", "label": "Ray"  },        { "ecosystem": "PyPI", "name": "langflow", "label": "Langflow"  },
+        { "ecosystem": "PyPI", "name": "mcp", "label": "MCP Python SDK"  },        { "ecosystem": "PyPI", "name": "openai", "label": "OpenAI Python"  },
+        { "ecosystem": "PyPI", "name": "open-webui", "label": "Open WebUI"  }, { "ecosystem": "PyPI", "name": "comfyui", "label": "ComfyUI"  },
+        { "ecosystem": "PyPI", "name": "crewai", "label": "CrewAI"  },     { "ecosystem": "PyPI", "name": "autogen-agentchat", "label": "AutoGen"  },
+        { "ecosystem": "Go",   "name": "github.com/ollama/ollama", "label": "Ollama"  },
+        { "ecosystem": "npm",  "name": "n8n", "label": "n8n"  },        { "ecosystem": "npm", "name": "@modelcontextprotocol/sdk", "label": "MCP TypeScript SDK"  },
+        { "ecosystem": "npm",  "name": "flowise", "label": "Flowise"  },    { "ecosystem": "npm", "name": "langchain", "label": "LangChain.js"  },
+        { "ecosystem": "npm",  "name": "ai", "label": "Vercel AI SDK"  }
+      ] }
   ],
 
   "teams": {
     "_comment": "Lente Red/Blue/Purple (lib/Teams.ps1). Ordem: padrão do caderno → título de resumo (sem time) → título purple → título blue → título red → resumo. Defesa no título vence ataque: paper de defesa sempre cita o ataque que combate. Sem sinal claro = sem time.",
-    "groupDefaults": { "kev": "blue" },
+    "groupDefaults": { "kev": "blue", "advisory": "blue" },
     "skipTitle": "\\b(week in review|weekly|newsletter|round-?up|announces?|winners?|webinar|podcast|award)\\b",
     "purpleTitle": "\\b(\\w*bench(mark\\w*)?|evaluat(e|es|ed|ing|ion|ions)|assessment|assurance|measur\\w+|SoK|systematization|dataset|safety risks|risk analysis|purple[- ]team\\w*|adversary emulation|threat model\\w*|red[- ]team(ing)? (exercise|assessment|program))\\b",
     "blueTitle": "\\b(defen[cs]\\w*|defending|guard\\w*|protect\\w*|mitigat\\w+|securing|secure\\b|harden\\w*|fortif\\w+|detect\\w*|detector\\w*|enforce\\w*|audit\\w*|authoriz\\w+|oversight|least[- ]privilege|(tool|agent) privileges?|privilege minimi\\w+|trust boundar\\w*|refusal|sanitiz\\w+|filter\\w*|monitor\\w*|adversarial training|patch\\w*|incident\\w*|threat analysis|(?<!anti-)forensic\\w*|verifiab\\w+|provenance|integrity|authenticat\\w+|isolation|sandbox\\w*|robust\\w*|access control|information[- ]flow|control[- ]flow integrity|incident response|blue[- ]team\\w*|security operations|SOC\\b|governance|safety alignment)\\b",

@@ -195,15 +195,16 @@
   function teamBadge(it) { return TEAMS[it.team] ? h('span', { class: 'team-badge t-' + it.team, title: TEAM_HINT[it.team], text: TEAMS[it.team] }) : null; }
 
   // peso editorial: exploração ativa > fonte primária > comunidade > pesquisa; tags OWASP e recência desempatam
-  var GROUP_WEIGHT = { kev: 40, primary: 30, aggregator: 20, research: 10 };
+  var GROUP_WEIGHT = { kev: 40, advisory: 34, primary: 30, aggregator: 20, research: 10 };
   function newsScore(it) {
     var d = parseDate(it.published), age = d ? (Date.now() - d) / 864e5 : 30;
-    return (GROUP_WEIGHT[it.group] || 0) + (it.tags || []).length * 4 + (it.summary ? 2 : 0) + (newsImage(it) ? 3 : 0) - Math.min(age, 30) * 0.3;
+    return (GROUP_WEIGHT[it.group] || 0) + Math.min((it.tags || []).length, 2) * 4 +   /* teto: lote de avisos acumula tags de dezenas de CVEs */ (it.summary ? 2 : 0) + (newsImage(it) ? 3 : 0) - Math.min(age, 30) * 1.2;   // idade pesa: aviso de 3 semanas não é manchete
   }
   // tamanhos dos blocos (grade de 6 colunas): manchete + 2 de apoio, depois padrões alternados
   var FRONT = ['lead', 'side', 'side'];
   var ROWS = [['half', 'half'], ['third', 'third', 'third'], ['wide', 'narrow'], ['third', 'third', 'third'], ['narrow', 'wide']];
   var MAX_BLOCKS = 14;   // além disso, "Mais nesta edição" em lista compacta
+  var MAX_PER_GROUP = 4; // capa de jornal mistura cadernos: nenhum ocupa mais que 4 blocos (o resto vai para "Mais")
   function blockSizes(n) {
     var out = FRONT.slice(0, n), r = 0;
     while (out.length < n) { ROWS[r % ROWS.length].forEach(function (s) { if (out.length < n) out.push(s); }); r++; }
@@ -214,6 +215,62 @@
     if (out.length > 3 && rest) { var tail = out.length - lastRowStart; out.splice(lastRowStart, tail); out.push.apply(out, tail === 1 ? ['full'] : tail === 2 ? ['half', 'half'] : ['third', 'third', 'third']); }
     if (n === 1) out = ['full'];
     return out;
+  }
+
+  function generateMarkdownDigest(edition, items, groups) {
+    var lines = [];
+    lines.push('# Sumé Security HUB — Segurança em IA');
+    lines.push('**Edição:** ' + fmtEdition(edition) + ' (' + edition + ')');
+    lines.push('**Total de Notícias:** ' + items.length);
+    lines.push('');
+    lines.push('---');
+    lines.push('');
+    items.forEach(function (it, idx) {
+      var grpInfo = groups && groups[it.group];
+      var grpTitle = (grpInfo && grpInfo.title) ? grpInfo.title : (it.group || 'Geral');
+      lines.push('### ' + (idx + 1) + '. ' + (it.title || 'Sem título'));
+      lines.push('- **Fonte:** ' + (it.source || 'N/A') + (it.published ? ' · ' + it.published.slice(0, 10) : ''));
+      if (it.link) lines.push('- **Link:** ' + it.link);
+      lines.push('- **Caderno:** ' + grpTitle);
+      if (it.tags && it.tags.length) lines.push('- **Categorias:** ' + it.tags.join(', '));
+      if (it.team && TEAMS[it.team]) lines.push('- **Time:** ' + TEAMS[it.team]);
+      if (it.authors && it.authors.length) lines.push('- **Autores:** ' + it.authors.join(', '));
+      if (it.summary) {
+        lines.push('');
+        lines.push('> ' + it.summary.trim().replace(/\n+/g, ' '));
+      }
+      lines.push('');
+    });
+    lines.push('---');
+    lines.push('*Gerado por Sumé Security HUB · Divindade tupi-guarani da sabedoria*');
+    return lines.join('\n');
+  }
+
+  function downloadFile(filename, content) {
+    try {
+      var blob = new Blob([content], { type: 'text/markdown;charset=utf-8;' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.style.display = 'none';
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () {
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }, 500);
+    } catch (e) {
+      var aFallback = document.createElement('a');
+      aFallback.href = 'data:text/markdown;charset=utf-8,' + encodeURIComponent(content);
+      aFallback.download = filename;
+      aFallback.style.display = 'none';
+      document.body.appendChild(aFallback);
+      aFallback.click();
+      setTimeout(function () {
+        document.body.removeChild(aFallback);
+      }, 500);
+    }
   }
 
   function renderNewsletter() {
@@ -233,8 +290,10 @@
 
     var main = h('div', { class: 'paper' });
 
-    // cabeçalho de jornal: régua dupla, linha de edição, título centralizado, cadernos
     var edIdx = editions.indexOf(newsState.edition);
+    var prevEd = (edIdx < editions.length - 1) ? editions[edIdx + 1] : null;
+    var nextEd = (edIdx > 0) ? editions[edIdx - 1] : null;
+
     var go = function (ed) {
       newsState.edition = ed;
       newsState.tag = null;
@@ -244,13 +303,70 @@
       renderNewsletter();
       window.scrollTo(0, 0);
     };
-    var picker = editions.length > 1 ? h('label', { class: 'ed-pick' }, h('span', { class: 'sr-only', text: 'Escolher edição' }),
-      (function () {
-        var sel = h('select', { onchange: function () { go(sel.value); } }, editions.map(function (ed) {
-          return h('option', { value: ed, selected: ed === newsState.edition, text: fmtShort(ed) + ' · ' + byEd[ed].length + ' notícias' });
-        }));
-        return sel;
-      })()) : null;
+
+    // Barra de navegação temporal entre edições e download de digest
+    var btnPrev = h('button', {
+      type: 'button',
+      class: 'btn-ed-nav' + (!prevEd ? ' is-disabled' : ''),
+      disabled: !prevEd,
+      title: prevEd ? 'Ir para a edição anterior (' + fmtShort(prevEd) + ')' : 'Esta é a primeira edição disponível',
+      onclick: function () { if (prevEd) go(prevEd); }
+    }, '◄ Anterior' + (prevEd ? ' (' + fmtShort(prevEd) + ')' : ''));
+
+    var btnNext = h('button', {
+      type: 'button',
+      class: 'btn-ed-nav' + (!nextEd ? ' is-disabled' : ''),
+      disabled: !nextEd,
+      title: nextEd ? 'Ir para a edição mais recente (' + fmtShort(nextEd) + ')' : 'Esta é a edição mais recente',
+      onclick: function () { if (nextEd) go(nextEd); }
+    }, (nextEd ? '(' + fmtShort(nextEd) + ') ' : '') + 'Mais recente ►');
+
+    var edSelect = h('select', {
+      class: 'ed-select-input',
+      'aria-label': 'Selecionar edição',
+      onchange: function () { go(edSelect.value); }
+    }, editions.map(function (ed, idx) {
+      return h('option', {
+        value: ed,
+        selected: ed === newsState.edition,
+        text: 'Edição ' + (editions.length - idx) + ' · ' + fmtShort(ed) + ' (' + byEd[ed].length + ' notícias)'
+      });
+    }));
+
+    var edPickerWrap = h('label', { class: 'ed-picker-label' },
+      h('span', { class: 'ed-picker-txt', text: 'Histórico:' }),
+      edSelect
+    );
+
+    var btnDownloadMd = h('button', {
+      type: 'button',
+      class: 'btn-download-md',
+      title: 'Baixar resumo compilado desta edição em Markdown (.md) para documentação interna ou SecOps',
+      onclick: function () {
+        var mdContent = generateMarkdownDigest(newsState.edition, items, groups);
+        var filename = 'sume-digest-' + newsState.edition + '.md';
+        downloadFile(filename, mdContent);
+        btnDownloadMd.classList.add('downloaded');
+        var lbl = btnDownloadMd.querySelector('.dl-label');
+        if (lbl) lbl.textContent = 'Baixado!';
+        setTimeout(function () {
+          btnDownloadMd.classList.remove('downloaded');
+          if (lbl) lbl.textContent = 'Baixar .md';
+        }, 2200);
+      }
+    },
+      s('svg', { class: 'dl-icon', viewBox: '0 0 16 16', width: '13', height: '13', 'aria-hidden': 'true', focusable: 'false' },
+        s('path', { fill: 'currentColor', d: 'M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z' }),
+        s('path', { fill: 'currentColor', d: 'M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z' })
+      ),
+      h('span', { class: 'dl-label', text: 'Baixar .md' })
+    );
+
+    var edNavBar = h('div', { class: 'ed-nav-bar', role: 'region', 'aria-label': 'Navegação de edições e download' },
+      h('div', { class: 'ed-nav-arrows' }, btnPrev, edPickerWrap, btnNext),
+      h('div', { class: 'ed-nav-actions' }, btnDownloadMd)
+    );
+
     var sections = Object.keys(groups).map(function (g) {
       var n = items.filter(function (it) { return it.group === g; }).length;
       return n ? h('button', { type: 'button', class: 'section-link g-' + g, 'aria-pressed': String(newsState.group === g),
@@ -258,12 +374,13 @@
         groupShort(g, groups[g]), h('span', { class: 'n', text: String(n) })) : null;
     }).filter(Boolean);
 
+    main.appendChild(edNavBar);
+
     main.appendChild(h('header', { class: 'masthead' },
       h('div', { class: 'edline' },
         h('span', { class: 'ed-no', text: 'Edição nº ' + (editions.length - edIdx) }),
         h('span', { text: fmtEdition(newsState.edition) }),
-        h('span', { text: items.length + (items.length === 1 ? ' notícia' : ' notícias') }),
-        picker),
+        h('span', { text: items.length + (items.length === 1 ? ' notícia' : ' notícias') })),
       h('h1', { text: 'Segurança em IA — o que mudou' }),
       sections.length ? h('nav', { class: 'sections', 'aria-label': 'Cadernos' }, h('span', { class: 'muted', text: 'Cadernos:' }), sections) : null));
 
@@ -300,7 +417,13 @@
       listHost.textContent = '';
       if (!list.length) { listHost.appendChild(h('div', { class: 'card empty', text: items.length ? 'Nenhuma notícia com esse filtro.' : 'Nada novo nesta edição.' })); return; }
 
-      var front = list.slice(0, MAX_BLOCKS), more = list.slice(MAX_BLOCKS);
+      var front = [], more = [], perGroup = {};
+      // filtrando um caderno específico, o limite por caderno não se aplica
+      var cap = newsState.group ? MAX_BLOCKS : MAX_PER_GROUP;
+      list.forEach(function (it) {
+        var n = perGroup[it.group] || 0;
+        if (front.length < MAX_BLOCKS && n < cap) { front.push(it); perGroup[it.group] = n + 1; } else more.push(it);
+      });
       var sizes = blockSizes(front.length);
       listHost.appendChild(h('div', { class: 'front' }, front.map(function (it, i) { return newsBlock(it, sizes[i], groups); })));
       if (more.length) listHost.appendChild(h('section', { class: 'more-news' },
@@ -318,7 +441,7 @@
   // rótulo de grupo vem do sources.json com emoji na frente ("📄 Pesquisa (arXiv)") — a marca não usa emoji
   function groupName(label) { return String(label || '').replace(/^[^\p{L}\p{N}]+/u, ''); }
   // nome curto do caderno, para o chapéu de cada bloco
-  var GROUP_SHORT = { kev: 'Exploração ativa', research: 'Pesquisa', primary: 'Fontes primárias', aggregator: 'Comunidade' };
+  var GROUP_SHORT = { kev: 'Exploração ativa', advisory: 'Avisos', research: 'Pesquisa', primary: 'Fontes primárias', aggregator: 'Comunidade' };
   function groupShort(g, label) { return GROUP_SHORT[g] || groupName(label); }
   // "LLM01 Prompt Injection" → "Prompt Injection" (o código fica no title)
   function shortTag(t) { return String(t).replace(/^LLM\d+\s+/, ''); }
@@ -452,7 +575,7 @@
   }
 
   // ------------------------------------------------------------ AMEAÇAS
-  var threatState = { focusBR: false, group: '', sector: null, country: null, timeRange: 'all', q: '', visibleCount: 10 };
+  var threatState = { focusBR: false, group: '', sector: null, country: null, timeRange: 'all', q: '', visibleCount: 10, aptFilter: 'all' };
   var LATAM_COUNTRIES = ['Brasil', 'Argentina', 'Colômbia', 'Chile', 'México', 'Peru', 'Uruguai', 'Paraguai', 'Equador', 'Bolívia', 'Costa Rica', 'Panamá', 'Venezuela', 'Guatemala', 'República Dominicana'];
   function countryCell(country) {
     if (!country) return h('span', { class: 'muted', text: '—' });
@@ -573,14 +696,75 @@
 
     // Grupos ATT&CK
     if (A) {
-      var aptSec = h('section', { class: 'section' },
-        h('div', { class: 'section-title' }, h('h2', { text: 'Top 10 grupos mais citados' }),
-          h('span', { class: 'muted', text: 'MITRE ATT&CK × ' + (A.newsSources || []).length + ' fontes de notícias/threat intel' })));
+      var aptSec = h('section', { class: 'section', id: 'sec-apt' });
+      var aptSub = h('span', { class: 'muted', text: 'MITRE ATT&CK × ' + (A.newsSources || []).length + ' fontes de notícias/threat intel' });
+      var aptHead = h('div', { class: 'section-title' }, h('h2', { text: 'Top 10 grupos mais citados' }), aptSub);
+      aptSec.appendChild(aptHead);
+
       if (!A.top.length) aptSec.appendChild(h('div', { class: 'card empty', text: 'Ainda sem menções suficientes — o histórico cresce a cada execução diária.' }));
       else {
         if (A.mentionsInWindow < 40) aptSec.appendChild(h('p', { class: 'note', text: 'Histórico ainda curto (' + A.mentionsInWindow + ' menções). O ranking fica mais representativo conforme a coleta diária acumula notícias.' }));
-        aptSec.appendChild(h('div', { style: 'height:10px' }));
-        aptSec.appendChild(h('div', { class: 'apt-grid' }, A.top.map(aptCard)));
+
+        var aptCount = A.top.filter(function (g) { return g.kind === 'apt'; }).length;
+        var ransomCount = A.top.filter(function (g) { return g.kind === 'ransomware' || g.kind === 'cybercrime'; }).length;
+
+        var aptGrid = h('div', { class: 'apt-grid' });
+
+        var updateAptCards = function () {
+          var filteredApt = A.top.filter(function (g) {
+            if (threatState.aptFilter === 'apt') return g.kind === 'apt';
+            if (threatState.aptFilter === 'ransomware') return g.kind === 'ransomware' || g.kind === 'cybercrime';
+            return true;
+          });
+
+          aptSec.querySelectorAll('.apt-filter-btn').forEach(function (btn) {
+            var f = btn.getAttribute('data-filter');
+            var isSel = f === threatState.aptFilter;
+            btn.classList.toggle('selected', isSel);
+            btn.setAttribute('aria-pressed', String(isSel));
+          });
+
+          aptGrid.textContent = '';
+          if (!filteredApt.length) {
+            aptGrid.appendChild(h('div', { class: 'card empty', style: 'grid-column: 1 / -1', text: 'Nenhum grupo correspondente a este filtro no ranking atual.' }));
+          } else {
+            filteredApt.forEach(function (g) {
+              aptGrid.appendChild(aptCard(g));
+            });
+          }
+        };
+
+        var btnAll = h('button', {
+          type: 'button',
+          class: 'apt-filter-btn' + (threatState.aptFilter === 'all' ? ' selected' : ''),
+          'data-filter': 'all',
+          'aria-pressed': String(threatState.aptFilter === 'all'),
+          onclick: function () { threatState.aptFilter = 'all'; updateAptCards(); }
+        }, 'Todos', h('span', { class: 'n', text: String(A.top.length) }));
+
+        var btnApt = h('button', {
+          type: 'button',
+          class: 'apt-filter-btn' + (threatState.aptFilter === 'apt' ? ' selected' : ''),
+          'data-filter': 'apt',
+          'aria-pressed': String(threatState.aptFilter === 'apt'),
+          onclick: function () { threatState.aptFilter = 'apt'; updateAptCards(); }
+        }, '🕵️ Espionagem estatal', h('span', { class: 'n', text: String(aptCount) }));
+
+        var btnRansom = h('button', {
+          type: 'button',
+          class: 'apt-filter-btn' + (threatState.aptFilter === 'ransomware' ? ' selected' : ''),
+          'data-filter': 'ransomware',
+          'aria-pressed': String(threatState.aptFilter === 'ransomware'),
+          onclick: function () { threatState.aptFilter = 'ransomware'; updateAptCards(); }
+        }, '💰 Ransomware / Crime', h('span', { class: 'n', text: String(ransomCount) }));
+
+        var filterBar = h('div', { class: 'apt-filter-bar', role: 'group', 'aria-label': 'Filtrar grupos ATT&CK por perfil' },
+          btnAll, btnApt, btnRansom
+        );
+
+        aptSec.appendChild(filterBar);
+        aptSec.appendChild(aptGrid);
+        updateAptCards();
       }
       view.appendChild(aptSec);
     }
@@ -928,8 +1112,126 @@
 
   var KIND = { apt: ['APT / espionagem', 'apt-k'], ransomware: ['Ransomware', 'ransom-k'], cybercrime: ['Cibercrime', ''] };
 
+  var ORIGIN_FLAGS = {
+    'rússia': '🇷🇺', 'russia': '🇷🇺',
+    'china': '🇨🇳',
+    'coreia do norte': '🇰🇵', 'north korea': '🇰🇵',
+    'irã': '🇮🇷', 'iran': '🇮🇷',
+    'américa do sul': '🌎', 'south america': '🌎',
+    'sul da ásia': '🌏', 'south asia': '🌏',
+    'vietnã': '🇻🇳', 'vietnam': '🇻🇳',
+    'bielorrússia': '🇧🇾', 'belarus': '🇧🇾',
+    'turquia': '🇹🇷', 'turkey': '🇹🇷'
+  };
+  function getOriginFlag(origin) {
+    if (!origin) return '';
+    var low = origin.toLowerCase();
+    for (var k in ORIGIN_FLAGS) {
+      if (low.indexOf(k) !== -1) return ORIGIN_FLAGS[k];
+    }
+    return '🌐';
+  }
+
   function aptCard(g) {
     var k = KIND[g.kind] || KIND.apt;
+
+    var originChip = null;
+    if (g.origin) {
+      var flag = getOriginFlag(g.origin);
+      originChip = h('span', { class: 'badge badge-origin', title: 'Atribuição geopolítica: ' + g.origin },
+        (flag ? flag + ' ' : '') + g.origin
+      );
+    }
+
+    var aliasesEl = null;
+    if (g.aliases && g.aliases.length) {
+      if (g.aliases.length <= 3) {
+        aliasesEl = h('p', { class: 'apt-aliases small muted', text: 'Também: ' + g.aliases.join(', ') });
+      } else {
+        var vis = g.aliases.slice(0, 3);
+        var hid = g.aliases.slice(3);
+        var isAliasesExpanded = false;
+
+        var aliasesP = h('p', { class: 'apt-aliases small muted' });
+        aliasesP.appendChild(document.createTextNode('Também: ' + vis.join(', ')));
+
+        var hidSpan = h('span', { hidden: true }, ', ' + hid.join(', '));
+        aliasesP.appendChild(hidSpan);
+
+        var toggleAliasesBtn = h('button', {
+          type: 'button',
+          class: 'btn-more-aliases',
+          'aria-expanded': 'false',
+          title: 'Ver outros ' + hid.length + ' nomes atribuídos a este grupo'
+        }, ' +' + hid.length + ' nomes');
+
+        toggleAliasesBtn.addEventListener('click', function () {
+          isAliasesExpanded = !isAliasesExpanded;
+          hidSpan.hidden = !isAliasesExpanded;
+          toggleAliasesBtn.setAttribute('aria-expanded', String(isAliasesExpanded));
+          toggleAliasesBtn.textContent = isAliasesExpanded ? ' (recolher)' : ' +' + hid.length + ' nomes';
+        });
+
+        aliasesP.appendChild(document.createTextNode(' '));
+        aliasesP.appendChild(toggleAliasesBtn);
+        aliasesEl = aliasesP;
+      }
+    }
+
+    var newsBlock = null;
+    if (g.news && g.news.length) {
+      var newsWrap = h('div', { class: 'apt-news-block' });
+      var newsHead = h('div', { class: 'apt-news-head' },
+        h('span', { class: 'apt-news-label', text: 'Menções recentes:' }),
+        h('span', { class: 'apt-news-count muted', text: g.news.length + (g.news.length === 1 ? ' notícia' : ' notícias') })
+      );
+      newsWrap.appendChild(newsHead);
+
+      var newsUl = h('ul', { class: 'list-plain' });
+      var topNews = g.news.slice(0, 2);
+      var extraNews = g.news.slice(2);
+
+      topNews.forEach(function (n) {
+        newsUl.appendChild(h('li', null,
+          h('span', { class: 'when', text: fmtDate(n.date, { day: '2-digit', month: '2-digit' }) }),
+          link(n.link, n.title),
+          h('span', { class: 'muted', text: ' — ' + n.source })
+        ));
+      });
+
+      if (extraNews.length) {
+        var extraLis = extraNews.map(function (n) {
+          var li = h('li', { class: 'apt-news-extra', hidden: true },
+            h('span', { class: 'when', text: fmtDate(n.date, { day: '2-digit', month: '2-digit' }) }),
+            link(n.link, n.title),
+            h('span', { class: 'muted', text: ' — ' + n.source })
+          );
+          newsUl.appendChild(li);
+          return li;
+        });
+
+        var isNewsExpanded = false;
+        var toggleNewsBtn = h('button', {
+          type: 'button',
+          class: 'btn-more-news',
+          'aria-expanded': 'false'
+        }, 'Ver todas as ' + g.news.length + ' menções ▾');
+
+        toggleNewsBtn.addEventListener('click', function () {
+          isNewsExpanded = !isNewsExpanded;
+          extraLis.forEach(function (li) { li.hidden = !isNewsExpanded; });
+          toggleNewsBtn.setAttribute('aria-expanded', String(isNewsExpanded));
+          toggleNewsBtn.textContent = isNewsExpanded ? 'Recolher menções ▴' : 'Ver todas as ' + g.news.length + ' menções ▾';
+        });
+
+        newsWrap.appendChild(newsUl);
+        newsWrap.appendChild(toggleNewsBtn);
+      } else {
+        newsWrap.appendChild(newsUl);
+      }
+      newsBlock = newsWrap;
+    }
+
     return h('article', { class: 'card apt' },
       h('div', { class: 'apt-head' },
         h('span', { class: 'pos', text: g.rank + '.' }),
@@ -938,13 +1240,11 @@
       h('div', { class: 'chips' },
         h('span', { class: 'badge ' + k[1], text: k[0] }),
         h('span', { class: 'badge mono', text: g.id }),
-        g.origin ? h('span', { class: 'badge', text: 'Atribuição: ' + g.origin }) : null),
-      g.aliases && g.aliases.length ? h('p', { class: 'small muted', text: 'Também: ' + g.aliases.join(', ') }) : null,
+        originChip),
+      aliasesEl,
       (g.sectors && g.sectors.length) ? h('div', { class: 'chips' }, h('span', { class: 'small muted', text: 'Alvos históricos:' }),
         g.sectors.slice(0, 6).map(function (x) { return h('span', { class: 'chip', text: x }); })) : null,
-      h('ul', { class: 'list-plain' }, (g.news || []).map(function (n) {
-        return h('li', null, h('span', { class: 'when', text: fmtDate(n.date, { day: '2-digit', month: '2-digit' }) }), link(n.link, n.title), h('span', { class: 'muted', text: ' — ' + n.source }));
-      })),
+      newsBlock,
       g.description ? h('details', { class: 'more' }, h('summary', { text: 'Perfil (ATT&CK)' }), h('p', { text: g.description })) : null);
   }
 
