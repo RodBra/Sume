@@ -10,7 +10,7 @@
 #>
 param(
   [string]$At = '08:00',
-  [string]$TaskName = 'AI-Security-Hub Intel Digest',
+  [string]$TaskName = 'Sume-Security-HUB Digest',
   [switch]$Unregister
 )
 $ErrorActionPreference = 'Stop'
@@ -35,5 +35,5 @@ $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatt
               -ExecutionTimeLimit (New-TimeSpan -Minutes 30)
 
 Register-ScheduledTask -TaskName $TaskName -Action $action -Trigger $trigger -Settings $settings `
-  -Description 'Coletor diário do Pilar 1 (AI Security Hub)' -Force | Out-Null
+  -Description 'Coletor diário do Sumé Security HUB (newsletter + grupos de ameaça)' -Force | Out-Null
 Write-Host "Tarefa '$TaskName' registrada: diariamente às $At. Log: $log"

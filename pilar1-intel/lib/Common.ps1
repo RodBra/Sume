@@ -7,7 +7,7 @@ $ProgressPreference    = 'SilentlyContinue'
 # PS 5.1: evita que arrays virem {"value":[...],"Count":n} no ConvertTo-Json
 Remove-TypeData System.Array -ErrorAction SilentlyContinue
 
-$script:UserAgent = 'AI-Security-Hub-Collector/0.2 (+personal research digest)'
+$script:UserAgent = 'Sume-Security-HUB-Collector/0.2 (+personal research digest)'
 $script:Inv       = [Globalization.CultureInfo]::InvariantCulture
 $script:Utf8NoBom = New-Object Text.UTF8Encoding $false
 

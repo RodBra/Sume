@@ -1,8 +1,7 @@
-# --- Privado: planos do projeto (pilares 2 e 3 incluem alvos de pesquisa ainda não divulgados — CVD)
-AI-PENTEST-HUB.md
+# --- Privado: planos e notas internas do projeto
+SUME-SECURITY-HUB.md
 CLAUDE.md
 .claude/
-pilar3-targets/
 
 # --- Estado local / regenerável
 pilar1-intel/state/last-run.log

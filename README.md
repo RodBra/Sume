@@ -1,6 +1,6 @@
-# Sume
+# Sumé Security HUB
 
-> AI Security Hub
+> **Sumé** é a divindade tupi-guarani da sabedoria — o nome dá a cara brasileira e tecnológica ao projeto.
 
 Newsletter diária de **segurança em IA** e painel de **atividade de grupos de ameaça**, gerados
 por coletores em PowerShell e servidos como um site estático (sem backend, sem build).
@@ -71,7 +71,9 @@ site/
 
 - Posts em leak sites são **alegações de criminosos**, não confirmações de incidente. Alguns
   "grupos" republicam vazamentos antigos.
-- **Setor e país** das vítimas são estimados por palavras-chave, ccTLD e texto; a cobertura (%)
+- **Setor e país** das vítimas são estimados a partir do post: primeiro rótulos explícitos do leak
+  site (`Industry:`, `Country:`), depois ccTLD do domínio e, por fim, palavras-chave (vence o termo
+  que aparece mais cedo na descrição). Posts sem descrição não são classificados; a cobertura (%)
   aparece ao lado de cada gráfico.
 - **Menções a grupos ATT&CK** usam nome + aliases com stoplist para nomes ambíguos (ex.: "Play").
   O ranking melhora conforme o histórico diário acumula.
