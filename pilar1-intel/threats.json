@@ -5,7 +5,9 @@
   "ransomlook": {
     "postsUrl": "https://www.ransomlook.io/api/last/{days}",
     "groupApi": "https://www.ransomlook.io/api/group/{name}",
-    "groupPage": "https://www.ransomlook.io/group/{name}"
+    "groupPage": "https://www.ransomlook.io/group/{name}",
+    "_timezone": "A API e o RSS do RansomLook devolvem hora local da Europa Central rotulada como GMT (verificado em 2026-11-16: post mais recente ~57 min à frente do header Date do servidor). Ids em ordem de preferência: IANA (pwsh/Linux) e Windows (PowerShell 5.1).",
+    "timezone": ["Europe/Luxembourg", "W. Europe Standard Time"]
   },
 
   "attack": {

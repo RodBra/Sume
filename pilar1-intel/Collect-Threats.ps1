@@ -125,6 +125,22 @@ function Get-DailySeries($dates) {
   return @($arr)
 }
 
+# RansomLook devolve "2026-11-16 18:19:17.90" em hora local da Europa Central, sem fuso (o RSS chega a
+# rotular como GMT). Converte para UTC respeitando horário de verão (CET +1 / CEST +2).
+$rlZone = $null
+foreach ($z in @($cfg.ransomlook.timezone)) { if (-not $z) { continue }; try { $rlZone = [TimeZoneInfo]::FindSystemTimeZoneById($z); break } catch { } }
+function ConvertFrom-RansomLookTime([string]$s) {
+  if ([string]::IsNullOrWhiteSpace($s)) { return $null }
+  if (-not $rlZone -or $s.Trim() -match '(Z|[+-]\d\d:?\d\d)$') { return ConvertTo-UtcDate $s }   # fuso explícito: respeita
+  $local = [DateTime]::MinValue
+  if (-not [DateTime]::TryParse($s.Trim(), $Inv, [Globalization.DateTimeStyles]::None, [ref]$local)) { return $null }
+  $local = [DateTime]::SpecifyKind($local, 'Unspecified')
+  try { $u = [TimeZoneInfo]::ConvertTimeToUtc($local, $rlZone) }
+  catch { $u = $local.AddHours(1).Add(-$rlZone.GetUtcOffset($local.AddHours(1))).AddHours(-1) }    # hora inexistente (início do horário de verão)
+  if ($u -gt $NowUtc) { $u = $NowUtc }                                                              # nunca no futuro
+  return [DateTime]::SpecifyKind($u, 'Utc')
+}
+
 # ================================================================ 1. Ransomware (RansomLook)
 $ransom = $null
 $rTopNames = @()
@@ -132,7 +148,7 @@ try {
   $url   = $cfg.ransomlook.postsUrl -replace '\{days\}', ($Window * 2)
   $posts = ConvertFrom-JsonSafe (Get-RemoteText $url 120)
   $parsed = foreach ($p in $posts) {
-    $d = ConvertTo-UtcDate $p.discovered
+    $d = ConvertFrom-RansomLookTime $p.discovered
     if (-not $d -or -not $p.group_name) { continue }
     $title = Get-CleanText $p.post_title 140
     $desc  = Get-CleanText $p.description 1500
