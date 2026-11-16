@@ -727,3 +727,5 @@
 {"id":"802eeeafadb06e87","discovered":"2026-11-16T21:18:57Z","group":"qilin","victim":"","sector":"Construção","country":null,"first_seen":"2026-11-16"}
 {"id":"45c585f525f19878","discovered":"2026-11-16T21:18:56Z","group":"qilin","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-16"}
 {"id":"9d07073afda974eb","discovered":"2026-11-16T21:18:55Z","group":"qilin","victim":"","sector":"Governo","country":null,"first_seen":"2026-11-16"}
+{"id":"6844e0c8d273e68a","discovered":"2026-11-16T22:20:21Z","group":"inc ransom","victim":"","sector":null,"country":null,"first_seen":"2026-11-16"}
+{"id":"922bcb838aae7108","discovered":"2026-11-16T22:20:14Z","group":"aoqin leaks","victim":"","sector":"Financeiro","country":"Arábia Saudita","first_seen":"2026-11-16"}
