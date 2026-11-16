@@ -196,9 +196,11 @@
 
   // peso editorial: exploração ativa > fonte primária > comunidade > pesquisa; tags OWASP e recência desempatam
   var GROUP_WEIGHT = { kev: 40, advisory: 34, primary: 30, aggregator: 20, research: 10 };
+  // nº de veículos por história na edição atual (campo "story" vem do coletor: lib/Stories.ps1)
+  var storySize = {};
   function newsScore(it) {
     var d = parseDate(it.published), age = d ? (Date.now() - d) / 864e5 : 30;
-    return (GROUP_WEIGHT[it.group] || 0) + Math.min((it.tags || []).length, 2) * 4 +   /* teto: lote de avisos acumula tags de dezenas de CVEs */ (it.summary ? 2 : 0) + (newsImage(it) ? 3 : 0) - Math.min(age, 30) * 1.2;   // idade pesa: aviso de 3 semanas não é manchete
+    return (GROUP_WEIGHT[it.group] || 0) + Math.min((it.tags || []).length, 2) * 4 +   /* teto: lote de avisos acumula tags de dezenas de CVEs */ (it.summary ? 2 : 0) + (newsImage(it) ? 3 : 0) + Math.min((storySize[it.story] || 1) - 1, 3) * 3 - Math.min(age, 30) * 1.2;   // história coberta por vários veículos sobe   // idade pesa: aviso de 3 semanas não é manchete
   }
   // tamanhos dos blocos (grade de 6 colunas): manchete + 2 de apoio, depois padrões alternados
   var FRONT = ['lead', 'side', 'side'];
@@ -287,6 +289,8 @@
     var groups = NEWS.groups || {};
     var tags = {};
     items.forEach(function (it) { (it.tags || []).forEach(function (t) { tags[t] = (tags[t] || 0) + 1; }); });
+    storySize = {};
+    items.forEach(function (it) { if (it.story) storySize[it.story] = (storySize[it.story] || 0) + 1; });
 
     var main = h('div', { class: 'paper' });
 
@@ -414,6 +418,17 @@
         if (qq && (it.title + ' ' + it.summary + ' ' + it.source).toLowerCase().indexOf(qq) < 0) return false;
         return true;
       }).sort(function (a, b) { return newsScore(b) - newsScore(a); });
+      // mesma história em vários veículos → um bloco só (o de maior pontuação) com "Também em: …"
+      // passe único: o 1º da história (maior pontuação, a lista já está ordenada) vira o bloco; os outros, "Também em"
+      var byStory = {}, grouped = [];
+      list.forEach(function (it) {
+        if (it.story && byStory[it.story]) { byStory[it.story]._also.push(it); return; }
+        var o = {}; for (var k in it) o[k] = it[k];
+        o._also = [];
+        if (it.story) byStory[it.story] = o;
+        grouped.push(o);
+      });
+      list = grouped;
       listHost.textContent = '';
       if (!list.length) { listHost.appendChild(h('div', { class: 'card empty', text: items.length ? 'Nenhuma notícia com esse filtro.' : 'Nada novo nesta edição.' })); return; }
 
@@ -430,7 +445,7 @@
         h('h2', { text: 'Mais nesta edição' }),
         h('ul', null, more.map(function (it) {
           return h('li', null, h('span', { class: 'kick g-' + it.group }, groupShort(it.group, groups[it.group]), teamBadge(it)), link(it.link, it.title, 'more-title'),
-            h('span', { class: 'muted small', text: ' — ' + it.source }));
+            h('span', { class: 'muted small', text: ' — ' + it.source + (it._also.length ? ' +' + it._also.length + (it._also.length === 1 ? ' veículo' : ' veículos') : '') }));
         }))));
     }
     renderList();
@@ -521,8 +536,11 @@
         p,
         expBtn,
         size === 'lead' && safeUrl(it.link) ? h('a', { class: 'read-more', href: it.link, target: '_blank', rel: 'noopener noreferrer', text: 'Ler na íntegra →' }) : null,
+        it._also && it._also.length ? h('div', { class: 'also' }, h('span', { class: 'also-label', text: 'Também em:' }),
+          it._also.map(function (a) { return link(a.link, a.source, 'also-link'); })) : null,
         h('div', { class: 'item-meta' },
           h('span', { class: 'src', text: it.source }),
+          it._also && it._also.length ? h('span', { class: 'story-count', title: 'Mesma história em mais veículos', text: (it._also.length + 1) + ' veículos' }) : null,
           authors ? h('span', { text: authors }) : null,
           it.published ? h('span', { text: fmtDate(it.published, { day: 'numeric', month: 'short' }) }) : null,
           copyBtn)));

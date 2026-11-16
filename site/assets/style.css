@@ -389,6 +389,13 @@ button.chip[aria-pressed="true"] .n { color: inherit; opacity: .7; }
 .team-btn[aria-pressed="true"]::before { background: #fff; }
 .team-btn[aria-pressed="true"] .n { color: inherit; opacity: .8; }
 .toolbar .team-filter { margin-right: auto; }
+/* mesma história em vários veículos: "Também em: …" + contagem na meta */
+.also { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 0; font-size: .8rem; color: var(--muted); }
+.also-label { margin-right: 6px; }
+.also .also-link { color: var(--ink-2); font-weight: 600; }
+.also .also-link + .also-link::before { content: "·"; margin: 0 7px; color: var(--border); font-weight: 400; }
+.also .also-link:hover { color: var(--gc); }
+.item-meta .story-count { color: var(--gc); font-weight: 600; }
 /* "Mais nesta edição": lista compacta em colunas */
 .more-news { margin-top: 28px; }
 .more-news h2 { font-size: .78rem; text-transform: uppercase; letter-spacing: .12em; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }

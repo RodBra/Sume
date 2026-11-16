@@ -29,6 +29,7 @@ $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 . (Join-Path $here 'lib/Common.ps1')
 . (Join-Path $here 'lib/Images.ps1')
 . (Join-Path $here 'lib/Teams.ps1')
+. (Join-Path $here 'lib/Stories.ps1')
 if (-not $ConfigPath) { $ConfigPath = Join-Path $here 'sources.json' }
 if (-not $OutDir)     { $OutDir     = Join-Path $here 'digests' }
 if (-not $StateDir)   { $StateDir   = Join-Path $here 'state' }
@@ -330,6 +331,15 @@ if (-not $NoState) {
 
   # time (Red/Blue/Purple): recalculado para o arquivo todo a cada execução — mudar as regras vale retroativamente
   foreach ($it in $archive) { Set-ItemField $it 'team' (Get-Team $teamRules (Get-ItemField $it 'title') (Get-ItemField $it 'summary') (Get-ItemField $it 'group')) }
+
+  # mesma história em veículos diferentes → campo "story" (o site junta num bloco com "também em…").
+  # Recalcula só as edições recentes (comparação é par a par); fora da janela o agrupamento já gravado fica.
+  $recentEd = (Get-Date).AddDays(-4).ToString('yyyy-MM-dd')
+  $recent   = @($archive | Where-Object { (Get-ItemField $_ 'edition') -ge $recentEd })
+  $storyMap = Get-StoryMap $recent
+  foreach ($it in $recent) { Set-ItemField $it 'story' $(if ($storyMap.ContainsKey([string](Get-ItemField $it 'link'))) { $storyMap[[string](Get-ItemField $it 'link')] } else { $null }) }
+  $nStories = @($storyMap.Values | Sort-Object -Unique).Count
+  $stats['Histórias repetidas (agrupadas)'] = "$nStories história(s), $($storyMap.Count) notícias"
 
   # imagens: baixadas pelo coletor e servidas do próprio site (sem hotlink; CSP img-src 'self' intacta)
   $imgCfg = $config.images
