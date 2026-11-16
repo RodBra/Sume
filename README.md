@@ -40,6 +40,19 @@ descomente o bloco `schedule` no arquivo.
 Se você também roda localmente, use só um dos dois agendadores (ou dê `git pull` antes de rodar),
 para não divergir o estado de deduplicação.
 
+## Testes do site
+
+```powershell
+node tests/qa-frontend.mjs   # ~45 s; sai com código 1 se algo falhar
+```
+
+Abre o site num Edge/Chrome headless (servidor estático próprio, não precisa do `Serve-Site`) e verifica
+~40 pontos: rotas e links diretos, filtros da newsletter (time, caderno, OWASP, busca), "Ler resumo"/"Copiar",
+ranking de ransomware abrindo e fechando, filtros da página de ameaças, imagens e fontes, ausência de rolagem
+lateral em 390/820/1440 px, tema claro/escuro, e se a CSP de fato bloqueia rede e scripts injetados. Qualquer
+exceção JS, erro de console ou recurso quebrado também reprova. Requer Node 22+ (sem dependências);
+outro navegador: `BROWSER=<caminho> node tests/qa-frontend.mjs`.
+
 ## Estrutura
 
 ```

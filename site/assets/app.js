@@ -636,12 +636,11 @@
           btn.setAttribute('aria-expanded', String(!open));
           detail.hidden = open;
           if (!open && !detail.firstChild) fillRansomDetail(detail, g, labels);
-          if (!open) {
-            try {
-              lastRoutedHash = 'ameacas/' + encodeURIComponent(g.name.toLowerCase().replace(/\s+/g, '-'));
-              history.replaceState(null, '', '#' + lastRoutedHash);
-            } catch (e) {}
-          }
+          // link direto: abrir grava #ameacas/<grupo>; fechar volta para #ameacas (senão recarregar reabre o grupo)
+          try {
+            lastRoutedHash = open ? 'ameacas' : 'ameacas/' + groupSlug(g.name);
+            history.replaceState(null, '', '#' + lastRoutedHash);
+          } catch (e) {}
         });
         row.appendChild(btn); row.appendChild(detail);
         ol.appendChild(row);
@@ -1282,6 +1281,9 @@
   var rendered = {};
   var lastRoutedHash = null;
 
+  // slug estável para links de grupo: "The Gentlemen" → "the-gentlemen"; idempotente (slug de slug = slug)
+  function groupSlug(name) { return String(name || '').trim().toLowerCase().replace(/\s+/g, '-'); }
+
   function route() {
     var raw = (location.hash || '#newsletter').replace(/^#/, '');
     if (raw === lastRoutedHash) return;
@@ -1310,11 +1312,12 @@
 
     if (v === 'ameacas' && sub) {
       setTimeout(function () {
-        var target = sub.toLowerCase().replace(/-/g, ' ');
+        // compara slug com slug (a volta "-" → " " quebrava grupos com hífen no nome)
+        var target = groupSlug(sub);
         var rows = document.querySelectorAll('.rank-row');
         for (var i = 0; i < rows.length; i++) {
           var nameEl = rows[i].querySelector('.rank-name');
-          if (nameEl && nameEl.textContent.trim().toLowerCase() === target) {
+          if (nameEl && groupSlug(nameEl.textContent) === target) {
             var btn = rows[i].querySelector('.rank-btn');
             if (btn && btn.getAttribute('aria-expanded') !== 'true') btn.click();
             rows[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
