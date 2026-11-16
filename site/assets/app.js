@@ -147,7 +147,7 @@
   var GROUP_WEIGHT = { kev: 40, primary: 30, aggregator: 20, research: 10 };
   function newsScore(it) {
     var d = parseDate(it.published), age = d ? (Date.now() - d) / 864e5 : 30;
-    return (GROUP_WEIGHT[it.group] || 0) + (it.tags || []).length * 4 + (it.summary ? 2 : 0) - Math.min(age, 30) * 0.3;
+    return (GROUP_WEIGHT[it.group] || 0) + (it.tags || []).length * 4 + (it.summary ? 2 : 0) + (newsImage(it) ? 3 : 0) - Math.min(age, 30) * 0.3;
   }
   // tamanhos dos blocos (grade de 6 colunas): manchete + 2 de apoio, depois padrões alternados
   var FRONT = ['lead', 'side', 'side'];
@@ -267,18 +267,67 @@
     var p = summary ? h('p', { class: 'summary', title: 'Clique para expandir' }, summary) : null;
     if (p) p.addEventListener('click', function () { p.classList.toggle('open'); });
     var Tag = size === 'lead' ? 'h2' : 'h3';
-    return h('article', { class: 'block b-' + size + ' g-' + it.group },
-      h('div', { class: 'kick' },
-        size === 'lead' ? h('span', { class: 'lead-flag', text: 'Manchete' }) : null,
-        h('span', { text: groupShort(it.group, groups[it.group]) }),
-        (it.tags || []).slice(0, size === 'lead' ? 3 : 1).map(function (t) { return h('span', { class: 'tag', title: t, text: shortTag(t) }); })),
-      h(Tag, { class: 'block-title' }, link(it.link, it.title)),
-      p,
-      size === 'lead' && safeUrl(it.link) ? h('a', { class: 'read-more', href: it.link, target: '_blank', rel: 'noopener noreferrer', text: 'Ler na íntegra →' }) : null,
-      h('div', { class: 'item-meta' },
-        h('span', { class: 'src', text: it.source }),
-        authors ? h('span', { text: authors }) : null,
-        it.published ? h('span', { text: fmtDate(it.published, { day: 'numeric', month: 'short' }) }) : null));
+    var media = MEDIA_SIZES[size] ? (newsImage(it) ? photo(it) : cover(it, groups)) : null;
+    return h('article', { class: 'block b-' + size + ' g-' + it.group + (media ? ' has-media' : '') },
+      media,
+      h('div', { class: 'block-body' },
+        h('div', { class: 'kick' },
+          size === 'lead' ? h('span', { class: 'lead-flag', text: 'Manchete' }) : null,
+          h('span', { text: groupShort(it.group, groups[it.group]) }),
+          (it.tags || []).slice(0, size === 'lead' ? 3 : 1).map(function (t) { return h('span', { class: 'tag', title: t, text: shortTag(t) }); })),
+        h(Tag, { class: 'block-title' }, link(it.link, it.title)),
+        p,
+        size === 'lead' && safeUrl(it.link) ? h('a', { class: 'read-more', href: it.link, target: '_blank', rel: 'noopener noreferrer', text: 'Ler na íntegra →' }) : null,
+        h('div', { class: 'item-meta' },
+          h('span', { class: 'src', text: it.source }),
+          authors ? h('span', { text: authors }) : null,
+          it.published ? h('span', { text: fmtDate(it.published, { day: 'numeric', month: 'short' }) }) : null)));
+  }
+
+  // ------------------------------------------------------------ imagens e capas
+  // Só blocos grandes ganham imagem/capa; os pequenos ficam só com texto (capa de jornal, não mural).
+  // 'side' (os dois de apoio ao lado da manchete) também ganha, senão sobra vazio ao lado da foto da manchete.
+  var MEDIA_SIZES = { lead: true, side: true, half: true, wide: true, full: true };
+
+  // Imagem real: só arquivo baixado pelo coletor (data/img/<hash>.<ext>) e só se a chave thirdParty estiver ligada.
+  function newsImage(it) {
+    if (!NEWS || NEWS.thirdPartyImages === false) return null;
+    return (typeof it.image === 'string' && /^data\/img\/[a-f0-9]{8,40}\.(jpg|png|webp)$/.test(it.image)) ? it.image : null;
+  }
+  function photo(it) {
+    return h('figure', { class: 'media' },
+      h('img', { src: it.image, alt: '', loading: 'lazy', decoding: 'async' }),
+      h('figcaption', { text: 'Imagem: ' + (it.imageCredit || it.source) }));
+  }
+
+  // Capa gerada: céu noturno com uma constelação própria de cada notícia (semente = título),
+  // na cor do caderno — eco do Cruzeiro do Sul da marca. Determinística: mesma notícia, mesma capa.
+  var coverSeq = 0;
+  function hashStr(s) { var x = 2166136261; for (var i = 0; i < s.length; i++) { x ^= s.charCodeAt(i); x = Math.imul(x, 16777619); } return x >>> 0; }
+  function rng(seed) { return function () { seed = (seed + 0x6D2B79F5) >>> 0; var t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  function cover(it, groups) {
+    var r = rng(hashStr(it.title || it.link || '')), id = 'cv' + (++coverSeq), W = 640, H = 320;
+    var svg = s('svg', { viewBox: '0 0 ' + W + ' ' + H, preserveAspectRatio: 'xMidYMid slice', 'aria-hidden': 'true', focusable: 'false' });
+    var defs = s('defs', {});
+    var lg = s('linearGradient', { id: id, x1: '0', y1: '1', x2: '1', y2: '0' });
+    lg.appendChild(s('stop', { offset: '0', class: 'cv-a' }));
+    lg.appendChild(s('stop', { offset: '.65', class: 'cv-b' }));
+    defs.appendChild(lg); svg.appendChild(defs);
+    svg.appendChild(s('rect', { width: W, height: H, fill: 'url(#' + id + ')' }));
+    // poeira de estrelas
+    for (var i = 0; i < 70; i++) svg.appendChild(s('circle', { class: 'cv-dust', cx: (r() * W).toFixed(1), cy: (r() * H).toFixed(1), r: (0.5 + r() * 1.1).toFixed(2) }));
+    // constelação: 5–7 estrelas na metade direita, ligadas em sequência
+    var n = 5 + Math.floor(r() * 3), pts = [];
+    for (var k = 0; k < n; k++) pts.push([W * (0.42 + r() * 0.52), H * (0.12 + r() * 0.62), 2.2 + r() * 3.4]);
+    pts.sort(function (a, b) { return a[0] - b[0]; });
+    svg.appendChild(s('path', { class: 'cv-line', d: pts.map(function (p, j) { return (j ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join(' ') }));
+    pts.forEach(function (p) {
+      svg.appendChild(s('circle', { class: 'cv-glow', cx: p[0].toFixed(1), cy: p[1].toFixed(1), r: (p[2] * 3.2).toFixed(1) }));
+      svg.appendChild(s('circle', { class: 'cv-star', cx: p[0].toFixed(1), cy: p[1].toFixed(1), r: p[2].toFixed(1) }));
+    });
+    var label = (it.tags && it.tags.length) ? shortTag(it.tags[0]) : groupShort(it.group, groups[it.group]);
+    return h('div', { class: 'media cover' }, svg,
+      h('span', { class: 'cover-label' }, h('small', { text: groupShort(it.group, groups[it.group]) }), label));
   }
 
   // ------------------------------------------------------------ AMEAÇAS

@@ -63,6 +63,21 @@ function Get-SafeUrl([string]$u) {
   return $null
 }
 
+# Imagem declarada no próprio item do feed (media:content/thumbnail, enclosure, link rel=enclosure, ou 1ª <img> do HTML).
+# Só devolve URL absoluta http(s); validação de verdade (host, tipo, tamanho) fica em lib/Images.ps1.
+function Get-FeedNodeImage($Node, [string]$Html) {
+  $cands = New-Object System.Collections.Generic.List[string]
+  foreach ($m in @($Node.SelectNodes(".//*[(local-name()='content' or local-name()='thumbnail') and @url]"))) {
+    $t = $m.GetAttribute('type'); $md = $m.GetAttribute('medium'); $u = $m.GetAttribute('url')
+    if ($m.LocalName -eq 'thumbnail' -or $md -eq 'image' -or $t -like 'image/*' -or $u -match '(?i)\.(jpe?g|png|webp)(\?|$)') { $cands.Add($u) }
+  }
+  foreach ($e in @($Node.SelectNodes("*[local-name()='enclosure' and starts-with(@type,'image/')]"))) { $cands.Add($e.GetAttribute('url')) }
+  foreach ($l in @($Node.SelectNodes("*[local-name()='link' and @rel='enclosure' and starts-with(@type,'image/')]"))) { $cands.Add($l.GetAttribute('href')) }
+  if ($Html) { $m = [regex]::Match($Html, '(?i)<img\b[^>]*?\bsrc\s*=\s*["'']([^"'']+)'); if ($m.Success) { $cands.Add([Net.WebUtility]::HtmlDecode($m.Groups[1].Value)) } }
+  foreach ($c in $cands) { if ($c -and $c.Trim() -match '^https?://[^\s<>"]+$') { return $c.Trim() } }
+  return ''
+}
+
 function ConvertFrom-FeedXml([string]$XmlText) {
   $settings = New-Object System.Xml.XmlReaderSettings
   $settings.DtdProcessing = [System.Xml.DtdProcessing]::Ignore
@@ -83,6 +98,7 @@ function ConvertFrom-FeedXml([string]$XmlText) {
         Summary = Get-ChildText $i @('description', 'encoded', 'summary')
         Content = Get-ChildText $i @('encoded')
         Authors = @()
+        Image   = Get-FeedNodeImage $i ((Get-ChildText $i @('encoded')) + ' ' + (Get-ChildText $i @('description')))
       })
     }
   } else {
@@ -97,6 +113,7 @@ function ConvertFrom-FeedXml([string]$XmlText) {
         Summary = Get-ChildText $e @('summary', 'content')
         Content = Get-ChildText $e @('content')
         Authors = @($e.SelectNodes("*[local-name()='author']/*[local-name()='name']") | ForEach-Object { $_.InnerText.Trim() })
+        Image   = Get-FeedNodeImage $e (Get-ChildText $e @('content', 'summary'))
       })
     }
   }

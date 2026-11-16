@@ -27,6 +27,7 @@ param(
 
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 . (Join-Path $here 'lib/Common.ps1')
+. (Join-Path $here 'lib/Images.ps1')
 if (-not $ConfigPath) { $ConfigPath = Join-Path $here 'sources.json' }
 if (-not $OutDir)     { $OutDir     = Join-Path $here 'digests' }
 if (-not $StateDir)   { $StateDir   = Join-Path $here 'state' }
@@ -122,6 +123,7 @@ foreach ($src in $config.sources) {
             Date    = $it.Date
             Summary = $it.Summary
             Tags    = Get-Tags $text
+            Image   = $it.Image
           })
           $count++
         }
@@ -233,10 +235,54 @@ if (-not $NoState) {
       published = Format-IsoDate $r.Date
       summary   = Get-CleanText $r.Summary 420
       tags      = @($r.Tags)
+      imageSrc  = Get-SafeUrl $r.Image
     })
   }
   $minEdition = (Get-Date).AddDays(-$ArchiveDays).ToString('yyyy-MM-dd')
   $archive = @($archive | Where-Object { $_.edition -ge $minEdition })
+
+  # imagens: baixadas pelo coletor e servidas do próprio site (sem hotlink; CSP img-src 'self' intacta)
+  $imgCfg = $config.images
+  $thirdPartyImages = [bool]($imgCfg -and $imgCfg.thirdParty -ne $false)
+  if ($thirdPartyImages) {
+    $imgDir  = Join-Path $SiteDir 'data/img'
+    $minImg  = (Get-Date).AddDays(-[int]$imgCfg.days).ToString('yyyy-MM-dd')
+    $skipPat = (@($imgCfg.skipPatterns) | Where-Object { $_ } | ForEach-Object { [regex]::Escape($_) }) -join '|'
+    if (-not $skipPat) { $skipPat = '(?!)' }   # lista vazia: não pula nada
+    $skipRx  = New-Object regex ($skipPat, 'IgnoreCase')
+    $budget  = [int]$imgCfg.maxPerRun
+    $nOk = 0; $nNo = 0
+    foreach ($it in $archive) {
+      if ($budget -le 0) { break }
+      if ((Get-ItemField $it 'edition') -lt $minImg) { continue }
+      if (@($imgCfg.groups) -notcontains (Get-ItemField $it 'group')) { continue }
+      $img = Get-ItemField $it 'image'
+      if ($img -and (Test-Path (Join-Path $SiteDir $img))) { continue }        # já temos
+      if (-not $img -and (Get-ItemField $it 'imageTried')) { continue }       # já tentado, sem imagem útil
+      $budget--
+      $src = Get-ItemField $it 'imageSrc'
+      try {
+        if (-not $src -or $skipRx.IsMatch($src)) { $src = Get-PageImageUrl (Get-ItemField $it 'link') }
+        if (-not $src) { throw 'sem og:image' }
+        if ($skipRx.IsMatch($src)) { throw "imagem genérica ($src)" }
+        $name = Save-NewsImage $src $imgDir $imgCfg
+        Set-ItemField $it 'image' "data/img/$name"
+        Set-ItemField $it 'imageSrc' $src
+        Set-ItemField $it 'imageCredit' (Get-ItemField $it 'source')
+        $nOk++
+      } catch {
+        Set-ItemField $it 'image' $null
+        $nNo++
+        Write-Verbose "imagem: $(Get-ItemField $it 'link') → $($_.Exception.Message)"
+      }
+      Set-ItemField $it 'imageTried' $NowUtc.ToString('yyyy-MM-dd')
+      Start-Sleep -Milliseconds 400
+    }
+    # remove arquivos que nenhum item referencia mais (edições que saíram do arquivo)
+    $used = @{}; foreach ($it in $archive) { $p = Get-ItemField $it 'image'; if ($p) { $used[(Split-Path $p -Leaf)] = $true } }
+    if (Test-Path $imgDir) { Get-ChildItem $imgDir -File | Where-Object { -not $used[$_.Name] } | Remove-Item -Force }
+    $stats['Imagens (og:image/feed)'] = "$nOk novas, $nNo sem imagem útil"
+  }
   Write-JsonFile $ArchivePath $archive
 
   # dados do site
@@ -244,6 +290,7 @@ if (-not $NoState) {
   foreach ($k in $stats.Keys) { $runs[$k] = [string]$stats[$k] }
   Write-JsData (Join-Path $SiteDir 'data/news.js') 'HUB_NEWS' ([ordered]@{
     generated = Format-IsoDate $NowUtc
+    thirdPartyImages = $thirdPartyImages
     groups    = $groups
     sources   = $runs
     failures  = @($failures)

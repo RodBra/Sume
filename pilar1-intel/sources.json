@@ -56,5 +56,17 @@
       "url": "https://infosecwriteups.com/feed" },
     { "name": "Help Net Security", "type": "feed", "group": "aggregator", "filter": true,
       "url": "https://www.helpnetsecurity.com/feed/" }
-  ]
+  ],
+
+  "images": {
+    "_comment": "Imagens das notícias: baixadas pelo coletor para site/data/img (fora do git) e servidas do próprio site. thirdParty=false desliga tudo e o site mostra só as capas geradas — use antes de publicar se não quiser republicar imagens de veículos. arXiv e KEV não têm imagem útil (recebem capa gerada).",
+    "thirdParty": true,
+    "groups": ["primary", "aggregator"],
+    "days": 14,
+    "maxPerRun": 25,
+    "maxBytes": 2000000,
+    "minWidth": 320,
+    "maxWidth": 960,
+    "skipPatterns": ["social-share", "/logo", "logo.", "default-", "placeholder", "avatar", "gravatar", "favicon", "/emoji/", "sprite"]
+  }
 }

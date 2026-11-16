@@ -6,6 +6,8 @@ CLAUDE.md
 # --- Estado local / regenerável
 pilar1-intel/state/last-run.log
 pilar1-intel/state/attack-groups.json
+# imagens das notícias: baixadas pelo coletor (localmente e no Actions), não versionadas
+site/data/img/
 
 # --- SO / editores
 Thumbs.db

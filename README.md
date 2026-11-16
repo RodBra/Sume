@@ -80,6 +80,11 @@ site/
 - Atribuição de origem vem da descrição do ATT&CK e exige frase de atribuição ("attributed to…",
   "China-nexus") — não é inferida do país-alvo.
 - Para não exibir nomes de vítimas, defina `"showVictimNames": false` em `threats.json`.
+- **Imagens da newsletter:** a imagem de capa (`og:image` ou mídia do feed) das notícias de fontes primárias
+  e agregadores é baixada pelo coletor para `site/data/img/` (fora do git) e servida pelo próprio site, com
+  crédito ao veículo. Pesquisa (arXiv) e KEV recebem uma capa gerada (constelação própria de cada notícia).
+  As imagens pertencem aos veículos: para publicar só com capas geradas, defina `"thirdParty": false`
+  em `sources.json` → `images`.
 
 ## Segurança
 
