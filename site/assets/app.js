@@ -90,6 +90,11 @@
     tip.style.left = left + 'px'; tip.style.top = top + 'px';
   }
   function hideTip() { tip.hidden = true; }
+  document.addEventListener('touchstart', function (e) {
+    if (!e.target.closest('.hit') && !e.target.closest('.minibars li') && !e.target.closest('.rank-btn')) {
+      hideTip();
+    }
+  }, { passive: true });
 
   // ------------------------------------------------------------ tema
   var root = document.documentElement;
@@ -136,11 +141,15 @@
     var step = w / n;
     series.forEach(function (v, i) {
       var r = s('rect', { class: 'hit', x: i * step, y: 0, width: step, height: ht });
-      r.addEventListener('mousemove', function (e) {
+      function triggerTip(clientX, clientY) {
         dot.setAttribute('cx', x(i)); dot.setAttribute('cy', y(v));
-        showTip(labels[i] + ' — ' + v + ' ' + unit, e.clientX, e.clientY);
-      });
+        showTip(labels[i] + ' — ' + v + ' ' + unit, clientX, clientY);
+      }
+      r.addEventListener('mousemove', function (e) { triggerTip(e.clientX, e.clientY); });
       r.addEventListener('mouseleave', function () { hideTip(); dot.setAttribute('cx', -10); });
+      r.addEventListener('touchstart', function (e) {
+        if (e.touches && e.touches[0]) triggerTip(e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
       svg.appendChild(r);
     });
     var wrap = h('div');
@@ -149,16 +158,31 @@
     return wrap;
   }
 
-  function miniBars(rows, total, unit) {
+  function miniBars(rows, total, unit, onSelect, isSelected) {
     if (!rows || !rows.length) return h('p', { class: 'muted small', text: 'Sem dados suficientes.' });
     var max = Math.max.apply(null, rows.map(function (r) { return r.count; }));
     return h('ul', { class: 'minibars' }, rows.map(function (r) {
-      var li = h('li', null,
-        h('span', { text: r.name }),
+      var sel = isSelected && isSelected(r.name);
+      var cls = onSelect ? ('interactive' + (sel ? ' selected' : '')) : '';
+      var tipTxt = r.name + ': ' + nf(r.count) + ' ' + unit + (total ? ' (' + pct(r.count, total) + '%)' : '') + (onSelect ? ' · clique para filtrar' : '');
+      var li = h('li', {
+        class: cls,
+        'data-name': r.name,
+        role: onSelect ? 'button' : null,
+        tabindex: onSelect ? '0' : null,
+        'aria-pressed': onSelect ? String(!!sel) : null,
+        title: onSelect ? 'Filtrar incidentes recentes por ' + r.name : null,
+        onclick: onSelect ? function () { onSelect(r.name); } : null,
+        onkeydown: onSelect ? function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(r.name); } } : null
+      },
+        h('span', { class: 'mname', text: r.name }),
         h('span', { class: 'mtrack' }, h('span', { class: 'mbar', style: 'width:' + (r.count / max * 100) + '%' })),
         h('span', { class: 'mval', text: nf(r.count) }));
-      li.addEventListener('mousemove', function (e) { showTip(r.name + ': ' + nf(r.count) + ' ' + unit + (total ? ' (' + pct(r.count, total) + '%)' : ''), e.clientX, e.clientY); });
+      li.addEventListener('mousemove', function (e) { showTip(tipTxt, e.clientX, e.clientY); });
       li.addEventListener('mouseleave', hideTip);
+      li.addEventListener('touchstart', function (e) {
+        if (e.touches && e.touches[0]) showTip(tipTxt, e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
       return li;
     }));
   }
@@ -428,6 +452,15 @@
   }
 
   // ------------------------------------------------------------ AMEAÇAS
+  var threatState = { focusBR: false, group: '', sector: null, country: null, timeRange: 'all', q: '', visibleCount: 10 };
+  var LATAM_COUNTRIES = ['Brasil', 'Argentina', 'Colômbia', 'Chile', 'México', 'Peru', 'Uruguai', 'Paraguai', 'Equador', 'Bolívia', 'Costa Rica', 'Panamá', 'Venezuela', 'Guatemala', 'República Dominicana'];
+  function countryCell(country) {
+    if (!country) return h('span', { class: 'muted', text: '—' });
+    if (country === 'Brasil') return h('span', { class: 'badge-br', text: '🇧🇷 Brasil' });
+    if (LATAM_COUNTRIES.indexOf(country) >= 0) return h('span', { class: 'badge-latam', text: country });
+    return h('span', { text: country });
+  }
+
   function renderThreats() {
     var view = document.getElementById('view-ameacas');
     view.textContent = '';
@@ -493,15 +526,48 @@
       sec.appendChild(ol);
       view.appendChild(sec);
 
+      // callbacks de sincronização de filtros
+      var updateRecent = null;
+      var updateMiniBarSelections = function () {
+        view.querySelectorAll('.minibars-sec li').forEach(function (li) {
+          var name = li.getAttribute('data-name');
+          var sel = name && threatState.sector === name;
+          li.classList.toggle('selected', !!sel);
+          li.setAttribute('aria-pressed', String(!!sel));
+        });
+        view.querySelectorAll('.minibars-ctry li').forEach(function (li) {
+          var name = li.getAttribute('data-name');
+          var sel = name && threatState.country === name;
+          li.classList.toggle('selected', !!sel);
+          li.setAttribute('aria-pressed', String(!!sel));
+        });
+      };
+
       // alvos globais
+      var mbSectors = miniBars(R.sectors, R.total, 'vítimas', function (name) {
+        threatState.sector = threatState.sector === name ? null : name;
+        if (updateRecent) updateRecent();
+        updateMiniBarSelections();
+      }, function (name) { return threatState.sector === name; });
+      mbSectors.classList.add('minibars-sec');
+
+      var mbCountries = miniBars(R.countries, R.total, 'vítimas', function (name) {
+        threatState.country = threatState.country === name ? null : name;
+        if (updateRecent) updateRecent();
+        updateMiniBarSelections();
+      }, function (name) { return threatState.country === name; });
+      mbCountries.classList.add('minibars-ctry');
+
       view.appendChild(h('section', { class: 'section' },
-        h('div', { class: 'section-title' }, h('h2', { text: 'Principais alvos' }), h('span', { class: 'muted', text: 'todas as vítimas da janela · estimativa automática' })),
+        h('div', { class: 'section-title' },
+          h('h2', { text: 'Principais alvos' }),
+          h('span', { class: 'muted', text: 'todas as vítimas da janela · clique em um setor ou país para filtrar a atividade recente' })),
         h('div', { class: 'split' },
           h('div', { class: 'card pad' }, h('h3', { text: 'Setores' }), h('div', { style: 'height:10px' }),
-            miniBars(R.sectors, R.total, 'vítimas'),
+            mbSectors,
             h('p', { class: 'coverage', text: 'Setor identificado em ' + pct(R.sectorCoverage, R.total) + '% das vítimas.' })),
           h('div', { class: 'card pad' }, h('h3', { text: 'Países' }), h('div', { style: 'height:10px' }),
-            miniBars(R.countries, R.total, 'vítimas'),
+            mbCountries,
             h('p', { class: 'coverage', text: 'País identificado em ' + pct(R.countryCoverage, R.total) + '% das vítimas (domínio, sufixo ou texto).' })))));
     }
 
@@ -521,18 +587,315 @@
 
     // Atividade recente
     if (R && R.recent && R.recent.length) {
-      view.appendChild(h('section', { class: 'section' },
-        h('div', { class: 'section-title' }, h('h2', { text: 'Atividade recente' }), h('span', { class: 'muted', text: 'últimos posts em leak sites' })),
-        h('div', { class: 'card table-wrap' }, h('table', null,
-          h('thead', null, h('tr', null, ['Quando', 'Grupo', THR.showVictimNames ? 'Vítima (alegada)' : null, 'Setor', 'País'].filter(Boolean).map(function (t) { return h('th', { scope: 'col', text: t }); }))),
-          h('tbody', null, R.recent.map(function (p) {
-            return h('tr', null,
-              h('td', { class: 'num', title: fmtDate(p.date, { dateStyle: 'medium', timeStyle: 'short' }), text: ago(p.date) }),
-              h('td', { class: 'grp', text: p.group }),
-              THR.showVictimNames ? h('td', { class: 'victim', text: p.victim || '' }) : null,
-              h('td', { text: p.sector || '—' }),
-              h('td', { text: p.country || '—' }));
-          }))))));
+      var recentSec = h('section', { class: 'section', id: 'sec-recent' });
+      var recentSub = h('span', { class: 'muted', text: 'últimos posts em leak sites' });
+      var recentHead = h('div', { class: 'section-title' }, h('h2', { text: 'Atividade recente' }), recentSub);
+      recentSec.appendChild(recentHead);
+
+      // Agrupamentos únicos para selects
+      var groupCounts = {};
+      var sectorCounts = {};
+      R.recent.forEach(function (p) {
+        if (p.group) groupCounts[p.group] = (groupCounts[p.group] || 0) + 1;
+        if (p.sector) sectorCounts[p.sector] = (sectorCounts[p.sector] || 0) + 1;
+      });
+      var sortedGroups = Object.keys(groupCounts).sort();
+      var sortedSectors = Object.keys(sectorCounts).sort();
+
+      // Controles de filtragem
+      var filterControls = h('div', { class: 'threat-filter-controls' });
+
+      var searchInput = h('input', {
+        class: 'search threat-search',
+        type: 'search',
+        placeholder: 'Buscar vítima, grupo, setor ou país...',
+        value: threatState.q,
+        'aria-label': 'Buscar em atividade recente'
+      });
+      searchInput.addEventListener('input', function () {
+        threatState.q = searchInput.value;
+        threatState.visibleCount = 10;
+        updateRecent();
+      });
+
+      var groupSel = h('select', {
+        class: 'filter-sel',
+        'aria-label': 'Filtrar por grupo',
+        onchange: function () {
+          threatState.group = groupSel.value;
+          threatState.visibleCount = 10;
+          updateRecent();
+        }
+      },
+        h('option', { value: '', text: 'Todos os grupos (' + sortedGroups.length + ')' }),
+        sortedGroups.map(function (g) {
+          return h('option', { value: g, selected: threatState.group === g, text: cap(g) + ' (' + groupCounts[g] + ')' });
+        })
+      );
+
+      var sectorSel = h('select', {
+        class: 'filter-sel',
+        'aria-label': 'Filtrar por setor',
+        onchange: function () {
+          threatState.sector = sectorSel.value || null;
+          threatState.visibleCount = 10;
+          updateRecent();
+          updateMiniBarSelections();
+        }
+      },
+        h('option', { value: '', text: 'Todos os setores (' + sortedSectors.length + ')' }),
+        sortedSectors.map(function (sec) {
+          return h('option', { value: sec, selected: threatState.sector === sec, text: sec + ' (' + sectorCounts[sec] + ')' });
+        })
+      );
+
+      var timeSel = h('select', {
+        class: 'filter-sel',
+        'aria-label': 'Filtrar por período',
+        onchange: function () {
+          threatState.timeRange = timeSel.value;
+          threatState.visibleCount = 10;
+          updateRecent();
+        }
+      },
+        h('option', { value: 'all', selected: threatState.timeRange === 'all', text: 'Todo o período' }),
+        h('option', { value: '24h', selected: threatState.timeRange === '24h', text: 'Últimas 24 horas' }),
+        h('option', { value: '7d', selected: threatState.timeRange === '7d', text: 'Últimos 7 dias' })
+      );
+
+      var brCount = R.recent.filter(function (p) { return p.country === 'Brasil' || LATAM_COUNTRIES.indexOf(p.country) >= 0; }).length;
+      var geoBtn = h('button', {
+        type: 'button',
+        class: 'geo-btn',
+        'aria-pressed': String(threatState.focusBR),
+        title: 'Filtrar alvos no Brasil e América Latina',
+        onclick: function () {
+          threatState.focusBR = !threatState.focusBR;
+          threatState.visibleCount = 10;
+          geoBtn.setAttribute('aria-pressed', String(threatState.focusBR));
+          updateRecent();
+        }
+      }, h('span', { text: '🇧🇷 Foco Brasil / LATAM' + (brCount ? ' (' + brCount + ')' : '') }));
+
+      var rowFilters = h('div', { class: 'filter-row' }, groupSel, sectorSel, timeSel, geoBtn);
+      var toolbar = h('div', { class: 'threat-toolbar' }, searchInput, rowFilters);
+      filterControls.appendChild(toolbar);
+
+      var filterHost = h('div', { class: 'active-filters' });
+      filterControls.appendChild(filterHost);
+      recentSec.appendChild(filterControls);
+
+      var tableWrap = h('div', { class: 'card table-wrap' });
+      var tbody = h('tbody');
+      var cols = ['Quando', 'Grupo', THR.showVictimNames ? 'Vítima (alegada)' : null, 'Setor', 'País'].filter(Boolean);
+      tableWrap.appendChild(h('table', { class: 'table-compact' },
+        h('thead', null, h('tr', null, cols.map(function (t) { return h('th', { scope: 'col', text: t }); }))),
+        tbody));
+
+      var tableFooter = h('div', { class: 'table-footer' });
+      tableWrap.appendChild(tableFooter);
+      recentSec.appendChild(tableWrap);
+      view.appendChild(recentSec);
+
+      function createChip(label, onRemove) {
+        return h('span', { class: 'filter-chip' },
+          h('span', { text: label }),
+          h('button', { type: 'button', class: 'chip-btn', title: 'Remover filtro', text: '✕', onclick: onRemove }));
+      }
+
+      updateRecent = function () {
+        // Sincroniza selects com estado
+        groupSel.value = threatState.group || '';
+        sectorSel.value = threatState.sector || '';
+        timeSel.value = threatState.timeRange || 'all';
+        geoBtn.setAttribute('aria-pressed', String(threatState.focusBR));
+
+        filterHost.textContent = '';
+        var active = [];
+        if (threatState.focusBR) {
+          active.push(createChip('🇧🇷 Brasil / LATAM', function () {
+            threatState.focusBR = false;
+            threatState.visibleCount = 10;
+            updateRecent();
+          }));
+        }
+        if (threatState.group) {
+          active.push(createChip('Grupo: ' + cap(threatState.group), function () {
+            threatState.group = '';
+            threatState.visibleCount = 10;
+            updateRecent();
+          }));
+        }
+        if (threatState.sector) {
+          active.push(createChip('Setor: ' + threatState.sector, function () {
+            threatState.sector = null;
+            threatState.visibleCount = 10;
+            updateRecent();
+            updateMiniBarSelections();
+          }));
+        }
+        if (threatState.country) {
+          active.push(createChip('País: ' + threatState.country, function () {
+            threatState.country = null;
+            threatState.visibleCount = 10;
+            updateRecent();
+            updateMiniBarSelections();
+          }));
+        }
+        if (threatState.timeRange !== 'all') {
+          active.push(createChip(threatState.timeRange === '24h' ? 'Últimas 24h' : 'Últimos 7 dias', function () {
+            threatState.timeRange = 'all';
+            threatState.visibleCount = 10;
+            updateRecent();
+          }));
+        }
+        if (threatState.q) {
+          active.push(createChip('Busca: "' + threatState.q + '"', function () {
+            threatState.q = '';
+            searchInput.value = '';
+            threatState.visibleCount = 10;
+            updateRecent();
+          }));
+        }
+        if (active.length) {
+          filterHost.appendChild(h('span', { class: 'muted', text: 'Filtros ativos:' }));
+          active.forEach(function (c) { filterHost.appendChild(c); });
+          filterHost.appendChild(h('button', {
+            type: 'button',
+            class: 'btn-clear-filters',
+            text: 'Limpar todos',
+            onclick: function () {
+              threatState.focusBR = false;
+              threatState.group = '';
+              threatState.sector = null;
+              threatState.country = null;
+              threatState.timeRange = 'all';
+              threatState.q = '';
+              threatState.visibleCount = 10;
+              searchInput.value = '';
+              updateRecent();
+              updateMiniBarSelections();
+            }
+          }));
+        }
+
+        var qq = threatState.q.toLowerCase().trim();
+        var maxTime = R.recent.length ? new Date(R.recent[0].date).getTime() : Date.now();
+
+        var filtered = R.recent.filter(function (p) {
+          if (threatState.focusBR) {
+            var isBrOrLatam = p.country === 'Brasil' || LATAM_COUNTRIES.indexOf(p.country) >= 0;
+            if (!isBrOrLatam) return false;
+          }
+          if (threatState.group && p.group.toLowerCase() !== threatState.group.toLowerCase()) return false;
+          if (threatState.sector && p.sector !== threatState.sector) return false;
+          if (threatState.country && p.country !== threatState.country) return false;
+          if (threatState.timeRange === '24h') {
+            var diff = maxTime - new Date(p.date).getTime();
+            if (diff > 24 * 3600 * 1000) return false;
+          } else if (threatState.timeRange === '7d') {
+            var diff = maxTime - new Date(p.date).getTime();
+            if (diff > 7 * 86400 * 1000) return false;
+          }
+          if (qq) {
+            var text = (p.group + ' ' + (p.victim || '') + ' ' + (p.sector || '') + ' ' + (p.country || '')).toLowerCase();
+            if (text.indexOf(qq) < 0) return false;
+          }
+          return true;
+        });
+
+        recentSub.textContent = filtered.length !== R.recent.length ?
+          ('mostrando ' + Math.min(threatState.visibleCount, filtered.length) + ' de ' + filtered.length + ' posts filtrados') :
+          'últimos posts em leak sites';
+
+        tbody.textContent = '';
+        tableFooter.textContent = '';
+
+        if (!filtered.length) {
+          var emptyTd = h('td', { colspan: cols.length, class: 'table-empty' },
+            h('p', { text: 'Nenhum incidente encontrado para os filtros selecionados.' }),
+            h('button', {
+              type: 'button',
+              class: 'geo-btn',
+              text: 'Limpar filtros',
+              onclick: function () {
+                threatState.focusBR = false;
+                threatState.group = '';
+                threatState.sector = null;
+                threatState.country = null;
+                threatState.timeRange = 'all';
+                threatState.q = '';
+                threatState.visibleCount = 10;
+                searchInput.value = '';
+                updateRecent();
+                updateMiniBarSelections();
+              }
+            }));
+          tbody.appendChild(h('tr', null, emptyTd));
+          tableFooter.hidden = true;
+          return;
+        }
+
+        tableFooter.hidden = false;
+        var visible = filtered.slice(0, threatState.visibleCount);
+        visible.forEach(function (p) {
+          tbody.appendChild(h('tr', null,
+            h('td', { class: 'num', title: fmtDate(p.date, { dateStyle: 'medium', timeStyle: 'short' }), text: ago(p.date) }),
+            h('td', { class: 'grp', text: p.group }),
+            THR.showVictimNames ? h('td', { class: 'victim', text: p.victim || '' }) : null,
+            h('td', { text: p.sector || '—' }),
+            h('td', null, countryCell(p.country))));
+        });
+
+        // Controles de paginação / mostrar mais
+        var countText = h('span', { text: 'Exibindo ' + visible.length + ' de ' + filtered.length + ' incidentes' });
+        var actions = h('div', { class: 'table-footer-actions' });
+
+        if (visible.length < filtered.length) {
+          var remaining = filtered.length - visible.length;
+          var nextCount = Math.min(10, remaining);
+          var btnMore = h('button', {
+            type: 'button',
+            class: 'btn-paginate',
+            text: 'Carregar mais ' + nextCount + ' (+' + remaining + ' restantes) ▾',
+            onclick: function () {
+              threatState.visibleCount += 10;
+              updateRecent();
+            }
+          });
+          actions.appendChild(btnMore);
+
+          var btnAll = h('button', {
+            type: 'button',
+            class: 'btn-paginate',
+            text: 'Ver todos (' + filtered.length + ')',
+            onclick: function () {
+              threatState.visibleCount = filtered.length;
+              updateRecent();
+            }
+          });
+          actions.appendChild(btnAll);
+        }
+
+        if (threatState.visibleCount > 10) {
+          var btnLess = h('button', {
+            type: 'button',
+            class: 'btn-paginate',
+            text: 'Recolher para 10 ▴',
+            onclick: function () {
+              threatState.visibleCount = 10;
+              updateRecent();
+              recentSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          });
+          actions.appendChild(btnLess);
+        }
+
+        tableFooter.appendChild(countText);
+        tableFooter.appendChild(actions);
+      };
+
+      updateRecent();
     }
   }
 
