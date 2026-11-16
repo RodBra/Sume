@@ -28,9 +28,10 @@ Requer apenas Windows PowerShell 5.1 (nativo) ou PowerShell 7+ (Linux/macOS). Se
 
 ## Rodando no GitHub (Actions + Pages)
 
-O workflow [`.github/workflows/hub.yml`](.github/workflows/hub.yml) roda os coletores todo dia às
-08:00 (Brasília), commita os dados novos (`site/data`, `pilar1-intel/digests`, `pilar1-intel/state`)
-e publica `site/` no GitHub Pages.
+O workflow [`.github/workflows/hub.yml`](.github/workflows/hub.yml) roda os coletores, commita os
+dados novos (`site/data`, `pilar1-intel/digests`, `pilar1-intel/state`) e publica `site/` no
+GitHub Pages. **No momento ele só roda manualmente**; para execução diária às 08:00 (Brasília),
+descomente o bloco `schedule` no arquivo.
 
 1. Faça um fork (ou crie o repositório e dê push).
 2. **Settings → Pages → Source: GitHub Actions.**

@@ -1,12 +1,14 @@
 name: Atualizar hub
 
+# Pausado até o lançamento: só roda manualmente (Actions → "Atualizar hub" → Run workflow).
+# Para lançar: ative o Pages (Source: GitHub Actions) e descomente o schedule e o push abaixo.
 on:
-  schedule:
-    - cron: "0 11 * * *"        # 08:00 em Brasília (UTC-3)
   workflow_dispatch:             # botão "Run workflow" no GitHub
-  push:
-    branches: [main]
-    paths: ["site/index.html", "site/assets/**"]   # mudança só de interface: republica sem coletar
+  # schedule:
+  #   - cron: "0 11 * * *"       # 08:00 em Brasília (UTC-3)
+  # push:
+  #   branches: [main]
+  #   paths: ["site/index.html", "site/assets/**"]   # mudança só de interface: republica sem coletar
 
 permissions:
   contents: write                # commitar os dados coletados
