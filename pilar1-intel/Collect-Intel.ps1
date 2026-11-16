@@ -28,6 +28,7 @@ param(
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 . (Join-Path $here 'lib/Common.ps1')
 . (Join-Path $here 'lib/Images.ps1')
+. (Join-Path $here 'lib/Teams.ps1')
 if (-not $ConfigPath) { $ConfigPath = Join-Path $here 'sources.json' }
 if (-not $OutDir)     { $OutDir     = Join-Path $here 'digests' }
 if (-not $StateDir)   { $StateDir   = Join-Path $here 'state' }
@@ -44,6 +45,7 @@ $kwRegex    = New-WordRegex $config.keywords
 $kevRegex   = New-WordRegex $config.kevKeywords
 $tagRegexes = [ordered]@{}
 foreach ($p in $config.tags.PSObject.Properties) { $tagRegexes[$p.Name] = New-Object regex ($p.Value, 'IgnoreCase') }
+$teamRules = New-TeamRules $config.teams
 
 $seen = @{}
 if (-not $NoState -and (Test-Path $StatePath)) {
@@ -180,6 +182,8 @@ foreach ($g in $groups.Keys) {
     $head  = if ($url) { "[$title]($url)" } else { $title }
     $meta  = @($r.Source)
     if ($r.Date) { $meta += $r.Date.ToString('yyyy-MM-dd') }
+    $team = Get-Team $teamRules $r.Title (Get-CleanText $r.Summary 420) $r.Group
+    if ($team) { $meta += ((Get-Culture).TextInfo.ToTitleCase($team) + ' team') }
     $tags  = if ($r.Tags.Count) { ' · ' + (($r.Tags | ForEach-Object { "``$_``" }) -join ' ') } else { '' }
     [void]$sb.AppendLine("- **$head**  ")
     [void]$sb.AppendLine("  <sub>$(Get-SafeMd ($meta -join ' · '))$tags</sub>")
@@ -240,6 +244,9 @@ if (-not $NoState) {
   }
   $minEdition = (Get-Date).AddDays(-$ArchiveDays).ToString('yyyy-MM-dd')
   $archive = @($archive | Where-Object { $_.edition -ge $minEdition })
+
+  # time (Red/Blue/Purple): recalculado para o arquivo todo a cada execução — mudar as regras vale retroativamente
+  foreach ($it in $archive) { Set-ItemField $it 'team' (Get-Team $teamRules (Get-ItemField $it 'title') (Get-ItemField $it 'summary') (Get-ItemField $it 'group')) }
 
   # imagens: baixadas pelo coletor e servidas do próprio site (sem hotlink; CSP img-src 'self' intacta)
   $imgCfg = $config.images

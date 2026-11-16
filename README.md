@@ -80,6 +80,11 @@ site/
 - Atribuição de origem vem da descrição do ATT&CK e exige frase de atribuição ("attributed to…",
   "China-nexus") — não é inferida do país-alvo.
 - Para não exibir nomes de vítimas, defina `"showVictimNames": false` em `threats.json`.
+- **Time (Red/Blue/Purple)** de cada notícia é estimado por regras em `sources.json` → `teams`
+  (o título pesa mais que o resumo; "defesa contra X" é Blue, "ataque" é Red, avaliação/benchmark ou
+  ataque + defesa é Purple; sem sinal claro fica sem time). Medido em 90 papers rotulados: 84% de acerto,
+  ~70% em amostra inédita; trocar Red por Blue (o erro grave) aconteceu 1 vez em 90 — os demais erros
+  ficam na fronteira com Purple.
 - **Imagens da newsletter:** a imagem de capa (`og:image` ou mídia do feed) das notícias de fontes primárias
   e agregadores é baixada pelo coletor para `site/data/img/` (fora do git) e servida pelo próprio site, com
   crédito ao veículo. Pesquisa (arXiv) e KEV recebem uma capa gerada (constelação própria de cada notícia).

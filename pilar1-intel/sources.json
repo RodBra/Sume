@@ -58,6 +58,23 @@
       "url": "https://www.helpnetsecurity.com/feed/" }
   ],
 
+  "teams": {
+    "_comment": "Lente Red/Blue/Purple (lib/Teams.ps1). Ordem: padrão do caderno → título de resumo (sem time) → título purple → título blue → título red → resumo. Defesa no título vence ataque: paper de defesa sempre cita o ataque que combate. Sem sinal claro = sem time.",
+    "groupDefaults": { "kev": "blue" },
+    "skipTitle": "\\b(week in review|weekly|newsletter|round-?up|announces?|winners?|webinar|podcast|award)\\b",
+    "purpleTitle": "\\b(\\w*bench(mark\\w*)?|evaluat(e|es|ed|ing|ion|ions)|assessment|assurance|measur\\w+|SoK|systematization|dataset|safety risks|risk analysis|purple[- ]team\\w*|adversary emulation|threat model\\w*|red[- ]team(ing)? (exercise|assessment|program))\\b",
+    "blueTitle": "\\b(defen[cs]\\w*|defending|guard\\w*|protect\\w*|mitigat\\w+|securing|secure\\b|harden\\w*|fortif\\w+|detect\\w*|detector\\w*|enforce\\w*|audit\\w*|authoriz\\w+|oversight|least[- ]privilege|(tool|agent) privileges?|privilege minimi\\w+|trust boundar\\w*|refusal|sanitiz\\w+|filter\\w*|monitor\\w*|adversarial training|patch\\w*|incident\\w*|threat analysis|(?<!anti-)forensic\\w*|verifiab\\w+|provenance|integrity|authenticat\\w+|isolation|sandbox\\w*|robust\\w*|access control|information[- ]flow|control[- ]flow integrity|incident response|blue[- ]team\\w*|security operations|SOC\\b|governance|safety alignment)\\b",
+    "redTitle": "\\b(attack\\w*|exploit\\w*|jailbreak\\w*|bypass\\w*|poison\\w*|steal\\w*|stealer|leak\\w*|hijack\\w*|backdoor\\w*|implant|red[- ]team\\w*|offensive|vulnerab\\w+|malicious|fraud|spoof\\w*|evasion|exfiltrat\\w+|zero[- ]day|0-day|RCE|PoC|inject\\w*|unauthori[sz]ed|degrad\\w+|proof[- ]of[- ]concept|blind spots?)\\b",
+    "defenseFrame": "\\b(defen[cs]\\w*|defending|protect\\w*|guard\\w*|mitigat\\w+|detect\\w*|secur\\w+|harden\\w*|fortif\\w+|sanitiz\\w+)\\b(\\s+\\S+){0,5}\\s+against\\b|\\b(attack|jailbreak|injection|poison\\w*|prompt)\\w*[- ](defen[cs]\\w*|detect\\w*|detector\\w*|guard\\w*|mitigation|robustness|security|sanitiz\\w+)\\b",
+    "bothFrame": "\\battack\\w*\\s+(\\S+\\s+){0,2}and\\s+defen[cs]\\w*|\\battackers?\\s+and\\s+defenders?|\\bdefen[cs]\\w*\\s+(\\S+\\s+){0,2}and\\s+attack\\w*",
+    "blueVerbs": "\\b(defending|detecting|mitigating|securing|hardening|protecting|guarding|fortifying|auditing|sanitizing|monitoring|preventing|training)\\b",
+    "redVerbs": "\\b(attacking|exploiting|jailbreaking|bypassing|poisoning|hijacking|stealing|injecting|evading|breaking)\\b",
+    "blueClaim": "\\b(we|this (paper|work)|our)\\b[^.]{0,60}\\b(propos|present|introduc|develop|design)\\w*[^.]{0,80}\\b(defen[cs]\\w*|detect\\w*|guard\\w*|mitigat\\w+|protect\\w*|safeguard\\w*|monitor\\w*)",
+    "redClaim": "\\b(we|this (paper|work)|our)\\b[^.]{0,60}\\b(propos|present|introduc|develop|design)\\w*[^.]{0,80}\\b(attack\\w*|jailbreak\\w*|exploit\\w*|adversarial (prompt|example)s?)",
+    "blueBody": "\\b(defen[cs]\\w*|guardrail\\w*|mitigat\\w+|detect\\w*|monitor\\w*|harden\\w*|patch\\w*|protect\\w*|safeguard\\w*|incident response|remediat\\w+|enforce\\w*)\\b",
+    "redBody": "\\b(attack\\w*|exploit\\w*|jailbreak\\w*|bypass\\w*|red[- ]team\\w*|adversarial|proof[- ]of[- ]concept|exfiltrat\\w+|steal\\w*|backdoor\\w*|malicious)\\b"
+  },
+
   "images": {
     "_comment": "Imagens das notícias: baixadas pelo coletor para site/data/img (fora do git) e servidas do próprio site. thirdParty=false desliga tudo e o site mostra só as capas geradas — use antes de publicar se não quiser republicar imagens de veículos. arXiv e KEV não têm imagem útil (recebem capa gerada).",
     "thirdParty": true,
