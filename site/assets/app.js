@@ -35,6 +35,29 @@
   var SVGNS = 'http://www.w3.org/2000/svg';
   function s(tag, attrs) { var el = document.createElementNS(SVGNS, tag); for (var k in attrs) el.setAttribute(k, attrs[k]); return el; }
 
+  function copyText(str, onDone) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(str).then(onDone).catch(function () { fallbackCopy(str, onDone); });
+    } else {
+      fallbackCopy(str, onDone);
+    }
+  }
+  function fallbackCopy(str, onDone) {
+    var ta = document.createElement('textarea');
+    ta.value = str;
+    ta.style.position = 'fixed';
+    ta.style.top = '-9999px';
+    ta.style.left = '-9999px';
+    ta.setAttribute('readonly', '');
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+      if (onDone) onDone();
+    } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
   function parseDate(iso) { var d = iso ? new Date(iso) : null; return d && !isNaN(d) ? d : null; }
   function fmtDate(iso, opts) {
     var d = parseDate(iso); if (!d) return '';
@@ -141,7 +164,11 @@
   }
 
   // ------------------------------------------------------------ NEWSLETTER (primeira página de jornal)
-  var newsState = { edition: null, tag: null, group: null, q: '' };
+  var newsState = { edition: null, tag: null, group: null, team: null, q: '' };
+  // lente por time: classificação feita no coletor (lib/Teams.ps1, regras em sources.json → teams)
+  var TEAMS = { red: 'Red team', blue: 'Blue team', purple: 'Purple team' };
+  var TEAM_HINT = { red: 'Ataque: técnicas, exploits, jailbreaks', blue: 'Defesa: detecção, mitigação, hardening', purple: 'Ponte: avaliação, benchmarks, ataque + defesa' };
+  function teamBadge(it) { return TEAMS[it.team] ? h('span', { class: 'team-badge t-' + it.team, title: TEAM_HINT[it.team], text: TEAMS[it.team] }) : null; }
 
   // peso editorial: exploração ativa > fonte primária > comunidade > pesquisa; tags OWASP e recência desempatam
   var GROUP_WEIGHT = { kev: 40, primary: 30, aggregator: 20, research: 10 };
@@ -184,7 +211,15 @@
 
     // cabeçalho de jornal: régua dupla, linha de edição, título centralizado, cadernos
     var edIdx = editions.indexOf(newsState.edition);
-    var go = function (ed) { newsState.edition = ed; newsState.tag = null; newsState.group = null; renderNewsletter(); window.scrollTo(0, 0); };
+    var go = function (ed) {
+      newsState.edition = ed;
+      newsState.tag = null;
+      newsState.group = null;
+      newsState.team = null;
+      try { location.hash = '#newsletter/' + ed; } catch (e) {}
+      renderNewsletter();
+      window.scrollTo(0, 0);
+    };
     var picker = editions.length > 1 ? h('label', { class: 'ed-pick' }, h('span', { class: 'sr-only', text: 'Escolher edição' }),
       (function () {
         var sel = h('select', { onchange: function () { go(sel.value); } }, editions.map(function (ed) {
@@ -211,7 +246,15 @@
     var search = h('input', { class: 'search', type: 'search', placeholder: 'Buscar nesta edição…', value: newsState.q, 'aria-label': 'Buscar nesta edição' });
     search.addEventListener('input', function () { newsState.q = search.value; renderList(); });
     var tagNames = Object.keys(tags).sort(function (a, b) { return tags[b] - tags[a]; });
-    main.appendChild(h('div', { class: 'toolbar' }, search,
+    var teamCount = {}; items.forEach(function (it) { if (TEAMS[it.team]) teamCount[it.team] = (teamCount[it.team] || 0) + 1; });
+    var teamFilter = Object.keys(teamCount).length ? h('div', { class: 'team-filter', role: 'group', 'aria-label': 'Filtrar por time' },
+      h('span', { class: 'muted', text: 'Time:' }),
+      ['red', 'blue', 'purple'].map(function (k) {
+        return teamCount[k] ? h('button', { type: 'button', class: 'team-btn t-' + k, title: TEAM_HINT[k], 'aria-pressed': String(newsState.team === k),
+          onclick: function () { newsState.team = newsState.team === k ? null : k; renderNewsletter(); } },
+          TEAMS[k].replace(' team', ''), h('span', { class: 'n', text: String(teamCount[k]) })) : null;
+      })) : null;
+    main.appendChild(h('div', { class: 'toolbar' }, search, teamFilter,
       tagNames.length ? h('div', { class: 'chips', role: 'group', 'aria-label': 'Filtrar por categoria OWASP' }, tagNames.map(function (t) {
         return h('button', { type: 'button', class: 'chip', title: t, 'aria-pressed': String(newsState.tag === t),
           onclick: function () { newsState.tag = newsState.tag === t ? null : t; renderNewsletter(); } },
@@ -225,6 +268,7 @@
       var qq = newsState.q.toLowerCase();
       var list = items.filter(function (it) {
         if (newsState.group && it.group !== newsState.group) return false;
+        if (newsState.team && it.team !== newsState.team) return false;
         if (newsState.tag && (it.tags || []).indexOf(newsState.tag) < 0) return false;
         if (qq && (it.title + ' ' + it.summary + ' ' + it.source).toLowerCase().indexOf(qq) < 0) return false;
         return true;
@@ -238,7 +282,7 @@
       if (more.length) listHost.appendChild(h('section', { class: 'more-news' },
         h('h2', { text: 'Mais nesta edição' }),
         h('ul', null, more.map(function (it) {
-          return h('li', null, h('span', { class: 'kick g-' + it.group, text: groupShort(it.group, groups[it.group]) }), link(it.link, it.title, 'more-title'),
+          return h('li', null, h('span', { class: 'kick g-' + it.group }, groupShort(it.group, groups[it.group]), teamBadge(it)), link(it.link, it.title, 'more-title'),
             h('span', { class: 'muted small', text: ' — ' + it.source }));
         }))));
     }
@@ -264,8 +308,58 @@
       var first = m[1].split(',')[0].replace(/\s+et al\.?$/, '').trim();
       authors = first + (/,|et al/.test(m[1]) ? ' et al.' : '');
     }
-    var p = summary ? h('p', { class: 'summary', title: 'Clique para expandir' }, summary) : null;
-    if (p) p.addEventListener('click', function () { p.classList.toggle('open'); });
+    var p = summary ? h('p', { class: 'summary', title: 'Clique para expandir ou recolher' }, summary) : null;
+    var expBtn = null;
+    if (p) {
+      var expTxt = h('span', { class: 'exp-txt', text: 'Ler resumo' });
+      var expIcon = h('span', { class: 'exp-icon', 'aria-hidden': 'true', text: '▾' });
+      expBtn = h('button', {
+        type: 'button',
+        class: 'expand-btn',
+        'aria-expanded': 'false',
+        'aria-label': 'Expandir ou recolher resumo',
+        onclick: function (e) {
+          e.stopPropagation();
+          toggleSummary();
+        }
+      }, expTxt, expIcon);
+
+      function toggleSummary() {
+        var open = p.classList.toggle('open');
+        expBtn.setAttribute('aria-expanded', String(open));
+        expTxt.textContent = open ? 'Recolher resumo' : 'Ler resumo';
+        expIcon.textContent = open ? '▴' : '▾';
+      }
+      p.addEventListener('click', toggleSummary);
+    }
+
+    var copyBtn = h('button', {
+      type: 'button',
+      class: 'copy-btn',
+      title: 'Copiar citação em Markdown',
+      'aria-label': 'Copiar citação da notícia',
+      onclick: function (e) {
+        e.stopPropagation();
+        var tagStr = (it.tags && it.tags.length) ? ' [' + it.tags.map(shortTag).join(', ') + ']' : '';
+        var pub = it.published ? ' (' + fmtDate(it.published, { day: '2-digit', month: 'short', year: 'numeric' }) + ')' : '';
+        var citation = '[' + it.title + '](' + it.link + ') — ' + it.source + pub + tagStr;
+        copyText(citation, function () {
+          copyBtn.classList.add('copied');
+          var txt = copyBtn.querySelector('.copy-txt');
+          if (txt) txt.textContent = 'Copiado!';
+          setTimeout(function () {
+            copyBtn.classList.remove('copied');
+            if (txt) txt.textContent = 'Copiar';
+          }, 2000);
+        });
+      }
+    },
+      s('svg', { class: 'copy-icon', viewBox: '0 0 16 16', width: '12', height: '12', 'aria-hidden': 'true', focusable: 'false' },
+        s('path', { fill: 'currentColor', d: 'M4 2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 4a1 1 0 0 0-1 1v9a2 2 0 0 0 2 2h8a1 1 0 0 0 1-1v-1H3a1 1 0 0 1-1-1V4H2Z' })
+      ),
+      h('span', { class: 'copy-txt', text: 'Copiar' })
+    );
+
     var Tag = size === 'lead' ? 'h2' : 'h3';
     var media = MEDIA_SIZES[size] ? (newsImage(it) ? photo(it) : cover(it, groups)) : null;
     return h('article', { class: 'block b-' + size + ' g-' + it.group + (media ? ' has-media' : '') },
@@ -274,14 +368,17 @@
         h('div', { class: 'kick' },
           size === 'lead' ? h('span', { class: 'lead-flag', text: 'Manchete' }) : null,
           h('span', { text: groupShort(it.group, groups[it.group]) }),
-          (it.tags || []).slice(0, size === 'lead' ? 3 : 1).map(function (t) { return h('span', { class: 'tag', title: t, text: shortTag(t) }); })),
+          (it.tags || []).slice(0, size === 'lead' ? 3 : 1).map(function (t) { return h('span', { class: 'tag', title: t, text: shortTag(t) }); }),
+          teamBadge(it)),
         h(Tag, { class: 'block-title' }, link(it.link, it.title)),
         p,
+        expBtn,
         size === 'lead' && safeUrl(it.link) ? h('a', { class: 'read-more', href: it.link, target: '_blank', rel: 'noopener noreferrer', text: 'Ler na íntegra →' }) : null,
         h('div', { class: 'item-meta' },
           h('span', { class: 'src', text: it.source }),
           authors ? h('span', { text: authors }) : null,
-          it.published ? h('span', { text: fmtDate(it.published, { day: 'numeric', month: 'short' }) }) : null)));
+          it.published ? h('span', { text: fmtDate(it.published, { day: 'numeric', month: 'short' }) }) : null,
+          copyBtn)));
   }
 
   // ------------------------------------------------------------ imagens e capas
@@ -383,6 +480,12 @@
           btn.setAttribute('aria-expanded', String(!open));
           detail.hidden = open;
           if (!open && !detail.firstChild) fillRansomDetail(detail, g, labels);
+          if (!open) {
+            try {
+              lastRoutedHash = 'ameacas/' + encodeURIComponent(g.name.toLowerCase().replace(/\s+/g, '-'));
+              history.replaceState(null, '', '#' + lastRoutedHash);
+            } catch (e) {}
+          }
         });
         row.appendChild(btn); row.appendChild(detail);
         ol.appendChild(row);
@@ -514,14 +617,49 @@
   // ------------------------------------------------------------ roteamento
   var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources };
   var rendered = {};
+  var lastRoutedHash = null;
+
   function route() {
-    var v = (location.hash || '#newsletter').slice(1);
+    var raw = (location.hash || '#newsletter').replace(/^#/, '');
+    if (raw === lastRoutedHash) return;
+    lastRoutedHash = raw;
+
+    var parts = raw.split('/');
+    var v = parts[0] || 'newsletter';
+    var sub = parts[1] ? decodeURIComponent(parts[1]) : null;
     if (!views[v]) v = 'newsletter';
+
+    if (v === 'newsletter') {
+      if (sub && NEWS && NEWS.items) {
+        var exists = NEWS.items.some(function (it) { return it.edition === sub; });
+        if (exists && newsState.edition !== sub) {
+          newsState.edition = sub;
+          rendered.newsletter = false;
+        }
+      }
+    }
+
     Object.keys(views).forEach(function (k) { document.getElementById('view-' + k).hidden = k !== v; });
     document.querySelectorAll('.tabs a').forEach(function (a) {
       if (a.getAttribute('data-view') === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
     if (!rendered[v]) { views[v](); rendered[v] = true; }
+
+    if (v === 'ameacas' && sub) {
+      setTimeout(function () {
+        var target = sub.toLowerCase().replace(/-/g, ' ');
+        var rows = document.querySelectorAll('.rank-row');
+        for (var i = 0; i < rows.length; i++) {
+          var nameEl = rows[i].querySelector('.rank-name');
+          if (nameEl && nameEl.textContent.trim().toLowerCase() === target) {
+            var btn = rows[i].querySelector('.rank-btn');
+            if (btn && btn.getAttribute('aria-expanded') !== 'true') btn.click();
+            rows[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
+            break;
+          }
+        }
+      }, 100);
+    }
     hideTip();
   }
   window.addEventListener('hashchange', route);
