@@ -745,3 +745,4 @@
 {"id":"d23458131d3bf990","discovered":"2026-11-17T02:15:19Z","group":"vortex","victim":"","sector":null,"country":null,"first_seen":"2026-11-17"}
 {"id":"5d2026ab5bc259a6","discovered":"2026-11-17T04:14:26Z","group":"chaos","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-11-17"}
 {"id":"2d687ac755c3bbcb","discovered":"2026-11-17T04:14:25Z","group":"chaos","victim":"","sector":"Energia/Utilities","country":null,"first_seen":"2026-11-17"}
+{"id":"168a6d7ad91f1268","discovered":"2026-11-17T08:15:22Z","group":"black x","victim":"","sector":null,"country":null,"first_seen":"2026-11-17"}
