@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"testing"
 )
@@ -78,5 +79,18 @@ func TestReadJSONMissingAndBOM(t *testing.T) {
 	os.WriteFile(p, []byte("\xef\xbb\xbf[1,2]"), 0o644)
 	if err := ReadJSON(p, &v); err != nil || len(v) != 2 {
 		t.Errorf("BOM do PowerShell 5.1 deveria ser aceito: %v %v", err, v)
+	}
+}
+
+func TestWriteLegivelPorTodos(t *testing.T) {
+	if runtime.GOOS == "windows" {
+		t.Skip("permissões Unix")
+	}
+	p := filepath.Join(t.TempDir(), "x.json")
+	if err := WriteJSON(p, map[string]int{"a": 1}); err != nil {
+		t.Fatal(err)
+	}
+	if st, err := os.Stat(p); err != nil || st.Mode().Perm() != 0o644 {
+		t.Fatalf("permissão: %v %v", st.Mode().Perm(), err)
 	}
 }

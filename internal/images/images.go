@@ -162,6 +162,10 @@ func Save(ctx context.Context, g Getter, srcURL, dir string, l Limits) (string, 
 		os.Remove(tmp.Name())
 		return "", err
 	}
+	if err := os.Chmod(tmp.Name(), 0o644); err != nil { // CreateTemp cria com 0600; o site publica estes arquivos
+		os.Remove(tmp.Name())
+		return "", err
+	}
 	if err := os.Rename(tmp.Name(), filepath.Join(dir, name)); err != nil {
 		os.Remove(tmp.Name())
 		return "", err
