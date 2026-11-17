@@ -5,7 +5,10 @@
 
 .DESCRIPTION
   Padrão: de hora em hora (a partir da próxima hora cheia). Com -Daily, uma vez por dia no horário -At.
-  - Sem janela: usa "conhost --headless" (Windows 11) para o PowerShell não piscar na tela a cada execução.
+  - Motor: se existir bin\sume-task.exe (build sem console:
+      go build -ldflags "-H=windowsgui" -o bin\sume-task.exe .\cmd\sume)
+    a tarefa chama "sume-task run" direto — sem PowerShell e sem janela. Sem ele (ou com -PowerShell),
+    roda o Run-Hub.ps1 via "conhost --headless" (Windows 11), que também não pisca na tela.
   - Sem sobreposição: se uma execução ainda estiver rodando, a seguinte é ignorada (MultipleInstances=IgnoreNew).
   - StartWhenAvailable: se o PC estava desligado/dormindo no horário, roda assim que voltar.
 
@@ -22,6 +25,7 @@ param(
   [string]$At = '08:00',
   [string]$TaskName = 'Sume-Security-HUB Digest',
   [switch]$NoCommit,          # padrão: commita e faz push só dos dados a cada execução (ver Run-Hub.ps1)
+  [switch]$PowerShell,        # força o Run-Hub.ps1 mesmo com bin\sume-task.exe presente
   [switch]$Unregister
 )
 $ErrorActionPreference = 'Stop'
@@ -38,11 +42,18 @@ $log    = Join-Path $here 'state\last-run.log'
 
 $runArgs = if ($NoCommit) { '' } else { ' -Commit' }
 $psArgs  = "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command `"& '$script'$runArgs *> '$log'`""
+$goExe   = Join-Path (Split-Path $here) 'bin\sume-task.exe'
+$goArgs  = if ($NoCommit) { '' } else { ' -commit' }
 $conhost = Join-Path $env:SystemRoot 'System32\conhost.exe'
-if (Test-Path $conhost) {
+if (-not $PowerShell -and (Test-Path $goExe)) {
+  $action = New-ScheduledTaskAction -Execute $goExe -Argument "run$goArgs -log `"$log`"" -WorkingDirectory (Split-Path $here)
+  $motor  = 'sume-task.exe (Go)'
+} elseif (Test-Path $conhost) {
   $action = New-ScheduledTaskAction -Execute $conhost -Argument "--headless powershell.exe $psArgs" -WorkingDirectory $here
+  $motor  = 'Run-Hub.ps1 (PowerShell)'
 } else {
   $action = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $psArgs -WorkingDirectory $here
+  $motor  = 'Run-Hub.ps1 (PowerShell)'
 }
 
 if ($Daily) {
@@ -58,4 +69,4 @@ $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatt
 
 Register-ScheduledTask -TaskName $TaskName -Action $action -Trigger $trigger -Settings $settings `
   -Description "Coletor do Sumé Security HUB (newsletter + grupos de ameaça) — $quando" -Force | Out-Null
-Write-Host "Tarefa '$TaskName' registrada: $quando. Log: $log"
+Write-Host "Tarefa '$TaskName' registrada: $quando, via $motor. Log: $log"

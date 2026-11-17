@@ -3,6 +3,8 @@
 //	sume news                                 coleta, deduplica e grava estado, digest e site/data/news.js
 //	sume news -dry-run -out candidatos.json   só coleta e grava os candidatos, sem tocar em estado/site
 //	sume threats                              ransomware + grupos ATT&CK → site/data/threats.js
+//	sume history                              acumula history/ (JSON Lines por mês, só cresce)
+//	sume run [-commit] [-log arquivo]         as três etapas em processos separados + commit/push só dos dados
 package main
 
 import (
@@ -15,6 +17,7 @@ import (
 
 	"github.com/RodBra/Sume/internal/config"
 	"github.com/RodBra/Sume/internal/fetch"
+	"github.com/RodBra/Sume/internal/history"
 	"github.com/RodBra/Sume/internal/jsonio"
 	"github.com/RodBra/Sume/internal/news"
 	"github.com/RodBra/Sume/internal/teams"
@@ -32,6 +35,16 @@ func main() {
 			fmt.Fprintln(os.Stderr, "erro:", err)
 			os.Exit(1)
 		}
+	case "history":
+		if err := cmdHistory(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "erro:", err)
+			os.Exit(1)
+		}
+	case "run":
+		if err := cmdRun(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "erro:", err)
+			os.Exit(1)
+		}
 	case "news":
 		if err := cmdNews(os.Args[2:]); err != nil {
 			fmt.Fprintln(os.Stderr, "erro:", err)
@@ -45,6 +58,8 @@ func main() {
 func usage() {
 	fmt.Fprintln(os.Stderr, "uso: sume news [-config pilar1-intel/sources.json] [-digests dir] [-state dir] [-site dir] [-lookback 7] [-dry-run -out arquivo.json]")
 	fmt.Fprintln(os.Stderr, "     sume threats [-config pilar1-intel/threats.json] [-state dir] [-site dir] [-refresh-attack] [-posts-file arquivo.json]")
+	fmt.Fprintln(os.Stderr, "     sume history [-state dir] [-site dir] [-history dir] [-threats-config pilar1-intel/threats.json]")
+	fmt.Fprintln(os.Stderr, "     sume run [-root dir] [-commit] [-branch main] [-skip-news] [-skip-threats] [-skip-history] [-log arquivo]")
 	os.Exit(2)
 }
 
@@ -165,5 +180,22 @@ func cmdThreats(args []string) error {
 	for _, f := range sum.Failures {
 		fmt.Println("  falha:", f)
 	}
+	return nil
+}
+
+func cmdHistory(args []string) error {
+	fs := flag.NewFlagSet("history", flag.ExitOnError)
+	state := fs.String("state", filepath.Join("pilar1-intel", "state"), "pasta de estado dos coletores")
+	site := fs.String("site", "site", "pasta do site (lê data/news.js e data/threats.js)")
+	hist := fs.String("history", "history", "pasta do histórico")
+	tcfg := fs.String("threats-config", filepath.Join("pilar1-intel", "threats.json"), "threats.json (showVictimNames)")
+	fs.Parse(args)
+	sum, err := history.Run(history.Options{StateDir: *state, SiteDir: *site, HistoryDir: *hist, ThreatsConfig: *tcfg, Now: time.Now()})
+	if err != nil {
+		return err
+	}
+	fmt.Println("Histórico:", *hist)
+	fmt.Printf("  %-12s +%d registros\n  %-12s +%d registros\n  %-12s +%d registros\n  %-12s retrato de %s\n",
+		"news", sum.News, "ransomware", sum.Ransomware, "mentions", sum.Mentions, "daily", sum.Daily)
 	return nil
 }

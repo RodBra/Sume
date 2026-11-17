@@ -33,7 +33,8 @@ function Invoke-Step([string]$Name, [string]$Script) {
 
 # Migração para Go: newsletter e ameaças rodam pelo executável "sume" quando ele existe (bin/sume[.exe], compilado com
 # "go build -o bin/sume.exe ./cmd/sume"); sem ele, cai no script PowerShell equivalente. Mesmos arquivos de
-# entrada e saída — paridade verificada por tests/parity-news.ps1.
+# entrada e saída — paridade verificada por tests/parity-{news,threats,history}.ps1. A tarefa agendada local usa
+# direto o "sume run" (bin/sume-task.exe, ver Register-IntelTask.ps1); este script segue para o Actions e de fallback.
 function Invoke-GoStep([string]$Name, [string[]]$GoArgs) {
   $log = Join-Path $here "state/$Name.log"
   $sw  = [Diagnostics.Stopwatch]::StartNew()
@@ -61,7 +62,13 @@ if (-not $SkipThreats) {
   } else { Invoke-Step 'threats' 'Collect-Threats.ps1' }
   if (-not $thrOk) { $ok = $false }
 }
-if (-not $SkipHistory) { if (-not (Invoke-Step 'history' 'Update-History.ps1'))  { $ok = $false } }
+if (-not $SkipHistory) {
+  $histOk = if ($sume) {
+    Invoke-GoStep 'history' @('history', '-state', (Join-Path $here 'state'), '-site', (Join-Path $root 'site'),
+                              '-history', (Join-Path $root 'history'), '-threats-config', (Join-Path $here 'threats.json'))
+  } else { Invoke-Step 'history' 'Update-History.ps1' }
+  if (-not $histOk) { $ok = $false }
+}
 
 # ---------------------------------------------------------------- commit automático dos dados
 function Invoke-DataCommit {

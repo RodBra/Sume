@@ -53,6 +53,9 @@ func WriteJSON(path string, v any) error {
 	return writeAtomic(path, b)
 }
 
+// WriteText grava texto já pronto (UTF-8 sem BOM), com a mesma escrita atômica.
+func WriteText(path, s string) error { return writeAtomic(path, []byte(s)) }
+
 var jsIdent = regexp.MustCompile(`^[A-Za-z_$][A-Za-z0-9_$]*$`)
 
 // WriteJS grava "window.<name> = <json>;\n" — funciona em file:// e no GitHub Pages sem servidor.
