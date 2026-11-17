@@ -729,3 +729,9 @@
 {"id":"9d07073afda974eb","discovered":"2026-11-16T21:18:55Z","group":"qilin","victim":"","sector":"Governo","country":null,"first_seen":"2026-11-16"}
 {"id":"6844e0c8d273e68a","discovered":"2026-11-16T22:20:21Z","group":"inc ransom","victim":"","sector":null,"country":null,"first_seen":"2026-11-16"}
 {"id":"922bcb838aae7108","discovered":"2026-11-16T22:20:14Z","group":"aoqin leaks","victim":"","sector":"Financeiro","country":"Arábia Saudita","first_seen":"2026-11-16"}
+{"id":"ecb577b29b879c59","discovered":"2026-11-16T23:36:16Z","group":"the gentlemen","victim":"","sector":"Tecnologia/TI","country":"Argentina","first_seen":"2026-11-17"}
+{"id":"d7c08a1463561ab5","discovered":"2026-11-16T23:16:11Z","group":"panzer","victim":"","sector":null,"country":null,"first_seen":"2026-11-17"}
+{"id":"467812f5d4cabe17","discovered":"2026-11-16T23:16:10Z","group":"panzer","victim":"","sector":"Governo","country":"Malásia","first_seen":"2026-11-17"}
+{"id":"993dea7ec9df568a","discovered":"2026-11-16T23:16:09Z","group":"panzer","victim":"","sector":"Financeiro","country":"Alemanha","first_seen":"2026-11-17"}
+{"id":"28203bcf710f7352","discovered":"2026-11-16T23:16:08Z","group":"panzer","victim":"","sector":"Financeiro","country":"Indonésia","first_seen":"2026-11-17"}
+{"id":"7194ca6f817d506c","discovered":"2026-11-16T23:15:47Z","group":"inc ransom","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-17"}
