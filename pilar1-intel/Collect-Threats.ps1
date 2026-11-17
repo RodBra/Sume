@@ -16,7 +16,8 @@ param(
   [string]$StateDir,
   [string]$SiteDir,
   [int]   $MentionRetentionDays = 120,
-  [switch]$RefreshAttack
+  [switch]$RefreshAttack,
+  [string]$PostsFile   # testes de paridade: lê os posts do RansomLook de um arquivo em vez da API
 )
 
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
@@ -146,7 +147,7 @@ $ransom = $null
 $rTopNames = @()
 try {
   $url   = $cfg.ransomlook.postsUrl -replace '\{days\}', ($Window * 2)
-  $posts = ConvertFrom-JsonSafe (Get-RemoteText $url 120)
+  $posts = if ($PostsFile) { ConvertFrom-JsonSafe (Get-Content $PostsFile -Raw -Encoding UTF8) } else { ConvertFrom-JsonSafe (Get-RemoteText $url 120) }
   $parsed = foreach ($p in $posts) {
     $d = ConvertFrom-RansomLookTime $p.discovered
     if (-not $d -or -not $p.group_name) { continue }

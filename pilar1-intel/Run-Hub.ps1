@@ -31,7 +31,7 @@ function Invoke-Step([string]$Name, [string]$Script) {
   return ($code -eq 0)
 }
 
-# Migração para Go: a newsletter roda pelo executável "sume" quando ele existe (bin/sume[.exe], compilado com
+# Migração para Go: newsletter e ameaças rodam pelo executável "sume" quando ele existe (bin/sume[.exe], compilado com
 # "go build -o bin/sume.exe ./cmd/sume"); sem ele, cai no script PowerShell equivalente. Mesmos arquivos de
 # entrada e saída — paridade verificada por tests/parity-news.ps1.
 function Invoke-GoStep([string]$Name, [string[]]$GoArgs) {
@@ -55,7 +55,12 @@ if (-not $SkipNews) {
   } else { Invoke-Step 'news' 'Collect-Intel.ps1' }
   if (-not $newsOk) { $ok = $false }
 }
-if (-not $SkipThreats) { if (-not (Invoke-Step 'threats' 'Collect-Threats.ps1')) { $ok = $false } }
+if (-not $SkipThreats) {
+  $thrOk = if ($sume) {
+    Invoke-GoStep 'threats' @('threats', '-config', (Join-Path $here 'threats.json'), '-state', (Join-Path $here 'state'), '-site', (Join-Path $root 'site'))
+  } else { Invoke-Step 'threats' 'Collect-Threats.ps1' }
+  if (-not $thrOk) { $ok = $false }
+}
 if (-not $SkipHistory) { if (-not (Invoke-Step 'history' 'Update-History.ps1'))  { $ok = $false } }
 
 # ---------------------------------------------------------------- commit automático dos dados

@@ -85,3 +85,24 @@ func (r *Regex) First(s string) *Match {
 	}
 	return out
 }
+
+// All devolve todas as ocorrências, na ordem (equivale a .Matches(s)).
+func (r *Regex) All(s string) []*Match {
+	if r == nil {
+		return nil
+	}
+	var out []*Match
+	m, err := r.re.FindStringMatch(s)
+	for err == nil && m != nil {
+		x := &Match{Index: m.Index, Length: m.Length, Value: m.String()}
+		for _, g := range m.Groups() {
+			x.Groups = append(x.Groups, g.String())
+		}
+		out = append(out, x)
+		m, err = r.re.FindNextMatch(m)
+	}
+	return out
+}
+
+// Escape escapa um texto literal com as regras do .NET ([regex]::Escape: espaço vira "\ ").
+func Escape(s string) string { return regexp2.Escape(s) }

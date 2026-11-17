@@ -2,6 +2,7 @@
 //
 //	sume news                                 coleta, deduplica e grava estado, digest e site/data/news.js
 //	sume news -dry-run -out candidatos.json   só coleta e grava os candidatos, sem tocar em estado/site
+//	sume threats                              ransomware + grupos ATT&CK → site/data/threats.js
 package main
 
 import (
@@ -18,6 +19,7 @@ import (
 	"github.com/RodBra/Sume/internal/news"
 	"github.com/RodBra/Sume/internal/teams"
 	"github.com/RodBra/Sume/internal/text"
+	"github.com/RodBra/Sume/internal/threats"
 )
 
 func main() {
@@ -25,6 +27,11 @@ func main() {
 		usage()
 	}
 	switch os.Args[1] {
+	case "threats":
+		if err := cmdThreats(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "erro:", err)
+			os.Exit(1)
+		}
 	case "news":
 		if err := cmdNews(os.Args[2:]); err != nil {
 			fmt.Fprintln(os.Stderr, "erro:", err)
@@ -37,6 +44,7 @@ func main() {
 
 func usage() {
 	fmt.Fprintln(os.Stderr, "uso: sume news [-config pilar1-intel/sources.json] [-digests dir] [-state dir] [-site dir] [-lookback 7] [-dry-run -out arquivo.json]")
+	fmt.Fprintln(os.Stderr, "     sume threats [-config pilar1-intel/threats.json] [-state dir] [-site dir] [-refresh-attack] [-posts-file arquivo.json]")
 	os.Exit(2)
 }
 
@@ -125,6 +133,36 @@ func cmdNews(args []string) error {
 		fmt.Printf("  %-45s %s\n", s.Name, s.Value)
 	}
 	for _, f := range res.Failures {
+		fmt.Println("  falha:", f)
+	}
+	return nil
+}
+
+func cmdThreats(args []string) error {
+	fs := flag.NewFlagSet("threats", flag.ExitOnError)
+	cfgPath := fs.String("config", filepath.Join("pilar1-intel", "threats.json"), "caminho do threats.json")
+	state := fs.String("state", filepath.Join("pilar1-intel", "state"), "pasta de estado")
+	site := fs.String("site", "site", "pasta do site (grava data/threats.js)")
+	refresh := fs.Bool("refresh-attack", false, "baixa o MITRE ATT&CK de novo mesmo com cache recente")
+	posts := fs.String("posts-file", "", "lê os posts do RansomLook deste arquivo em vez da API (testes)")
+	fs.Parse(args)
+	cfg, err := threats.LoadConfig(*cfgPath)
+	if err != nil {
+		return err
+	}
+	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Minute)
+	defer cancel()
+	start := time.Now()
+	sum, err := threats.Run(ctx, threats.Options{Config: cfg, StateDir: *state, SiteDir: *site, RefreshAttack: *refresh,
+		PostsFile: *posts, Now: start, GroupPause: 700 * time.Millisecond})
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Threats: %s · %.1fs\n", filepath.Join(*site, "data", "threats.js"), time.Since(start).Seconds())
+	for _, s := range sum.Stats {
+		fmt.Printf("  %-30s %v\n", s.Key, s.Value)
+	}
+	for _, f := range sum.Failures {
 		fmt.Println("  falha:", f)
 	}
 	return nil

@@ -72,3 +72,26 @@ func TestSafeAgainstLocalServer(t *testing.T) {
 		t.Errorf("loop de redirect deveria parar: %v", err)
 	}
 }
+
+// 202 vazio (CDN preparando) e 429 são temporários: Get tenta de novo e entrega a resposta boa.
+func TestGetRetriesTemporary(t *testing.T) {
+	calls := 0
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		calls++
+		if calls == 1 {
+			w.WriteHeader(http.StatusAccepted)
+			return
+		}
+		if calls == 2 {
+			w.Header().Set("Retry-After", "1")
+			w.WriteHeader(http.StatusTooManyRequests)
+			return
+		}
+		w.Write([]byte("<rss/>"))
+	}))
+	defer srv.Close()
+	r, err := Get(context.Background(), srv.URL, 0)
+	if err != nil || string(r.Body) != "<rss/>" || calls != 3 {
+		t.Fatalf("esperava sucesso na 3ª tentativa: calls=%d err=%v", calls, err)
+	}
+}

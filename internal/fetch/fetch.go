@@ -69,9 +69,9 @@ type StatusError struct {
 
 func (e *StatusError) Error() string { return fmt.Sprintf("HTTP %d", e.Code) }
 
-// Temporary: vale tentar de novo.
+// Temporary: vale tentar de novo. 202 = CDN ainda preparando a resposta (vem vazia; visto no feed da Check Point).
 func (e *StatusError) Temporary() bool {
-	return e.Code == 429 || e.Code == 502 || e.Code == 503 || e.Code == 504
+	return e.Code == 202 || e.Code == 429 || e.Code == 502 || e.Code == 503 || e.Code == 504
 }
 
 // PostJSON envia JSON a uma API configurada (ex.: OSV.dev) e devolve o corpo. maxBytes <= 0 → 64 MB.
