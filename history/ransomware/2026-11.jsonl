@@ -772,3 +772,5 @@
 {"id":"a3365502f0718ec9","discovered":"2026-11-17T17:15:20Z","group":"brain cipher","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-11-17"}
 {"id":"730ad475bdb9e124","discovered":"2026-11-17T17:15:19Z","group":"brain cipher","victim":"","sector":null,"country":null,"first_seen":"2026-11-17"}
 {"id":"1cb674baba1e095c","discovered":"2026-11-17T17:15:17Z","group":"aoqin leaks","victim":"","sector":"Construção","country":"EUA","first_seen":"2026-11-17"}
+{"id":"52aef91f764acb67","discovered":"2026-11-17T18:19:49Z","group":"curious worm","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-11-17"}
+{"id":"c47756a21d2b52aa","discovered":"2026-11-17T18:19:44Z","group":"aoqin leaks","victim":"","sector":"Defesa","country":"EUA","first_seen":"2026-11-17"}

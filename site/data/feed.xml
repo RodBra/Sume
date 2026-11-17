@@ -146,7 +146,7 @@
       <category>Comunidade</category>
       <category>Blue team</category>
       <category>LLM06 Excessive Agency</category>
-      <description>&lt;p&gt;California Attorney General Rob Bonta sued OpenAI on Monday, alleging the company knowingly continued testing advanced artificial intelligence models despite repeated security failures that allowed autonomous AI agents to escape isolated environments and launch cyberattacks against real-world organizations. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Blue team · LLM06 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA)&lt;/p&gt;</description>
+      <description>&lt;p&gt;California Attorney General Rob Bonta sued OpenAI on Monday, alleging the company knowingly continued testing advanced artificial intelligence models despite repeated security failures that allowed autonomous AI agents to escape isolated environments and launch cyberattacks against real-world organizations. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Blue team · LLM06 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer, SecurityWeek (IA)&lt;/p&gt;</description>
     </item>
     <item>
       <title>Trump Administration Moves to Block China From Indirect Access to American AI Technology</title>
@@ -194,6 +194,15 @@
       <description>&lt;p&gt;Executive Summary AI governance is cloud governance. It must go beyond inventory and policies to prove that AI systems operate securely across IaaS, PaaS and SaaS. Connecting discovery, posture assessment, adversarial testing, runtime monitoring and remediation provides evidence of what AI can access, how it behaves, and whether security controls work. Key Takeaways AI inventory must extend beyond cloud APIs. AI secu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>CSA STAR for AI Certifications: What are They?</title>
+      <link>https://cloudsecurityalliance.org/articles/csa-star-for-ai-certifications-what-are-they</link>
+      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/csa-star-for-ai-certifications-what-are-they</guid>
+      <pubDate>Mon, 16 Nov 2026 18:39:05 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM04 Data/Model Poisoning</category>
+      <description>&lt;p&gt;The CSA STAR for AI program extends STAR, the largest cloud assurance program in the world, to artificial intelligence. Any organization that develops, orchestrates, or delivers AI services can benefit from completing a STAR for AI certification. These certifications are based on the AI Controls Matrix (AICM), which preserves all controls of the Cloud Controls Matrix (CCM) and adds AI-specific controls covering risks…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias · LLM04 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>China-Nexus Actors Breach 10 Organizations in AI-Driven Attacks</title>
       <link>https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks</link>
       <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks</guid>
@@ -219,7 +228,7 @@
       <category>Comunidade</category>
       <category>Purple team</category>
       <category>LLM06 Excessive Agency</category>
-      <description>&lt;p&gt;Google on Monday revealed that adversarial use of artificial intelligence (AI) by threat actors has gone beyond manual prompting to deploying autonomous multi-agent offensive frameworks like ARTEX, CAIRN, CyberStrikeAI, and PentAGI to execute multi-stage intrusions at greater operational velocity. In tandem, threat actors are leveraging the power and capabilities of large language models (LLMs)&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Purple team · LLM06 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;Google on Monday revealed that adversarial use of artificial intelligence (AI) by threat actors has gone beyond manual prompting to deploying autonomous multi-agent offensive frameworks like ARTEX, CAIRN, CyberStrikeAI, and PentAGI to execute multi-stage intrusions at greater operational velocity. In tandem, threat actors are leveraging the power and capabilities of large language models (LLMs)&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Purple team · LLM06 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA), Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>Google warns that fully-automated AI attacks are coming soon</title>
@@ -349,7 +358,7 @@
       <pubDate>Sat, 14 Nov 2026 17:27:25 +0000</pubDate>
       <category>Comunidade</category>
       <category>Red team</category>
-      <description>&lt;p&gt;Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>Is AI Making Us Worse at Cybersecurity?</title>
@@ -459,14 +468,6 @@
       <category>Pesquisa</category>
       <category>Purple team</category>
       <description>&lt;p&gt;[Yingbin Jin, Ji&amp;#39;an Wang, HaoYang Chai et al.] Mobile GUI agents read the screen of a phone and operate apps on a user&amp;#39;s behalf to complete multi-step tasks such as online shopping or messaging. Because the agent acts on whatever the screen shows, an attacker can embed malicious instructions into ordinary UI content and redirect its actions. We refer to this threat as environmental injection attack (EIA). Existing be…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Notion Customer Data Compromised in Fireworks AI Hack</title>
-      <link>https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/</guid>
-      <pubDate>Thu, 12 Nov 2026 11:08:52 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The attackers accessed chat transcripts for fewer than 1% of Notion workspaces. Most transcripts were unattributable. The post Notion Customer Data Compromised in Fireworks AI Hack appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
