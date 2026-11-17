@@ -747,3 +747,5 @@
 {"id":"2d687ac755c3bbcb","discovered":"2026-11-17T04:14:25Z","group":"chaos","victim":"","sector":"Energia/Utilities","country":null,"first_seen":"2026-11-17"}
 {"id":"168a6d7ad91f1268","discovered":"2026-11-17T08:15:22Z","group":"black x","victim":"","sector":null,"country":null,"first_seen":"2026-11-17"}
 {"id":"3580b02eb0ad53a1","discovered":"2026-11-17T09:15:14Z","group":"aurora","victim":"","sector":"Construção","country":"Itália","first_seen":"2026-11-17"}
+{"id":"65cc469204d7c1e3","discovered":"2026-11-17T13:15:26Z","group":"rhysida","victim":"","sector":"Tecnologia/TI","country":"Índia","first_seen":"2026-11-17"}
+{"id":"b3957b9213df3eec","discovered":"2026-11-17T13:14:55Z","group":"akira","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-17"}
