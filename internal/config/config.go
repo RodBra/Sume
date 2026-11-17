@@ -81,6 +81,12 @@ type Images struct {
 	SkipPatterns []string `json:"skipPatterns"`
 }
 
+// Feed é o bloco "feed" (RSS do próprio site).
+type Feed struct {
+	SiteURL string `json:"siteUrl"`
+	Items   int    `json:"items"`
+}
+
 // Sources é o sources.json inteiro.
 type Sources struct {
 	Keywords     []string     `json:"keywords"`
@@ -90,6 +96,7 @@ type Sources struct {
 	Sources      []Source     `json:"sources"`
 	Teams        teams.Config `json:"teams"`
 	Images       *Images      `json:"images"`
+	Feed         *Feed        `json:"feed"`
 }
 
 // LoadSources lê e valida o arquivo.

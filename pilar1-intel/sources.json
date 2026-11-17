@@ -122,5 +122,10 @@
     "minWidth": 320,
     "maxWidth": 960,
     "skipPatterns": ["social-share", "/logo", "logo.", "default-", "placeholder", "avatar", "gravatar", "favicon", "/emoji/", "sprite"]
+  },
+  "feed": {
+    "_comment": "Feed RSS 2.0 do próprio Sumé (site/data/feed.xml), gerado do arquivo a cada execução. siteUrl = endereço público do site (com / no fim); items = quantas notícias entram (histórias repetidas viram 1).",
+    "siteUrl": "https://rodbra.github.io/Sume/",
+    "items": 50
   }
 }

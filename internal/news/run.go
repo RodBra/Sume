@@ -1,7 +1,7 @@
 package news
 
 // run.go: a parte de gravação do coletor — deduplicação (seen.json), arquivo de edições (news-archive.json),
-// time, histórias repetidas, digest do dia (.md) e dados do site (site/data/news.js).
+// time, histórias repetidas, digest do dia (.md), dados do site (site/data/news.js) e feed RSS (site/data/feed.xml).
 // Port da segunda metade de pilar1-intel/Collect-Intel.ps1, tag ps-final; formatos de arquivo idênticos.
 
 import (
@@ -244,6 +244,11 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 	}
 	if err := jsonio.WriteJS(filepath.Join(o.SiteDir, "data", "news.js"), "HUB_NEWS", site); err != nil {
 		return nil, err
+	}
+	if f := o.Config.Feed; f != nil {
+		if err := WriteRSS(o.SiteDir, archive, FeedOptions{SiteURL: f.SiteURL, Items: f.Items}); err != nil {
+			return nil, fmt.Errorf("feed.xml: %w", err)
+		}
 	}
 	return &Summary{Fresh: len(fresh), DigestFile: digestFile, Stats: stats, Failures: res.Failures}, nil
 }

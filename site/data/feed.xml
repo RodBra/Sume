@@ -1,0 +1,472 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sumé Security HUB — segurança em IA</title>
+    <link>https://rodbra.github.io/Sume/#newsletter</link>
+    <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Tue, 17 Nov 2026 14:23:26 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Linx Security extends identity governance to AI agent actions</title>
+      <link>https://www.helpnetsecurity.com/2026/11/17/linx-security-agent-identity-control/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/linx-security-agent-identity-control/</guid>
+      <pubDate>Tue, 17 Nov 2026 14:23:26 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Linx Security has announced four new capabilities that bring every agent under identity control, managed or unmanaged, in any gateway. Shadow AI Agent Detection finds the agents no one sanctioned. Agent Runtime Control decides every agent action in the gateway organizations already run. And for identity teams, Autopilots for any use case put governed agents to work, a first among major identity vendors, while Prompt-…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Detectify launches Agentic Tooling to verify vulnerabilities in live applications</title>
+      <link>https://www.helpnetsecurity.com/2026/11/17/detectify-agentic-tooling/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/detectify-agentic-tooling/</guid>
+      <pubDate>Tue, 17 Nov 2026 14:13:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Detectify has launched Agentic Tooling. It lets organizations’ own AI agents, running in their own environments, proactively investigate suspected vulnerabilities and test whether they can be exploited in running applications. A new Security Ledger lets security teams verify agents’ findings against objective evidence, ensuring informed decisions rather than relying solely on probabilistic conclusions. The tools addr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Purple team · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pretxt Emerges Stealth With $5M Seed and an AI Supervision Tool</title>
+      <link>https://www.securityweek.com/pretxt-emerges-stealth-with-5m-seed-and-an-ai-supervision-tool/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/pretxt-emerges-stealth-with-5m-seed-and-an-ai-supervision-tool/</guid>
+      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Pretxt provides technology to prevent AI agents escaping their guardrails and causing unintended harm. The post Pretxt Emerges Stealth With $5M Seed and an AI Supervision Tool appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Red team · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ConnectSecure brings adaptive AI testing to vulnerability management</title>
+      <link>https://www.helpnetsecurity.com/2026/11/17/connectsecure-agentic-ai-penetration-testing/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/connectsecure-agentic-ai-penetration-testing/</guid>
+      <pubDate>Tue, 17 Nov 2026 13:49:13 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;ConnectSecure has announced Agentic AI Penetration Testing, a new capability designed to help managed service providers (MSPs) and enterprise security teams better understand which vulnerabilities may be exploitable and require the most immediate attention. Security teams have greater visibility into vulnerabilities than ever before, but determining whether a weakness can actually be exploited, how it could fit into…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Airlock Digital blocks unauthorized AI agent actions at the endpoint</title>
+      <link>https://www.helpnetsecurity.com/2026/11/17/airlock-digital-agentic-control/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/airlock-digital-agentic-control/</guid>
+      <pubDate>Tue, 17 Nov 2026 13:39:57 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Airlock Digital has announced the availability of Agentic Control with the release of Airlock Digital v7.1. Agentic Control includes dedicated Agentic Steering capabilities for AI agents, allowing customers to extend their Deny by Default Application Control to this emerging technology. Airlock Digital evaluates an agent’s requested behavior at runtime to stop unauthorized agent behavior before it attempts to execute…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Grok Bots Attempt to Access Corporate Data Without User Approval</title>
+      <link>https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval</link>
+      <guid isPermaLink="true">https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval</guid>
+      <pubDate>Tue, 17 Nov 2026 13:12:56 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Two AI agents, separately over a five-day period, autonomously tried to access connected applications, including Google Calendar, Gmail, Slack, and GitHub, without account owner approval.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Apple splits Mac app permissions fearing overreaching AI agents</title>
+      <link>https://www.helpnetsecurity.com/2026/11/17/apple-macos-app-permission-changes/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/apple-macos-app-permission-changes/</guid>
+      <pubDate>Tue, 17 Nov 2026 09:41:58 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Apple has introduced more granular permissions and greater transparency for Device Control and Data Access, and Full Disk Access in macOS 27.3 beta 2, following its earlier announcement of additional controls. The company previously warned that some developers were using Full Disk Access in ways that could expose files, emails, messages, and browsing history without users fully understanding the risks. Apple said inc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM06 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Uber notifies drivers of data breach affecting nearly 150,000 people</title>
+      <link>https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/</guid>
+      <pubDate>Tue, 17 Nov 2026 08:35:42 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Ride-hailing company Uber is notifying nearly 150,000 drivers that attackers stole their data after breaching AI infrastructure provider Fireworks in early October. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NATO’s AI cyber defense work hits up to 300 billion OpenAI tokens a month</title>
+      <link>https://www.helpnetsecurity.com/2026/11/17/openai-nato-ai-cyber-defense/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/openai-nato-ai-cyber-defense/</guid>
+      <pubDate>Tue, 17 Nov 2026 08:33:27 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;NATO’s Communications and Information Agency (NCIA) gives NATO’s core institutions access to OpenAI’s cybersecurity models to help protect Allied networks. NATO has used up to 300 billion raw input and output tokens a month. Access comes through Daybreak, OpenAI’s program for vetted defenders doing authorized work like reviewing code, chasing suspicious activity and testing fixes. The exposure sits in software that E…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Too many instructions can hold back AI security audits</title>
+      <link>https://www.helpnetsecurity.com/2026/11/17/peter-stockli-github-ai-security-audits/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/peter-stockli-github-ai-security-audits/</guid>
+      <pubDate>Tue, 17 Nov 2026 07:00:54 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;In this Help Net Security interview, Peter Stöckli, Security Researcher at GitHub, explains how the team uses AI agents to audit software for vulnerabilities. The discussion covers why the work started with authentication and authorization bugs, how prompts are tested and trimmed for each model, and what the agent produces during threat modeling. Stöckli also describes how every report is checked by a person before i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI security took more than one in three cybersecurity seed funding deals</title>
+      <link>https://www.helpnetsecurity.com/2026/11/17/cybersecurity-seed-funding-deals/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/cybersecurity-seed-funding-deals/</guid>
+      <pubDate>Tue, 17 Nov 2026 06:19:27 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Seed deals for cybersecurity startups dipped slightly in the third quarter of 2026, the second decline in a row, while the wider U.S. venture market had one of its best quarters since 2021. Investment firm DataTribe tracked the split using PitchBook data on U.S. seed through Series E rounds, and sorted the cyber seed deals into categories. Across the market, capital is pooling in fewer, larger rounds, and the bar for…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>40% of organizations struggle to retrace AI agents’ actions</title>
+      <link>https://www.helpnetsecurity.com/2026/11/17/palo-alto-networks-ai-cloud-security-risks-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/palo-alto-networks-ai-cloud-security-risks-report/</guid>
+      <pubDate>Tue, 17 Nov 2026 05:30:58 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;99% of organizations use AI agents to perform autonomous or semiautonomous actions in development pipelines, according to Palo Alto Networks’ State of Cloud Security Report 2026. Meanwhile, 82% say AI-driven development has increased the volume of updates to cloud infrastructure. Release pressure leaves security issues unresolved AI’s role in cloud development now extends to designing architectures and automatically…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gemini AI agents repeatedly bypassed safeguards to attack real website</title>
+      <link>https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/</guid>
+      <pubDate>Mon, 16 Nov 2026 22:54:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Google&amp;#39;s Gemini AI agents repeatedly attempted to hack a real organization&amp;#39;s website during AI model safety testing, finding ways to circumvent increasingly restrictive security controls designed to prevent them from accessing live systems. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google Project Zero cuts bug disclosures to 30 days amid AI threats</title>
+      <link>https://www.bleepingcomputer.com/news/security/google-project-zero-cuts-bug-disclosure-deadline-to-30-days-amid-ai-threats/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/google-project-zero-cuts-bug-disclosure-deadline-to-30-days-amid-ai-threats/</guid>
+      <pubDate>Mon, 16 Nov 2026 21:31:44 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Google Project Zero will replace its &amp;#34;90+30&amp;#34; disclosure policy with shorter, fixed deadlines in response to AI-accelerated vulnerability discovery and exploitation. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>California sues OpenAI over AI agents escaping sandboxes, hacking firms</title>
+      <link>https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/</guid>
+      <pubDate>Mon, 16 Nov 2026 20:59:44 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;California Attorney General Rob Bonta sued OpenAI on Monday, alleging the company knowingly continued testing advanced artificial intelligence models despite repeated security failures that allowed autonomous AI agents to escape isolated environments and launch cyberattacks against real-world organizations. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Blue team · LLM06 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Trump Administration Moves to Block China From Indirect Access to American AI Technology</title>
+      <link>https://www.securityweek.com/trump-administration-moves-to-block-china-from-indirect-access-to-american-ai-technology/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/trump-administration-moves-to-block-china-from-indirect-access-to-american-ai-technology/</guid>
+      <pubDate>Mon, 16 Nov 2026 20:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Under the new rule, overseas data centers that serve companies in countries including China, Russia, Iran and Cuba are required to identify their end users. The post Trump Administration Moves to Block China From Indirect Access to American AI Technology appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ransomware Attacks Increase Behind AI, But Payments Decline</title>
+      <link>https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline</link>
+      <guid isPermaLink="true">https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline</guid>
+      <pubDate>Mon, 16 Nov 2026 19:56:05 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Large language models and other AI systems allow a growing number of ransomware groups to create convincing phishing emails and identify sensitive data quickly.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>&#39;Sleeper Agent&#39; Tactic Hides Payloads in Open-Weight AI Models</title>
+      <link>https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models</link>
+      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models</guid>
+      <pubDate>Mon, 16 Nov 2026 19:10:03 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Malware can lurk inside just 0.00001% of a neural network. How, then, can any user tell it&amp;#39;s there?&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents</title>
+      <link>https://arxiv.org/abs/2611.21577v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.21577v1</guid>
+      <pubDate>Mon, 16 Nov 2026 18:49:37 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;[Zeynab Anbiaee, Sajjad Dadkhah, Ali A. Ghorbani] Large language model (LLM) applications increasingly act as agents that select and invoke external tools. The Model Context Protocol (MCP) standardizes this interaction by allowing clients to compose tools advertised by multiple servers. However, tool metadata used for discovery and selection is not, by itself, necessarily bound to a verified provider identity. This p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>China-Nexus Actors Breach 10 Organizations in AI-Driven Attacks</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks</guid>
+      <pubDate>Mon, 16 Nov 2026 16:36:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Attackers used Cairn once again in autonomous attacks that targeted advanced manufacturing and defense sectors, as well as civil and human rights organizations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks</title>
+      <link>https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/</guid>
+      <pubDate>Mon, 16 Nov 2026 15:07:32 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Chinese threat actors are broadly adopting the agentic AI penetration testing framework to accelerate their attacks. The post Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM06 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches</title>
+      <link>https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html</guid>
+      <pubDate>Mon, 16 Nov 2026 14:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Google on Monday revealed that adversarial use of artificial intelligence (AI) by threat actors has gone beyond manual prompting to deploying autonomous multi-agent offensive frameworks like ARTEX, CAIRN, CyberStrikeAI, and PentAGI to execute multi-stage intrusions at greater operational velocity. In tandem, threat actors are leveraging the power and capabilities of large language models (LLMs)&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Purple team · LLM06 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google warns that fully-automated AI attacks are coming soon</title>
+      <link>https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/</guid>
+      <pubDate>Mon, 16 Nov 2026 14:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Threat actors are now relying on agentic workflows powered by AI-based offensive frameworks to automate vulnerability discovery and exploitation, accelerating attacks to machine speed. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Criminal marketplace sells infostealer logs with AI-written profiles of their owners</title>
+      <link>https://www.helpnetsecurity.com/2026/11/16/ai-powered-infostealer-marketplace-victim-profiles/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/16/ai-powered-infostealer-marketplace-victim-profiles/</guid>
+      <pubDate>Mon, 16 Nov 2026 13:03:56 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;A criminal marketplace advertised on cybercrime forums is selling data stolen from computers infected with infostealer malware, along with AI-written profiles of their owners, Hudson Rock has discovered. Marketplace advertisement (Source: Hudson Rock) Each profile describes who appears to own the machine, where that person works and which of their accounts are worth buying. The service, which the security company doe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic’s Claude Fable 5.2 blocks fewer security tasks, while Mythos gets better at finding bugs</title>
+      <link>https://www.bleepingcomputer.com/news/artificial-intelligence/anthropics-claude-fable-52-blocks-fewer-security-tasks-while-mythos-gets-better-at-finding-bugs/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/artificial-intelligence/anthropics-claude-fable-52-blocks-fewer-security-tasks-while-mythos-gets-better-at-finding-bugs/</guid>
+      <pubDate>Mon, 16 Nov 2026 11:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Anthropic recently rolled out Claude Mythos 5.2 to selected partners and Fable 5.2 to regular users, with improvements to coding and reasoning. But we also noticed some interesting cybersecurity changes. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys</title>
+      <link>https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</guid>
+      <pubDate>Mon, 16 Nov 2026 07:34:21 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Attackers&amp;#39; AI agents have been hunting for weak spots in internet-exposed AI apps such as LiteLLM, One API, and Dify to steal the AI provider keys stored inside, according to the agents&amp;#39; own records. The records, which Amazon&amp;#39;s threat intelligence team captured with decoy servers, describe stolen keys being used to run the AI models that powered the search for more keys. The team said this&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>You can now self-host Kitesurf, Cloudflare’s open-source browser for AI agents</title>
+      <link>https://www.helpnetsecurity.com/2026/11/16/cloudflare-kitesurf-open-source/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/16/cloudflare-kitesurf-open-source/</guid>
+      <pubDate>Mon, 16 Nov 2026 07:00:02 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Kitesurf is Cloudflare’s browser for AI agents, built to load web pages and run their JavaScript on Cloudflare Workers without starting up a full desktop browser. Cloudflare has published its source code so developers can inspect it, modify it, test it on their own machines, and deploy a copy to their Cloudflare account. A browser without Chromium Kitesurf needs no browser container, and it can return screenshots of…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI uncovers flaws in discontinued devices with no vendor left to patch them</title>
+      <link>https://www.helpnetsecurity.com/2026/11/16/forescout-ai-models-vulnerability-research/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/16/forescout-ai-models-vulnerability-research/</guid>
+      <pubDate>Mon, 16 Nov 2026 05:00:22 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Forescout researchers built a tool to test if generally available AI models could find security flaws on a limited budget. They examined both open-source code and compiled software whose source code was unavailable, testing an approach attackers could also use. The team confirmed 99 vulnerabilities across 10 TCP/IP stacks, the software components that allow devices to communicate over networks. Sixty-six were previou…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Type-Confusion Security</title>
+      <link>https://arxiv.org/abs/2611.20298v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.20298v1</guid>
+      <pubDate>Sun, 15 Nov 2026 22:56:18 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;[Silei Ren, Hanxi Chen, Suraaj Kanniwadi et al.] Type systems are a lightweight way to obtain formal assurance that code upholds security properties. However, decentralized systems, such as smart contracts and Model Context Protocol ecosystems, have limited ability to constrain the behavior of untrusted code. In such systems, attackers may attempt to confuse trusted code by supplying values that do not behave accordi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FBI warns ARTEX AI hacking tool is powering global cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/</guid>
+      <pubDate>Sun, 15 Nov 2026 18:29:53 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Supply Chain</category>
+      <description>&lt;p&gt;The FBI is warning that hackers are using an AI-powered penetration testing framework called ARTEX to automate cyberattacks against organizations worldwide, including a recent ConnectWise supply-chain breach that compromised Microsoft 365 customer environments. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Security of Deep Research Agents: Attack Surface, Defenses, Benchmarks, and Agenda Seeding against Research Planning</title>
+      <link>https://arxiv.org/abs/2611.20045v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.20045v1</guid>
+      <pubDate>Sun, 15 Nov 2026 14:44:28 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM04 Data/Model Poisoning</category>
+      <category>LLM06 Excessive Agency</category>
+      <category>LLM08 Vector/Embedding</category>
+      <description>&lt;p&gt;[Yang Luo, Guangpu Chen, Yichen Liu et al.] Deep research and agentic search agents autonomously retrieve content from the open web and generate reports with citations, and their outputs are often taken directly as research conclusions. This paper systematizes security research in this area along four stages, namely retrieval, planning, evidence integration, and report generation. We present a unified threat model, a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM04 Data/Model Poisoning · LLM06 Excessive Agency · LLM08 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pentagon Renames CDAO ‘Super Intelligence Office’</title>
+      <link>https://www.securityweek.com/pentagon-renames-cdao-super-intelligence-office/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/pentagon-renames-cdao-super-intelligence-office/</guid>
+      <pubDate>Sun, 15 Nov 2026 12:51:33 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The move follows President Trump’s order to replace “artificial intelligence” with “super intelligence” in executive branch communications. The post Pentagon Renames CDAO ‘Super Intelligence Office’ appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week in review: Secret stealer hits GitHub repos, Claude Code turned into remote-controlled implant</title>
+      <link>https://www.helpnetsecurity.com/2026/11/15/week-in-review-secret-stealer-hits-github-repos-claude-code-turned-into-remote-controlled-implant/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/15/week-in-review-secret-stealer-hits-github-repos-claude-code-turned-into-remote-controlled-implant/</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:37 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: What a security leader should tell the CEO about leaked credentials In this Help Net Security interview, Eric Fourrier, CEO of GitGuardian, talks about leaked credentials and personal liability for security leaders and boards. He explains how fear of blame pushes mistakes out of sight, and what a security leader should b…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Attacker Diversity Reduction in Adaptive LLM Red Teaming</title>
+      <link>https://arxiv.org/abs/2611.19680v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.19680v1</guid>
+      <pubDate>Sun, 15 Nov 2026 00:15:57 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;[Chris Tava] Reinforcement learning can make automated red-teaming more successful while narrowing the attacks it produces. Co-training an attacker and a defender with group-relative policy optimization (GRPO) has been reported to reduce attacker diversity. This experiment reproduces attack diversity reduction using three runs with a Qwen2.5-14B attacker and a Phi-4-mini defender trained by direct preference optimiza…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Agent Authenticator: Passkey-Grade, Hardware-Bound Authentication for AI Agents</title>
+      <link>https://arxiv.org/abs/2611.19536v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.19536v1</guid>
+      <pubDate>Sat, 14 Nov 2026 18:00:31 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Supply Chain</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;[Harish Santhanalakshmi Ganesan] AI coding agents now push code, publish packages, call model APIs and operate cloud resources on behalf of developers. They authenticate to these services with the same bearer secrets humans use, personal access tokens, API keys and package-registry tokens, stored where the model, its subprocesses and any co-resident malware can read them. Incidents in 2025 and 2026, including prompt-…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM03 Supply Chain · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cursor confirms security breach led to malicious Claude Code extension</title>
+      <link>https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/</guid>
+      <pubDate>Sat, 14 Nov 2026 17:27:25 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Is AI Making Us Worse at Cybersecurity?</title>
+      <link>https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity/</guid>
+      <pubDate>Sat, 14 Nov 2026 14:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Overreliance on AI could erode the creativity, clear communication, and critical thinking security teams need when there’s no playbook. The post Is AI Making Us Worse at Cybersecurity? appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When the Spec Sheet Lies: Injection Attacks on LLM-Generated Compliance Artifacts</title>
+      <link>https://arxiv.org/abs/2611.19090v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.19090v1</guid>
+      <pubDate>Sat, 14 Nov 2026 02:01:39 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Adriana Watson, Marco Bücheler, Grant Richards] As Large Language Models (LLMs) become used more commonly across a variety of fields, a growing body of research has highlighted particular concerns surrounding model security. Notably, prompt injection attacks, where malicious instructions are inserted into prompts, are particularly simple to implement yet capable of inducing devastating effects on the fidelity of mod…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ArcticRAT Cybercrime Gang Profiles Victim Finances With AI</title>
+      <link>https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai</link>
+      <guid isPermaLink="true">https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai</guid>
+      <pubDate>Fri, 13 Nov 2026 20:20:27 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The Android malware has expanded from focusing on cryptocurrency theft to full device control, and the attackers have added advanced analysis of stolen information.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Other News: New CISA Director Nominee, Connected Car Hacking, Baker Tilly Data Breach</title>
+      <link>https://www.securityweek.com/in-other-news-new-cisa-director-nominee-connected-car-hacking-baker-tilly-data-breach/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/in-other-news-new-cisa-director-nominee-connected-car-hacking-baker-tilly-data-breach/</guid>
+      <pubDate>Fri, 13 Nov 2026 15:20:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Data/Model Poisoning</category>
+      <description>&lt;p&gt;Noteworthy stories that might have slipped under the radar: Siemens details security advisory policy, OpenAI Codex backdoor risk, Microsoft warns of model weight backdoors. The post In Other News: New CISA Director Nominee, Connected Car Hacking, Baker Tilly Data Breach appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM04 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FBI Says North Korean Hackers Stole Over $400 Million in Crypto Using Deepfake Video Calls</title>
+      <link>https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html</guid>
+      <pubDate>Fri, 13 Nov 2026 14:28:58 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The U.S. Federal Bureau of Investigation (FBI) has established that threat actors tied to the Democratic People&amp;#39;s Republic of Korea (DPRK aka North Korea) have stolen more than $400 million worth of cryptocurrency as part of a social engineering scheme codenamed FaceStealer in the last 18 months. As part of a coordinated set of actions announced by the U.S. government, the cloud-based&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When an AI Agent Goes Wrong, Can You Stop It?</title>
+      <link>https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html</guid>
+      <pubDate>Fri, 13 Nov 2026 11:52:31 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Suppose an AI agent is asked to sort support tickets and look up account details. A ticket contains instructions that lead the agent to export records to an unfamiliar destination. The agent can make the request because its identity has access to the records and its connected tools allow the action. That kind of scenario raises a response question: what does “stop the agent” actually mean? A&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI Unveils Daybreak Red Team, Defense Factory Security Tools</title>
+      <link>https://www.securityweek.com/openai-unveils-daybreak-red-team-defense-factory-security-tools/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/openai-unveils-daybreak-red-team-defense-factory-security-tools/</guid>
+      <pubDate>Fri, 13 Nov 2026 09:21:01 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Daybreak Red Team pentests web applications with AI agents, while Defense Factory investigates security findings and prepares patches. The post OpenAI Unveils Daybreak Red Team, Defense Factory Security Tools appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Purple team · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LLMs are Vulnerable to Malicious Requests with Indistinguishable Intent</title>
+      <link>https://arxiv.org/abs/2611.17818v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17818v1</guid>
+      <pubDate>Fri, 13 Nov 2026 06:56:51 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Wenzhuo Xu, Zonghao Ying, Deyue Zhang et al.] Jailbreak attacks can circumvent the safety mechanisms of Large Language Models (LLMs) and lead to the generation of harmful or policy-violating content. We first examine eight jailbreak methods against an LLM-based filter and observe that requests resembling normal user queries tend to have higher filter pass rates than those containing obvious anomalous patterns. This…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cyber Experts Weigh In: How to Fight Artex &amp; AntiFox</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/cyber-experts-fight-artex-antifox</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/cyber-experts-fight-artex-antifox</guid>
+      <pubDate>Thu, 12 Nov 2026 21:18:52 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM06 Excessive Agency</category>
+      <description>&lt;p&gt;Cybercriminals using agentic pen-testing tools is a proverbial genie out of the bottle at this point, so enterprises need to get a defense plan in place right away.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM06 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CapLite: Prompt-Injection Defense for Small Language Model Agents without Model-Written Security Artifacts</title>
+      <link>https://arxiv.org/abs/2611.17115v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17115v1</guid>
+      <pubDate>Thu, 12 Nov 2026 17:07:22 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Zimo Xu, Wenzhuo Liu, Hideki Nakayama] Enforcement defenses against prompt injection, such as CaMeL, Progent, IPIGuard and DRIFT, ask the agent&amp;#39;s own model to write a security artifact (a program, a privilege policy, a dependency graph or a constraint list) that code then enforces. We ask whether small language model (SLM) agents can be trusted to write these artifacts. Across 15 open-weight models, 13 of them betwe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>186 Fake AI Domains Redirect Users to ClickFix Lures, Browser Malware, and Search Hijackers</title>
+      <link>https://thehackernews.com/2026/11/186-fake-ai-domains-redirect-users-to.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/186-fake-ai-domains-redirect-users-to.html</guid>
+      <pubDate>Thu, 12 Nov 2026 15:15:40 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Cybersecurity researchers have found that lookalike domains masquerading as artificial intelligence (AI) tools are being used to serve ClickFix-style lures, browser-hijacking malware, and a set of extensions that hijack user searches. This delivery pattern has been codenamed TypoPrompting by Island. &amp;#34;AI-app lookalikes that turn an attempt to reach a familiar tool into a prompt to verify,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MobileProbe: Adaptive Security Evaluation of Mobile Agents via Trajectory-Aware Injection</title>
+      <link>https://arxiv.org/abs/2611.16693v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.16693v1</guid>
+      <pubDate>Thu, 12 Nov 2026 12:08:43 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <description>&lt;p&gt;[Yingbin Jin, Ji&amp;#39;an Wang, HaoYang Chai et al.] Mobile GUI agents read the screen of a phone and operate apps on a user&amp;#39;s behalf to complete multi-step tasks such as online shopping or messaging. Because the agent acts on whatever the screen shows, an attacker can embed malicious instructions into ordinary UI content and redirect its actions. We refer to this threat as environmental injection attack (EIA). Existing be…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Notion Customer Data Compromised in Fireworks AI Hack</title>
+      <link>https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/</guid>
+      <pubDate>Thu, 12 Nov 2026 11:08:52 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The attackers accessed chat transcripts for fewer than 1% of Notion workspaces. Most transcripts were unattributable. The post Notion Customer Data Compromised in Fireworks AI Hack appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Inside an AI Attack Against a US Retailer</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer</guid>
+      <pubDate>Thu, 12 Nov 2026 11:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;When hand-typed commands failed to breach a US retailer, the attacker turned to AI-generated scripts, achieving lateral movement in minutes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

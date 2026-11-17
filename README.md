@@ -14,6 +14,8 @@ por coletores em Go (um executável, `sume`) e servidos como um site estático (
   - **Top 10 grupos MITRE ATT&CK** mais citados em notícias e relatórios de threat intel, com
     atribuição, aliases, alvos históricos e as últimas manchetes.
   - Feed de **atividade recente**.
+- **Feed RSS** da newsletter em `site/data/feed.xml` (RSS 2.0, últimas 50 notícias, cada história repetida
+  entra uma vez só). O endereço público do site fica em `sources.json` → `feed.siteUrl`.
 
 ## Rodando localmente
 
@@ -71,7 +73,7 @@ outro navegador: `BROWSER=<caminho> node tests/qa-frontend.mjs`.
 ```
 cmd/sume/                executável: news, threats, history e run (orquestrador + commit dos dados)
 internal/
-  news/                  newsletter de IA → digests/*.md, state/news-archive.json, site/data/news.js
+  news/                  newsletter de IA → digests/*.md, state/news-archive.json, site/data/news.js e feed.xml
   threats/               ransomware + ATT&CK + menções → site/data/threats.js
   history/               base acumulada em history/ (JSON Lines por mês)
   teams/, stories/       lente Red/Blue/Purple e agrupamento de histórias repetidas
@@ -86,7 +88,7 @@ pilar1-intel/
 history/                 histórico acumulado (ver history/README.md)
 site/
   index.html, assets/    interface (HTML/CSS/JS puro, CSP restrita)
-  data/                  dados gerados (window.HUB_NEWS / window.HUB_THREATS)
+  data/                  dados gerados (window.HUB_NEWS / window.HUB_THREATS) e feed.xml
 ```
 
 ## Fontes de dados e licenças

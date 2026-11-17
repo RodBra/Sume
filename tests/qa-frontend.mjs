@@ -34,7 +34,7 @@ if (!BROWSER) { console.error('Nenhum Edge/Chrome encontrado. Defina BROWSER=<ca
 
 // ---------------------------------------------------------------- servidor estático do site/
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
-  '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp',
+  '.json': 'application/json', '.xml': 'application/rss+xml; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp',
   '.woff2': 'font/woff2', '.md': 'text/plain; charset=utf-8', '.txt': 'text/plain; charset=utf-8' };
 const server = createServer((req, res) => {
   const path = decodeURIComponent(new URL(req.url, 'http://x').pathname);
@@ -87,6 +87,14 @@ const OPEN_GROUPS = `[...document.querySelectorAll('#view-ameacas .rank-btn')].f
 
 let b;
 try {
+  // ============================================================ 0. feed RSS (sem navegador)
+  {
+    const r = await fetch(BASE + 'data/feed.xml');
+    const x = await r.text();
+    const n = (x.match(/<item>/g) || []).length;
+    record('feed RSS servido como rss+xml, com itens', (r.ok && /rss\+xml/.test(r.headers.get('content-type')) && /^<\?xml[^>]*\?>\s*<rss version="2.0"/.test(x) && n > 0 && !/<script/i.test(x)) || { status: r.status, type: r.headers.get('content-type'), n });
+  }
+
   // ============================================================ 1. tema (perfil limpo, sistema claro)
   b = await openBrowser();
   await b.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'light' }] });

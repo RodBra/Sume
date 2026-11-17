@@ -12,7 +12,7 @@ if (-not $Root) { $Root = Join-Path (Split-Path $here) 'site' }
 $Root = (Resolve-Path $Root).Path.TrimEnd('\')
 
 $types = @{ '.html'='text/html; charset=utf-8'; '.js'='text/javascript; charset=utf-8'; '.css'='text/css; charset=utf-8';
-            '.json'='application/json; charset=utf-8'; '.svg'='image/svg+xml'; '.png'='image/png'; '.ico'='image/x-icon';
+            '.json'='application/json; charset=utf-8'; '.xml'='application/rss+xml; charset=utf-8'; '.svg'='image/svg+xml'; '.png'='image/png'; '.ico'='image/x-icon';
             '.woff2'='font/woff2'; '.woff'='font/woff'; '.txt'='text/plain; charset=utf-8'; '.md'='text/plain; charset=utf-8' }
 
 $listener = New-Object System.Net.HttpListener
