@@ -1,5 +1,5 @@
 // Package history acumula o histórico do hub em history/ (JSON Lines por mês, só cresce). Port de
-// pilar1-intel/Update-History.ps1, com saída idêntica byte a byte à do Windows PowerShell 5.1:
+// pilar1-intel/Update-History.ps1, tag ps-final, com saída idêntica byte a byte à do Windows PowerShell 5.1:
 //
 //	history/news/AAAA-MM.jsonl        1 linha por notícia (na primeira vez que aparece)
 //	history/ransomware/AAAA-MM.jsonl  1 linha por post em leak site (mês da descoberta)

@@ -2,7 +2,7 @@
 //
 //   - Get: fontes configuradas (feeds, APIs) — confiáveis por configuração; timeout, User-Agent e teto de tamanho.
 //   - Safe: URLs vindas de conteúdo de terceiros (imagens, og:image de páginas). Port endurecido de
-//     Invoke-SafeGet (pilar1-intel/lib/Images.ps1):
+//     Invoke-SafeGet (pilar1-intel/lib/Images.ps1, tag ps-final):
 //     · só https, inclusive em cada redirect (máx. 3);
 //     · o host é resolvido e TODOS os IPs precisam ser públicos; a conexão é feita no IP que foi
 //     verificado — fecha o DNS rebinding que na versão PowerShell era risco aceito;

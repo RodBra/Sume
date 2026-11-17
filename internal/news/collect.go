@@ -1,4 +1,4 @@
-// Package news é o coletor da newsletter. Port de pilar1-intel/Collect-Intel.ps1.
+// Package news é o coletor da newsletter. Port de pilar1-intel/Collect-Intel.ps1, tag ps-final.
 //
 // collect.go: busca as fontes (feeds RSS/Atom, arXiv, CISA KEV, avisos OSV) EM PARALELO, filtra por
 // palavras-chave de IA e marca as tags OWASP. O resultado sai na ordem das fontes no sources.json,

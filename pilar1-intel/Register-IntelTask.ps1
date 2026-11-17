@@ -5,10 +5,8 @@
 
 .DESCRIPTION
   Padrão: de hora em hora (a partir da próxima hora cheia). Com -Daily, uma vez por dia no horário -At.
-  - Motor: se existir bin\sume-task.exe (build sem console:
-      go build -ldflags "-H=windowsgui" -o bin\sume-task.exe .\cmd\sume)
-    a tarefa chama "sume-task run" direto — sem PowerShell e sem janela. Sem ele (ou com -PowerShell),
-    roda o Run-Hub.ps1 via "conhost --headless" (Windows 11), que também não pisca na tela.
+  - A tarefa chama "bin\sume-task.exe run -commit" direto: build do sume sem console (-H=windowsgui), então
+    nada pisca na tela. Se o executável não existir (ou com -Build), compila antes com o Go instalado.
   - Sem sobreposição: se uma execução ainda estiver rodando, a seguinte é ignorada (MultipleInstances=IgnoreNew).
   - StartWhenAvailable: se o PC estava desligado/dormindo no horário, roda assim que voltar.
 
@@ -17,6 +15,7 @@
   .\Register-IntelTask.ps1 -EveryHours 3      # a cada 3 horas
   .\Register-IntelTask.ps1 -Daily -At '08:00' # uma vez por dia
   .\Register-IntelTask.ps1 -NoCommit          # sem commit/push automático dos dados
+  .\Register-IntelTask.ps1 -Build             # recompila o bin\sume-task.exe antes de registrar
   .\Register-IntelTask.ps1 -Unregister
 #>
 param(
@@ -24,8 +23,8 @@ param(
   [switch]$Daily,
   [string]$At = '08:00',
   [string]$TaskName = 'Sume-Security-HUB Digest',
-  [switch]$NoCommit,          # padrão: commita e faz push só dos dados a cada execução (ver Run-Hub.ps1)
-  [switch]$PowerShell,        # força o Run-Hub.ps1 mesmo com bin\sume-task.exe presente
+  [switch]$NoCommit,          # padrão: commita e faz push só dos dados a cada execução (ver "sume run -commit")
+  [switch]$Build,
   [switch]$Unregister
 )
 $ErrorActionPreference = 'Stop'
@@ -36,25 +35,22 @@ if ($Unregister) {
   return
 }
 
-$here   = Split-Path -Parent $MyInvocation.MyCommand.Path
-$script = Join-Path $here 'Run-Hub.ps1'
-$log    = Join-Path $here 'state\last-run.log'
+$here  = Split-Path -Parent $MyInvocation.MyCommand.Path
+$root  = Split-Path $here
+$log   = Join-Path $here 'state\last-run.log'
+$goExe = Join-Path $root 'bin\sume-task.exe'
 
-$runArgs = if ($NoCommit) { '' } else { ' -Commit' }
-$psArgs  = "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command `"& '$script'$runArgs *> '$log'`""
-$goExe   = Join-Path (Split-Path $here) 'bin\sume-task.exe'
-$goArgs  = if ($NoCommit) { '' } else { ' -commit' }
-$conhost = Join-Path $env:SystemRoot 'System32\conhost.exe'
-if (-not $PowerShell -and (Test-Path $goExe)) {
-  $action = New-ScheduledTaskAction -Execute $goExe -Argument "run$goArgs -log `"$log`"" -WorkingDirectory (Split-Path $here)
-  $motor  = 'sume-task.exe (Go)'
-} elseif (Test-Path $conhost) {
-  $action = New-ScheduledTaskAction -Execute $conhost -Argument "--headless powershell.exe $psArgs" -WorkingDirectory $here
-  $motor  = 'Run-Hub.ps1 (PowerShell)'
-} else {
-  $action = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $psArgs -WorkingDirectory $here
-  $motor  = 'Run-Hub.ps1 (PowerShell)'
+if ($Build -or -not (Test-Path $goExe)) {
+  if (-not (Get-Command go -ErrorAction SilentlyContinue)) { throw "bin\sume-task.exe não existe e o Go não está instalado (winget install GoLang.Go)." }
+  Push-Location $root
+  try { & go build -ldflags '-H=windowsgui' -o $goExe ./cmd/sume; if ($LASTEXITCODE -ne 0) { throw "go build falhou (exit $LASTEXITCODE)" } }
+  finally { Pop-Location }
+  Write-Host "Compilado: $goExe"
 }
+
+$goArgs = if ($NoCommit) { '' } else { ' -commit' }
+$action = New-ScheduledTaskAction -Execute $goExe -Argument "run$goArgs -log `"$log`"" -WorkingDirectory $root
+
 
 if ($Daily) {
   $trigger = New-ScheduledTaskTrigger -Daily -At $At
@@ -69,4 +65,4 @@ $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatt
 
 Register-ScheduledTask -TaskName $TaskName -Action $action -Trigger $trigger -Settings $settings `
   -Description "Coletor do Sumé Security HUB (newsletter + grupos de ameaça) — $quando" -Force | Out-Null
-Write-Host "Tarefa '$TaskName' registrada: $quando, via $motor. Log: $log"
+Write-Host "Tarefa '$TaskName' registrada: $quando. Log: $log"

@@ -189,14 +189,14 @@
 
   // ------------------------------------------------------------ NEWSLETTER (primeira página de jornal)
   var newsState = { edition: null, tag: null, group: null, team: null, q: '' };
-  // lente por time: classificação feita no coletor (lib/Teams.ps1, regras em sources.json → teams)
+  // lente por time: classificação feita no coletor (internal/teams, regras em sources.json → teams)
   var TEAMS = { red: 'Red team', blue: 'Blue team', purple: 'Purple team' };
   var TEAM_HINT = { red: 'Ataque: técnicas, exploits, jailbreaks', blue: 'Defesa: detecção, mitigação, hardening', purple: 'Ponte: avaliação, benchmarks, ataque + defesa' };
   function teamBadge(it) { return TEAMS[it.team] ? h('span', { class: 'team-badge t-' + it.team, title: TEAM_HINT[it.team], text: TEAMS[it.team] }) : null; }
 
   // peso editorial: exploração ativa > fonte primária > comunidade > pesquisa; tags OWASP e recência desempatam
   var GROUP_WEIGHT = { kev: 40, advisory: 34, primary: 30, aggregator: 20, research: 10 };
-  // nº de veículos por história na edição atual (campo "story" vem do coletor: lib/Stories.ps1)
+  // nº de veículos por história na edição atual (campo "story" vem do coletor: internal/stories)
   var storySize = {};
   function newsScore(it) {
     var d = parseDate(it.published), age = d ? (Date.now() - d) / 864e5 : 30;
@@ -278,7 +278,7 @@
   function renderNewsletter() {
     var view = document.getElementById('view-newsletter');
     view.textContent = '';
-    if (!NEWS || !NEWS.items) { view.appendChild(h('div', { class: 'card empty', text: 'Sem dados. Rode pilar1-intel/Run-Hub.ps1.' })); return; }
+    if (!NEWS || !NEWS.items) { view.appendChild(h('div', { class: 'card empty', text: 'Sem dados. Rode bin/sume run.' })); return; }
 
     var byEd = {};
     NEWS.items.forEach(function (it) { (byEd[it.edition] = byEd[it.edition] || []).push(it); });
@@ -605,7 +605,7 @@
   function renderThreats() {
     var view = document.getElementById('view-ameacas');
     view.textContent = '';
-    if (!THR) { view.appendChild(h('div', { class: 'card empty', text: 'Sem dados. Rode pilar1-intel/Run-Hub.ps1.' })); return; }
+    if (!THR) { view.appendChild(h('div', { class: 'card empty', text: 'Sem dados. Rode bin/sume run.' })); return; }
     var R = THR.ransomware, A = THR.apt, W = THR.windowDays;
     var labels = daysLabels(THR.windowFrom, W);
 

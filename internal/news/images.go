@@ -1,6 +1,6 @@
 package news
 
-// images.go: passo de imagens da newsletter. Port do bloco "imagens" de pilar1-intel/Collect-Intel.ps1.
+// images.go: passo de imagens da newsletter. Port do bloco "imagens" de pilar1-intel/Collect-Intel.ps1, tag ps-final.
 // As imagens são baixadas pelo coletor e servidas do próprio site (sem hotlink; CSP img-src 'self' intacta).
 
 import (

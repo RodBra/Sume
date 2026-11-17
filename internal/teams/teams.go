@@ -1,4 +1,4 @@
-// Package teams classifica notícias por time (red / blue / purple). Port de pilar1-intel/lib/Teams.ps1.
+// Package teams classifica notícias por time (red / blue / purple). Port de pilar1-intel/lib/Teams.ps1, tag ps-final.
 //
 // Ordem de decisão (o título pesa mais que o resumo):
 //  1. padrão do caderno (ex.: KEV → blue: a ação é aplicar patch)

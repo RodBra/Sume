@@ -2,7 +2,7 @@ package news
 
 // run.go: a parte de gravação do coletor — deduplicação (seen.json), arquivo de edições (news-archive.json),
 // time, histórias repetidas, digest do dia (.md) e dados do site (site/data/news.js).
-// Port da segunda metade de pilar1-intel/Collect-Intel.ps1; formatos de arquivo idênticos.
+// Port da segunda metade de pilar1-intel/Collect-Intel.ps1, tag ps-final; formatos de arquivo idênticos.
 
 import (
 	"context"

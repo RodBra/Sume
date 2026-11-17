@@ -1,4 +1,4 @@
-// Package text: limpeza de texto de terceiros, URLs seguras e datas. Port de partes de pilar1-intel/lib/Common.ps1
+// Package text: limpeza de texto de terceiros, URLs seguras e datas. Port de partes de pilar1-intel/lib/Common.ps1, tag ps-final
 // (Get-CleanText, Get-SafeUrl, ConvertTo-UtcDate, Format-IsoDate, Get-SafeMd), com paridade testada contra o PowerShell.
 package text
 

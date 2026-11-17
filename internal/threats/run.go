@@ -1,7 +1,7 @@
 package threats
 
 // run.go: ransomware (RansomLook), cache do MITRE ATT&CK, menções em notícias e site/data/threats.js.
-// Port de pilar1-intel/Collect-Threats.ps1 — mesmos arquivos e formatos.
+// Port de pilar1-intel/Collect-Threats.ps1, tag ps-final — mesmos arquivos e formatos.
 
 import (
 	"context"

@@ -1,5 +1,5 @@
 // Package stories agrupa a MESMA história publicada por veículos diferentes ("também em…").
-// Port de pilar1-intel/lib/Stories.ps1.
+// Port de pilar1-intel/lib/Stories.ps1, tag ps-final.
 //
 // Similaridade TF-IDF (cosseno) de título (peso 2) + início do resumo (peso 1). Um par é a mesma história quando:
 //   - veículos diferentes (matérias distintas do mesmo veículo costumam ser desdobramentos, não repetição)

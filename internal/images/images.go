@@ -1,4 +1,4 @@
-// Package images baixa, valida e reduz as imagens das notícias. Port de pilar1-intel/lib/Images.ps1
+// Package images baixa, valida e reduz as imagens das notícias. Port de pilar1-intel/lib/Images.ps1, tag ps-final
 // (Get-PageImageUrl, Get-ImageInfo, Resize-ImageBytes, Save-NewsImage) com melhorias:
 //   - redução em Go puro (JPEG, PNG e WebP) — funciona também no Linux do Actions, onde o PowerShell não reduzia;
 //   - limite de pixels antes de decodificar (bomba de descompressão);

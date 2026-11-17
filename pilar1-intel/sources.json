@@ -96,7 +96,7 @@
   ],
 
   "teams": {
-    "_comment": "Lente Red/Blue/Purple (lib/Teams.ps1). Ordem: padrão do caderno → título de resumo (sem time) → título purple → título blue → título red → resumo. Defesa no título vence ataque: paper de defesa sempre cita o ataque que combate. Sem sinal claro = sem time.",
+    "_comment": "Lente Red/Blue/Purple (internal/teams). Ordem: padrão do caderno → título de resumo (sem time) → título purple → título blue → título red → resumo. Defesa no título vence ataque: paper de defesa sempre cita o ataque que combate. Sem sinal claro = sem time.",
     "groupDefaults": { "kev": "blue", "advisory": "blue" },
     "skipTitle": "\\b(week in review|weekly|newsletter|round-?up|announces?|winners?|webinar|podcast|award)\\b",
     "purpleTitle": "\\b(\\w*bench(mark\\w*)?|evaluat(e|es|ed|ing|ion|ions)|assessment|assurance|measur\\w+|SoK|systematization|dataset|safety risks|risk analysis|purple[- ]team\\w*|adversary emulation|threat model\\w*|red[- ]team(ing)? (exercise|assessment|program))\\b",

@@ -3,7 +3,7 @@
 > **Sumé** é a divindade tupi-guarani da sabedoria — o nome dá a cara brasileira e tecnológica ao projeto.
 
 Newsletter diária de **segurança em IA** e painel de **atividade de grupos de ameaça**, gerados
-por coletores em PowerShell e servidos como um site estático (sem backend, sem build).
+por coletores em Go (um executável, `sume`) e servidos como um site estático (sem backend, sem build).
 
 - **Newsletter** — edições diárias com pesquisa (arXiv cs.CR), CISA KEV filtrado para tooling de IA,
   blogs primários (OWASP GenAI, MITRE ATLAS, NVIDIA, CSA…) e agregadores. Cada item é classificado
@@ -15,21 +15,33 @@ por coletores em PowerShell e servidos como um site estático (sem backend, sem 
     atribuição, aliases, alvos históricos e as últimas manchetes.
   - Feed de **atividade recente**.
 
-## Rodando localmente (Windows)
+## Rodando localmente
 
-```powershell
-cd pilar1-intel
-.\Run-Hub.ps1            # coleta tudo e gera site\data\*.js (~1 min)
-.\Serve-Site.ps1         # http://localhost:8787/
-.\Register-IntelTask.ps1 # opcional: agenda de hora em hora (-Daily -At 08:00 p/ 1x ao dia)
+Requer [Go](https://go.dev/dl/) (versão em `go.mod`). Funciona em Windows, Linux e macOS.
+
+```sh
+go build -o bin/sume ./cmd/sume   # no Windows: -o bin\sume.exe
+bin/sume run                      # coleta tudo e gera site/data/*.js (~1 min)
 ```
 
-Requer apenas Windows PowerShell 5.1 (nativo) ou PowerShell 7+ (Linux/macOS). Sem Python, Node ou dependências externas.
+Etapas avulsas: `sume news`, `sume threats` e `sume history` (`sume` sem argumentos lista as opções).
+`sume run -commit` também commita e faz push **só** dos dados (`site/data`, `pilar1-intel/state`,
+`pilar1-intel/digests`, `history`), apenas no `main`.
+
+No Windows há dois atalhos em PowerShell:
+
+```powershell
+.\pilar1-intel\Serve-Site.ps1         # http://localhost:8787/
+.\pilar1-intel\Register-IntelTask.ps1 # agenda de hora em hora (-Daily -At 08:00 p/ 1x ao dia); compila o
+                                      # bin\sume-task.exe (sem console) se faltar, ou com -Build
+```
+
+Os coletores originais em PowerShell foram aposentados; a última versão está na tag `ps-final`.
 
 ## Rodando no GitHub (Actions + Pages)
 
-O workflow [`.github/workflows/hub.yml`](.github/workflows/hub.yml) roda os coletores, commita os
-dados novos (`site/data`, `pilar1-intel/digests`, `pilar1-intel/state`) e publica `site/` no
+O workflow [`.github/workflows/hub.yml`](.github/workflows/hub.yml) compila e testa o `sume`, roda a coleta,
+commita os dados novos (`site/data`, `pilar1-intel/digests`, `pilar1-intel/state`, `history`) e publica `site/` no
 GitHub Pages. **No momento ele só roda manualmente**; para execução de hora em hora,
 descomente o bloco `schedule` no arquivo.
 
@@ -40,10 +52,11 @@ descomente o bloco `schedule` no arquivo.
 Se você também roda localmente, use só um dos dois agendadores (ou dê `git pull` antes de rodar),
 para não divergir o estado de deduplicação.
 
-## Testes do site
+## Testes
 
-```powershell
-node tests/qa-frontend.mjs   # ~45 s; sai com código 1 se algo falhar
+```sh
+go vet ./... && go test ./...  # coletores (também no Actions: .github/workflows/go.yml)
+node tests/qa-frontend.mjs     # site — ~45 s; sai com código 1 se algo falhar
 ```
 
 Abre o site num Edge/Chrome headless (servidor estático próprio, não precisa do `Serve-Site`) e verifica
@@ -56,15 +69,21 @@ outro navegador: `BROWSER=<caminho> node tests/qa-frontend.mjs`.
 ## Estrutura
 
 ```
+cmd/sume/                executável: news, threats, history e run (orquestrador + commit dos dados)
+internal/
+  news/                  newsletter de IA → digests/*.md, state/news-archive.json, site/data/news.js
+  threats/               ransomware + ATT&CK + menções → site/data/threats.js
+  history/               base acumulada em history/ (JSON Lines por mês)
+  teams/, stories/       lente Red/Blue/Purple e agrupamento de histórias repetidas
+  feed/, fetch/, images/ RSS/Atom, HTTP seguro (anti-SSRF), imagens
+  text/, jsonio/, config/, rx/  utilitários
 pilar1-intel/
-  Run-Hub.ps1            orquestra os coletores (chamado pela tarefa agendada)
-  Collect-Intel.ps1      newsletter de IA → digests/*.md, state/news-archive.json, site/data/news.js
-  Collect-Threats.ps1    ransomware + ATT&CK + menções → site/data/threats.js
   sources.json           fontes, keywords e regras OWASP da newsletter
   threats.json           fontes de threat intel, setores, países, aliases e stoplist
-  lib/Common.ps1         parsing RSS/Atom seguro, datas, saída JSON
+  state/, digests/       estado dos coletores e digests diários em Markdown
   Serve-Site.ps1         servidor estático local (só localhost)
   Register-IntelTask.ps1 agendamento no Windows
+history/                 histórico acumulado (ver history/README.md)
 site/
   index.html, assets/    interface (HTML/CSS/JS puro, CSP restrita)
   data/                  dados gerados (window.HUB_NEWS / window.HUB_THREATS)

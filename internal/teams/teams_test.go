@@ -63,7 +63,7 @@ func TestAccuracyLabeled(t *testing.T) {
 	}
 }
 
-// Paridade com o PowerShell: cada notícia do arquivo já tem "team" calculado pelo lib/Teams.ps1.
+// Paridade com o PowerShell: cada notícia do arquivo já tem "team" calculado pelo lib/Teams.ps1 (tag ps-final).
 func TestParityWithPowerShell(t *testing.T) {
 	r := loadRules(t)
 	raw, err := os.ReadFile(filepath.Join("..", "..", "pilar1-intel", "state", "news-archive.json"))

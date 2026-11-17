@@ -1,4 +1,4 @@
-// Package jsonio grava os arquivos de dados do hub. Port de Write-JsonFile / Write-JsData (pilar1-intel/lib/Common.ps1).
+// Package jsonio grava os arquivos de dados do hub. Port de Write-JsonFile / Write-JsData (pilar1-intel/lib/Common.ps1, tag ps-final).
 //
 // Formato: JSON compacto, UTF-8 sem BOM, sem escapar <>& (o site renderiza tudo via textContent; o arquivo é .js
 // carregado por <script src>, nunca interpretado como HTML). Escrita atômica: grava num temporário e renomeia,

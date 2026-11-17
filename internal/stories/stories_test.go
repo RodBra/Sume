@@ -10,7 +10,7 @@ import (
 	"time"
 )
 
-// Paridade com o PowerShell: o arquivo já tem "story" calculado pelo lib/Stories.ps1 (edições recentes).
+// Paridade com o PowerShell: o arquivo já tem "story" calculado pelo lib/Stories.ps1 (tag ps-final) (edições recentes).
 // Compara a PARTIÇÃO (quem está junto de quem) — o id depende do desempate de datas iguais.
 func TestParityWithPowerShell(t *testing.T) {
 	raw, err := os.ReadFile(filepath.Join("..", "..", "pilar1-intel", "state", "news-archive.json"))

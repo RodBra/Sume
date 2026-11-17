@@ -1,4 +1,4 @@
-// Package feed lê RSS e Atom. Port de ConvertFrom-FeedXml / Get-FeedNodeImage (pilar1-intel/lib/Common.ps1),
+// Package feed lê RSS e Atom. Port de ConvertFrom-FeedXml / Get-FeedNodeImage (pilar1-intel/lib/Common.ps1, tag ps-final),
 // com paridade testada contra o PowerShell em snapshots de feeds reais (testdata/).
 //
 // Segurança: o encoding/xml do Go não resolve entidades externas nem DTD (sem XXE); entidades HTML comuns

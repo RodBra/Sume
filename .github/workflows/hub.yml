@@ -42,7 +42,7 @@ jobs:
           go build -o bin/sume ./cmd/sume
 
       # Mesmo orquestrador da tarefa local (newsletter + grupos de ameaça + histórico), sem -commit:
-      # o passo seguinte commita. Fallback em PowerShell: ./pilar1-intel/Run-Hub.ps1 (shell: pwsh).
+      # o passo seguinte commita.
       - name: Coletar (newsletter + grupos de ameaça + histórico)
         if: github.event_name != 'push'
         run: ./bin/sume run

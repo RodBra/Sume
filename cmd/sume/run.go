@@ -1,6 +1,6 @@
 package main
 
-// sume run — port de pilar1-intel/Run-Hub.ps1: roda newsletter, ameaças e histórico, cada etapa num processo
+// sume run — port de pilar1-intel/Run-Hub.ps1 (tag ps-final): roda newsletter, ameaças e histórico, cada etapa num processo
 // separado (o próprio executável com o subcomando) — se uma morrer, as outras rodam do mesmo jeito. Saída de
 // cada etapa em pilar1-intel/state/<etapa>.log. Com -commit, versiona SÓ os dados no git (regras abaixo).
 

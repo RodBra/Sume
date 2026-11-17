@@ -1,4 +1,4 @@
-// Package threats é o coletor de atividade de grupos de ameaça. Port de pilar1-intel/Collect-Threats.ps1.
+// Package threats é o coletor de atividade de grupos de ameaça. Port de pilar1-intel/Collect-Threats.ps1, tag ps-final.
 //
 // classify.go: setor e país das vítimas (heurísticas — o site rotula como estimativa), origem atribuída
 // dos grupos ATT&CK e conversão do horário do RansomLook. Regras em threats.json, com regex do .NET (regexp2).
