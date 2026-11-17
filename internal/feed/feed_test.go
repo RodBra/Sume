@@ -104,3 +104,20 @@ func trunc(s string) string {
 	}
 	return s
 }
+
+// Embrace The Red publica rascunhos com pubDate "ano 0001": é data real (antiga), não ausência — o filtro de
+// janela precisa descartá-los. (O zero do time.Time do Go coincide com essa data; por isso existe HasDate.)
+func TestYearOneDateIsNotMissing(t *testing.T) {
+	items, err := Parse([]byte(`<rss><channel>
+		<item><title></title><link>https://x.example/a</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate></item>
+		<item><title>sem data</title><link>https://x.example/b</link></item></channel></rss>`))
+	if err != nil || len(items) != 2 {
+		t.Fatal(err, len(items))
+	}
+	if !items[0].HasDate {
+		t.Errorf("ano 0001 deveria contar como data presente")
+	}
+	if items[1].HasDate {
+		t.Errorf("item sem pubDate deveria ficar sem data")
+	}
+}

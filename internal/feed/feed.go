@@ -21,7 +21,8 @@ import (
 type Item struct {
 	Title   string
 	Link    string
-	Date    time.Time // zero se ausente/inválida
+	Date    time.Time // válido só se HasDate
+	HasDate bool      // falso se ausente/inválida (um feed pode trazer "ano 0001", que é data real e antiga, não ausência)
 	Summary string    // HTML cru (limpar com text.Clean)
 	Content string    // content:encoded (RSS) / content (Atom), HTML cru
 	Authors []string
@@ -163,11 +164,12 @@ func Parse(data []byte) ([]Item, error) {
 	var out []Item
 	if items := root.find(func(x *node) bool { return x.local == "item" }); len(items) > 0 {
 		for _, i := range items {
-			d, _ := text.ParseDate(i.childText("pubDate", "date", "published", "updated"))
+			d, ok := text.ParseDate(i.childText("pubDate", "date", "published", "updated"))
 			out = append(out, Item{
 				Title:   i.childText("title"),
 				Link:    i.childText("link", "guid"),
 				Date:    d,
+				HasDate: ok,
 				Summary: i.childText("description", "encoded", "summary"),
 				Content: i.childText("encoded"),
 				Image:   i.image(i.childText("encoded") + " " + i.childText("description")),
@@ -202,11 +204,12 @@ func Parse(data []byte) ([]Item, error) {
 				}
 			}
 		}
-		d, _ := text.ParseDate(e.childText("published", "updated"))
+		d, ok := text.ParseDate(e.childText("published", "updated"))
 		out = append(out, Item{
 			Title:   e.childText("title"),
 			Link:    href,
 			Date:    d,
+			HasDate: ok,
 			Summary: e.childText("summary", "content"),
 			Content: e.childText("content"),
 			Authors: authors,

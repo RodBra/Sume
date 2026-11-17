@@ -11,6 +11,7 @@
 package fetch
 
 import (
+	"bytes"
 	"context"
 	"crypto/tls"
 	"errors"
@@ -20,6 +21,7 @@ import (
 	"net/http"
 	"net/netip"
 	"net/url"
+	"strconv"
 	"time"
 )
 
@@ -36,8 +38,69 @@ type Response struct {
 var plain = &http.Client{Timeout: 120 * time.Second}
 
 // Get busca uma URL de fonte configurada (feed/API). maxBytes <= 0 → 64 MB.
+// Tenta de novo (até 3 vezes, com espera) em 429 e erros temporários do servidor — APIs públicas como a do
+// arXiv limitam a taxa.
 func Get(ctx context.Context, rawURL string, maxBytes int64) (*Response, error) {
-	return do(ctx, plain, rawURL, maxBytes, "")
+	var resp *Response
+	var err error
+	for attempt, wait := 0, 4*time.Second; attempt < 3; attempt, wait = attempt+1, wait*3 {
+		resp, err = do(ctx, plain, rawURL, maxBytes, "")
+		var se *StatusError
+		if err == nil || !errors.As(err, &se) || !se.Temporary() {
+			return resp, err
+		}
+		if se.RetryAfter > 0 && se.RetryAfter <= 60*time.Second {
+			wait = se.RetryAfter
+		}
+		select {
+		case <-ctx.Done():
+			return nil, ctx.Err()
+		case <-time.After(wait):
+		}
+	}
+	return resp, err
+}
+
+// StatusError é uma resposta HTTP diferente de 200.
+type StatusError struct {
+	Code       int
+	RetryAfter time.Duration
+}
+
+func (e *StatusError) Error() string { return fmt.Sprintf("HTTP %d", e.Code) }
+
+// Temporary: vale tentar de novo.
+func (e *StatusError) Temporary() bool {
+	return e.Code == 429 || e.Code == 502 || e.Code == 503 || e.Code == 504
+}
+
+// PostJSON envia JSON a uma API configurada (ex.: OSV.dev) e devolve o corpo. maxBytes <= 0 → 64 MB.
+func PostJSON(ctx context.Context, rawURL string, body []byte, maxBytes int64) (*Response, error) {
+	if maxBytes <= 0 {
+		maxBytes = 64 << 20
+	}
+	req, err := http.NewRequestWithContext(ctx, http.MethodPost, rawURL, bytes.NewReader(body))
+	if err != nil {
+		return nil, err
+	}
+	req.Header.Set("User-Agent", UserAgent)
+	req.Header.Set("Content-Type", "application/json")
+	resp, err := plain.Do(req)
+	if err != nil {
+		return nil, err
+	}
+	defer resp.Body.Close()
+	if resp.StatusCode != http.StatusOK {
+		return nil, fmt.Errorf("HTTP %d", resp.StatusCode)
+	}
+	b, err := io.ReadAll(io.LimitReader(resp.Body, maxBytes+1))
+	if err != nil {
+		return nil, err
+	}
+	if int64(len(b)) > maxBytes {
+		return nil, fmt.Errorf("maior que %d bytes", maxBytes)
+	}
+	return &Response{Body: b, ContentType: resp.Header.Get("Content-Type"), URL: rawURL}, nil
 }
 
 // Safe é o cliente para URLs de terceiros.
@@ -139,7 +202,11 @@ func do(ctx context.Context, c *http.Client, rawURL string, maxBytes int64, acce
 	}
 	defer resp.Body.Close()
 	if resp.StatusCode != http.StatusOK {
-		return nil, fmt.Errorf("HTTP %d", resp.StatusCode)
+		se := &StatusError{Code: resp.StatusCode}
+		if s, err := strconv.Atoi(resp.Header.Get("Retry-After")); err == nil {
+			se.RetryAfter = time.Duration(s) * time.Second
+		}
+		return nil, se
 	}
 	body, err := io.ReadAll(io.LimitReader(resp.Body, maxBytes+1))
 	if err != nil {
