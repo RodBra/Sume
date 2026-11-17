@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 17 Nov 2026 20:17:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 20:58:13 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>&#39;TheMailer&#39; Phishing Kit Puts AI in the Driver&#39;s Seat</title>
+      <link>https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat</link>
+      <guid isPermaLink="true">https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat</guid>
+      <pubDate>Tue, 17 Nov 2026 20:58:13 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The commercial kit uses attacker-supplied AI models to personalize lures, evade spam filters, and scale campaigns to tens of thousands of targets.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Flowise 3.1.3 through 3.1.4 contains an information disclosure vulnerability that allows unauthenticated attackers to read MCP server bearer… (CVE-2026-130796)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130796</link>
@@ -466,16 +474,6 @@
       <category>Blue team</category>
       <category>LLM06 Excessive Agency</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-202. REBUILD 4.5.0 through 4.5.4 contains an information disclosure vulnerability that allows low-privileged authenticated users to recover the administrator password hash by filtering User.password through the MCP QueryRecords tool. Attackers can send LK2 prefix-match filters to the /gw/mcp/sse gateway and use the returned total count as an oracle to extract the SHA-256 hash one char…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM06 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DeepAudit 2.0.0-beta.1 through 3.8.0 contains an information disclosure vulnerability that allows unauthenticated attackers to retrieve serv… (CVE-2026-129877)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129877</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129877</guid>
-      <pubDate>Mon, 16 Nov 2026 15:17:26 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-306. DeepAudit 2.0.0-beta.1 through 3.8.0 contains an information disclosure vulnerability that allows unauthenticated attackers to retrieve server secrets through the /api/v1/config/defaults endpoint. Attackers can send a GET request to obtain the operator&amp;#39;s LLM provider API keys and GitHub or GitLab tokens, then abuse those services and accessible repositories.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
