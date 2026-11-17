@@ -14,7 +14,7 @@ import (
 func TestNvdTitle(t *testing.T) {
 	cases := map[string]string{
 		"Flowise is an open source low-code tool. Prior to 3.1.5, the API leaks MCP bearer tokens. Fixed in 3.1.5.": "Flowise: The API leaks MCP bearer tokens (CVE-1)",
-		"Ollama before 0.9 allows path traversal via model names. Other text.":                                   "Ollama before 0.9 allows path traversal via model names (CVE-1)",
+		"Ollama before 0.9 allows path traversal via model names. Other text.":                                      "Ollama before 0.9 allows path traversal via model names (CVE-1)",
 	}
 	for in, want := range cases {
 		if got := nvdTitle("CVE-1", in); got != want {

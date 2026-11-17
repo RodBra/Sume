@@ -102,6 +102,15 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 	if err := jsonio.ReadJSON(archivePath, &archive); err != nil {
 		return nil, fmt.Errorf("news-archive.json: %w", err)
 	}
+	tagOrder := make([]string, len(o.Config.Tags))
+	for i, kv := range o.Config.Tags {
+		tagOrder[i] = kv.Key
+	}
+	for i := range archive { // tags OWASP 2025 → 2026 (owasp.go); idempotente
+		if archive[i].Tags != nil {
+			archive[i].Tags = migrateTags(archive[i].Tags, tagOrder)
+		}
+	}
 
 	c, err := New(o.Config, o.Now, o.LookbackDays)
 	if err != nil {

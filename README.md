@@ -11,7 +11,7 @@ por coletores em Go (um executável, `sume`) e servidos como um site estático (
   nas últimas 48 h na NVD** que citam tooling de IA, avisos GHSA/OSV de 45 pacotes de IA (LangChain, vLLM,
   SDKs de MCP, Claude Code, Gemini CLI…), o Zero Day Initiative, as listas oss-security e Full Disclosure e
   o MSRC (Copilot/Azure AI). Um mesmo CVE sai uma vez só, venha de onde vier. Cada item é classificado
-  em **OWASP Top 10 for LLM Apps** e em classes de bug de infra (RCE, SSRF, SQLi, auth bypass).
+  em **OWASP Top 10 for LLM Apps** (edição 2026) e em classes de bug de infra (RCE, SSRF, SQLi, auth bypass).
 - **Grupos de ameaça**
   - **Top 10 ransomware** por vítimas publicadas em leak sites (30 dias), com tendência diária,
     setores e países mais atingidos, últimas atividades e menções na mídia.
@@ -112,6 +112,12 @@ site/
 
 ## Metodologia e limitações
 
+- **Categorias OWASP** seguem o [OWASP Top 10 for LLM Applications **2026**](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)
+  (publicado em 03/08/2026). A numeração mudou em relação a 2025 — por exemplo, *Excessive Agency* passou de
+  LLM06 para LLM03, *Improper Output Handling* de LLM05 para LLM10, e *System Prompt Leakage* virou
+  **LLM08 Hidden Context Exposure**. As notícias já arquivadas são migradas automaticamente pelo mapeamento
+  em `internal/news/owasp.go`. O histórico em `history/` só cresce, então registros anteriores a 2026-11-17
+  guardam as tags da edição 2025 (ver `history/README.md`).
 - Posts em leak sites são **alegações de criminosos**, não confirmações de incidente. Alguns
   "grupos" republicam vazamentos antigos.
 - **Setor e país** das vítimas são estimados a partir do post: primeiro rótulos explícitos do leak

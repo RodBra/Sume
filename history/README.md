@@ -21,6 +21,13 @@ Cada registro tem um `id` estável (hash): rodar a coleta de novo não duplica n
 `link`, `published` (ISO UTC), `summary` (≤420 caracteres), `tags` (OWASP LLM), `team` (`red`/`blue`/`purple`/null —
 classificação **no momento da captura**; o site recalcula com as regras atuais).
 
+> **Edição OWASP:** a partir de 2026-11-17 as tags seguem o OWASP Top 10 for LLM Apps **2026**. Como este
+> histórico só cresce, registros anteriores guardam a numeração **2025**. A numeração mudou assim:
+> `LLM03 Supply Chain`→`LLM04`, `LLM04 Data/Model Poisoning`→`LLM05`, `LLM05 Improper Output Handling`→`LLM10`,
+> `LLM06 Excessive Agency`→`LLM03`, `LLM07 System Prompt Leakage`→`LLM08 Hidden Context Exposure`,
+> `LLM08 Vector/Embedding`→`LLM09`, `LLM09 Misinformation`→`LLM07`, `LLM10 Unbounded Consumption`→`LLM06`
+> (LLM01 e LLM02 não mudaram).
+
 ### `ransomware/AAAA-MM.jsonl`
 `id`, `discovered` (ISO), `group`, `victim` (null se `showVictimNames: false` em `threats.json`),
 `sector`, `country` (estimativas automáticas — ver README principal), `first_seen` (quando entrou no histórico).
