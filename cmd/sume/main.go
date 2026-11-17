@@ -1,6 +1,7 @@
 // sume é o executável dos coletores do Sumé Security HUB (migração do PowerShell para Go em andamento).
 //
-//	sume news -dry-run -out candidatos.json   coleta as fontes e grava os candidatos, sem tocar em estado/site
+//	sume news                                 coleta, deduplica e grava estado, digest e site/data/news.js
+//	sume news -dry-run -out candidatos.json   só coleta e grava os candidatos, sem tocar em estado/site
 package main
 
 import (
@@ -34,7 +35,7 @@ func main() {
 }
 
 func usage() {
-	fmt.Fprintln(os.Stderr, "uso: sume news -dry-run -out <arquivo.json> [-config pilar1-intel/sources.json] [-lookback 7]")
+	fmt.Fprintln(os.Stderr, "uso: sume news [-config pilar1-intel/sources.json] [-digests dir] [-state dir] [-site dir] [-lookback 7] [-dry-run -out arquivo.json]")
 	os.Exit(2)
 }
 
@@ -58,14 +59,33 @@ func cmdNews(args []string) error {
 	lookback := fs.Int("lookback", 7, "janela em dias")
 	dry := fs.Bool("dry-run", false, "só coleta e grava os candidatos (não toca em estado nem no site)")
 	out := fs.String("out", "", "arquivo de saída do -dry-run")
+	digests := fs.String("digests", filepath.Join("pilar1-intel", "digests"), "pasta dos digests .md")
+	state := fs.String("state", filepath.Join("pilar1-intel", "state"), "pasta de estado (seen.json, news-archive.json)")
+	site := fs.String("site", "site", "pasta do site (grava data/news.js)")
 	fs.Parse(args)
-	if !*dry || *out == "" {
-		return fmt.Errorf("por enquanto só o modo -dry-run -out <arquivo> existe (gravação de estado/site ainda é do PowerShell)")
-	}
-
 	cfg, err := config.LoadSources(*cfgPath)
 	if err != nil {
 		return err
+	}
+	if !*dry {
+		ctx, cancel := context.WithTimeout(context.Background(), 10*time.Minute)
+		defer cancel()
+		start := time.Now()
+		sum, err := news.Run(ctx, news.Options{Config: cfg, DigestDir: *digests, StateDir: *state, SiteDir: *site, LookbackDays: *lookback})
+		if err != nil {
+			return err
+		}
+		fmt.Printf("Digest: %s (%d itens novos) · %.1fs\n", sum.DigestFile, sum.Fresh, time.Since(start).Seconds())
+		for _, s := range sum.Stats {
+			fmt.Printf("  %-45s %s\n", s.Name, s.Value)
+		}
+		for _, f := range sum.Failures {
+			fmt.Println("  falha:", f)
+		}
+		return nil
+	}
+	if *out == "" {
+		return fmt.Errorf("-dry-run precisa de -out <arquivo>")
 	}
 	rules, err := teams.New(cfg.Teams)
 	if err != nil {

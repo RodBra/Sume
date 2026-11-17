@@ -92,3 +92,34 @@ func ReadJS(path string, v any) error {
 	}
 	return json.Unmarshal(b[i:j+1], v)
 }
+
+// KV é um par chave/valor; Ordered é um objeto JSON cuja ordem das chaves é preservada na gravação.
+// O site depende dessa ordem (cadernos em HUB_NEWS.groups, linhas da aba Fontes em HUB_NEWS.sources).
+type KV struct {
+	Key   string
+	Value any
+}
+type Ordered []KV
+
+func (o Ordered) MarshalJSON() ([]byte, error) {
+	var b bytes.Buffer
+	b.WriteByte('{')
+	for i, kv := range o {
+		if i > 0 {
+			b.WriteByte(',')
+		}
+		k, err := marshal(kv.Key)
+		if err != nil {
+			return nil, err
+		}
+		v, err := marshal(kv.Value)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(k)
+		b.WriteByte(':')
+		b.Write(v)
+	}
+	b.WriteByte('}')
+	return b.Bytes(), nil
+}
