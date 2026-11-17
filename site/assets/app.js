@@ -5,6 +5,8 @@
   'use strict';
 
   var NEWS = window.HUB_NEWS || null;
+  // nota de destaque 0–10 dada por modelo local (internal/rank → data/rank.js); ausente = só as regras
+  var RANK = (window.HUB_RANK && window.HUB_RANK.scores) || {};
   var THR  = window.HUB_THREATS || null;
 
   // ------------------------------------------------------------ utils
@@ -200,7 +202,7 @@
   var storySize = {};
   function newsScore(it) {
     var d = parseDate(it.published), age = d ? (Date.now() - d) / 864e5 : 30;
-    return (GROUP_WEIGHT[it.group] || 0) + Math.min((it.tags || []).length, 2) * 4 +   /* teto: lote de avisos acumula tags de dezenas de CVEs */ (it.summary ? 2 : 0) + (newsImage(it) ? 3 : 0) + Math.min((storySize[it.story] || 1) - 1, 3) * 3 - Math.min(age, 30) * 1.2;   // história coberta por vários veículos sobe   // idade pesa: aviso de 3 semanas não é manchete
+    return (GROUP_WEIGHT[it.group] || 0) + Math.min((it.tags || []).length, 2) * 4 +   /* teto: lote de avisos acumula tags de dezenas de CVEs */ (it.summary ? 2 : 0) + (newsImage(it) ? 3 : 0) + (typeof RANK[it.link] === 'number' ? (Math.max(0, Math.min(10, RANK[it.link])) - 5) * 3 : 0) + Math.min((storySize[it.story] || 1) - 1, 3) * 3 - Math.min(age, 30) * 1.2;   // história coberta por vários veículos sobe   // idade pesa: aviso de 3 semanas não é manchete
   }
   // tamanhos dos blocos (grade de 6 colunas): manchete + 2 de apoio, depois padrões alternados
   var FRONT = ['lead', 'side', 'side'];
@@ -1291,7 +1293,8 @@
         h('li', { text: 'Ransomware: posts de vítimas em leak sites coletados pelo RansomLook. São alegações dos criminosos — não confirmações.' }),
         h('li', { text: 'Setor e país: heurística por palavras-chave, domínio (ccTLD) e texto do post; a cobertura é mostrada junto de cada gráfico.' }),
         h('li', { text: 'Grupos ATT&CK: nome e aliases do MITRE ATT&CK buscados no texto de notícias e blogs de threat intel; atribuição de origem extraída da descrição do ATT&CK.' }),
-        h('li', { text: 'Newsletter: feeds RSS/Atom, arXiv (cs.CR) e CISA KEV filtrados por termos de IA; categorias OWASP LLM por regex.' })))));
+        h('li', { text: 'Newsletter: feeds RSS/Atom, arXiv (cs.CR) e CISA KEV filtrados por termos de IA; categorias OWASP LLM por regex.' }),
+        h('li', { text: 'Destaque na capa: além das regras (caderno, tags, recência, cobertura), um modelo de IA local' + (window.HUB_RANK && window.HUB_RANK.model ? ' (' + window.HUB_RANK.model + ')' : '') + ' responde perguntas de sim/não sobre cada notícia (incidente real? vulnerabilidade nova? marketing?) e a nota resultante, de 0 a 10, ajusta a posição. O texto do modelo nunca é publicado.' })))));
   }
 
   // ------------------------------------------------------------ roteamento

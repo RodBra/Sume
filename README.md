@@ -26,7 +26,9 @@ go build -o bin/sume ./cmd/sume   # no Windows: -o bin\sume.exe
 bin/sume run                      # coleta tudo e gera site/data/*.js (~1 min)
 ```
 
-Etapas avulsas: `sume news`, `sume threats` e `sume history` (`sume` sem argumentos lista as opções).
+Etapas avulsas: `sume news`, `sume rank`, `sume threats` e `sume history` (`sume` sem argumentos lista as opções).
+`sume rank` é opcional: precisa do [Ollama](https://ollama.com) com o modelo de `sources.json` → `rank.model`
+(`ollama pull qwen3:4b`); sem ele, a etapa é pulada e a capa usa só as regras.
 `sume run -commit` também commita e faz push **só** dos dados (`site/data`, `pilar1-intel/state`,
 `pilar1-intel/digests`, `history`), apenas no `main`.
 
@@ -71,9 +73,10 @@ outro navegador: `BROWSER=<caminho> node tests/qa-frontend.mjs`.
 ## Estrutura
 
 ```
-cmd/sume/                executável: news, threats, history e run (orquestrador + commit dos dados)
+cmd/sume/                executável: news, rank, threats, history e run (orquestrador + commit dos dados)
 internal/
   news/                  newsletter de IA → digests/*.md, state/news-archive.json, site/data/news.js e feed.xml
+  rank/                  destaque da capa por modelo local (Ollama) → state/rank.json, site/data/rank.js
   threats/               ransomware + ATT&CK + menções → site/data/threats.js
   history/               base acumulada em history/ (JSON Lines por mês)
   teams/, stories/       lente Red/Blue/Purple e agrupamento de histórias repetidas
@@ -119,6 +122,15 @@ site/
   ataque + defesa é Purple; sem sinal claro fica sem time). Medido em 90 papers rotulados: 84% de acerto,
   ~70% em amostra inédita; trocar Red por Blue (o erro grave) aconteceu 1 vez em 90 — os demais erros
   ficam na fronteira com Purple.
+- **Destaque na capa por IA local** (`internal/rank`): um modelo pequeno no Ollama (padrão `qwen3:4b`, ~2,5 GB,
+  roda inteiro numa GPU de 8 GB) responde 6 perguntas de sim/não sobre cada notícia dos últimos 7 dias (é de
+  segurança? incidente real? vulnerabilidade/técnica nova? defesa concreta? afeta produto muito usado? é
+  marketing/opinião?). A nota de 0 a 10 é calculada no código a partir das respostas, e o site soma (nota − 5) × 3 ao
+  peso da capa. Pedir a nota direto ao modelo deu escala quase binária (0 ou 9); com perguntas de sim/não a
+  distribuição fica útil. Cada notícia é avaliada uma vez (cache em `state/rank.json`). Defesa contra prompt
+  injection no texto das notícias: resposta presa a um esquema JSON de booleanos, nenhum texto do modelo é publicado,
+  peso limitado e endpoint só local. Se outro modelo estiver carregado no Ollama, a etapa não o desaloja e tenta na
+  hora seguinte.
 - **Imagens da newsletter:** a imagem de capa (`og:image` ou mídia do feed) das notícias de fontes primárias
   e agregadores é baixada pelo coletor para `site/data/img/` (fora do git) e servida pelo próprio site, com
   crédito ao veículo. Pesquisa (arXiv) e KEV recebem uma capa gerada (constelação própria de cada notícia).

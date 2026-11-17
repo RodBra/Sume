@@ -87,6 +87,15 @@ type Feed struct {
 	Items   int    `json:"items"`
 }
 
+// Rank é o bloco "rank" (nota de destaque por modelo local no Ollama).
+type Rank struct {
+	Enabled   *bool  `json:"enabled"`
+	Endpoint  string `json:"endpoint"`
+	Model     string `json:"model"`
+	Days      int    `json:"days"`
+	MaxPerRun int    `json:"maxPerRun"`
+}
+
 // Sources é o sources.json inteiro.
 type Sources struct {
 	Keywords     []string     `json:"keywords"`
@@ -97,6 +106,7 @@ type Sources struct {
 	Teams        teams.Config `json:"teams"`
 	Images       *Images      `json:"images"`
 	Feed         *Feed        `json:"feed"`
+	Rank         *Rank        `json:"rank"`
 }
 
 // LoadSources lê e valida o arquivo.

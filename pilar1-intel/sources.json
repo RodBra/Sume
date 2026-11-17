@@ -127,5 +127,13 @@
     "_comment": "Feed RSS 2.0 do próprio Sumé (site/data/feed.xml), gerado do arquivo a cada execução. siteUrl = endereço público do site (com / no fim); items = quantas notícias entram (histórias repetidas viram 1).",
     "siteUrl": "https://rodbra.github.io/Sume/",
     "items": 50
+  },
+  "rank": {
+    "_comment": "Destaque por IA local (sume rank, internal/rank): um modelo pequeno no Ollama dá nota 0–10 às notícias dos últimos N dias (uma vez por notícia; cache em state/rank.json) e o site soma (nota−5)×3 ao peso da capa. Ollama desligado ou modelo ausente → etapa pulada, capa só com regras. Endpoint só local.",
+    "enabled": true,
+    "endpoint": "http://127.0.0.1:11434",
+    "model": "qwen3:4b",
+    "days": 7,
+    "maxPerRun": 40
   }
 }
