@@ -735,3 +735,5 @@
 {"id":"993dea7ec9df568a","discovered":"2026-11-16T23:16:09Z","group":"panzer","victim":"","sector":"Financeiro","country":"Alemanha","first_seen":"2026-11-17"}
 {"id":"28203bcf710f7352","discovered":"2026-11-16T23:16:08Z","group":"panzer","victim":"","sector":"Financeiro","country":"Indonésia","first_seen":"2026-11-17"}
 {"id":"7194ca6f817d506c","discovered":"2026-11-16T23:15:47Z","group":"inc ransom","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-17"}
+{"id":"9c66b403d1cd0f5e","discovered":"2026-11-17T00:14:06Z","group":"climax","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-17"}
+{"id":"495d3273bc44b0e0","discovered":"2026-11-17T00:14:05Z","group":"climax","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-17"}
