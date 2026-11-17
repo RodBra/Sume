@@ -13,6 +13,7 @@ import (
 	"time"
 
 	"github.com/RodBra/Sume/internal/config"
+	"github.com/RodBra/Sume/internal/fetch"
 	"github.com/RodBra/Sume/internal/jsonio"
 	"github.com/RodBra/Sume/internal/news"
 	"github.com/RodBra/Sume/internal/teams"
@@ -71,7 +72,11 @@ func cmdNews(args []string) error {
 		ctx, cancel := context.WithTimeout(context.Background(), 10*time.Minute)
 		defer cancel()
 		start := time.Now()
-		sum, err := news.Run(ctx, news.Options{Config: cfg, DigestDir: *digests, StateDir: *state, SiteDir: *site, LookbackDays: *lookback})
+		opts := news.Options{Config: cfg, DigestDir: *digests, StateDir: *state, SiteDir: *site, LookbackDays: *lookback, Now: start}
+		if cfg.Images != nil {
+			opts.ImageStep = news.NewImageStep(cfg.Images, *site, fetch.NewSafe(fetch.SafeOptions{}), start, 400*time.Millisecond)
+		}
+		sum, err := news.Run(ctx, opts)
 		if err != nil {
 			return err
 		}

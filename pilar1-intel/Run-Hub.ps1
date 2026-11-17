@@ -31,7 +31,30 @@ function Invoke-Step([string]$Name, [string]$Script) {
   return ($code -eq 0)
 }
 
-if (-not $SkipNews)    { if (-not (Invoke-Step 'news'    'Collect-Intel.ps1'))   { $ok = $false } }
+# Migração para Go: a newsletter roda pelo executável "sume" quando ele existe (bin/sume[.exe], compilado com
+# "go build -o bin/sume.exe ./cmd/sume"); sem ele, cai no script PowerShell equivalente. Mesmos arquivos de
+# entrada e saída — paridade verificada por tests/parity-news.ps1.
+function Invoke-GoStep([string]$Name, [string[]]$GoArgs) {
+  $log = Join-Path $here "state/$Name.log"
+  $sw  = [Diagnostics.Stopwatch]::StartNew()
+  $prevEnc = [Console]::OutputEncoding
+  try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch { }   # o sume escreve UTF-8
+  & $sume @GoArgs *> $log
+  $code = $LASTEXITCODE
+  try { [Console]::OutputEncoding = $prevEnc } catch { }
+  Write-Host ("--- {0} (Go): exit {1} (0x{1:X}) em {2}s" -f $Name, $code, [int]$sw.Elapsed.TotalSeconds)
+  if (Test-Path $log) { Get-Content $log -Encoding UTF8 | ForEach-Object { Write-Host "    $_" } }
+  return ($code -eq 0)
+}
+$sume = @((Join-Path $root 'bin/sume.exe'), (Join-Path $root 'bin/sume')) | Where-Object { Test-Path $_ } | Select-Object -First 1
+
+if (-not $SkipNews) {
+  $newsOk = if ($sume) {
+    Invoke-GoStep 'news' @('news', '-config', (Join-Path $here 'sources.json'), '-digests', (Join-Path $here 'digests'),
+                           '-state', (Join-Path $here 'state'), '-site', (Join-Path $root 'site'))
+  } else { Invoke-Step 'news' 'Collect-Intel.ps1' }
+  if (-not $newsOk) { $ok = $false }
+}
 if (-not $SkipThreats) { if (-not (Invoke-Step 'threats' 'Collect-Threats.ps1')) { $ok = $false } }
 if (-not $SkipHistory) { if (-not (Invoke-Step 'history' 'Update-History.ps1'))  { $ok = $false } }
 
