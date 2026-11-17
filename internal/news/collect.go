@@ -1,6 +1,6 @@
 // Package news é o coletor da newsletter. Port de pilar1-intel/Collect-Intel.ps1, tag ps-final.
 //
-// collect.go: busca as fontes (feeds RSS/Atom, arXiv, CISA KEV, avisos OSV) EM PARALELO, filtra por
+// collect.go: busca as fontes (feeds RSS/Atom, arXiv, CISA KEV, avisos OSV, CVEs da NVD) EM PARALELO, filtra por
 // palavras-chave de IA e marca as tags OWASP. O resultado sai na ordem das fontes no sources.json,
 // igual ao PowerShell, para a deduplicação e o digest serem determinísticos.
 package news
@@ -137,6 +137,8 @@ func (c *Collector) Collect(ctx context.Context) *Result {
 				items, err = c.arxivSource(ctx, src)
 			case "osv":
 				items, warn = c.osvSource(ctx, src)
+			case "nvd":
+				items, err = c.nvdSource(ctx, src)
 			default:
 				items, err = c.feedSource(ctx, src)
 			}
@@ -175,6 +177,12 @@ func (c *Collector) feedSource(ctx context.Context, src config.Source) ([]Candid
 			return nil, err
 		}
 	}
+	var excl *rx.Regex
+	if src.ExcludeMatch != "" {
+		if excl, err = rx.Compile(src.ExcludeMatch, true); err != nil {
+			return nil, err
+		}
+	}
 	var out []Candidate
 	for _, it := range items {
 		if it.HasDate && it.Date.Before(c.cutoff()) {
@@ -188,6 +196,9 @@ func (c *Collector) feedSource(ctx context.Context, src config.Source) ([]Candid
 			continue
 		}
 		if must != nil && !must.IsMatch(txt) {
+			continue
+		}
+		if excl != nil && excl.IsMatch(txt) {
 			continue
 		}
 		out = append(out, Candidate{Key: "url:" + it.Link, Group: src.Group, Source: src.Name, Title: it.Title, Link: it.Link,
@@ -263,7 +274,7 @@ func (c *Collector) kevSource(ctx context.Context, src config.Source) ([]Candida
 		if !c.kev.IsMatch(hay) {
 			continue
 		}
-		out = append(out, Candidate{Key: "kev:" + v.CveID, Group: "kev", Source: src.Name,
+		out = append(out, Candidate{Key: "kev:" + v.CveID, ExtraKeys: []string{"cve:" + v.CveID}, Group: "kev", Source: src.Name,
 			Title:   fmt.Sprintf("%s — %s %s: %s", v.CveID, v.VendorProject, v.Product, v.VulnerabilityName),
 			Link:    "https://nvd.nist.gov/vuln/detail/" + v.CveID,
 			Date:    added,
@@ -333,7 +344,7 @@ func (c *Collector) osvSource(ctx context.Context, src config.Source) ([]Candida
 		var info []osvInfo
 		for _, v := range q.Vulns {
 			d, ok := text.ParseDate(v.Published)
-			if !ok || v.Withdrawn != "" || d.Before(cut) || c.Seen(strings.ToLower("osv:"+v.ID)) {
+			if !ok || v.Withdrawn != "" || d.Before(cut) || c.Seen(strings.ToLower("osv:"+v.ID)) || c.seenCVE(v.Aliases) {
 				continue
 			}
 			sev := strings.ToUpper(v.DB.Severity)
@@ -384,6 +395,9 @@ func (c *Collector) osvSource(ctx context.Context, src config.Source) ([]Candida
 				}
 				ids = append(ids, x.v.ID)
 				extra = append(extra, "osv:"+x.v.ID)
+				for _, cv := range x.cves {
+					extra = append(extra, "cve:"+cv)
+				}
 				texts = append(texts, x.text)
 				if x.date.After(latest) {
 					latest = x.date
@@ -419,7 +433,11 @@ func (c *Collector) osvSource(ctx context.Context, src config.Source) ([]Candida
 					meta = append(meta, strings.Join(x.cves, ", "))
 				}
 				meta = append(meta, pk.Ecosystem+"/"+pk.Name)
-				out = append(out, Candidate{Key: "osv:" + x.v.ID, Group: src.Group, Source: "GitHub Advisory / OSV", Title: title,
+				var cveKeys []string
+				for _, cv := range x.cves {
+					cveKeys = append(cveKeys, "cve:"+cv)
+				}
+				out = append(out, Candidate{Key: "osv:" + x.v.ID, ExtraKeys: cveKeys, Group: src.Group, Source: "GitHub Advisory / OSV", Title: title,
 					Link: "https://osv.dev/vulnerability/" + x.v.ID, Date: x.date,
 					Summary: strings.Join(meta, " · ") + ". " + text.Clean(cleanAdvisory(x.v.Details), 320),
 					Tags:    c.Tags(x.text)})
@@ -438,3 +456,13 @@ func (c *Collector) osvSource(ctx context.Context, src config.Source) ([]Candida
 }
 
 var productPrefix = regexp.MustCompile(`^[^:]{2,60}:\s`)
+
+// seenCVE: o mesmo CVE já saiu por outra fonte (NVD, KEV ou outro aviso OSV).
+func (c *Collector) seenCVE(aliases []string) bool {
+	for _, a := range aliases {
+		if strings.HasPrefix(a, "CVE-") && c.Seen("cve:"+strings.ToLower(a)) {
+			return true
+		}
+	}
+	return false
+}

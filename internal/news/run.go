@@ -119,7 +119,7 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 			continue
 		}
 		batch[k] = true
-		for _, ek := range r.ExtraKeys { // lote OSV: marca cada aviso como visto
+		for _, ek := range r.ExtraKeys { // lote OSV e CVEs (cve:…): marca como visto p/ outras fontes
 			if ek != "" {
 				batch[strings.ToLower(ek)] = true
 			}

@@ -6,7 +6,11 @@ Newsletter diária de **segurança em IA** e painel de **atividade de grupos de 
 por coletores em Go (um executável, `sume`) e servidos como um site estático (sem backend, sem build).
 
 - **Newsletter** — edições diárias com pesquisa (arXiv cs.CR), CISA KEV filtrado para tooling de IA,
-  blogs primários (OWASP GenAI, MITRE ATLAS, NVIDIA, CSA…) e agregadores. Cada item é classificado
+  blogs primários (OWASP GenAI, MITRE ATLAS, NVIDIA, CSA, Project Zero, GitHub Security Lab, Unit 42, Talos…)
+  e agregadores. Para chegar o mais perto possível do dia zero, o caderno **Avisos** junta **CVEs publicados
+  nas últimas 48 h na NVD** que citam tooling de IA, avisos GHSA/OSV de 45 pacotes de IA (LangChain, vLLM,
+  SDKs de MCP, Claude Code, Gemini CLI…), o Zero Day Initiative, as listas oss-security e Full Disclosure e
+  o MSRC (Copilot/Azure AI). Um mesmo CVE sai uma vez só, venha de onde vier. Cada item é classificado
   em **OWASP Top 10 for LLM Apps** e em classes de bug de infra (RCE, SSRF, SQLi, auth bypass).
 - **Grupos de ameaça**
   - **Top 10 ransomware** por vítimas publicadas em leak sites (30 dias), com tendência diária,
@@ -102,6 +106,8 @@ site/
 | [MITRE ATT&CK](https://attack.mitre.org) | grupos, aliases, descrições | uso livre com atribuição à MITRE |
 | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | vulnerabilidades exploradas | domínio público (governo dos EUA) |
 | [arXiv API](https://info.arxiv.org/help/api/) | pesquisa | metadados abertos; respeita 3 s entre chamadas |
+| [NVD API](https://nvd.nist.gov/developers) | CVEs recém-publicados | domínio público; 1 chamada por hora (limite sem chave: 5 a cada 30 s). *This product uses the NVD API but is not endorsed or certified by the NVD.* |
+| [OSV.dev](https://osv.dev) / [GitHub Advisory Database](https://github.com/advisories) | avisos de pacotes de IA | GHSA: CC BY 4.0 |
 | Feeds RSS de veículos e blogs | manchetes e links | só título, resumo curto e link para o original |
 
 ## Metodologia e limitações

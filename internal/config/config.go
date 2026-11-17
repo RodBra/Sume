@@ -53,11 +53,12 @@ type Package struct {
 // Source é uma fonte da newsletter.
 type Source struct {
 	Name         string    `json:"name"`
-	Type         string    `json:"type"` // feed | arxiv | kev | osv
+	Type         string    `json:"type"` // feed | arxiv | kev | osv | nvd
 	Group        string    `json:"group"`
 	URL          string    `json:"url"`
 	Filter       bool      `json:"filter"`
 	MustMatch    string    `json:"mustMatch"`
+	ExcludeMatch string    `json:"excludeMatch"` // descarta o item se casar (título + resumo)
 	Enabled      *bool     `json:"enabled"`
 	Query        string    `json:"query"`
 	Max          int       `json:"max"`
