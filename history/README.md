@@ -1,6 +1,7 @@
 # Histórico do Sumé Security HUB
 
-Base acumulada pelo `pilar1-intel/Update-History.ps1` a cada execução da coleta (de hora em hora).
+Base acumulada pelo `sume history` (Go; equivalente ao `pilar1-intel/Update-History.ps1`, com paridade verificada por
+`tests/parity-history.ps1`) a cada execução da coleta (de hora em hora).
 Diferente do estado dos coletores (`pilar1-intel/state/`, com retenção de 90–120 dias), **aqui nada é apagado**.
 
 Formato: **JSON Lines** (um objeto JSON por linha), um arquivo por mês. Sem banco, sem instalação,
