@@ -1,0 +1,57 @@
+name: Go
+
+# CI dos coletores em Go: vet + testes a cada push/PR que mexe em Go.
+# "Run workflow" manual também roda um teste de fumaça no Linux: coleta de verdade (newsletter, ameaças e histórico)
+# gravando só em pastas temporárias — não commita nem publica nada.
+on:
+  push:
+    branches: [main]
+    paths: ["cmd/**", "internal/**", "go.mod", "go.sum", ".github/workflows/go.yml"]
+  pull_request:
+    paths: ["cmd/**", "internal/**", "go.mod", "go.sum", ".github/workflows/go.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: go vet
+        run: go vet ./...
+      - name: go test
+        run: go test ./...
+      - name: Compilar (Linux e Windows)
+        run: |
+          go build -o bin/sume ./cmd/sume
+          GOOS=windows go build -o /dev/null ./cmd/sume
+          GOOS=windows go build -ldflags "-H=windowsgui" -o /dev/null ./cmd/sume
+
+  smoke:
+    if: github.event_name == 'workflow_dispatch'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: Coleta em pastas temporárias
+        run: |
+          go build -o bin/sume ./cmd/sume
+          T="$RUNNER_TEMP/smoke"
+          mkdir -p "$T"
+          cp -r pilar1-intel/state "$T/state"
+          cp -r site "$T/site"
+          cp -r history "$T/history"
+          ./bin/sume news -state "$T/state" -site "$T/site" -digests "$T/digests"
+          ./bin/sume threats -state "$T/state" -site "$T/site"
+          ./bin/sume history -state "$T/state" -site "$T/site" -history "$T/history"
+          ls -la "$T/site/data" "$T/digests"

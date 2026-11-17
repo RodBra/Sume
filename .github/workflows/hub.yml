@@ -29,12 +29,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Coletar (newsletter + grupos de ameaça)
+      - uses: actions/setup-go@v5
         if: github.event_name != 'push'
-        shell: pwsh
+        with:
+          go-version-file: go.mod
+
+      - name: Compilar e testar o sume
+        if: github.event_name != 'push'
         run: |
-          $PSVersionTable.PSVersion
-          ./pilar1-intel/Run-Hub.ps1
+          go vet ./...
+          go test ./...
+          go build -o bin/sume ./cmd/sume
+
+      # Mesmo orquestrador da tarefa local (newsletter + grupos de ameaça + histórico), sem -commit:
+      # o passo seguinte commita. Fallback em PowerShell: ./pilar1-intel/Run-Hub.ps1 (shell: pwsh).
+      - name: Coletar (newsletter + grupos de ameaça + histórico)
+        if: github.event_name != 'push'
+        run: ./bin/sume run
 
       - name: Commitar dados
         if: github.event_name != 'push'
