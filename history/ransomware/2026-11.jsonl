@@ -749,3 +749,20 @@
 {"id":"3580b02eb0ad53a1","discovered":"2026-11-17T09:15:14Z","group":"aurora","victim":"","sector":"Construção","country":"Itália","first_seen":"2026-11-17"}
 {"id":"65cc469204d7c1e3","discovered":"2026-11-17T13:15:26Z","group":"rhysida","victim":"","sector":"Tecnologia/TI","country":"Índia","first_seen":"2026-11-17"}
 {"id":"b3957b9213df3eec","discovered":"2026-11-17T13:14:55Z","group":"akira","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-17"}
+{"id":"e210956ac7c75176","discovered":"2026-11-17T14:16:03Z","group":"inception","victim":"","sector":null,"country":null,"first_seen":"2026-11-17"}
+{"id":"feeced58c54719cf","discovered":"2026-11-17T14:16:02Z","group":"inception","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-11-17"}
+{"id":"6b9032ea052d34be","discovered":"2026-11-17T14:16:01Z","group":"inception","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-17"}
+{"id":"333d359419e9d3dd","discovered":"2026-11-17T14:16:00Z","group":"inception","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-17"}
+{"id":"51593975d2829839","discovered":"2026-11-17T14:15:59Z","group":"inception","victim":"","sector":null,"country":null,"first_seen":"2026-11-17"}
+{"id":"b13df136d49215f0","discovered":"2026-11-17T14:15:56Z","group":"endzone","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-11-17"}
+{"id":"6d98212d9c0c4eab","discovered":"2026-11-17T14:15:54Z","group":"curious worm","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-11-17"}
+{"id":"b947cf8ab081cad5","discovered":"2026-11-17T14:15:53Z","group":"curious worm","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-17"}
+{"id":"24202c844b8a5750","discovered":"2026-11-17T14:15:52Z","group":"curious worm","victim":"","sector":null,"country":null,"first_seen":"2026-11-17"}
+{"id":"95b6cc1257c20f2e","discovered":"2026-11-17T14:15:51Z","group":"curious worm","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-17"}
+{"id":"a0136103240e2e8f","discovered":"2026-11-17T14:15:50Z","group":"curious worm","victim":"","sector":null,"country":null,"first_seen":"2026-11-17"}
+{"id":"53beab5ecd13a1c9","discovered":"2026-11-17T14:15:46Z","group":"booba team","victim":"","sector":"Saúde","country":"Reino Unido","first_seen":"2026-11-17"}
+{"id":"9efb7a274ef5a302","discovered":"2026-11-17T14:15:46Z","group":"booba team","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-17"}
+{"id":"3827a9f5015fce3d","discovered":"2026-11-17T14:15:45Z","group":"booba team","victim":"","sector":"Terceiro setor","country":null,"first_seen":"2026-11-17"}
+{"id":"b729db0da5a44483","discovered":"2026-11-17T14:15:44Z","group":"booba team","victim":"","sector":"Terceiro setor","country":null,"first_seen":"2026-11-17"}
+{"id":"9dcc1050a7871806","discovered":"2026-11-17T14:15:43Z","group":"booba team","victim":"","sector":"Logística","country":"Portugal","first_seen":"2026-11-17"}
+{"id":"5efd9b1d59a0e5e3","discovered":"2026-11-17T14:15:42Z","group":"booba team","victim":"","sector":"Governo","country":null,"first_seen":"2026-11-17"}
