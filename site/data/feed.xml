@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 17 Nov 2026 14:23:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 15:17:28 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers</title>
+      <link>https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html</guid>
+      <pubDate>Tue, 17 Nov 2026 15:17:28 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Artificial intelligence (AI), blockchain, and logistics sectors across Europe and the U.S. have emerged as the target of a large-scale, industrialized campaign dubbed Trigram. &amp;#34;Trigram is a large-scale campaign that impersonates about 50 brands in the blockchain and AI sectors, to trick developers into executing an infostealer themselves,&amp;#34; Stormshield said in a deep-dive technical report&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Linx Security extends identity governance to AI agent actions</title>
       <link>https://www.helpnetsecurity.com/2026/11/17/linx-security-agent-identity-control/</link>
@@ -459,15 +467,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Cybersecurity researchers have found that lookalike domains masquerading as artificial intelligence (AI) tools are being used to serve ClickFix-style lures, browser-hijacking malware, and a set of extensions that hijack user searches. This delivery pattern has been codenamed TypoPrompting by Island. &amp;#34;AI-app lookalikes that turn an attempt to reach a familiar tool into a prompt to verify,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MobileProbe: Adaptive Security Evaluation of Mobile Agents via Trajectory-Aware Injection</title>
-      <link>https://arxiv.org/abs/2611.16693v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.16693v1</guid>
-      <pubDate>Thu, 12 Nov 2026 12:08:43 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <description>&lt;p&gt;[Yingbin Jin, Ji&amp;#39;an Wang, HaoYang Chai et al.] Mobile GUI agents read the screen of a phone and operate apps on a user&amp;#39;s behalf to complete multi-step tasks such as online shopping or messaging. Because the agent acts on whatever the screen shows, an attacker can embed malicious instructions into ordinary UI content and redirect its actions. We refer to this threat as environmental injection attack (EIA). Existing be…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
