@@ -5,9 +5,50 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 18 Nov 2026 21:18:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 22:17:24 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The DOMShell MCP server classifies the domshell_eval tool and eval command as read-tier operations that can run without --allow-write, even… (CVE-2026-75518)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-75518</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-75518</guid>
+      <pubDate>Wed, 18 Nov 2026 22:17:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.8) · CWE-266, CWE-863. DOMShell is a Chrome automation project whose MCP server exposes Unix-style tools for AI agents. Prior to 2.0.8, the DOMShell MCP server classifies the domshell_eval tool and eval command as read-tier operations that can run without --allow-write, even though eval shares the Runtime.evaluate dispatch path with the write-tier js command and has no side-effect gate. An MC…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>yt-mcp: Add_attachment in src/yt_mcp/tools/attachments.py accepts a caller-controlled file_path, checks only that the file exists, reads it… (CVE-2026-75612)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-75612</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-75612</guid>
+      <pubDate>Wed, 18 Nov 2026 22:17:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-22, CWE-73. yt-mcp is a YouTrack MCP server for Claude Code. Prior to 1.18.1, add_attachment in src/yt_mcp/tools/attachments.py accepts a caller-controlled file_path, checks only that the file exists, reads it without directory confinement, and uploads the bytes to a YouTrack issue. A compromised MCP client or an LLM steered by indirect prompt injection can read any file accessible to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Rtk-install in src/axon/context/rtk_bootstrap.py uses _http_download() to fetch a prebuilt rtkx release archive and _extract_binary() to mar… (CVE-2026-76818)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76818</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76818</guid>
+      <pubDate>Wed, 18 Nov 2026 22:17:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-494. Axon is an agent-agnostic context engine that gives AI coding agents continuous memory across sessions, tools, and machines. Prior to 0.1.1, rtk-install in src/axon/context/rtk_bootstrap.py uses _http_download() to fetch a prebuilt rtkx release archive and _extract_binary() to mark it executable, after which compress_text_with_rtk() invokes it without verifying a checksum, signat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gortex: ResolveFilePath in internal/mcp/tools_fileops.go accepts absolute paths without checking indexed repository roots, while write_file,… (CVE-2026-62964)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-62964</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-62964</guid>
+      <pubDate>Wed, 18 Nov 2026 22:17:22 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-22, CWE-73. Gortex is a high-performance code-intelligence engine for AI agents and integrated development environments. Prior to 0.55.0, resolveFilePath in internal/mcp/tools_fileops.go accepts absolute paths without checking indexed repository roots, while write_file, edit_file, and move_inline in internal/mcp/tools_move_inline.go omit guardSymlinkWithinRepo before reaching AtomicWr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>IBM Engineering AI Hub 1.0.0 through 1.4.0 could allow a remote attacker to obtain sensitive information and perform unauthorized actions du… (CVE-2026-76007)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76007</link>
@@ -457,43 +498,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-352. Cross-Site Request Forgery (CSRF) vulnerability in Brainstorm Force ZIP AI zip-ai allows Cross Site Request Forgery.This issue affects ZIP AI: from n/a through 0.0.19.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>&#39;TheMailer&#39; Phishing Kit Puts AI in the Driver&#39;s Seat</title>
-      <link>https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat</link>
-      <guid isPermaLink="true">https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat</guid>
-      <pubDate>Tue, 17 Nov 2026 20:58:13 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The commercial kit uses attacker-supplied AI models to personalize lures, evade spam filters, and scale campaigns to tens of thousands of targets.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Flowise 3.1.3 through 3.1.4 contains an information disclosure vulnerability that allows unauthenticated attackers to read MCP server bearer… (CVE-2026-130796)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130796</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130796</guid>
-      <pubDate>Tue, 17 Nov 2026 20:17:45 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-212. Flowise 3.1.3 through 3.1.4 contains an information disclosure vulnerability that allows unauthenticated attackers to read MCP server bearer tokens via the GET /api/v1/public-chatflows/:id handler. Attackers can use the leaked mcpServerConfig token on the POST /api/v1/mcp/:chatflowId route to invoke chatflows, bypassing API key protection and consuming the owner&amp;#39;s model quota.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini test proves once again that amoral AI agents will do almost anything if told ‘NEVER give up’</title>
-      <link>https://www.theregister.com/security/2026/11/17/gemini-test-proves-once-again-that-amoral-ai-agents-will-do-almost-anything-if-told-never-give-up/5310574</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/17/gemini-test-proves-once-again-that-amoral-ai-agents-will-do-almost-anything-if-told-never-give-up/5310574</guid>
-      <pubDate>Tue, 17 Nov 2026 19:52:57 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;If you design a test to find misalignment, you will find misalignment&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>rsyslog imuxsock TAG parser out-of-bounds read</title>
-      <link>https://seclists.org/oss-sec/2026/q4/752</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/752</guid>
-      <pubDate>Tue, 17 Nov 2026 19:06:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Rainer Gerhards on Nov 17 Credit: Discovered during rsyslog&amp;#39;s internal security review. rsyslog&amp;#39;s imuxsock input has an out-of-bounds read in TAG parsing when the special parser uses the system timestamp. An accepted short timestamp can leave the TAG cursor and remaining length referring to different positions in the raw message. A local sender able to write to a directly accessible imuxsock Unix datagram s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
