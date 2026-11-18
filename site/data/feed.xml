@@ -5,9 +5,55 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 18 Nov 2026 19:18:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 20:49:32 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam</title>
+      <link>https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/</guid>
+      <pubDate>Wed, 18 Nov 2026 20:49:32 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Coinbase says it blocked $4.7 million in cryptocurrency transfers to scammers promoting a fake giveaway using an AI-generated deepfake of Elon Musk during a Tesla livestream that attracted more than 500,000 viewers. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Strike Graph Launches Integration AI to Automate Continuous Compliance Evidence Using Any Existing Tool</title>
+      <link>https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool</guid>
+      <pubDate>Wed, 18 Nov 2026 20:45:49 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;New agentic AI solution leverages APIs to collect compliance evidence from systems and applies it to over 30 frameworks with no duplicate work.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Todoist MCP Server provides tools that allow AI agents to access and modify a Todoist account (CVE-2026-76807)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76807</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76807</guid>
+      <pubDate>Wed, 18 Nov 2026 20:19:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-346, CWE-350. Todoist MCP Server provides tools that allow AI agents to access and modify a Todoist account. Prior to 10.3.3, the optional todoist-mcp-http server accepts browser-origin requests to POST /mcp without validating the Host and Origin headers or authenticating the browser caller. A malicious website can use DNS rebinding to reach the loopback listener and invoke MCP too…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LLMKube: The ModelReconciler accepts arbitrary absolute paths and file:// URIs in Model.spec.source without restricting them to approved roo… (CVE-2026-68903)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-68903</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-68903</guid>
+      <pubDate>Wed, 18 Nov 2026 20:19:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-22. LLMKube is a Kubernetes operator for self-hosted large language model inference across heterogeneous hardware. Prior to 0.9.0, the ModelReconciler accepts arbitrary absolute paths and file:// URIs in Model.spec.source without restricting them to approved roots. A namespace user who can create or update Model and InferenceService resources can cause copyLocalModel to open an attack…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mssql-mcp-core: Multiple database tools interpolate caller-controlled identifiers and predicates into T-SQL batches passed to Request.query(… (CVE-2026-63129)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-63129</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-63129</guid>
+      <pubDate>Wed, 18 Nov 2026 20:19:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-89. mssql-mcp-core is the shared library that powers MSSQL MCP servers. Prior to core and server 0.6.0 and reader and writer 0.5.0, multiple database tools interpolate caller-controlled identifiers and predicates into T-SQL batches passed to Request.query() while parameterizing only data values. update_data, delete_data, insert_data, execute_transaction, create_table, create_index, an…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Chamilo LMS: Main/lp/scormItem.class.php and public/main/lp/scormItem.class.php store an attacker-controlled title element from imsmanifest.… (CVE-2026-55503)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-55503</link>
@@ -440,55 +486,6 @@
       <category>Blue team</category>
       <category>Infra: SSRF</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-367. Flowise through 3.1.4 contains a server-side request forgery vulnerability that allows authenticated users to reach internal services by exploiting unpinned DNS validation in checkDenyList(). Attackers can configure a chatflow with Playwright or Puppeteer loaders using a DNS-rebinding domain so headless Chromium fetches internal or cloud metadata endpoints, returning responses as…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SQLBot 1.10.0 through 1.10.3 fails to apply its PostgreSQL dangerous-function denylist because DS_SPECIFIC_DANGEROUS_FUNCTIONS uses &#39;postgre… (CVE-2026-130595)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130595</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130595</guid>
-      <pubDate>Tue, 17 Nov 2026 14:17:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-184. SQLBot 1.10.0 through 1.10.3 fails to apply its PostgreSQL dangerous-function denylist because DS_SPECIFIC_DANGEROUS_FUNCTIONS uses &amp;#39;postgresql&amp;#39; while lookups use the &amp;#39;pg&amp;#39; type. Authenticated users can steer LLM-generated SQL past check_sql_read() using pg_read_file, pg_write_file, lo_import or lo_export to read or write files on the database host.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Detectify launches Agentic Tooling to verify vulnerabilities in live applications</title>
-      <link>https://www.helpnetsecurity.com/2026/11/17/detectify-agentic-tooling/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/detectify-agentic-tooling/</guid>
-      <pubDate>Tue, 17 Nov 2026 14:13:55 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Purple team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Detectify has launched Agentic Tooling. It lets organizations’ own AI agents, running in their own environments, proactively investigate suspected vulnerabilities and test whether they can be exploited in running applications. A new Security Ledger lets security teams verify agents’ findings against objective evidence, ensuring informed decisions rather than relying solely on probabilistic conclusions. The tools addr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Purple team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pretxt Emerges Stealth With $5M Seed and an AI Supervision Tool</title>
-      <link>https://www.securityweek.com/pretxt-emerges-stealth-with-5m-seed-and-an-ai-supervision-tool/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/pretxt-emerges-stealth-with-5m-seed-and-an-ai-supervision-tool/</guid>
-      <pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Pretxt provides technology to prevent AI agents escaping their guardrails and causing unintended harm. The post Pretxt Emerges Stealth With $5M Seed and an AI Supervision Tool appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ConnectSecure brings adaptive AI testing to vulnerability management</title>
-      <link>https://www.helpnetsecurity.com/2026/11/17/connectsecure-agentic-ai-penetration-testing/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/connectsecure-agentic-ai-penetration-testing/</guid>
-      <pubDate>Tue, 17 Nov 2026 13:49:13 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;ConnectSecure has announced Agentic AI Penetration Testing, a new capability designed to help managed service providers (MSPs) and enterprise security teams better understand which vulnerabilities may be exploitable and require the most immediate attention. Security teams have greater visibility into vulnerabilities than ever before, but determining whether a weakness can actually be exploited, how it could fit into…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Airlock Digital blocks unauthorized AI agent actions at the endpoint</title>
-      <link>https://www.helpnetsecurity.com/2026/11/17/airlock-digital-agentic-control/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/airlock-digital-agentic-control/</guid>
-      <pubDate>Tue, 17 Nov 2026 13:39:57 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Airlock Digital has announced the availability of Agentic Control with the release of Airlock Digital v7.1. Agentic Control includes dedicated Agentic Steering capabilities for AI agents, allowing customers to extend their Deny by Default Application Control to this emerging technology. Airlock Digital evaluates an agent’s requested behavior at runtime to stop unauthorized agent behavior before it attempts to execute…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
