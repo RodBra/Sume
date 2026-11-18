@@ -802,3 +802,8 @@
 {"id":"0d7fd4d3740cdb8b","discovered":"2026-11-18T15:16:43Z","group":"krybit","victim":"","sector":null,"country":"Singapura","first_seen":"2026-11-18"}
 {"id":"b3d264c5aa9e0e40","discovered":"2026-11-18T15:16:33Z","group":"akira","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-11-18"}
 {"id":"e0a2955af643a718","discovered":"2026-11-18T15:16:32Z","group":"akira","victim":"","sector":"Construção","country":"Espanha","first_seen":"2026-11-18"}
+{"id":"c6f56206ec4f7e05","discovered":"2026-11-18T16:21:03Z","group":"lockbit5","victim":"","sector":null,"country":"EUA","first_seen":"2026-11-18"}
+{"id":"3b52e27354e1b44c","discovered":"2026-11-18T16:21:02Z","group":"lockbit5","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-18"}
+{"id":"c937e59b4e90cbe0","discovered":"2026-11-18T16:21:01Z","group":"lockbit5","victim":"","sector":null,"country":"Equador","first_seen":"2026-11-18"}
+{"id":"933d10a528d25346","discovered":"2026-11-18T16:21:00Z","group":"lockbit5","victim":"","sector":null,"country":null,"first_seen":"2026-11-18"}
+{"id":"4ddd04b8dce648a0","discovered":"2026-11-18T16:20:59Z","group":"lockbit5","victim":"","sector":"Saúde","country":"Vietnã","first_seen":"2026-11-18"}

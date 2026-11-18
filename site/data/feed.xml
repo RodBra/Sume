@@ -5,9 +5,60 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 18 Nov 2026 15:30:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 17:17:48 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Mattermost versions 11.7.x &lt;= 11.7.11, 11.10.x &lt;= 11.10.2, 11.11.x &lt;= 11.11.1 fail to enforce the configured GitLab group/namespace restrict… (CVE-2026-18399)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-18399</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-18399</guid>
+      <pubDate>Wed, 18 Nov 2026 17:17:48 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-863. Mattermost versions 11.7.x &amp;lt;= 11.7.11, 11.10.x &amp;lt;= 11.10.2, 11.11.x &amp;lt;= 11.11.1 fail to enforce the configured GitLab group/namespace restriction on the permalink code-preview feature and the {{get_projects}} MCP tool, which allows an authenticated user with a connected GitLab account to retrieve repository file content or project metadata from projects outside the restricted grou…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sqlite-mcp: The default read-only mode can be bypassed through execute_query, which accepts a leading SELECT while the SQLite driver execute… (CVE-2026-130008)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130008</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130008</guid>
+      <pubDate>Wed, 18 Nov 2026 17:17:38 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-89, CWE-863. sqlite-mcp is a Model Context Protocol server for SQLite. Prior to 0.1.2, the default read-only mode can be bypassed through execute_query, which accepts a leading SELECT while the SQLite driver executes trailing statements, and through describe_table, which interpolates the caller-controlled table_name into PRAGMA table_info. Either path can issue ATTACH DATABASE, which…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Zyrabit Platform provides sovereign AI infrastructure for enterprise retrieval-augmented generation (CVE-2026-130154)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130154</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130154</guid>
+      <pubDate>Wed, 18 Nov 2026 17:17:38 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM09 Vector/Embedding</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.1) · CWE-22, CWE-306. Zyrabit Platform provides sovereign AI infrastructure for enterprise retrieval-augmented generation. Prior to 2.4.4, import_to_vault(source_path, destination_name) accepts both caller-controlled paths, but the content-pattern guard does not confine destination_name. The vulnerable tool is implemented in zyrabit-slm/api-rag/app/domain/services/mcp_service.py, where Path…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · LLM09 Vector/Embedding · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>k8s-mcp-server manages Kubernetes clusters through the Model Context Protocol (CVE-2026-130007)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130007</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130007</guid>
+      <pubDate>Wed, 18 Nov 2026 17:17:37 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.9) · CWE-306. k8s-mcp-server manages Kubernetes clusters through the Model Context Protocol. Prior to 1.1.0, SERVER_MODE defaults to SSE, with the listener on 0.0.0.0:8080, but main.go creates the SSE server without an authentication option or context function. The GET /sse handler creates a sessionId that is only a correlation value, and the POST /message handler accepts a loadable sessionId…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Java4Shell Flaw Threatens Global Enterprises, Java Application Ecosystem</title>
+      <link>https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem</link>
+      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem</guid>
+      <pubDate>Wed, 18 Nov 2026 16:54:52 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Discovered using AI, the memory corruption vulnerability affects the OpenJDK runtime and could allow unauthenticated attackers to take over systems.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>VeroSecurity Raises $11 Million for AI Security Engineering Platform</title>
       <link>https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/</link>
@@ -428,53 +479,6 @@
       <pubDate>Tue, 17 Nov 2026 06:19:27 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Seed deals for cybersecurity startups dipped slightly in the third quarter of 2026, the second decline in a row, while the wider U.S. venture market had one of its best quarters since 2021. Investment firm DataTribe tracked the split using PitchBook data on U.S. seed through Series E rounds, and sorted the cyber seed deals into categories. Across the market, capital is pooling in fewer, larger rounds, and the bar for…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>40% of organizations struggle to retrace AI agents’ actions</title>
-      <link>https://www.helpnetsecurity.com/2026/11/17/palo-alto-networks-ai-cloud-security-risks-report/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/palo-alto-networks-ai-cloud-security-risks-report/</guid>
-      <pubDate>Tue, 17 Nov 2026 05:30:58 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;99% of organizations use AI agents to perform autonomous or semiautonomous actions in development pipelines, according to Palo Alto Networks’ State of Cloud Security Report 2026. Meanwhile, 82% say AI-driven development has increased the volume of updates to cloud infrastructure. Release pressure leaves security issues unresolved AI’s role in cloud development now extends to designing architectures and automatically…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GitLab has remediated an issue in GitLab EE affecting all versions from 19.1 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that… (CVE-2026-129253)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129253</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129253</guid>
-      <pubDate>Tue, 17 Nov 2026 05:18:36 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-863. GitLab has remediated an issue in GitLab EE affecting all versions from 19.1 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user with developer-role permissions to bypass admin-configured AI tool governance controls in a governed namespace due to improper binding of authorization tokens to their intende…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.4 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 th… (CVE-2026-123142)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-123142</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-123142</guid>
-      <pubDate>Tue, 17 Nov 2026 05:18:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-863. GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.4 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user holding an MCP-scoped OAuth token to perform unauthorized issuable state changes on issues and merge requests, including approving and merging, due to incorrect authorizati…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GapLeak: When Privacy-Preserving LLM-based Web Agents Become a Privacy Risk</title>
-      <link>https://arxiv.org/abs/2611.22223v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.22223v1</guid>
-      <pubDate>Tue, 17 Nov 2026 05:06:25 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;[Chaklam Cheong, Tiancong Cao, Qi Li et al.] Large Language Model (LLM)-based web agents rely on data minimization and least privilege to protect user privacy. We show that these principles are necessary but insufficient: they constrain authorized sources, but not higher-sensitivity sources that remain reachable. A website can request a field unavailable from authorized sources, creating an information gap. To comple…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Is 4-Bit Quantization More Than Noise to a Chat Model&#39;s Safety Behaviour? Attributing Behavioural Shifts with Matched Perturbations</title>
-      <link>https://arxiv.org/abs/2611.22186v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.22186v1</guid>
-      <pubDate>Tue, 17 Nov 2026 04:20:17 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Ege Kaya] Chat models on phones and laptops are usually 4-bit copies of the model that was evaluated, and audits of such copies disagree about what quantization does to refusal. A 4-bit build is one of many weight perturbations of the same size, so a change in its behaviour could come from its specific rounding error or from any perturbation that large. In a pre-registered study of three 3-4B chat models, with paire…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
