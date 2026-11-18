@@ -807,3 +807,6 @@
 {"id":"c937e59b4e90cbe0","discovered":"2026-11-18T16:21:01Z","group":"lockbit5","victim":"","sector":null,"country":"Equador","first_seen":"2026-11-18"}
 {"id":"933d10a528d25346","discovered":"2026-11-18T16:21:00Z","group":"lockbit5","victim":"","sector":null,"country":null,"first_seen":"2026-11-18"}
 {"id":"4ddd04b8dce648a0","discovered":"2026-11-18T16:20:59Z","group":"lockbit5","victim":"","sector":"Saúde","country":"Vietnã","first_seen":"2026-11-18"}
+{"id":"2794c44a5940d5cf","discovered":"2026-11-18T17:20:28Z","group":"n0n","victim":"","sector":"Educação","country":null,"first_seen":"2026-11-18"}
+{"id":"1e70fe829adefeb7","discovered":"2026-11-18T17:20:10Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-18"}
+{"id":"31125c4d27457192","discovered":"2026-11-18T17:20:02Z","group":"curious worm","victim":"","sector":null,"country":null,"first_seen":"2026-11-18"}
