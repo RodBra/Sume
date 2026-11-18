@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 18 Nov 2026 17:17:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 18:34:20 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>How I Found IDOR, SQLi and XSS on NASA</title>
+      <link>https://infosecwriteups.com/how-i-found-idor-sqli-and-xss-on-nasa-ac75c9bd555e?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/how-i-found-idor-sqli-and-xss-on-nasa-ac75c9bd555e?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Wed, 18 Nov 2026 18:34:20 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM10 Improper Output Handling</category>
+      <category>Infra: SQLi</category>
+      <description>&lt;p&gt;Hello everyone! My name is Aditya Nail Emery In this write-up, I’ll share how I discovered three security issues on a subdomain belonging to NASA : Broken Access Control(IDOR) Sql Injection Reflected XSS Reconnaissance As usual, I started with basic reconnaissance to identify subdomains and potentially interesting targets. The tools I used include: subfinder assetfinder dnsx httpx Once I gathered all the subdomains a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · LLM10 Improper Output Handling · Infra: SQLi&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>TryHackMe: Understanding AI Supply Chains — Walkthrough</title>
+      <link>https://infosecwriteups.com/tryhackme-understanding-ai-supply-chains-walkthrough-dcfc8ce0124d?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/tryhackme-understanding-ai-supply-chains-walkthrough-dcfc8ce0124d?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Wed, 18 Nov 2026 18:24:56 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;How pickle files, poisoned data and stolen credentials turn AI dependencies into attack paths — with answers and a SOC perspective. Continue reading on InfoSec Write-ups »&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Mattermost versions 11.7.x &lt;= 11.7.11, 11.10.x &lt;= 11.10.2, 11.11.x &lt;= 11.11.1 fail to enforce the configured GitLab group/namespace restrict… (CVE-2026-18399)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-18399</link>
@@ -461,24 +480,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;In this Help Net Security interview, Peter Stöckli, Security Researcher at GitHub, explains how the team uses AI agents to audit software for vulnerabilities. The discussion covers why the work started with authentication and authorization bugs, how prompts are tested and trimmed for each model, and what the agent produces during threat modeling. Stöckli also describes how every report is checked by a person before i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias</title>
-      <link>https://arxiv.org/abs/2611.22292v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.22292v1</guid>
-      <pubDate>Tue, 17 Nov 2026 06:50:06 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Weihang Liu, Qianqian Xu, Yangbangyan Jiang et al.] Multimodal large language models (MLLMs) are rapidly advancing, yet their safety remains a critical concern, especially under jailbreak attempts. Existing MLLM jailbreaks either inject fragile adversarial perturbations into irrelevant images or synthesize toxic visual cues to achieve text-driven attack intents. In contrast, a more practical MLLM jailbreak emphasize…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI security took more than one in three cybersecurity seed funding deals</title>
-      <link>https://www.helpnetsecurity.com/2026/11/17/cybersecurity-seed-funding-deals/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/cybersecurity-seed-funding-deals/</guid>
-      <pubDate>Tue, 17 Nov 2026 06:19:27 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Seed deals for cybersecurity startups dipped slightly in the third quarter of 2026, the second decline in a row, while the wider U.S. venture market had one of its best quarters since 2021. Investment firm DataTribe tracked the split using PitchBook data on U.S. seed through Series E rounds, and sorted the cyber seed deals into categories. Across the market, capital is pooling in fewer, larger rounds, and the bar for…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

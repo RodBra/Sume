@@ -810,3 +810,6 @@
 {"id":"2794c44a5940d5cf","discovered":"2026-11-18T17:20:28Z","group":"n0n","victim":"","sector":"Educação","country":null,"first_seen":"2026-11-18"}
 {"id":"1e70fe829adefeb7","discovered":"2026-11-18T17:20:10Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-18"}
 {"id":"31125c4d27457192","discovered":"2026-11-18T17:20:02Z","group":"curious worm","victim":"","sector":null,"country":null,"first_seen":"2026-11-18"}
+{"id":"15a41a3bc6c57743","discovered":"2026-11-18T18:16:31Z","group":"n0n","victim":"","sector":null,"country":"Catar","first_seen":"2026-11-18"}
+{"id":"64e56ff567fa3876","discovered":"2026-11-18T18:16:14Z","group":"leakeddata","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-11-18"}
+{"id":"341a18ef6e739b6f","discovered":"2026-11-18T18:16:10Z","group":"hyflock","victim":"","sector":"Financeiro","country":"Marrocos","first_seen":"2026-11-18"}
