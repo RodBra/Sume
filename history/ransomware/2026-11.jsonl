@@ -813,3 +813,4 @@
 {"id":"15a41a3bc6c57743","discovered":"2026-11-18T18:16:31Z","group":"n0n","victim":"","sector":null,"country":"Catar","first_seen":"2026-11-18"}
 {"id":"64e56ff567fa3876","discovered":"2026-11-18T18:16:14Z","group":"leakeddata","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-11-18"}
 {"id":"341a18ef6e739b6f","discovered":"2026-11-18T18:16:10Z","group":"hyflock","victim":"","sector":"Financeiro","country":"Marrocos","first_seen":"2026-11-18"}
+{"id":"1eabf1c4fe7afeef","discovered":"2026-11-18T19:21:01Z","group":"qilin","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-18"}

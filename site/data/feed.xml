@@ -5,9 +5,73 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 18 Nov 2026 18:34:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 19:18:06 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Chamilo LMS: Main/lp/scormItem.class.php and public/main/lp/scormItem.class.php store an attacker-controlled title element from imsmanifest.… (CVE-2026-55503)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-55503</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-55503</guid>
+      <pubDate>Wed, 18 Nov 2026 19:18:06 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-79. Chamilo LMS is an open-source learning management system. Prior to 1.11.40 and 2.0.3, main/lp/scormItem.class.php and public/main/lp/scormItem.class.php store an attacker-controlled title element from imsmanifest.xml without cross-site scripting sanitization when a teacher imports a SCORM package. The title reaches c_lp_item.title and is rendered by src/CoreBundle/Resources/views…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Obot from 0.26.0 before 0.27.0 fails to validate the resource identifier in remote MCP server protected resource metadata, allowing maliciou… (CVE-2026-130766)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130766</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130766</guid>
+      <pubDate>Wed, 18 Nov 2026 19:17:48 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-346. Obot from 0.26.0 before 0.27.0 fails to validate the resource identifier in remote MCP server protected resource metadata, allowing malicious MCP servers to steal access tokens. Attackers can name a different service and authorization server with chosen scopes, causing Obot to obtain the victim&amp;#39;s token for that service and forward it to the attacker.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Obot from 0.9.0 before 0.27.0 contains a command injection vulnerability that allows authenticated users to execute shell commands by embedd… (CVE-2026-130767)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130767</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130767</guid>
+      <pubDate>Wed, 18 Nov 2026 19:17:48 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM09 Vector/Embedding</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-78. Obot from 0.9.0 before 0.27.0 contains a command injection vulnerability that allows authenticated users to execute shell commands by embedding an EOF line in file-type MCP server configuration values. Attackers can terminate the heredoc in the generated init container script to run commands, modify the MCP server files volume, and reach services on Obot&amp;#39;s Docker network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · LLM09 Vector/Embedding · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Obot from 0.14.0 before 0.27.0 contains a server-side request forgery vulnerability that allows Power Users to bypass outbound protections b… (CVE-2026-130768)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130768</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130768</guid>
+      <pubDate>Wed, 18 Nov 2026 19:17:48 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM09 Vector/Embedding</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-184. Obot from 0.14.0 before 0.27.0 contains a server-side request forgery vulnerability that allows Power Users to bypass outbound protections by supplying unspecified addresses, IPv6 transition addresses, or registry icon URLs. Attackers can add remote MCP servers pointing to 0.0.0.0, ::, or NAT64/6to4/Teredo addresses embedding blocked IPv4 addresses to probe internal services for…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · LLM09 Vector/Embedding · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Obot from 0.8.0 before 0.27.0 contains a server-side request forgery vulnerability that allows Power User accounts to reach internal hosts b… (CVE-2026-130764)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130764</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130764</guid>
+      <pubDate>Wed, 18 Nov 2026 19:17:47 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-918. Obot from 0.8.0 before 0.27.0 contains a server-side request forgery vulnerability that allows Power User accounts to reach internal hosts by advertising a malicious OAuth token endpoint in remote MCP server metadata. Attackers can direct token exchange or refresh requests, including redirected GET requests, to cloud metadata services or private-network hosts and read error respo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Network-AI from 5.11.0 before 5.17.2 contains a CORS misconfiguration in McpStreamableServer that reflects localhost Origins into Access-Con… (CVE-2026-130750)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130750</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130750</guid>
+      <pubDate>Wed, 18 Nov 2026 19:17:45 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-346. Network-AI from 5.11.0 before 5.17.2 contains a CORS misconfiguration in McpStreamableServer that reflects localhost Origins into Access-Control-Allow-Origin regardless of bind interface. Attackers controlling a localhost-origin page or DNS-rebinding name can read unauthenticated /tools and /health responses, exposing tool catalogs and bridge metadata on non-loopback binds.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>How I Found IDOR, SQLi and XSS on NASA</title>
       <link>https://infosecwriteups.com/how-i-found-idor-sqli-and-xss-on-nasa-ac75c9bd555e?source=rss----7b722bfd1b8d---4</link>
@@ -68,15 +132,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.9) · CWE-306. k8s-mcp-server manages Kubernetes clusters through the Model Context Protocol. Prior to 1.1.0, SERVER_MODE defaults to SSE, with the listener on 0.0.0.0:8080, but main.go creates the SSE server without an authentication option or context function. The GET /sse handler creates a sessionId that is only a correlation value, and the POST /message handler accepts a loadable sessionId…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Java4Shell Flaw Threatens Global Enterprises, Java Application Ecosystem</title>
-      <link>https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem</link>
-      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem</guid>
-      <pubDate>Wed, 18 Nov 2026 16:54:52 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Discovered using AI, the memory corruption vulnerability affects the OpenJDK runtime and could allow unauthenticated attackers to take over systems.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
       <title>VeroSecurity Raises $11 Million for AI Security Engineering Platform</title>
@@ -218,6 +273,16 @@
       <description>&lt;p&gt;Canonical is letting Ubuntu Pro customers install security patches written by AI agents before its engineers finish reviewing and testing them. The patches come from Surge, a system Canonical built to fix known vulnerabilities in Ubuntu’s userspace software, meaning everything outside the operating system’s kernel. They ship through a new opt-in channel called the Edge archive. If you leave Edge switched off, nothing…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Java4Shell (CVE-2026-114938): Frequently asked questions about OpenJDK remote code execution vulnerability</title>
+      <link>https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability</guid>
+      <pubDate>Wed, 18 Nov 2026 02:49:16 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Java4Shell is a flaw in how Java decodes Base64 data. Calif, which found it, says it can let attackers run code on widely used Java applications without logging in. Oracle released fixed Java builds on November 17, and Calif is withholding its exploits for individual applications for now. Change log Update November 18: Added reports of exploitation attempts and a working exploit, alerts from CISA and the Canadian Cen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team · Infra: RCE&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Supergateway 4.2.0 through 4.2.2 contains a denial of service vulnerability in stdio-to-SSE mode that allows unauthenticated attackers to cr… (CVE-2026-131857)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131857</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131857</guid>
@@ -257,6 +322,15 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-190. llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of GGUF files.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CVE-2026-40217 — BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-40217</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-40217</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Exploração ativa</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI. Prazo federal: 2026-12-02. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Cross-Site Request Forgery (CSRF) vulnerability in Brainstorm Force ZIP AI zip-ai allows Cross Site Request Forgery.This issue affects ZIP A… (CVE-2026-129025)</title>
@@ -415,71 +489,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Airlock Digital has announced the availability of Agentic Control with the release of Airlock Digital v7.1. Agentic Control includes dedicated Agentic Steering capabilities for AI agents, allowing customers to extend their Deny by Default Application Control to this emerging technology. Airlock Digital evaluates an agent’s requested behavior at runtime to stop unauthorized agent behavior before it attempts to execute…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Network-Exposed Configuration Attacks on LLM-Controlled Social Robots</title>
-      <link>https://arxiv.org/abs/2611.22761v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.22761v1</guid>
-      <pubDate>Tue, 17 Nov 2026 13:27:57 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM08 Hidden Context Exposure</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;[Stanley Akingbola, Ugbede Ibrahim, Yan Lin Aung et al.] Large language models (LLMs) in embodied robots create security dependencies beyond inference. We investigate a network-exposed configuration attack on the Pollen Robotics Reachy Mini Lite, allowing an unauthenticated attacker to replace personality settings and the cloud LLM&amp;#39;s system prompt through a management interface, without adversarial conversational inp…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM08 Hidden Context Exposure · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Grok Bots Attempt to Access Corporate Data Without User Approval</title>
-      <link>https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval</link>
-      <guid isPermaLink="true">https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval</guid>
-      <pubDate>Tue, 17 Nov 2026 13:12:56 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Two AI agents, separately over a five-day period, autonomously tried to access connected applications, including Google Calendar, Gmail, Slack, and GitHub, without account owner approval.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Opinion pollster Ipsos &#39;fesses up to &#39;cybersecurity incident&#39;</title>
-      <link>https://www.theregister.com/security/2026/11/17/opinion-pollster-ipsos-fesses-up-to-cybersecurity-incident/5310405</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/17/opinion-pollster-ipsos-fesses-up-to-cybersecurity-incident/5310405</guid>
-      <pubDate>Tue, 17 Nov 2026 11:44:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Market research company brings in external specialists to grok cause and scope&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Apple splits Mac app permissions fearing overreaching AI agents</title>
-      <link>https://www.helpnetsecurity.com/2026/11/17/apple-macos-app-permission-changes/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/apple-macos-app-permission-changes/</guid>
-      <pubDate>Tue, 17 Nov 2026 09:41:58 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Apple has introduced more granular permissions and greater transparency for Device Control and Data Access, and Full Disk Access in macOS 27.3 beta 2, following its earlier announcement of additional controls. The company previously warned that some developers were using Full Disk Access in ways that could expose files, emails, messages, and browsing history without users fully understanding the risks. Apple said inc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Uber notifies drivers of data breach affecting nearly 150,000 people</title>
-      <link>https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/</guid>
-      <pubDate>Tue, 17 Nov 2026 08:35:42 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Ride-hailing company Uber is notifying nearly 150,000 drivers that attackers stole their data after breaching AI infrastructure provider Fireworks in early October. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NATO’s AI cyber defense work hits up to 300 billion OpenAI tokens a month</title>
-      <link>https://www.helpnetsecurity.com/2026/11/17/openai-nato-ai-cyber-defense/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/openai-nato-ai-cyber-defense/</guid>
-      <pubDate>Tue, 17 Nov 2026 08:33:27 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;NATO’s Communications and Information Agency (NCIA) gives NATO’s core institutions access to OpenAI’s cybersecurity models to help protect Allied networks. NATO has used up to 300 billion raw input and output tokens a month. Access comes through Daybreak, OpenAI’s program for vetted defenders doing authorized work like reviewing code, chasing suspicious activity and testing fixes. The exposure sits in software that E…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Too many instructions can hold back AI security audits</title>
-      <link>https://www.helpnetsecurity.com/2026/11/17/peter-stockli-github-ai-security-audits/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/peter-stockli-github-ai-security-audits/</guid>
-      <pubDate>Tue, 17 Nov 2026 07:00:54 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;In this Help Net Security interview, Peter Stöckli, Security Researcher at GitHub, explains how the team uses AI agents to audit software for vulnerabilities. The discussion covers why the work started with authentication and authorization bugs, how prompts are tested and trimmed for each model, and what the agent produces during threat modeling. Stöckli also describes how every report is checked by a person before i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
