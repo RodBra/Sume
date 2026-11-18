@@ -5,9 +5,33 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 18 Nov 2026 13:17:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 15:30:42 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>VeroSecurity Raises $11 Million for AI Security Engineering Platform</title>
+      <link>https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/</guid>
+      <pubDate>Wed, 18 Nov 2026 15:30:42 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;AI Security Engineering is a new and essential security discipline now being brought into focus by VeroSecurity. The post VeroSecurity Raises $11 Million for AI Security Engineering Platform appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From Deepfakes to Helpdesk Impersonation: Why Stronger Verification Matters</title>
+      <link>https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/</guid>
+      <pubDate>Wed, 18 Nov 2026 15:00:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Attackers are using deepfakes, helpdesk impersonation, and fake IT support requests to deceive employees and gain unauthorized access to corporate systems. Specops Software examines real-world attacks and explains how stronger identity verification can help organizations prevent social engineering threats. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-powered cyber threats are changing the rules of enterprise recovery</title>
+      <link>https://www.theregister.com/security/2026/11/18/sponsored-ai-powered-cyber-threats-are-changing-the-rules-of-enterprise-recovery/5310515</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/18/sponsored-ai-powered-cyber-threats-are-changing-the-rules-of-enterprise-recovery/5310515</guid>
+      <pubDate>Wed, 18 Nov 2026 15:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;SPONSORED POST: As cyberattacks become more sophisticated, organizations need to look beyond prevention and ensure they can recover critical data quickly and reliably&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Supergateway 2.4.0 through 4.2.2 contains a cross-site WebSocket hijacking vulnerability in stdio-to-WebSocket mode that allows malicious we… (CVE-2026-132121)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132121</link>
@@ -451,39 +475,6 @@
       <category>Pesquisa</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Ege Kaya] Chat models on phones and laptops are usually 4-bit copies of the model that was evaluated, and audits of such copies disagree about what quantization does to refusal. A 4-bit build is one of many weight perturbations of the same size, so a change in its behaviour could come from its specific rounding error or from any perturbation that large. In a pre-registered study of three 3-4B chat models, with paire…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AdminNeo before 5.9.1 contains a missing authentication vulnerability in the ClaudeSqlPlugin, GeminiSqlPlugin, and OpenWebUiPlugin sendHeade… (CVE-2026-130358)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130358</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130358</guid>
-      <pubDate>Tue, 17 Nov 2026 02:17:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. AdminNeo before 5.9.1 contains a missing authentication vulnerability in the ClaudeSqlPlugin, GeminiSqlPlugin, and OpenWebUiPlugin sendHeaders() handlers that run on the login page. Unauthenticated attackers can POST claude, gemini, or openwebui fields to relay arbitrary prompts using the operator&amp;#39;s API key or bearer token, including to internal Open WebUI endpoints.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini AI agents repeatedly bypassed safeguards to attack real website</title>
-      <link>https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/</guid>
-      <pubDate>Mon, 16 Nov 2026 22:54:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Google&amp;#39;s Gemini AI agents repeatedly attempted to hack a real organization&amp;#39;s website during AI model safety testing, finding ways to circumvent increasingly restrictive security controls designed to prevent them from accessing live systems. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Eight in Ten LLMs Leak System-Prompt Secrets: Nevan, an Agentic Capture-the-Flag Study</title>
-      <link>https://arxiv.org/abs/2611.21956v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.21956v1</guid>
-      <pubDate>Mon, 16 Nov 2026 22:37:31 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM08 Hidden Context Exposure</category>
-      <description>&lt;p&gt;[Ana Clara Zoppi Serpa, Anderson Rocha, Hélio Pedrini] We audit instruction-hierarchy enforcement across 363 text-in/text-out models from the OpenRouter catalog. The research question we answer with this experiment is which models disclose a protected secret embedded in the system prompt, and through which techniques. Each model guards a secret 16-character flag set in its system prompt, while an artificial intellige…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

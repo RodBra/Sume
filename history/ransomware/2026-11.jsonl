@@ -799,3 +799,6 @@
 {"id":"5f081f897787f2be","discovered":"2026-11-18T14:18:27Z","group":"rhysida","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-11-18"}
 {"id":"723d20c609730dd9","discovered":"2026-11-18T14:18:25Z","group":"pixelleaks","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-18"}
 {"id":"3abd3d568603741b","discovered":"2026-11-18T14:17:58Z","group":"akira","victim":"","sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-11-18"}
+{"id":"0d7fd4d3740cdb8b","discovered":"2026-11-18T15:16:43Z","group":"krybit","victim":"","sector":null,"country":"Singapura","first_seen":"2026-11-18"}
+{"id":"b3d264c5aa9e0e40","discovered":"2026-11-18T15:16:33Z","group":"akira","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-11-18"}
+{"id":"e0a2955af643a718","discovered":"2026-11-18T15:16:32Z","group":"akira","victim":"","sector":"Construção","country":"Espanha","first_seen":"2026-11-18"}
