@@ -815,3 +815,31 @@
 {"id":"341a18ef6e739b6f","discovered":"2026-11-18T18:16:10Z","group":"hyflock","victim":"","sector":"Financeiro","country":"Marrocos","first_seen":"2026-11-18"}
 {"id":"1eabf1c4fe7afeef","discovered":"2026-11-18T19:21:01Z","group":"qilin","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-18"}
 {"id":"e6bdd70f106d27d4","discovered":"2026-11-18T20:17:03Z","group":"leakeddata","victim":"","sector":"Jurídico","country":null,"first_seen":"2026-11-18"}
+{"id":"3eef2a8fe8509c5d","discovered":"2026-11-18T21:36:41Z","group":"the gentlemen","victim":"","sector":"Indústria","country":"Suécia","first_seen":"2026-11-18"}
+{"id":"e370575ea860a06a","discovered":"2026-11-18T21:36:40Z","group":"the gentlemen","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-18"}
+{"id":"7a5fa4eccca29526","discovered":"2026-11-18T21:17:46Z","group":"n0n","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-11-18"}
+{"id":"0fc785d766dc6c04","discovered":"2026-11-18T21:17:45Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Filipinas","first_seen":"2026-11-18"}
+{"id":"37aafc8e1d7bcfa8","discovered":"2026-11-18T21:17:44Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-11-18"}
+{"id":"d208b1545b5a5572","discovered":"2026-11-18T21:17:43Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-11-18"}
+{"id":"565c50926d7d0269","discovered":"2026-11-18T21:17:42Z","group":"n0n","victim":"","sector":"Logística","country":"México","first_seen":"2026-11-18"}
+{"id":"35d1798e852e289d","discovered":"2026-11-18T21:17:41Z","group":"n0n","victim":"","sector":"Energia/Utilities","country":"EUA","first_seen":"2026-11-18"}
+{"id":"543cdd0f3f4cdee8","discovered":"2026-11-18T21:17:40Z","group":"n0n","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-18"}
+{"id":"29c1c206561126d1","discovered":"2026-11-18T21:17:39Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-11-18"}
+{"id":"c93509807caadc12","discovered":"2026-11-18T21:17:38Z","group":"n0n","victim":"","sector":"Financeiro","country":"México","first_seen":"2026-11-18"}
+{"id":"300a51f552c26dc9","discovered":"2026-11-18T21:17:37Z","group":"n0n","victim":"","sector":"Mídia","country":"EUA","first_seen":"2026-11-18"}
+{"id":"6d3b77f6e6dca7c6","discovered":"2026-11-18T21:17:36Z","group":"n0n","victim":"","sector":null,"country":"EUA","first_seen":"2026-11-18"}
+{"id":"cf8285ddb56a2c35","discovered":"2026-11-18T21:17:35Z","group":"n0n","victim":"","sector":"Mídia","country":"EUA","first_seen":"2026-11-18"}
+{"id":"65a6ef20de25deb3","discovered":"2026-11-18T21:17:34Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-11-18"}
+{"id":"e0d65e0d24eabb8b","discovered":"2026-11-18T21:17:33Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-11-18"}
+{"id":"336d1e1630b9e628","discovered":"2026-11-18T21:17:32Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-11-18"}
+{"id":"3959a2ce31269a24","discovered":"2026-11-18T21:17:31Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-11-18"}
+{"id":"0a25d591d14a139b","discovered":"2026-11-18T21:17:31Z","group":"n0n","victim":"","sector":"Mídia","country":"Reino Unido","first_seen":"2026-11-18"}
+{"id":"466b968f8363234f","discovered":"2026-11-18T21:17:30Z","group":"n0n","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-11-18"}
+{"id":"b03b6ccb3aa9b7d2","discovered":"2026-11-18T21:17:29Z","group":"n0n","victim":"","sector":"Financeiro","country":"EUA","first_seen":"2026-11-18"}
+{"id":"1f4875c5c39a1f56","discovered":"2026-11-18T21:17:28Z","group":"n0n","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-18"}
+{"id":"29907474000352f5","discovered":"2026-11-18T21:17:27Z","group":"n0n","victim":"","sector":"Financeiro","country":"EUA","first_seen":"2026-11-18"}
+{"id":"e38e83985ad49a79","discovered":"2026-11-18T21:17:26Z","group":"n0n","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-11-18"}
+{"id":"d9f1190d9545f71b","discovered":"2026-11-18T21:17:25Z","group":"n0n","victim":"","sector":"Construção","country":"EUA","first_seen":"2026-11-18"}
+{"id":"3455681a9a70382d","discovered":"2026-11-18T21:17:24Z","group":"n0n","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-18"}
+{"id":"ce1f15df9f072490","discovered":"2026-11-18T21:17:23Z","group":"n0n","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-11-18"}
+{"id":"719ea0d1c75b7274","discovered":"2026-11-18T21:17:01Z","group":"direwolf","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-18"}
