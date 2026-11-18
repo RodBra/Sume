@@ -703,7 +703,6 @@
           h('span', { class: 'bar-track' }, h('span', { class: 'bar-area' },
             h('span', { class: 'bar', style: 'width:' + (g.count / max * 100) + '%' }),
             h('span', { class: 'bar-val', style: 'left:' + (g.count / max * 100) + '%', text: nf(g.count) }))),
-          sparkline(g.daily),
           h('span', { class: 'chev', 'aria-hidden': 'true', text: '›' }));
         btn.addEventListener('mousemove', function (e) {
           var d = g.prevCount ? Math.round((g.count - g.prevCount) / g.prevCount * 100) : null;
@@ -827,7 +826,7 @@
           'data-filter': 'apt',
           'aria-pressed': String(threatState.aptFilter === 'apt'),
           onclick: function () { threatState.aptFilter = 'apt'; updateAptCards(); }
-        }, '🕵️ Espionagem estatal', h('span', { class: 'n', text: String(aptCount) }));
+        }, 'Espionagem estatal', h('span', { class: 'n', text: String(aptCount) }));
 
         var btnRansom = h('button', {
           type: 'button',
@@ -835,7 +834,7 @@
           'data-filter': 'ransomware',
           'aria-pressed': String(threatState.aptFilter === 'ransomware'),
           onclick: function () { threatState.aptFilter = 'ransomware'; updateAptCards(); }
-        }, '💰 Ransomware / Crime', h('span', { class: 'n', text: String(ransomCount) }));
+        }, 'Ransomware / Crime', h('span', { class: 'n', text: String(ransomCount) }));
 
         var filterBar = h('div', { class: 'apt-filter-bar', role: 'group', 'aria-label': t('filter_attack_profile') },
           btnAll, btnApt, btnRansom
@@ -1202,14 +1201,7 @@
     'bielorrússia': '🇧🇾', 'belarus': '🇧🇾',
     'turquia': '🇹🇷', 'turkey': '🇹🇷'
   };
-  function getOriginFlag(origin) {
-    if (!origin) return '';
-    var low = origin.toLowerCase();
-    for (var k in ORIGIN_FLAGS) {
-      if (low.indexOf(k) !== -1) return ORIGIN_FLAGS[k];
-    }
-    return '🌐';
-  }
+  function getOriginFlag() { return ''; } // bandeiras removidas (UX): sem emoji; o nome da origem basta
 
   function aptCard(g) {
     var k = KIND[g.kind] || KIND.apt;

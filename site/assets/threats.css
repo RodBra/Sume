@@ -1,0 +1,83 @@
+/* threats.css — revisão editorial da aba "Grupos de ameaça" (#view-ameacas).
+   Mantido fora de style.css (mudanças de outra sessão). Carregado depois; os overrides vencem.
+   Princípio de dataviz: a cor comunica. Barras de magnitude em tom neutro recessivo; o verde-acento
+   fica reservado ao líder do ranking e à seleção/hover. Números (o dado) em tinta, não em cor. */
+
+/* ---- tira editorial de números (ex-"KPI cards") ---- */
+#view-ameacas .kpis {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 8px;
+}
+#view-ameacas .kpis .kpi {
+  background: transparent; border: 0; border-left: 1px solid var(--border);
+  border-radius: 0; box-shadow: none; padding: 14px 20px;
+}
+#view-ameacas .kpis .kpi:first-child { border-left: 0; padding-left: 2px; }
+#view-ameacas .kpi .label { letter-spacing: .09em; font-size: .72rem; }
+#view-ameacas .kpi .value { font-family: var(--display); font-size: 2.1rem; letter-spacing: -.02em; margin-top: 6px; }
+#view-ameacas .kpi .sub { color: var(--muted); }
+
+/* ---- cabeçalhos de seção: chapéu de jornal (filete + display) ---- */
+#view-ameacas .section { margin-top: 34px; }
+#view-ameacas .section-title {
+  border-top: 1px solid var(--ink); padding-top: 10px; margin-bottom: 14px;
+  align-items: baseline;
+}
+#view-ameacas .section-title h2 {
+  font-family: var(--display); font-size: 1.4rem; letter-spacing: -.015em; margin: 0;
+}
+#view-ameacas .section-title .muted { font-size: .82rem; color: var(--muted); }
+
+/* ---- cartões mais planos (editorial, menos "SaaS") ---- */
+#view-ameacas .card { box-shadow: none; border-radius: 10px; }
+
+/* ---- ranking de ransomware: barra recessiva, número como protagonista ---- */
+#view-ameacas .bar { background: color-mix(in srgb, var(--ink) 13%, transparent); border-radius: 0 3px 3px 0; height: 12px; }
+#view-ameacas .bar-area { height: 12px; }
+#view-ameacas .rank-row:first-child .bar { background: var(--accent); }  /* só o líder recebe o acento */
+#view-ameacas .rank-row:hover .bar { background: color-mix(in srgb, var(--accent) 55%, var(--ink)); }
+#view-ameacas .rank-row:first-child:hover .bar { background: var(--accent); }
+#view-ameacas .bar-val { color: var(--ink); font-weight: 600; }
+#view-ameacas .rank-name { font-weight: 600; }
+
+/* sparkline por linha removido (UX): grade sem a coluna do gráfico */
+#view-ameacas .rank-btn { grid-template-columns: 28px minmax(110px, 190px) 1fr 22px; }
+
+/* ---- minibarras (setores/países): neutras; acento só na seleção ---- */
+#view-ameacas .minibars .mbar { background: color-mix(in srgb, var(--ink) 13%, transparent); border-radius: 0 3px 3px 0; }
+#view-ameacas .minibars li:first-child .mbar { background: color-mix(in srgb, var(--accent) 70%, var(--ink)); }
+#view-ameacas .minibars li.interactive:hover .mbar { background: color-mix(in srgb, var(--accent) 55%, var(--ink)); }
+#view-ameacas .minibars li.selected .mbar { background: var(--accent); }
+#view-ameacas .minibars .mval { color: var(--ink); }
+
+/* ---- pílulas/badges mais quietas ---- */
+#view-ameacas .badge {
+  font-size: .68rem; text-transform: uppercase; letter-spacing: .04em;
+  padding: 1px 7px; color: var(--muted); border-color: var(--border);
+}
+#view-ameacas .badge.mono, #view-ameacas .badge.badge-origin { font-family: var(--mono); text-transform: none; letter-spacing: 0; }
+#view-ameacas .chip { background: transparent; border: 1px solid var(--border); color: var(--ink-2); font-size: .74rem; }
+
+/* marcas BR/LATAM como etiqueta tipográfica, sem bandeira */
+#view-ameacas .badge-br, #view-ameacas .badge-latam {
+  font-size: .66rem; text-transform: uppercase; letter-spacing: .05em; font-weight: 700;
+  padding: 1px 6px; border-radius: 4px; border: 1px solid var(--accent); color: var(--accent-ink); background: transparent;
+}
+#view-ameacas .badge-latam { border-color: var(--border); color: var(--muted); }
+
+/* ---- cards de grupo ATT&CK: cabeçalho em display, respiro ---- */
+#view-ameacas .apt-head h3 { font-family: var(--display); letter-spacing: -.01em; }
+#view-ameacas .apt { gap: 9px; }
+
+/* ---- mobile: tira de números em 2×2 (4 colunas não cabem em 390px) ---- */
+@media (max-width: 560px) {
+  #view-ameacas .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #view-ameacas .kpis .kpi { padding: 12px 14px; }
+  #view-ameacas .kpis .kpi:nth-child(odd) { border-left: 0; padding-left: 2px; }
+  #view-ameacas .kpis .kpi:nth-child(n+3) { border-top: 1px solid var(--border); }
+  #view-ameacas .kpi .value { font-size: 1.7rem; }
+  #view-ameacas .kpi .label { font-size: .68rem; }
+}
