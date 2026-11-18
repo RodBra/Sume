@@ -9,6 +9,7 @@
         content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
   <link rel="stylesheet" href="assets/fonts.css?v=1">
   <link rel="stylesheet" href="assets/style.css?v=15">
+  <link rel="stylesheet" href="assets/i18n.css?v=1">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="Sumé Security HUB — segurança em IA" href="data/feed.xml">
 </head>
@@ -24,9 +25,9 @@
         <span class="brand-name"><b>Sumé</b><span class="brand-sub">Security HUB</span></span>
       </a>
       <nav class="tabs" aria-label="Seções">
-        <a href="#newsletter" data-view="newsletter">Newsletter</a>
-        <a href="#ameacas" data-view="ameacas">Grupos de ameaça</a>
-        <a href="#fontes" data-view="fontes">Fontes</a>
+        <a href="#newsletter" data-view="newsletter" data-i18n="nav_newsletter">Newsletter</a>
+        <a href="#ameacas" data-view="ameacas" data-i18n="nav_threats">Grupos de ameaça</a>
+        <a href="#fontes" data-view="fontes" data-i18n="nav_sources">Fontes</a>
       </nav>
       <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
     </div>
@@ -54,6 +55,7 @@
   <script src="data/news.js"></script>
   <script src="data/threats.js"></script>
   <script src="data/rank.js"></script>
-  <script src="assets/app.js?v=18"></script>
+  <script src="assets/translations.js"></script>
+  <script src="assets/app.js?v=19"></script>
 </body>
 </html>

@@ -1,0 +1,25 @@
+/* i18n.css — estilos do seletor de idioma (PT/EN/ES) e ajustes responsivos ligados à tradução.
+   Mantido fora de style.css de propósito. Carregado depois de style.css (os overrides vencem).
+   Usa os tokens de cor definidos em style.css (:root). */
+
+.lang-selector { display: flex; gap: 4px; flex: none; align-items: center; }
+.lang-btn { border: 1px solid var(--border); background: var(--surface); color: var(--ink-2); border-radius: 999px;
+  padding: 4px 9px; font-size: .82rem; font-family: var(--display); line-height: 1; cursor: pointer; }
+.lang-btn:hover { background: var(--surface-2); }
+.lang-btn[aria-pressed="true"] { background: var(--ink); color: var(--page); border-color: var(--ink); }
+
+/* o <select> de edições (datas por extenso, all:unset) encolhe em vez de estourar a largura */
+.ed-select-input { max-width: 100%; text-overflow: ellipsis; }
+
+@media (max-width: 560px) {
+  /* topbar compacta: abas rolam; seletor de idioma menor, para caber em 390px */
+  .tabs { min-width: 0; }
+  .lang-selector { gap: 3px; }
+  .lang-btn { padding: 3px 6px; font-size: .75rem; }
+
+  /* seletor de edição: deixa o <select> encolher em vez de empurrar a largura */
+  .ed-nav-bar { padding: 0 4px; }
+  .ed-nav-arrows { flex: 1 1 auto; min-width: 0; gap: 8px; }
+  .ed-picker-label { min-width: 0; flex: 1 1 auto; }
+  .ed-select-input { min-width: 0; width: 100%; }
+}

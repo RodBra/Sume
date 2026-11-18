@@ -134,7 +134,7 @@
     var y = function (v) { return ht - 4 - (v / max) * (ht - 12); };
     var d = series.map(function (v, i) { return (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1); }).join(' ');
     var svg = s('svg', { class: 'big-spark', viewBox: '0 0 ' + w + ' ' + ht, preserveAspectRatio: 'none', role: 'img',
-      'aria-label': 'Série diária: total ' + series.reduce(function (a, b) { return a + b; }, 0) + ' ' + unit });
+      'aria-label': t('daily_total') + series.reduce(function (a, b) { return a + b; }, 0) + ' ' + unit });
     svg.appendChild(s('line', { class: 'axis', x1: 0, x2: w, y1: ht - 4, y2: ht - 4 }));
     svg.appendChild(s('path', { class: 'area', d: d + ' L' + x(n - 1) + ' ' + (ht - 4) + ' L' + x(0) + ' ' + (ht - 4) + ' Z' }));
     svg.appendChild(s('path', { class: 'line', d: d, 'vector-effect': 'non-scaling-stroke' }));
@@ -161,7 +161,7 @@
   }
 
   function miniBars(rows, total, unit, onSelect, isSelected) {
-    if (!rows || !rows.length) return h('p', { class: 'muted small', text: 'Sem dados suficientes.' });
+    if (!rows || !rows.length) return h('p', { class: 'muted small', text: t('no_data') });
     var max = Math.max.apply(null, rows.map(function (r) { return r.count; }));
     return h('ul', { class: 'minibars' }, rows.map(function (r) {
       var sel = isSelected && isSelected(r.name);
@@ -189,12 +189,73 @@
     }));
   }
 
+  // ------------------------------------------------------------ LANGUAGE SWITCHER
+  try {
+    var savedLang = localStorage.getItem('hub-language');
+    if (savedLang && LANGUAGES[savedLang]) {
+      currentLanguage = savedLang;
+    }
+  } catch (e) {}
+
+  var LANG_LABELS = { 'pt-BR': 'PT', 'en': 'EN', 'es': 'ES' };
+
+  // Troca o idioma: guarda a escolha, marca o botão ativo e re-renderiza a view atual (invalida o memo).
+  // Traduz os rótulos fixos do index.html (fora do render JS): qualquer elemento com data-i18n="chave".
+  // data-i18n-attr="attr:chave[,attr:chave]" traduz atributos (ex.: placeholder, aria-label, title).
+  function updateStaticI18n() {
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var v = t(el.getAttribute('data-i18n'));
+      if (v && v !== el.getAttribute('data-i18n')) el.textContent = v;
+    });
+    document.querySelectorAll('[data-i18n-attr]').forEach(function (el) {
+      el.getAttribute('data-i18n-attr').split(',').forEach(function (pair) {
+        var p = pair.split(':'), attr = p[0] && p[0].trim(), key = p[1] && p[1].trim();
+        if (!attr || !key) return;
+        var v = t(key);
+        if (v && v !== key) el.setAttribute(attr, v);
+      });
+    });
+  }
+
+  function applyLanguage(lang) {
+    if (!LANGUAGES[lang]) return;
+    currentLanguage = lang;
+    try { localStorage.setItem('hub-language', lang); } catch (e) {}
+    document.documentElement.lang = lang;
+    document.querySelectorAll('.lang-btn').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang));
+    });
+    rendered = {};          // força re-render de todas as views
+    lastRoutedHash = null;  // destrava o route() (ele ignora hash repetido)
+    updateStaticI18n();
+    route();
+  }
+
+  function setupLanguageSwitcher() {
+    var langSelector = h('div', { class: 'lang-selector', role: 'group', 'aria-label': 'Idioma / Language' },
+      Object.keys(LANG_LABELS).map(function (lang) {
+        return h('button', {
+          type: 'button', class: 'lang-btn', 'data-lang': lang,
+          'aria-pressed': String(lang === currentLanguage),
+          onclick: function () { applyLanguage(lang); },
+          text: LANG_LABELS[lang]
+        });
+      }));
+    var topbar = document.querySelector('.topbar-inner');
+    if (topbar) topbar.appendChild(langSelector);
+    document.documentElement.lang = currentLanguage;
+    updateStaticI18n();
+  }
+
   // ------------------------------------------------------------ NEWSLETTER (primeira página de jornal)
+  setupLanguageSwitcher();
   var newsState = { edition: null, tag: null, group: null, team: null, q: '' };
   // lente por time: classificação feita no coletor (internal/teams, regras em sources.json → teams)
+  // "Red/Blue/Purple team" são termos padrão de segurança — não traduzidos. A dica (tooltip) é traduzida em tempo de render.
   var TEAMS = { red: 'Red team', blue: 'Blue team', purple: 'Purple team' };
-  var TEAM_HINT = { red: 'Ataque: técnicas, exploits, jailbreaks', blue: 'Defesa: detecção, mitigação, hardening', purple: 'Ponte: avaliação, benchmarks, ataque + defesa' };
-  function teamBadge(it) { return TEAMS[it.team] ? h('span', { class: 'team-badge t-' + it.team, title: TEAM_HINT[it.team], text: TEAMS[it.team] }) : null; }
+  var TEAM_HINT_KEY = { red: 'attack', blue: 'defense', purple: 'bridge' };
+  function teamHint(k) { return t(TEAM_HINT_KEY[k]); }
+  function teamBadge(it) { return TEAMS[it.team] ? h('span', { class: 'team-badge t-' + it.team, title: teamHint(it.team), text: TEAMS[it.team] }) : null; }
 
   // peso editorial: exploração ativa > fonte primária > comunidade > pesquisa; tags OWASP e recência desempatam
   var GROUP_WEIGHT = { kev: 40, advisory: 34, primary: 30, aggregator: 20, research: 10 };
@@ -280,7 +341,7 @@
   function renderNewsletter() {
     var view = document.getElementById('view-newsletter');
     view.textContent = '';
-    if (!NEWS || !NEWS.items) { view.appendChild(h('div', { class: 'card empty', text: 'Sem dados. Rode bin/sume run.' })); return; }
+    if (!NEWS || !NEWS.items) { view.appendChild(h('div', { class: 'card empty', text: t('no_news') })); return; }
 
     var byEd = {};
     NEWS.items.forEach(function (it) { (byEd[it.edition] = byEd[it.edition] || []).push(it); });
@@ -329,25 +390,24 @@
 
     var edSelect = h('select', {
       class: 'ed-select-input',
-      'aria-label': 'Selecionar edição',
+      'aria-label': t('select_edition'),
       onchange: function () { go(edSelect.value); }
     }, editions.map(function (ed, idx) {
       return h('option', {
         value: ed,
         selected: ed === newsState.edition,
-        text: 'Edição ' + (editions.length - idx) + ' · ' + fmtShort(ed) + ' (' + byEd[ed].length + ' notícias)'
+        text: t('edition_label') + (editions.length - idx) + ' · ' + fmtShort(ed) + ' (' + byEd[ed].length + ' notícias)'
       });
     }));
 
     var edPickerWrap = h('label', { class: 'ed-picker-label' },
-      h('span', { class: 'ed-picker-txt', text: 'Histórico:' }),
       edSelect
     );
 
     var btnDownloadMd = h('button', {
       type: 'button',
       class: 'btn-download-md',
-      title: 'Baixar resumo compilado desta edição em Markdown (.md) para documentação interna ou SecOps',
+      title: t('download_md_title'),
       onclick: function () {
         var mdContent = generateMarkdownDigest(newsState.edition, items, groups);
         var filename = 'sume-digest-' + newsState.edition + '.md';
@@ -365,10 +425,10 @@
         s('path', { fill: 'currentColor', d: 'M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z' }),
         s('path', { fill: 'currentColor', d: 'M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z' })
       ),
-      h('span', { class: 'dl-label', text: 'Baixar .md' })
+      h('span', { class: 'dl-label', text: t('download') })
     );
 
-    var edNavBar = h('div', { class: 'ed-nav-bar', role: 'region', 'aria-label': 'Navegação de edições e download' },
+    var edNavBar = h('div', { class: 'ed-nav-bar', role: 'region', 'aria-label': t('edition_nav') },
       h('div', { class: 'ed-nav-arrows' }, btnPrev, edPickerWrap, btnNext),
       h('div', { class: 'ed-nav-actions' }, btnDownloadMd)
     );
@@ -384,25 +444,25 @@
 
     main.appendChild(h('header', { class: 'masthead' },
       h('div', { class: 'edline' },
-        h('span', { class: 'ed-no', text: 'Edição nº ' + (editions.length - edIdx) }),
+        h('span', { class: 'ed-no', text: t('no_edition') + (editions.length - edIdx) }),
         h('span', { text: fmtEdition(newsState.edition) }),
         h('span', { text: items.length + (items.length === 1 ? ' notícia' : ' notícias') })),
-      h('h1', { text: 'Segurança em IA — o que mudou' }),
-      sections.length ? h('nav', { class: 'sections', 'aria-label': 'Cadernos' }, h('span', { class: 'muted', text: 'Cadernos:' }), sections) : null));
+      h('h1', { text: 'Sumé Security HUB — ' + t('security_in_ai') }),
+      sections.length ? h('nav', { class: 'sections', 'aria-label': t('sections') }, h('span', { class: 'muted', text: t('sections') }), sections) : null));
 
-    var search = h('input', { class: 'search', type: 'search', placeholder: 'Buscar nesta edição…', value: newsState.q, 'aria-label': 'Buscar nesta edição' });
+    var search = h('input', { class: 'search', type: 'search', placeholder: t('search'), value: newsState.q, 'aria-label': t('search') });
     search.addEventListener('input', function () { newsState.q = search.value; renderList(); });
     var tagNames = Object.keys(tags).sort(function (a, b) { return tags[b] - tags[a]; });
     var teamCount = {}; items.forEach(function (it) { if (TEAMS[it.team]) teamCount[it.team] = (teamCount[it.team] || 0) + 1; });
-    var teamFilter = Object.keys(teamCount).length ? h('div', { class: 'team-filter', role: 'group', 'aria-label': 'Filtrar por time' },
-      h('span', { class: 'muted', text: 'Time:' }),
+    var teamFilter = Object.keys(teamCount).length ? h('div', { class: 'team-filter', role: 'group', 'aria-label': t('filter_by_team') },
+      h('span', { class: 'muted', text: t('team') }),
       ['red', 'blue', 'purple'].map(function (k) {
-        return teamCount[k] ? h('button', { type: 'button', class: 'team-btn t-' + k, title: TEAM_HINT[k], 'aria-pressed': String(newsState.team === k),
+        return teamCount[k] ? h('button', { type: 'button', class: 'team-btn t-' + k, title: teamHint(k), 'aria-pressed': String(newsState.team === k),
           onclick: function () { newsState.team = newsState.team === k ? null : k; renderNewsletter(); } },
           TEAMS[k].replace(' team', ''), h('span', { class: 'n', text: String(teamCount[k]) })) : null;
       })) : null;
     main.appendChild(h('div', { class: 'toolbar' }, search, teamFilter,
-      tagNames.length ? h('div', { class: 'chips', role: 'group', 'aria-label': 'Filtrar por categoria OWASP' }, tagNames.map(function (t) {
+      tagNames.length ? h('div', { class: 'chips', role: 'group', 'aria-label': t('filter_by_owasp') }, tagNames.map(function (t) {
         return h('button', { type: 'button', class: 'chip', title: t, 'aria-pressed': String(newsState.tag === t),
           onclick: function () { newsState.tag = newsState.tag === t ? null : t; renderNewsletter(); } },
           shortTag(t), h('span', { class: 'n', text: String(tags[t]) }));
@@ -444,7 +504,7 @@
       var sizes = blockSizes(front.length);
       listHost.appendChild(h('div', { class: 'front' }, front.map(function (it, i) { return newsBlock(it, sizes[i], groups); })));
       if (more.length) listHost.appendChild(h('section', { class: 'more-news' },
-        h('h2', { text: 'Mais nesta edição' }),
+        h('h2', { text: t('more_in_this_issue') }),
         h('ul', null, more.map(function (it) {
           return h('li', null, h('span', { class: 'kick g-' + it.group }, groupShort(it.group, groups[it.group]), teamBadge(it)), link(it.link, it.title, 'more-title'),
             h('span', { class: 'muted small', text: ' — ' + it.source + (it._also.length ? ' +' + it._also.length + (it._also.length === 1 ? ' veículo' : ' veículos') : '') }));
@@ -472,16 +532,16 @@
       var first = m[1].split(',')[0].replace(/\s+et al\.?$/, '').trim();
       authors = first + (/,|et al/.test(m[1]) ? ' et al.' : '');
     }
-    var p = summary ? h('p', { class: 'summary', title: 'Clique para expandir ou recolher' }, summary) : null;
+    var p = summary ? h('p', { class: 'summary', title: t('click_expand') }, summary) : null;
     var expBtn = null;
     if (p) {
-      var expTxt = h('span', { class: 'exp-txt', text: 'Ler resumo' });
+      var expTxt = h('span', { class: 'exp-txt', text: t('read_summary') });
       var expIcon = h('span', { class: 'exp-icon', 'aria-hidden': 'true', text: '▾' });
       expBtn = h('button', {
         type: 'button',
         class: 'expand-btn',
         'aria-expanded': 'false',
-        'aria-label': 'Expandir ou recolher resumo',
+        'aria-label': t('expand_summary'),
         onclick: function (e) {
           e.stopPropagation();
           toggleSummary();
@@ -500,8 +560,8 @@
     var copyBtn = h('button', {
       type: 'button',
       class: 'copy-btn',
-      title: 'Copiar citação em Markdown',
-      'aria-label': 'Copiar citação da notícia',
+      title: t('copy_citation_md'),
+      'aria-label': t('copy_citation'),
       onclick: function (e) {
         e.stopPropagation();
         var tagStr = (it.tags && it.tags.length) ? ' [' + it.tags.map(shortTag).join(', ') + ']' : '';
@@ -521,7 +581,7 @@
       s('svg', { class: 'copy-icon', viewBox: '0 0 16 16', width: '12', height: '12', 'aria-hidden': 'true', focusable: 'false' },
         s('path', { fill: 'currentColor', d: 'M4 2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 4a1 1 0 0 0-1 1v9a2 2 0 0 0 2 2h8a1 1 0 0 0 1-1v-1H3a1 1 0 0 1-1-1V4H2Z' })
       ),
-      h('span', { class: 'copy-txt', text: 'Copiar' })
+      h('span', { class: 'copy-txt', text: t('copy') })
     );
 
     var Tag = size === 'lead' ? 'h2' : 'h3';
@@ -530,19 +590,19 @@
       media,
       h('div', { class: 'block-body' },
         h('div', { class: 'kick' },
-          size === 'lead' ? h('span', { class: 'lead-flag', text: 'Manchete' }) : null,
+          size === 'lead' ? h('span', { class: 'lead-flag', text: t('lead') }) : null,
           h('span', { text: groupShort(it.group, groups[it.group]) }),
           (it.tags || []).slice(0, size === 'lead' ? 3 : 1).map(function (t) { return h('span', { class: 'tag', title: t, text: shortTag(t) }); }),
           teamBadge(it)),
         h(Tag, { class: 'block-title' }, link(it.link, it.title)),
         p,
         expBtn,
-        size === 'lead' && safeUrl(it.link) ? h('a', { class: 'read-more', href: it.link, target: '_blank', rel: 'noopener noreferrer', text: 'Ler na íntegra →' }) : null,
-        it._also && it._also.length ? h('div', { class: 'also' }, h('span', { class: 'also-label', text: 'Também em:' }),
+        size === 'lead' && safeUrl(it.link) ? h('a', { class: 'read-more', href: it.link, target: '_blank', rel: 'noopener noreferrer', text: t('read_more') }) : null,
+        it._also && it._also.length ? h('div', { class: 'also' }, h('span', { class: 'also-label', text: t('also_in') }),
           it._also.map(function (a) { return link(a.link, a.source, 'also-link'); })) : null,
         h('div', { class: 'item-meta' },
           h('span', { class: 'src', text: it.source }),
-          it._also && it._also.length ? h('span', { class: 'story-count', title: 'Mesma história em mais veículos', text: (it._also.length + 1) + ' veículos' }) : null,
+          it._also && it._also.length ? h('span', { class: 'story-count', title: t('same_story'), text: (it._also.length + 1) + ' veículos' }) : null,
           authors ? h('span', { text: authors }) : null,
           it.published ? h('span', { text: fmtDate(it.published, { day: 'numeric', month: 'short' }) }) : null,
           copyBtn)));
@@ -561,7 +621,7 @@
   function photo(it) {
     return h('figure', { class: 'media' },
       h('img', { src: it.image, alt: '', loading: 'lazy', decoding: 'async' }),
-      h('figcaption', { text: 'Imagem: ' + (it.imageCredit || it.source) }));
+      h('figcaption', { text: t('image_label') + (it.imageCredit || it.source) }));
   }
 
   // Capa gerada: céu noturno com uma constelação própria de cada notícia (semente = título),
@@ -599,7 +659,7 @@
   var LATAM_COUNTRIES = ['Brasil', 'Argentina', 'Colômbia', 'Chile', 'México', 'Peru', 'Uruguai', 'Paraguai', 'Equador', 'Bolívia', 'Costa Rica', 'Panamá', 'Venezuela', 'Guatemala', 'República Dominicana'];
   function countryCell(country) {
     if (!country) return h('span', { class: 'muted', text: '—' });
-    if (country === 'Brasil') return h('span', { class: 'badge-br', text: '🇧🇷 Brasil' });
+    if (country === 'Brasil') return h('span', { class: 'badge-br', text: t('brazil') });
     if (LATAM_COUNTRIES.indexOf(country) >= 0) return h('span', { class: 'badge-latam', text: country });
     return h('span', { text: country });
   }
@@ -607,15 +667,15 @@
   function renderThreats() {
     var view = document.getElementById('view-ameacas');
     view.textContent = '';
-    if (!THR) { view.appendChild(h('div', { class: 'card empty', text: 'Sem dados. Rode bin/sume run.' })); return; }
+    if (!THR) { view.appendChild(h('div', { class: 'card empty', text: t('no_news') })); return; }
     var R = THR.ransomware, A = THR.apt, W = THR.windowDays;
     var labels = daysLabels(THR.windowFrom, W);
 
     view.appendChild(h('div', { class: 'view-head' },
       h('div', null,
-        h('p', { class: 'muted small', text: 'Últimos ' + W + ' dias · atualizado ' + ago(THR.generated) }),
-        h('h1', { text: 'Quem está atacando — e quem são os alvos' }),
-        h('p', { class: 'muted', text: 'Ransomware medido por vítimas publicadas em leak sites; grupos ATT&CK medidos por menções em notícias e relatórios de threat intel.' }))));
+        h('p', { class: 'muted small', text: t('last_n') + W + ' dias · atualizado ' + ago(THR.generated) }),
+        h('h1', { text: t('threats_title') }),
+        h('p', { class: 'muted', text: t('threats_sub') }))));
 
     // KPIs
     if (R) {
@@ -632,8 +692,8 @@
     if (R && R.top && R.top.length) {
       var max = R.top[0].count;
       var sec = h('section', { class: 'section' },
-        h('div', { class: 'section-title' }, h('h2', { text: 'Top 10 ransomware' }), h('span', { class: 'muted', text: 'vítimas publicadas · clique para detalhes' })));
-      var ol = h('ol', { class: 'rank card', 'aria-label': 'Ranking de grupos de ransomware' });
+        h('div', { class: 'section-title' }, h('h2', { text: t('top_10_ransomware') }), h('span', { class: 'muted', text: t('victims_click') })));
+      var ol = h('ol', { class: 'rank card', 'aria-label': t('ransomware_ranking') });
       R.top.forEach(function (g, idx) {
         var row = h('li', { class: 'rank-row' });
         var detailId = 'rd-' + idx;
@@ -702,27 +762,27 @@
 
       view.appendChild(h('section', { class: 'section' },
         h('div', { class: 'section-title' },
-          h('h2', { text: 'Principais alvos' }),
-          h('span', { class: 'muted', text: 'todas as vítimas da janela · clique em um setor ou país para filtrar a atividade recente' })),
+          h('h2', { text: t('main_targets') }),
+          h('span', { class: 'muted', text: t('all_victims_window') })),
         h('div', { class: 'split' },
-          h('div', { class: 'card pad' }, h('h3', { text: 'Setores' }), h('div', { style: 'height:10px' }),
+          h('div', { class: 'card pad' }, h('h3', { text: t('sectors') }), h('div', { style: 'height:10px' }),
             mbSectors,
-            h('p', { class: 'coverage', text: 'Setor identificado em ' + pct(R.sectorCoverage, R.total) + '% das vítimas.' })),
-          h('div', { class: 'card pad' }, h('h3', { text: 'Países' }), h('div', { style: 'height:10px' }),
+            h('p', { class: 'coverage', text: t('sector_identified') + pct(R.sectorCoverage, R.total) + '% das vítimas.' })),
+          h('div', { class: 'card pad' }, h('h3', { text: t('countries') }), h('div', { style: 'height:10px' }),
             mbCountries,
-            h('p', { class: 'coverage', text: 'País identificado em ' + pct(R.countryCoverage, R.total) + '% das vítimas (domínio, sufixo ou texto).' })))));
+            h('p', { class: 'coverage', text: t('country_identified') + pct(R.countryCoverage, R.total) + '% das vítimas (domínio, sufixo ou texto).' })))));
     }
 
     // Grupos ATT&CK
     if (A) {
       var aptSec = h('section', { class: 'section', id: 'sec-apt' });
-      var aptSub = h('span', { class: 'muted', text: 'MITRE ATT&CK × ' + (A.newsSources || []).length + ' fontes de notícias/threat intel' });
-      var aptHead = h('div', { class: 'section-title' }, h('h2', { text: 'Top 10 grupos mais citados' }), aptSub);
+      var aptSub = h('span', { class: 'muted', text: t('attack_vs') + (A.newsSources || []).length + ' fontes de notícias/threat intel' });
+      var aptHead = h('div', { class: 'section-title' }, h('h2', { text: t('top_10_groups') }), aptSub);
       aptSec.appendChild(aptHead);
 
-      if (!A.top.length) aptSec.appendChild(h('div', { class: 'card empty', text: 'Ainda sem menções suficientes — o histórico cresce a cada execução diária.' }));
+      if (!A.top.length) aptSec.appendChild(h('div', { class: 'card empty', text: t('no_mentions') }));
       else {
-        if (A.mentionsInWindow < 40) aptSec.appendChild(h('p', { class: 'note', text: 'Histórico ainda curto (' + A.mentionsInWindow + ' menções). O ranking fica mais representativo conforme a coleta diária acumula notícias.' }));
+        if (A.mentionsInWindow < 40) aptSec.appendChild(h('p', { class: 'note', text: t('short_history') + A.mentionsInWindow + ' menções). O ranking fica mais representativo conforme a coleta diária acumula notícias.' }));
 
         var aptCount = A.top.filter(function (g) { return g.kind === 'apt'; }).length;
         var ransomCount = A.top.filter(function (g) { return g.kind === 'ransomware' || g.kind === 'cybercrime'; }).length;
@@ -745,7 +805,7 @@
 
           aptGrid.textContent = '';
           if (!filteredApt.length) {
-            aptGrid.appendChild(h('div', { class: 'card empty', style: 'grid-column: 1 / -1', text: 'Nenhum grupo correspondente a este filtro no ranking atual.' }));
+            aptGrid.appendChild(h('div', { class: 'card empty', style: 'grid-column: 1 / -1', text: t('no_groups_match') }));
           } else {
             filteredApt.forEach(function (g) {
               aptGrid.appendChild(aptCard(g));
@@ -777,7 +837,7 @@
           onclick: function () { threatState.aptFilter = 'ransomware'; updateAptCards(); }
         }, '💰 Ransomware / Crime', h('span', { class: 'n', text: String(ransomCount) }));
 
-        var filterBar = h('div', { class: 'apt-filter-bar', role: 'group', 'aria-label': 'Filtrar grupos ATT&CK por perfil' },
+        var filterBar = h('div', { class: 'apt-filter-bar', role: 'group', 'aria-label': t('filter_attack_profile') },
           btnAll, btnApt, btnRansom
         );
 
@@ -791,8 +851,8 @@
     // Atividade recente
     if (R && R.recent && R.recent.length) {
       var recentSec = h('section', { class: 'section', id: 'sec-recent' });
-      var recentSub = h('span', { class: 'muted', text: 'últimos posts em leak sites' });
-      var recentHead = h('div', { class: 'section-title' }, h('h2', { text: 'Atividade recente' }), recentSub);
+      var recentSub = h('span', { class: 'muted', text: t('last_leak_posts') });
+      var recentHead = h('div', { class: 'section-title' }, h('h2', { text: t('recent_activity_title') }), recentSub);
       recentSec.appendChild(recentHead);
 
       // Agrupamentos únicos para selects
@@ -811,9 +871,9 @@
       var searchInput = h('input', {
         class: 'search threat-search',
         type: 'search',
-        placeholder: 'Buscar vítima, grupo, setor ou país...',
+        placeholder: t('search_recent'),
         value: threatState.q,
-        'aria-label': 'Buscar em atividade recente'
+        'aria-label': t('search_recent_aria')
       });
       searchInput.addEventListener('input', function () {
         threatState.q = searchInput.value;
@@ -823,14 +883,14 @@
 
       var groupSel = h('select', {
         class: 'filter-sel',
-        'aria-label': 'Filtrar por grupo',
+        'aria-label': t('filter_by_group'),
         onchange: function () {
           threatState.group = groupSel.value;
           threatState.visibleCount = 10;
           updateRecent();
         }
       },
-        h('option', { value: '', text: 'Todos os grupos (' + sortedGroups.length + ')' }),
+        h('option', { value: '', text: t('all_groups') + sortedGroups.length + ')' }),
         sortedGroups.map(function (g) {
           return h('option', { value: g, selected: threatState.group === g, text: cap(g) + ' (' + groupCounts[g] + ')' });
         })
@@ -838,7 +898,7 @@
 
       var sectorSel = h('select', {
         class: 'filter-sel',
-        'aria-label': 'Filtrar por setor',
+        'aria-label': t('filter_by_sector'),
         onchange: function () {
           threatState.sector = sectorSel.value || null;
           threatState.visibleCount = 10;
@@ -846,7 +906,7 @@
           updateMiniBarSelections();
         }
       },
-        h('option', { value: '', text: 'Todos os setores (' + sortedSectors.length + ')' }),
+        h('option', { value: '', text: t('all_sectors') + sortedSectors.length + ')' }),
         sortedSectors.map(function (sec) {
           return h('option', { value: sec, selected: threatState.sector === sec, text: sec + ' (' + sectorCounts[sec] + ')' });
         })
@@ -854,16 +914,16 @@
 
       var timeSel = h('select', {
         class: 'filter-sel',
-        'aria-label': 'Filtrar por período',
+        'aria-label': t('filter_by_period'),
         onchange: function () {
           threatState.timeRange = timeSel.value;
           threatState.visibleCount = 10;
           updateRecent();
         }
       },
-        h('option', { value: 'all', selected: threatState.timeRange === 'all', text: 'Todo o período' }),
-        h('option', { value: '24h', selected: threatState.timeRange === '24h', text: 'Últimas 24 horas' }),
-        h('option', { value: '7d', selected: threatState.timeRange === '7d', text: 'Últimos 7 dias' })
+        h('option', { value: 'all', selected: threatState.timeRange === 'all', text: t('all_period') }),
+        h('option', { value: '24h', selected: threatState.timeRange === '24h', text: t('last_24h') }),
+        h('option', { value: '7d', selected: threatState.timeRange === '7d', text: t('last_7d') })
       );
 
       var brCount = R.recent.filter(function (p) { return p.country === 'Brasil' || LATAM_COUNTRIES.indexOf(p.country) >= 0; }).length;
@@ -871,14 +931,14 @@
         type: 'button',
         class: 'geo-btn',
         'aria-pressed': String(threatState.focusBR),
-        title: 'Filtrar alvos no Brasil e América Latina',
+        title: t('filter_brazil_latam'),
         onclick: function () {
           threatState.focusBR = !threatState.focusBR;
           threatState.visibleCount = 10;
           geoBtn.setAttribute('aria-pressed', String(threatState.focusBR));
           updateRecent();
         }
-      }, h('span', { text: '🇧🇷 Foco Brasil / LATAM' + (brCount ? ' (' + brCount + ')' : '') }));
+      }, h('span', { text: t('focus_brazil') + (brCount ? ' (' + brCount + ')' : '') }));
 
       var rowFilters = h('div', { class: 'filter-row' }, groupSel, sectorSel, timeSel, geoBtn);
       var toolbar = h('div', { class: 'threat-toolbar' }, searchInput, rowFilters);
@@ -903,7 +963,7 @@
       function createChip(label, onRemove) {
         return h('span', { class: 'filter-chip' },
           h('span', { text: label }),
-          h('button', { type: 'button', class: 'chip-btn', title: 'Remover filtro', text: '✕', onclick: onRemove }));
+          h('button', { type: 'button', class: 'chip-btn', title: t('remove_filter'), text: '✕', onclick: onRemove }));
       }
 
       updateRecent = function () {
@@ -961,12 +1021,12 @@
           }));
         }
         if (active.length) {
-          filterHost.appendChild(h('span', { class: 'muted', text: 'Filtros ativos:' }));
+          filterHost.appendChild(h('span', { class: 'muted', text: t('filter_active') }));
           active.forEach(function (c) { filterHost.appendChild(c); });
           filterHost.appendChild(h('button', {
             type: 'button',
             class: 'btn-clear-filters',
-            text: 'Limpar todos',
+            text: t('clear_filters'),
             onclick: function () {
               threatState.focusBR = false;
               threatState.group = '';
@@ -1016,11 +1076,11 @@
 
         if (!filtered.length) {
           var emptyTd = h('td', { colspan: cols.length, class: 'table-empty' },
-            h('p', { text: 'Nenhum incidente encontrado para os filtros selecionados.' }),
+            h('p', { text: t('no_incidents_found') }),
             h('button', {
               type: 'button',
               class: 'geo-btn',
-              text: 'Limpar filtros',
+              text: t('clear_filters_short'),
               onclick: function () {
                 threatState.focusBR = false;
                 threatState.group = '';
@@ -1051,7 +1111,7 @@
         });
 
         // Controles de paginação / mostrar mais
-        var countText = h('span', { text: 'Exibindo ' + visible.length + ' de ' + filtered.length + ' incidentes' });
+        var countText = h('span', { text: t('showing') + visible.length + ' de ' + filtered.length + ' incidentes' });
         var actions = h('div', { class: 'table-footer-actions' });
 
         if (visible.length < filtered.length) {
@@ -1060,7 +1120,7 @@
           var btnMore = h('button', {
             type: 'button',
             class: 'btn-paginate',
-            text: 'Carregar mais ' + nextCount + ' (+' + remaining + ' restantes) ▾',
+            text: t('load_more') + nextCount + ' (+' + remaining + ' restantes) ▾',
             onclick: function () {
               threatState.visibleCount += 10;
               updateRecent();
@@ -1071,7 +1131,7 @@
           var btnAll = h('button', {
             type: 'button',
             class: 'btn-paginate',
-            text: 'Ver todos (' + filtered.length + ')',
+            text: t('view_all') + filtered.length + ')',
             onclick: function () {
               threatState.visibleCount = filtered.length;
               updateRecent();
@@ -1084,7 +1144,7 @@
           var btnLess = h('button', {
             type: 'button',
             class: 'btn-paginate',
-            text: 'Recolher para 10 ▴',
+            text: t('collapse'),
             onclick: function () {
               threatState.visibleCount = 10;
               updateRecent();
@@ -1108,23 +1168,23 @@
 
   function fillRansomDetail(el, g, labels) {
     var left = h('div', null,
-      h('div', { class: 'block' }, h('h4', { text: 'Vítimas por dia' }), bigSpark(g.daily, labels, 'vítimas')),
-      g.profile ? h('div', { class: 'block' }, h('h4', { text: 'Perfil' }), h('p', { text: g.profile })) : null,
-      h('div', { class: 'block' }, h('h4', { text: 'Últimas atividades' }),
+      h('div', { class: 'block' }, h('h4', { text: t('victims_per_day') }), bigSpark(g.daily, labels, 'vítimas')),
+      g.profile ? h('div', { class: 'block' }, h('h4', { text: t('profile') }), h('p', { text: g.profile })) : null,
+      h('div', { class: 'block' }, h('h4', { text: t('recent_activity') }),
         h('ul', { class: 'list-plain' }, (g.latest || []).map(function (p) {
           var bits = [p.sector, p.country].filter(Boolean).join(' · ');
           return h('li', null, h('span', { class: 'when', text: fmtDate(p.date, { day: '2-digit', month: '2-digit' }) }),
             p.victim || 'vítima', bits ? h('span', { class: 'muted', text: ' — ' + bits }) : null);
         }))),
-      (g.news && g.news.length) ? h('div', { class: 'block' }, h('h4', { text: 'Na mídia' }),
+      (g.news && g.news.length) ? h('div', { class: 'block' }, h('h4', { text: t('in_media') }),
         h('ul', { class: 'list-plain' }, g.news.map(function (n) {
           return h('li', null, h('span', { class: 'when', text: fmtDate(n.date, { day: '2-digit', month: '2-digit' }) }), link(n.link, n.title), h('span', { class: 'muted', text: ' — ' + n.source }));
         }))) : null);
     var right = h('div', null,
-      h('div', { class: 'block' }, h('h4', { text: 'Setores mais atingidos' }), miniBars(g.sectors, g.count, 'vítimas'),
-        h('p', { class: 'coverage', text: 'identificado em ' + pct(g.sectorCoverage, g.count) + '% das vítimas' })),
-      h('div', { class: 'block' }, h('h4', { text: 'Países' }), miniBars(g.countries, g.count, 'vítimas'),
-        h('p', { class: 'coverage', text: 'identificado em ' + pct(g.countryCoverage, g.count) + '% das vítimas' })),
+      h('div', { class: 'block' }, h('h4', { text: t('sectors_affected') }), miniBars(g.sectors, g.count, 'vítimas'),
+        h('p', { class: 'coverage', text: t('coverage') + pct(g.sectorCoverage, g.count) + '% das vítimas' })),
+      h('div', { class: 'block' }, h('h4', { text: t('countries') }), miniBars(g.countries, g.count, 'vítimas'),
+        h('p', { class: 'coverage', text: t('coverage') + pct(g.countryCoverage, g.count) + '% das vítimas' })),
       h('p', { class: 'small' }, link(g.url, 'Ver no RansomLook →')));
     el.appendChild(left); el.appendChild(right);
   }
@@ -1157,7 +1217,7 @@
     var originChip = null;
     if (g.origin) {
       var flag = getOriginFlag(g.origin);
-      originChip = h('span', { class: 'badge badge-origin', title: 'Atribuição geopolítica: ' + g.origin },
+      originChip = h('span', { class: 'badge badge-origin', title: t('geo_attribution') + g.origin },
         (flag ? flag + ' ' : '') + g.origin
       );
     }
@@ -1165,7 +1225,7 @@
     var aliasesEl = null;
     if (g.aliases && g.aliases.length) {
       if (g.aliases.length <= 3) {
-        aliasesEl = h('p', { class: 'apt-aliases small muted', text: 'Também: ' + g.aliases.join(', ') });
+        aliasesEl = h('p', { class: 'apt-aliases small muted', text: t('also_known_as') + g.aliases.join(', ') });
       } else {
         var vis = g.aliases.slice(0, 3);
         var hid = g.aliases.slice(3);
@@ -1181,7 +1241,7 @@
           type: 'button',
           class: 'btn-more-aliases',
           'aria-expanded': 'false',
-          title: 'Ver outros ' + hid.length + ' nomes atribuídos a este grupo'
+          title: t('see_others') + hid.length + ' nomes atribuídos a este grupo'
         }, ' +' + hid.length + ' nomes');
 
         toggleAliasesBtn.addEventListener('click', function () {
@@ -1201,7 +1261,7 @@
     if (g.news && g.news.length) {
       var newsWrap = h('div', { class: 'apt-news-block' });
       var newsHead = h('div', { class: 'apt-news-head' },
-        h('span', { class: 'apt-news-label', text: 'Menções recentes:' }),
+        h('span', { class: 'apt-news-label', text: t('recent_mentions') }),
         h('span', { class: 'apt-news-count muted', text: g.news.length + (g.news.length === 1 ? ' notícia' : ' notícias') })
       );
       newsWrap.appendChild(newsHead);
@@ -1261,40 +1321,40 @@
         h('span', { class: 'badge mono', text: g.id }),
         originChip),
       aliasesEl,
-      (g.sectors && g.sectors.length) ? h('div', { class: 'chips' }, h('span', { class: 'small muted', text: 'Alvos históricos:' }),
+      (g.sectors && g.sectors.length) ? h('div', { class: 'chips' }, h('span', { class: 'small muted', text: t('historical_targets') }),
         g.sectors.slice(0, 6).map(function (x) { return h('span', { class: 'chip', text: x }); })) : null,
       newsBlock,
-      g.description ? h('details', { class: 'more' }, h('summary', { text: 'Perfil (ATT&CK)' }), h('p', { text: g.description })) : null);
+      g.description ? h('details', { class: 'more' }, h('summary', { text: t('profile_attack') }), h('p', { text: g.description })) : null);
   }
 
   // ------------------------------------------------------------ FONTES
   function renderSources() {
     var view = document.getElementById('view-fontes');
     view.textContent = '';
-    view.appendChild(h('div', { class: 'view-head' }, h('div', null, h('h1', { text: 'Fontes e saúde da coleta' }),
-      h('p', { class: 'muted', text: 'Status da última execução de cada coletor.' }))));
+    view.appendChild(h('div', { class: 'view-head' }, h('div', null, h('h1', { text: t('source_health') }),
+      h('p', { class: 'muted', text: t('status_last_execution') }))));
     function table(title, obj, fails, gen) {
       var keys = obj ? Object.keys(obj) : [];
       return h('section', { class: 'section' },
-        h('div', { class: 'section-title' }, h('h2', { text: title }), gen ? h('span', { class: 'muted', text: 'execução ' + fmtDate(gen, { dateStyle: 'medium', timeStyle: 'short' }) }) : null),
+        h('div', { class: 'section-title' }, h('h2', { text: title }), gen ? h('span', { class: 'muted', text: t('execution') + fmtDate(gen, { dateStyle: 'medium', timeStyle: 'short' }) }) : null),
         h('div', { class: 'card table-wrap' }, h('table', null,
-          h('thead', null, h('tr', null, h('th', { text: 'Fonte' }), h('th', { text: 'Resultado' }))),
+          h('thead', null, h('tr', null, h('th', { text: t('source_col') }), h('th', { text: t('result_col') }))),
           h('tbody', null, keys.map(function (k) {
             var v = String(obj[k]);
             return h('tr', null, h('td', { text: k }), h('td', { class: /falhou/.test(v) ? 'delta-up' : '', text: v }));
           })))),
-        fails && fails.length ? h('p', { class: 'note', text: 'Falhas: ' + fails.join(' · ') }) : null);
+        fails && fails.length ? h('p', { class: 'note', text: t('failures') + fails.join(' · ') }) : null);
     }
     view.appendChild(table('Newsletter (IA)', NEWS && NEWS.sources, NEWS && NEWS.failures, NEWS && NEWS.generated));
     view.appendChild(table('Grupos de ameaça', THR && THR.sources, THR && THR.failures, THR && THR.generated));
     view.appendChild(h('section', { class: 'section' }, h('div', { class: 'card pad' },
-      h('h2', { text: 'Metodologia' }),
+      h('h2', { text: t('methodology') }),
       h('ul', null,
-        h('li', { text: 'Ransomware: posts de vítimas em leak sites coletados pelo RansomLook. São alegações dos criminosos — não confirmações.' }),
-        h('li', { text: 'Setor e país: heurística por palavras-chave, domínio (ccTLD) e texto do post; a cobertura é mostrada junto de cada gráfico.' }),
-        h('li', { text: 'Grupos ATT&CK: nome e aliases do MITRE ATT&CK buscados no texto de notícias e blogs de threat intel; atribuição de origem extraída da descrição do ATT&CK.' }),
-        h('li', { text: 'Newsletter: feeds RSS/Atom, arXiv (cs.CR) e CISA KEV filtrados por termos de IA; categorias OWASP LLM por regex.' }),
-        h('li', { text: 'Destaque na capa: além das regras (caderno, tags, recência, cobertura), um modelo de IA local' + (window.HUB_RANK && window.HUB_RANK.model ? ' (' + window.HUB_RANK.model + ')' : '') + ' responde perguntas de sim/não sobre cada notícia (incidente real? vulnerabilidade nova? marketing?) e a nota resultante, de 0 a 10, ajusta a posição. O texto do modelo nunca é publicado.' })))));
+        h('li', { text: t('ransomware') }),
+        h('li', { text: t('sectors_countries') }),
+        h('li', { text: t('attack_groups') }),
+        h('li', { text: t('newsletter') }),
+        h('li', { text: t('featured_on_cover') + (window.HUB_RANK && window.HUB_RANK.model ? ' (' + window.HUB_RANK.model + ')' : '') + ' responde perguntas de sim/não sobre cada notícia (incidente real? vulnerabilidade nova? marketing?) e a nota resultante, de 0 a 10, ajusta a posição. O texto do modelo nunca é publicado.' })))));
   }
 
   // ------------------------------------------------------------ roteamento
