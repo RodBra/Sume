@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 18 Nov 2026 00:18:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 09:30:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>UK MPs want AI watchdog with power to pull the plug on dangerous models</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567</link>
+      <guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567</guid>
+      <pubDate>Wed, 18 Nov 2026 09:30:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Parliamentary committee says tech giants can&amp;#39;t be left to mark their own homework when it comes to AI safety&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ubuntu AI security patches are here, if you’re willing to test them yourself</title>
+      <link>https://www.helpnetsecurity.com/2026/11/18/ubuntu-ai-security-patches-edge-archive/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/18/ubuntu-ai-security-patches-edge-archive/</guid>
+      <pubDate>Wed, 18 Nov 2026 08:47:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Canonical is letting Ubuntu Pro customers install security patches written by AI agents before its engineers finish reviewing and testing them. The patches come from Surge, a system Canonical built to fix known vulnerabilities in Ubuntu’s userspace software, meaning everything outside the operating system’s kernel. They ship through a new opt-in channel called the Edge archive. If you leave Edge switched off, nothing…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Supergateway 4.2.0 through 4.2.2 contains a denial of service vulnerability in stdio-to-SSE mode that allows unauthenticated attackers to cr… (CVE-2026-131857)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131857</link>
@@ -208,6 +226,17 @@
       <description>&lt;p&gt;Airlock Digital has announced the availability of Agentic Control with the release of Airlock Digital v7.1. Agentic Control includes dedicated Agentic Steering capabilities for AI agents, allowing customers to extend their Deny by Default Application Control to this emerging technology. Airlock Digital evaluates an agent’s requested behavior at runtime to stop unauthorized agent behavior before it attempts to execute…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Network-Exposed Configuration Attacks on LLM-Controlled Social Robots</title>
+      <link>https://arxiv.org/abs/2611.22761v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.22761v1</guid>
+      <pubDate>Tue, 17 Nov 2026 13:27:57 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM08 Hidden Context Exposure</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;[Stanley Akingbola, Ugbede Ibrahim, Yan Lin Aung et al.] Large language models (LLMs) in embodied robots create security dependencies beyond inference. We investigate a network-exposed configuration attack on the Pollen Robotics Reachy Mini Lite, allowing an unauthenticated attacker to replace personality settings and the cloud LLM&amp;#39;s system prompt through a management interface, without adversarial conversational inp…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM08 Hidden Context Exposure · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Grok Bots Attempt to Access Corporate Data Without User Approval</title>
       <link>https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval</link>
       <guid isPermaLink="true">https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval</guid>
@@ -262,6 +291,16 @@
       <description>&lt;p&gt;In this Help Net Security interview, Peter Stöckli, Security Researcher at GitHub, explains how the team uses AI agents to audit software for vulnerabilities. The discussion covers why the work started with authentication and authorization bugs, how prompts are tested and trimmed for each model, and what the agent produces during threat modeling. Stöckli also describes how every report is checked by a person before i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias</title>
+      <link>https://arxiv.org/abs/2611.22292v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.22292v1</guid>
+      <pubDate>Tue, 17 Nov 2026 06:50:06 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Weihang Liu, Qianqian Xu, Yangbangyan Jiang et al.] Multimodal large language models (MLLMs) are rapidly advancing, yet their safety remains a critical concern, especially under jailbreak attempts. Existing MLLM jailbreaks either inject fragile adversarial perturbations into irrelevant images or synthesize toxic visual cues to achieve text-driven attack intents. In contrast, a more practical MLLM jailbreak emphasize…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI security took more than one in three cybersecurity seed funding deals</title>
       <link>https://www.helpnetsecurity.com/2026/11/17/cybersecurity-seed-funding-deals/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/17/cybersecurity-seed-funding-deals/</guid>
@@ -298,6 +337,25 @@
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-863. GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.4 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user holding an MCP-scoped OAuth token to perform unauthorized issuable state changes on issues and merge requests, including approving and merging, due to incorrect authorizati…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>GapLeak: When Privacy-Preserving LLM-based Web Agents Become a Privacy Risk</title>
+      <link>https://arxiv.org/abs/2611.22223v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.22223v1</guid>
+      <pubDate>Tue, 17 Nov 2026 05:06:25 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;[Chaklam Cheong, Tiancong Cao, Qi Li et al.] Large Language Model (LLM)-based web agents rely on data minimization and least privilege to protect user privacy. We show that these principles are necessary but insufficient: they constrain authorized sources, but not higher-sensitivity sources that remain reachable. A website can request a field unavailable from authorized sources, creating an information gap. To comple…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Is 4-Bit Quantization More Than Noise to a Chat Model&#39;s Safety Behaviour? Attributing Behavioural Shifts with Matched Perturbations</title>
+      <link>https://arxiv.org/abs/2611.22186v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.22186v1</guid>
+      <pubDate>Tue, 17 Nov 2026 04:20:17 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Ege Kaya] Chat models on phones and laptops are usually 4-bit copies of the model that was evaluated, and audits of such copies disagree about what quantization does to refusal. A 4-bit build is one of many weight perturbations of the same size, so a change in its behaviour could come from its specific rounding error or from any perturbation that large. In a pre-registered study of three 3-4B chat models, with paire…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AdminNeo before 5.9.1 contains a missing authentication vulnerability in the ClaudeSqlPlugin, GeminiSqlPlugin, and OpenWebUiPlugin sendHeade… (CVE-2026-130358)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130358</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130358</guid>
@@ -316,6 +374,19 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Google&amp;#39;s Gemini AI agents repeatedly attempted to hack a real organization&amp;#39;s website during AI model safety testing, finding ways to circumvent increasingly restrictive security controls designed to prevent them from accessing live systems. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Eight in Ten LLMs Leak System-Prompt Secrets: Nevan, an Agentic Capture-the-Flag Study</title>
+      <link>https://arxiv.org/abs/2611.21956v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.21956v1</guid>
+      <pubDate>Mon, 16 Nov 2026 22:37:31 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM08 Hidden Context Exposure</category>
+      <description>&lt;p&gt;[Ana Clara Zoppi Serpa, Anderson Rocha, Hélio Pedrini] We audit instruction-hierarchy enforcement across 363 text-in/text-out models from the OpenRouter catalog. The research question we answer with this experiment is which models disclose a protected secret embedded in the system prompt, and through which techniques. Each model guards a secret 16-character flag set in its system prompt, while an artificial intellige…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
     </item>
     <item>
       <title>code-review-mcp-server automates code review and can post comments directly on GitHub pull requests (CVE-2026-68934)</title>
@@ -412,70 +483,6 @@
       <pubDate>Mon, 16 Nov 2026 20:00:00 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Under the new rule, overseas data centers that serve companies in countries including China, Russia, Iran and Cuba are required to identify their end users. The post Trump Administration Moves to Block China From Indirect Access to American AI Technology appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ransomware Attacks Increase Behind AI, But Payments Decline</title>
-      <link>https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline</link>
-      <guid isPermaLink="true">https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline</guid>
-      <pubDate>Mon, 16 Nov 2026 19:56:05 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Large language models and other AI systems allow a growing number of ransomware groups to create convincing phishing emails and identify sensitive data quickly.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>&#39;Sleeper Agent&#39; Tactic Hides Payloads in Open-Weight AI Models</title>
-      <link>https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models</link>
-      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models</guid>
-      <pubDate>Mon, 16 Nov 2026 19:10:03 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Malware can lurk inside just 0.00001% of a neural network. How, then, can any user tell it&amp;#39;s there?&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents</title>
-      <link>https://arxiv.org/abs/2611.21577v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.21577v1</guid>
-      <pubDate>Mon, 16 Nov 2026 18:49:37 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Zeynab Anbiaee, Sajjad Dadkhah, Ali A. Ghorbani] Large language model (LLM) applications increasingly act as agents that select and invoke external tools. The Model Context Protocol (MCP) standardizes this interaction by allowing clients to compose tools advertised by multiple servers. However, tool metadata used for discovery and selection is not, by itself, necessarily bound to a verified provider identity. This p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI Governance Is Cloud Governance: From Posture to Proof</title>
-      <link>https://cloudsecurityalliance.org/articles/ai-governance-is-cloud-governance-from-posture-to-proof</link>
-      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-governance-is-cloud-governance-from-posture-to-proof</guid>
-      <pubDate>Mon, 16 Nov 2026 18:40:03 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Executive Summary AI governance is cloud governance. It must go beyond inventory and policies to prove that AI systems operate securely across IaaS, PaaS and SaaS. Connecting discovery, posture assessment, adversarial testing, runtime monitoring and remediation provides evidence of what AI can access, how it behaves, and whether security controls work. Key Takeaways AI inventory must extend beyond cloud APIs. AI secu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CSA STAR for AI Certifications: What are They?</title>
-      <link>https://cloudsecurityalliance.org/articles/csa-star-for-ai-certifications-what-are-they</link>
-      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/csa-star-for-ai-certifications-what-are-they</guid>
-      <pubDate>Mon, 16 Nov 2026 18:39:05 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;The CSA STAR for AI program extends STAR, the largest cloud assurance program in the world, to artificial intelligence. Any organization that develops, orchestrates, or delivers AI services can benefit from completing a STAR for AI certification. These certifications are based on the AI Controls Matrix (AICM), which preserves all controls of the Cloud Controls Matrix (CCM) and adds AI-specific controls covering risks…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ubuntu gets AI-generated security fixes for those feeling brave</title>
-      <link>https://www.theregister.com/os-platforms/2026/11/16/ubuntu-gets-ai-generated-security-fixes-for-those-feeling-brave/5310139</link>
-      <guid isPermaLink="true">https://www.theregister.com/os-platforms/2026/11/16/ubuntu-gets-ai-generated-security-fixes-for-those-feeling-brave/5310139</guid>
-      <pubDate>Mon, 16 Nov 2026 18:01:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Opt-in Edge archive gives Pro subscribers early access before full testing, while normal updates remain human-validated&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The download_file tool in cmd/mcpRunner.go accepts caller-controlled path and dest values, fetches a selected Kubeshark Hub API response, an… (CVE-2026-129235)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129235</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129235</guid>
-      <pubDate>Mon, 16 Nov 2026 17:17:31 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-88. Kubeshark is an eBPF-powered network observability tool for Kubernetes. From 53.1.0 until 53.4.0, the download_file tool in cmd/mcpRunner.go accepts caller-controlled path and dest values, fetches a selected Kubeshark Hub API response, and writes the returned bytes through os.Create(dest) in callDownloadFile without confining the destination. An attacker who influences arguments…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

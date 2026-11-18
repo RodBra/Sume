@@ -782,3 +782,14 @@
 {"id":"ec8ea77fa5f40372","discovered":"2026-11-18T01:15:26Z","group":"qilin","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-11-18"}
 {"id":"a100c2592c2206b1","discovered":"2026-11-18T01:15:25Z","group":"pixelleaks","victim":"","sector":"Tecnologia/TI","country":"África do Sul","first_seen":"2026-11-18"}
 {"id":"df6256b66e4f4774","discovered":"2026-11-18T01:15:24Z","group":"pixelleaks","victim":"","sector":"Varejo/Consumo","country":"México","first_seen":"2026-11-18"}
+{"id":"e90959931a68b9fb","discovered":"2026-11-18T10:16:34Z","group":"rhysida","victim":"","sector":"Indústria","country":"Canadá","first_seen":"2026-11-18"}
+{"id":"2e8677c6ec8ab1bc","discovered":"2026-11-18T09:16:38Z","group":"hyflock","victim":"","sector":"Indústria","country":"Índia","first_seen":"2026-11-18"}
+{"id":"aff41108f3413d2a","discovered":"2026-11-18T09:16:37Z","group":"hyflock","victim":"","sector":"Mídia","country":"Taiwan","first_seen":"2026-11-18"}
+{"id":"c4cbf8ef93cc40e0","discovered":"2026-11-18T08:48:25Z","group":"the gentlemen","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-18"}
+{"id":"c14b929c709f14f1","discovered":"2026-11-18T07:16:18Z","group":"pixelleaks","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-11-18"}
+{"id":"4de2597c9a24bb1b","discovered":"2026-11-18T07:16:17Z","group":"pixelleaks","victim":"","sector":"Serviços empresariais","country":"México","first_seen":"2026-11-18"}
+{"id":"71c8105dc29c11b7","discovered":"2026-11-18T06:53:00Z","group":"emperador","victim":"","sector":"Indústria","country":"Alemanha","first_seen":"2026-11-18"}
+{"id":"b72923b930c22875","discovered":"2026-11-18T05:16:31Z","group":"pixelleaks","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-11-18"}
+{"id":"082dcf0a5f352620","discovered":"2026-11-18T05:16:30Z","group":"pixelleaks","victim":"","sector":"Indústria","country":"Vietnã","first_seen":"2026-11-18"}
+{"id":"6a70d24541b76344","discovered":"2026-11-18T05:16:02Z","group":"aoqin leaks","victim":"","sector":"Financeiro","country":"Argentina","first_seen":"2026-11-18"}
+{"id":"034af07f86108dce","discovered":"2026-11-18T03:16:45Z","group":"payload","victim":"","sector":"Construção","country":"Alemanha","first_seen":"2026-11-18"}
