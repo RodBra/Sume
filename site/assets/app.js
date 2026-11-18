@@ -282,17 +282,17 @@
     return out;
   }
 
-  function generateMarkdownDigest(edition, items, groups) {
+  function generateMarkdownDigest(edition, items, groups, filters) {
     var lines = [];
     lines.push('# Sumé Security HUB — Segurança em IA');
     lines.push('**Edição:** ' + fmtEdition(edition) + ' (' + edition + ')');
     lines.push('**Total de Notícias:** ' + items.length);
+    if (filters && filters.length) lines.push('**Filtros aplicados:** ' + filters.join(' · '));
     lines.push('');
     lines.push('---');
     lines.push('');
     items.forEach(function (it, idx) {
-      var grpInfo = groups && groups[it.group];
-      var grpTitle = (grpInfo && grpInfo.title) ? grpInfo.title : (it.group || 'Geral');
+      var grpTitle = groupShort(it.group, groups && groups[it.group]) || (it.group || 'Geral');
       lines.push('### ' + (idx + 1) + '. ' + (it.title || 'Sem título'));
       lines.push('- **Fonte:** ' + (it.source || 'N/A') + (it.published ? ' · ' + it.published.slice(0, 10) : ''));
       if (it.link) lines.push('- **Link:** ' + it.link);
@@ -355,6 +355,18 @@
     storySize = {};
     items.forEach(function (it) { if (it.story) storySize[it.story] = (storySize[it.story] || 0) + 1; });
 
+    // Recorte segundo os filtros ativos (caderno/time/categoria/busca) — usado na lista e no download .md
+    function applyFilters(arr) {
+      var qq = (newsState.q || '').toLowerCase();
+      return arr.filter(function (it) {
+        if (newsState.group && it.group !== newsState.group) return false;
+        if (newsState.team && it.team !== newsState.team) return false;
+        if (newsState.tag && (it.tags || []).indexOf(newsState.tag) < 0) return false;
+        if (qq && (it.title + ' ' + it.summary + ' ' + it.source).toLowerCase().indexOf(qq) < 0) return false;
+        return true;
+      });
+    }
+
     var main = h('div', { class: 'paper' });
 
     var edIdx = editions.indexOf(newsState.edition);
@@ -409,8 +421,15 @@
       class: 'btn-download-md',
       title: t('download_md_title'),
       onclick: function () {
-        var mdContent = generateMarkdownDigest(newsState.edition, items, groups);
-        var filename = 'sume-digest-' + newsState.edition + '.md';
+        // respeita os filtros ativos: o .md traz o mesmo recorte que está na tela
+        var shown = applyFilters(items);
+        var fparts = [];
+        if (newsState.group) fparts.push('Caderno: ' + (groupShort(newsState.group, groups[newsState.group]) || newsState.group));
+        if (newsState.team && TEAMS[newsState.team]) fparts.push('Time: ' + TEAMS[newsState.team]);
+        if (newsState.tag) fparts.push('Categoria: ' + newsState.tag);
+        if (newsState.q) fparts.push('Busca: "' + newsState.q + '"');
+        var mdContent = generateMarkdownDigest(newsState.edition, shown, groups, fparts);
+        var filename = 'sume-digest-' + newsState.edition + (fparts.length ? '-filtrado' : '') + '.md';
         downloadFile(filename, mdContent);
         btnDownloadMd.classList.add('downloaded');
         var lbl = btnDownloadMd.querySelector('.dl-label');
@@ -472,14 +491,7 @@
     main.appendChild(listHost);
 
     function renderList() {
-      var qq = newsState.q.toLowerCase();
-      var list = items.filter(function (it) {
-        if (newsState.group && it.group !== newsState.group) return false;
-        if (newsState.team && it.team !== newsState.team) return false;
-        if (newsState.tag && (it.tags || []).indexOf(newsState.tag) < 0) return false;
-        if (qq && (it.title + ' ' + it.summary + ' ' + it.source).toLowerCase().indexOf(qq) < 0) return false;
-        return true;
-      }).sort(function (a, b) { return newsScore(b) - newsScore(a); });
+      var list = applyFilters(items).sort(function (a, b) { return newsScore(b) - newsScore(a); });
       // mesma história em vários veículos → um bloco só (o de maior pontuação) com "Também em: …"
       // passe único: o 1º da história (maior pontuação, a lista já está ordenada) vira o bloco; os outros, "Também em"
       var byStory = {}, grouped = [];
