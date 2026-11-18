@@ -793,3 +793,6 @@
 {"id":"082dcf0a5f352620","discovered":"2026-11-18T05:16:30Z","group":"pixelleaks","victim":"","sector":"Indústria","country":"Vietnã","first_seen":"2026-11-18"}
 {"id":"6a70d24541b76344","discovered":"2026-11-18T05:16:02Z","group":"aoqin leaks","victim":"","sector":"Financeiro","country":"Argentina","first_seen":"2026-11-18"}
 {"id":"034af07f86108dce","discovered":"2026-11-18T03:16:45Z","group":"payload","victim":"","sector":"Construção","country":"Alemanha","first_seen":"2026-11-18"}
+{"id":"7171008bb108dba0","discovered":"2026-11-18T12:36:22Z","group":"the gentlemen","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-18"}
+{"id":"600c074d6e0127a1","discovered":"2026-11-18T12:16:55Z","group":"whitearmor","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-11-18"}
+{"id":"5989013a46fbfb4b","discovered":"2026-11-18T12:16:31Z","group":"hyflock","victim":"","sector":"Construção","country":"Colômbia","first_seen":"2026-11-18"}
