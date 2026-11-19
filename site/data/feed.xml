@@ -5,9 +5,67 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 19 Nov 2026 20:17:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 19 Nov 2026 22:40:03 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering</title>
+      <link>https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering</guid>
+      <pubDate>Thu, 19 Nov 2026 22:40:03 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Flyto2 Core: The earlier CVE-2026-67429 remediation applied validate_path_with_env_config() to only a hand-picked set of file-writing module… (CVE-2026-77312)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77312</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77312</guid>
+      <pubDate>Thu, 19 Nov 2026 22:18:44 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 10.0) · CWE-22. Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.8, the earlier CVE-2026-67429 remediation applied validate_path_with_env_config() to only a hand-picked set of file-writing modules, leaving data.csv.write in src/core/modules/atomic/data/csv_write.py, data.json_to_csv in src/core/modules/atomic/data/json_to_csv.py, file.copy in src/core/mo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Flyto2 Core: Validate_url_ssrf in src/core/utils.py resolves and checks a hostname but returns the hostname URL rather than the validated ad… (CVE-2026-77313)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77313</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77313</guid>
+      <pubDate>Thu, 19 Nov 2026 22:18:44 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-367, CWE-918. Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.8, validate_url_ssrf in src/core/utils.py resolves and checks a hostname but returns the hostname URL rather than the validated address, and session.get in http.get performs an independent DNS lookup when connecting. A low-privileged caller with control of the hostname&amp;#39;s DNS can make…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Flyto2 Core: The MCP run_recipe tool in src/core/mcp_handler.py accepts a caller-controlled recipe_name that load_recipe() in src/cli/recipe… (CVE-2026-77314)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77314</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77314</guid>
+      <pubDate>Thu, 19 Nov 2026 22:18:44 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-22. Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.8, the MCP run_recipe tool in src/core/mcp_handler.py accepts a caller-controlled recipe_name that load_recipe() in src/cli/recipe.py appends to the src/recipes path without resolved-path containment. Parent-directory segments can therefore make Flyto load and execute a YAML workflow outside t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Flyto2 Core: Http.paginate in src/core/modules/atomic/http/paginate.py validates only the initial base_url, and _paginate_link_header then f… (CVE-2026-77315)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77315</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77315</guid>
+      <pubDate>Thu, 19 Nov 2026 22:18:44 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-918. Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.8, http.paginate in src/core/modules/atomic/http/paginate.py validates only the initial base_url, and _paginate_link_header then follows a server-supplied Link: rel=&amp;#34;next&amp;#34; URL without calling the SSRF guard again. A low-privileged caller can make an allowed first page point the next request at…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Flyto2 Core: Validate_url_ssrf() in src/core/utils.py validates one DNS answer and then returns the hostname, while guarded_aiohttp_request(… (CVE-2026-77316)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77316</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77316</guid>
+      <pubDate>Thu, 19 Nov 2026 22:18:44 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-918. Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.8, validate_url_ssrf() in src/core/utils.py validates one DNS answer and then returns the hostname, while guarded_aiohttp_request(), enforce_outbound_url(), and validate_url_with_env_config() allow the outbound connection to perform an independent second lookup. A caller with control of the ho…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ServiceNow has addressed an indirect prompt injection security issue that was identified in the Email Response AI Agent of Now Assist for CS… (CVE-2026-18883)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-18883</link>
@@ -422,71 +480,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-79. Chamilo LMS is an open-source learning management system. Prior to 1.11.40 and 2.0.3, main/lp/scormItem.class.php and public/main/lp/scormItem.class.php store an attacker-controlled title element from imsmanifest.xml without cross-site scripting sanitization when a teacher imports a SCORM package. The title reaches c_lp_item.title and is rendered by src/CoreBundle/Resources/views…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Obot from 0.26.0 before 0.27.0 fails to validate the resource identifier in remote MCP server protected resource metadata, allowing maliciou… (CVE-2026-130766)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130766</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130766</guid>
-      <pubDate>Wed, 18 Nov 2026 19:17:48 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-346. Obot from 0.26.0 before 0.27.0 fails to validate the resource identifier in remote MCP server protected resource metadata, allowing malicious MCP servers to steal access tokens. Attackers can name a different service and authorization server with chosen scopes, causing Obot to obtain the victim&amp;#39;s token for that service and forward it to the attacker.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Obot from 0.9.0 before 0.27.0 contains a command injection vulnerability that allows authenticated users to execute shell commands by embedd… (CVE-2026-130767)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130767</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130767</guid>
-      <pubDate>Wed, 18 Nov 2026 19:17:48 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM09 Vector/Embedding</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-78. Obot from 0.9.0 before 0.27.0 contains a command injection vulnerability that allows authenticated users to execute shell commands by embedding an EOF line in file-type MCP server configuration values. Attackers can terminate the heredoc in the generated init container script to run commands, modify the MCP server files volume, and reach services on Obot&amp;#39;s Docker network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · LLM09 Vector/Embedding · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Obot from 0.14.0 before 0.27.0 contains a server-side request forgery vulnerability that allows Power Users to bypass outbound protections b… (CVE-2026-130768)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130768</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130768</guid>
-      <pubDate>Wed, 18 Nov 2026 19:17:48 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM09 Vector/Embedding</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-184. Obot from 0.14.0 before 0.27.0 contains a server-side request forgery vulnerability that allows Power Users to bypass outbound protections by supplying unspecified addresses, IPv6 transition addresses, or registry icon URLs. Attackers can add remote MCP servers pointing to 0.0.0.0, ::, or NAT64/6to4/Teredo addresses embedding blocked IPv4 addresses to probe internal services for…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · LLM09 Vector/Embedding · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Obot from 0.8.0 before 0.27.0 contains a server-side request forgery vulnerability that allows Power User accounts to reach internal hosts b… (CVE-2026-130764)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130764</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130764</guid>
-      <pubDate>Wed, 18 Nov 2026 19:17:47 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-918. Obot from 0.8.0 before 0.27.0 contains a server-side request forgery vulnerability that allows Power User accounts to reach internal hosts by advertising a malicious OAuth token endpoint in remote MCP server metadata. Attackers can direct token exchange or refresh requests, including redirected GET requests, to cloud metadata services or private-network hosts and read error respo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Network-AI from 5.11.0 before 5.17.2 contains a CORS misconfiguration in McpStreamableServer that reflects localhost Origins into Access-Con… (CVE-2026-130750)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130750</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130750</guid>
-      <pubDate>Wed, 18 Nov 2026 19:17:45 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-346. Network-AI from 5.11.0 before 5.17.2 contains a CORS misconfiguration in McpStreamableServer that reflects localhost Origins into Access-Control-Allow-Origin regardless of bind interface. Attackers controlling a localhost-origin page or DNS-rebinding name can read unauthenticated /tools and /health responses, exposing tool catalogs and bridge metadata on non-loopback binds.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How I Found IDOR, SQLi and XSS on NASA</title>
-      <link>https://infosecwriteups.com/how-i-found-idor-sqli-and-xss-on-nasa-ac75c9bd555e?source=rss----7b722bfd1b8d---4</link>
-      <guid isPermaLink="true">https://infosecwriteups.com/how-i-found-idor-sqli-and-xss-on-nasa-ac75c9bd555e?source=rss----7b722bfd1b8d---4</guid>
-      <pubDate>Wed, 18 Nov 2026 18:34:20 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM10 Improper Output Handling</category>
-      <category>Infra: SQLi</category>
-      <description>&lt;p&gt;Hello everyone! My name is Aditya Nail Emery In this write-up, I’ll share how I discovered three security issues on a subdomain belonging to NASA : Broken Access Control(IDOR) Sql Injection Reflected XSS Reconnaissance As usual, I started with basic reconnaissance to identify subdomains and potentially interesting targets. The tools I used include: subfinder assetfinder dnsx httpx Once I gathered all the subdomains a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · LLM10 Improper Output Handling · Infra: SQLi&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
