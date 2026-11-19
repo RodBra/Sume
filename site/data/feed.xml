@@ -5,9 +5,64 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 18 Nov 2026 22:17:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 23:17:21 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>_maybe_update_replicated_unlocked in mareforma/db/core.py does not check t_invalid in its new-claim gate, peer-selection query, or final upd… (CVE-2026-71500)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71500</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71500</guid>
+      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-754. Mareforma is a local verification layer for AI-assisted research. From 0.3.0 until 0.3.8, _maybe_update_replicated_unlocked in mareforma/db/core.py does not check t_invalid in its new-claim gate, peer-selection query, or final update, so a claim marked invalid by a signed contradiction verdict can still be promoted to REPLICATED through convergence. The invalidated claim can als…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Search_claims in mareforma/db/core.py does not call _row_verified_on_read and therefore does not provide the same high-trust verification pr… (CVE-2026-71533)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71533</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71533</guid>
+      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-347. Mareforma is a local verification layer for AI-assisted research. From 0.3.7 until 0.3.8, search_claims in mareforma/db/core.py does not call _row_verified_on_read and therefore does not provide the same high-trust verification projection as query_claims. A forged or tampered REPLICATED or ESTABLISHED row that query_claims excludes can be returned by search_claims at its persist…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Restore logic in mareforma/db/restore.py derives transparency_logged from the unsigned rekor.uuid field inside signature_bundle without requ… (CVE-2026-71534)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71534</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71534</guid>
+      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-345. Mareforma is a local verification layer for AI-assisted research. From 0.3.0 until 0.3.8, restore logic in mareforma/db/restore.py derives transparency_logged from the unsigned rekor.uuid field inside signature_bundle without requiring a verified claim-bound rekor_inclusions entry, so an attacker who modifies claims.toml can falsely make a claim eligible for REPLICATED convergen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The _maybe_update_replicated_unlocked convergence path in mareforma/db/core.py uses generated_by labels without requiring a valid signature_… (CVE-2026-71535)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71535</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71535</guid>
+      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-347. Mareforma is a local verification layer for AI-assisted research. From 0.3.0 until 0.3.7, the _maybe_update_replicated_unlocked convergence path in mareforma/db/core.py uses generated_by labels without requiring a valid signature_bundle from a distinct enrolled signer, so an unsigned claim written to a shared graph can converge with a signed peer and be promoted to REPLICATED. Th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Verify_bundle in mareforma/export_bundle.py validates the outer DSSE envelope and exporter-signed subject digests, but JSONLDExporter._claim… (CVE-2026-71536)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71536</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71536</guid>
+      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-347. Mareforma is a local verification layer for AI-assisted research. From 0.3.0 until 0.3.8, verify_bundle in mareforma/export_bundle.py validates the outer DSSE envelope and exporter-signed subject digests, but JSONLDExporter._claim_node in mareforma/exporters/jsonld.py supplies no signatureBundle for individual claims. Because the exporter signs both the predicate nodes and their…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>obsidian-sync-mcp: Deployments running without MCP_AUTH_TOKEN install no serverOptions.authenticate check for the HTTP /mcp endpoint, so req… (CVE-2026-77283)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77283</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77283</guid>
+      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-350. obsidian-sync-mcp is an MCP server that gives AI agents access to Obsidian vaults. Prior to 0.5.7, deployments running without MCP_AUTH_TOKEN install no serverOptions.authenticate check for the HTTP /mcp endpoint, so requests are dispatched without validating the Host or Origin headers. A malicious website visited by the operator can use DNS rebinding to reach loopback, LAN, VPN,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The DOMShell MCP server classifies the domshell_eval tool and eval command as read-tier operations that can run without --allow-write, even… (CVE-2026-75518)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-75518</link>
@@ -439,65 +494,6 @@
       <category>Red team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Java4Shell is a flaw in how Java decodes Base64 data. Calif, which found it, says it can let attackers run code on widely used Java applications without logging in. Oracle released fixed Java builds on November 17, and Calif is withholding its exploits for individual applications for now. Change log Update November 18: Added reports of exploitation attempts and a working exploit, alerts from CISA and the Canadian Cen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team · Infra: RCE&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Supergateway 4.2.0 through 4.2.2 contains a denial of service vulnerability in stdio-to-SSE mode that allows unauthenticated attackers to cr… (CVE-2026-131857)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131857</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131857</guid>
-      <pubDate>Wed, 18 Nov 2026 00:18:43 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-754. Supergateway 4.2.0 through 4.2.2 contains a denial of service vulnerability in stdio-to-SSE mode that allows unauthenticated attackers to crash the gateway via prototype-inherited sessionId values. Attackers can send a POST message request with sessionId set to toString or constructor, triggering an unhandled TypeError that terminates every attached MCP session.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llama.cpp GGUF File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability (CVE-2026-126975)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-126975</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-126975</guid>
-      <pubDate>Wed, 18 Nov 2026 00:18:38 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-122. llama.cpp GGUF File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of GG…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llama.cpp MTMD Multimodal GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability (CVE-2026-126976)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-126976</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-126976</guid>
-      <pubDate>Wed, 18 Nov 2026 00:18:38 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-190. llama.cpp MTMD Multimodal GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the parsing of audio multimodal proje…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability (CVE-2026-126974)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-126974</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-126974</guid>
-      <pubDate>Wed, 18 Nov 2026 00:18:37 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-190. llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of GGUF files.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-40217 — BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-40217</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-40217</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Exploração ativa</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI. Prazo federal: 2026-12-02. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cross-Site Request Forgery (CSRF) vulnerability in Brainstorm Force ZIP AI zip-ai allows Cross Site Request Forgery.This issue affects ZIP A… (CVE-2026-129025)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129025</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129025</guid>
-      <pubDate>Tue, 17 Nov 2026 23:17:48 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-352. Cross-Site Request Forgery (CSRF) vulnerability in Brainstorm Force ZIP AI zip-ai allows Cross Site Request Forgery.This issue affects ZIP AI: from n/a through 0.0.19.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
