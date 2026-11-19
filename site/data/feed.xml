@@ -5,9 +5,35 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 18 Nov 2026 23:17:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 19 Nov 2026 08:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks</title>
+      <link>https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html</guid>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Synology DiskStation Manager (DSM), BerriAI LiteLLM, Apache Axis, and Vanderbilt University Research Electronic Data Capture (REDCap) to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI agents inherit employee access, and nobody’s watching how they use it</title>
+      <link>https://www.helpnetsecurity.com/2026/11/19/ai-agents-employee-credentials-nudge-security-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/19/ai-agents-employee-credentials-nudge-security-report/</guid>
+      <pubDate>Thu, 19 Nov 2026 05:00:37 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents that employees build inside project trackers, CRMs and automation tools often run on the credentials of the person who created them and carry that person’s access to company data, according to Nudge Security. Source: Nudge Security The AI Adoption in Practice 2026 report draws on anonymized, aggregated telemetry from Nudge Security customer environments. It tracks which AI tools show up in organizations, wh…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Palo Alto Networks to Buy AI Startup Applied Compute for $4.5 Billion</title>
+      <link>https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/</guid>
+      <pubDate>Thu, 19 Nov 2026 03:25:23 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The all-stock deal will give the cybersecurity company a platform for fine-tuning and running open-weight AI models in public and sovereign clouds. The post Palo Alto Networks to Buy AI Startup Applied Compute for $4.5 Billion appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+    </item>
     <item>
       <title>_maybe_update_replicated_unlocked in mareforma/db/core.py does not check t_invalid in its new-claim gate, peer-selection query, or final upd… (CVE-2026-71500)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71500</link>
@@ -389,6 +415,27 @@
       <description>&lt;p&gt;Tenable One customers can now bring selected findings into OpenAI Daybreak Defense Factory through a local Codex Security CLI import with Tenable’s description and solution attached, so developers can fix them where they already work. OpenAI built the connector, one of the select supported integrations in the OpenAI Daybreak Defense Factory. Key takeaways Code security findings often lose their context in the handoff…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents</title>
+      <link>https://arxiv.org/abs/2611.24362v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.24362v1</guid>
+      <pubDate>Wed, 18 Nov 2026 12:56:06 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Lipeng He, Yihan Wang, Jiawen Zhang et al.] Large language model (LLM) agents routinely interact with untrusted external data, exposing them to indirect prompt injection (IPI) attacks that hijack agents into executing attacker-chosen tasks. To uncover these vulnerabilities at scale, automated red-teaming methods often leverage reinforcement learning (RL) to generate attacks that achieve high attack success rates (AS…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoPI: Taxonomy-Guided Adaptive Red Teaming for Prompt Injection in LLM Agents</title>
+      <link>https://arxiv.org/abs/2611.24313v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.24313v1</guid>
+      <pubDate>Wed, 18 Nov 2026 12:20:58 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Stavros Damianakis, Konstantinos Psounis] Prompt injection is the dominant unsolved security risk for LLM agents, and the community now agrees that robustness must be measured against adaptive attackers rather than fixed benchmark injections. Many adaptive red teamers exist, and most are built to maximize attack success rate (ASR). Yet ASR counts how often a target breaks, not in how many different ways. A red teame…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>NocoDB before 2026.09.0 contains an authorization bypass vulnerability in extract-ids.middleware.ts that allows authenticated users to resol… (CVE-2026-130711)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130711</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130711</guid>
@@ -446,54 +493,6 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Four blue team agents and the Recon Agent are now generally available, while integrations and vulnerability shielding are in preview. The post Microsoft Takes Perception Agentic Security Platform Out of Preview appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Quality Isn’t The Main Worry About AI Pentesting — Data Privacy and Production Safety Are</title>
-      <link>https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html</guid>
-      <pubDate>Wed, 18 Nov 2026 11:03:57 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;AI is speeding up how software is built, which means more code, more changes, and more chances for vulnerabilities to reach production. It&amp;#39;s speeding up how attackers find and exploit them too, with time-to-exploit now down to a single day. Security testing has to keep up with both. AI pentesting has emerged as a way to run in-depth tests whenever teams need them, instead of waiting for the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>UK MPs want AI watchdog with power to pull the plug on dangerous models</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567</link>
-      <guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/11/18/uk-mps-want-ai-watchdog-with-power-to-pull-the-plug-on-dangerous-models/5310567</guid>
-      <pubDate>Wed, 18 Nov 2026 09:30:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Parliamentary committee says tech giants can&amp;#39;t be left to mark their own homework when it comes to AI safety&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ubuntu AI security patches are here, if you’re willing to test them yourself</title>
-      <link>https://www.helpnetsecurity.com/2026/11/18/ubuntu-ai-security-patches-edge-archive/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/18/ubuntu-ai-security-patches-edge-archive/</guid>
-      <pubDate>Wed, 18 Nov 2026 08:47:50 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Canonical is letting Ubuntu Pro customers install security patches written by AI agents before its engineers finish reviewing and testing them. The patches come from Surge, a system Canonical built to fix known vulnerabilities in Ubuntu’s userspace software, meaning everything outside the operating system’s kernel. They ship through a new opt-in channel called the Edge archive. If you leave Edge switched off, nothing…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ZDI-26-1031: (0Day) LiteLLM MCP Command Injection Remote Code Execution Vulnerability</title>
-      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1031/</link>
-      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1031/</guid>
-      <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Java4Shell (CVE-2026-114938): Frequently asked questions about OpenJDK remote code execution vulnerability</title>
-      <link>https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability</guid>
-      <pubDate>Wed, 18 Nov 2026 02:49:16 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Java4Shell is a flaw in how Java decodes Base64 data. Calif, which found it, says it can let attackers run code on widely used Java applications without logging in. Oracle released fixed Java builds on November 17, and Calif is withholding its exploits for individual applications for now. Change log Update November 18: Added reports of exploitation attempts and a working exploit, alerts from CISA and the Canadian Cen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team · Infra: RCE&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
