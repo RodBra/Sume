@@ -844,3 +844,5 @@
 {"id":"ce1f15df9f072490","discovered":"2026-11-18T21:17:23Z","group":"n0n","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-11-18"}
 {"id":"719ea0d1c75b7274","discovered":"2026-11-18T21:17:01Z","group":"direwolf","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-18"}
 {"id":"0f793ba280fe6ca5","discovered":"2026-11-18T22:36:22Z","group":"the gentlemen","victim":"","sector":"Indústria","country":"Taiwan","first_seen":"2026-11-18"}
+{"id":"383884982a8c7f5a","discovered":"2026-11-19T00:18:12Z","group":"n0n","victim":"","sector":null,"country":"EUA","first_seen":"2026-11-19"}
+{"id":"6e7a7ee866008371","discovered":"2026-11-19T00:17:55Z","group":"krybit","victim":"","sector":"Indústria","country":"Grécia","first_seen":"2026-11-19"}
