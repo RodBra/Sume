@@ -5,9 +5,75 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 19 Nov 2026 17:18:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 19 Nov 2026 20:17:51 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>ServiceNow has addressed an indirect prompt injection security issue that was identified in the Email Response AI Agent of Now Assist for CS… (CVE-2026-18883)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-18883</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-18883</guid>
+      <pubDate>Thu, 19 Nov 2026 20:17:51 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1). ServiceNow has addressed an indirect prompt injection security issue that was identified in the Email Response AI Agent of Now Assist for CSM. We are not currently aware of malicious exploitation against ServiceNow instances. This remediation was deployed centrally to the Email Response AI Agent (Now Assist for CSM) and does not require a platform version upgrade or hot fix; no version-spe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &#34;admin&#34; or &#34;power&#34; Splunk roles could turn on the AI chat training… (CVE-2026-131302)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131302</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131302</guid>
+      <pubDate>Thu, 19 Nov 2026 20:17:46 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-862. In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &amp;#34;admin&amp;#34; or &amp;#34;power&amp;#34; Splunk roles could turn on the AI chat training-data consent setting through the Representational State Transfer (REST) API. The missing authorization is possible because the affected configuration endpoint does not enforce authorization checks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &#34;admin&#34; or &#34;power&#34; Splunk roles could obtain limited information a… (CVE-2026-131303)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131303</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131303</guid>
+      <pubDate>Thu, 19 Nov 2026 20:17:46 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-862. In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &amp;#34;admin&amp;#34; or &amp;#34;power&amp;#34; Splunk roles could obtain limited information about indexes and data sources outside their authorized scope through the assistant. The vulnerability is possible because Splunk AI Assistant does not fully apply authorization controls to all information that it retrieves.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Splunk AI Assistant versions below 2.0.0 a user who does not hold the &#34;admin&#34; or &#34;power&#34; Splunk roles could access data associated with a… (CVE-2026-131304)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131304</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131304</guid>
+      <pubDate>Thu, 19 Nov 2026 20:17:46 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-639. In Splunk AI Assistant versions below 2.0.0 a user who does not hold the &amp;#34;admin&amp;#34; or &amp;#34;power&amp;#34; Splunk roles could access data associated with another tenant and cause actions to be attributed to that tenant through the Representational State Transfer (REST) API. The vulnerability is possible because Splunk AI Assistant accepted a client-controlled tenant identifier when selecting th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &#34;admin&#34; or &#34;power&#34; Splunk roles could submit client-controlled fea… (CVE-2026-131305)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131305</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131305</guid>
+      <pubDate>Thu, 19 Nov 2026 20:17:46 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-15. In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &amp;#34;admin&amp;#34; or &amp;#34;power&amp;#34; Splunk roles could submit client-controlled feature settings through the Representational State Transfer (REST) API. This could modify limited response metadata outside the expected server-side configuration. The vulnerability is possible because the REST API processes client-supplied feat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceNow has addressed a code injection security issue that was identified in the ServiceNow AI Platform (CVE-2026-125288)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125288</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125288</guid>
+      <pubDate>Thu, 19 Nov 2026 20:17:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-94. ServiceNow has addressed a code injection security issue that was identified in the ServiceNow AI Platform. This issue could enable an authenticated user with template editing privileges to execute code in the context of another user&amp;#39;s session. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. We are not currently…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Navigating Vulnerability Hysteria in the AI Era</title>
+      <link>https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era</link>
+      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era</guid>
+      <pubDate>Thu, 19 Nov 2026 19:46:44 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;This installment of the Reporters&amp;#39; Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Jupyter MCP Server: Standalone streamable-http mode can enforce MCP_TOKEN on /mcp while leaving the state-changing /api/connect and /api/sto… (CVE-2026-77318)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77318</link>
@@ -129,6 +195,14 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;AI agents that employees build inside project trackers, CRMs and automation tools often run on the credentials of the person who created them and carry that person’s access to company data, according to Nudge Security. Source: Nudge Security The AI Adoption in Practice 2026 report draws on anonymized, aggregated telemetry from Nudge Security customer environments. It tracks which AI tools show up in organizations, wh…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why the Harness Matters: Early Lessons From the Evo Code Scanning Agent Preview</title>
+      <link>https://snyk.io/blog/why-harness-matters-evo-code-scanning-agent/</link>
+      <guid isPermaLink="true">https://snyk.io/blog/why-harness-matters-evo-code-scanning-agent/</guid>
+      <pubDate>Thu, 19 Nov 2026 04:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;In early tests, Evo Code Scanning Agent’s security harness found more known vulnerabilities than Claude Security and Codex Security at the same compute budget, with lower precision. See what the results reveal about the role of the harness in AI code scanning.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Snyk&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
     <item>
       <title>Palo Alto Networks to Buy AI Startup Applied Compute for $4.5 Billion</title>
@@ -413,81 +487,6 @@
       <category>LLM10 Improper Output Handling</category>
       <category>Infra: SQLi</category>
       <description>&lt;p&gt;Hello everyone! My name is Aditya Nail Emery In this write-up, I’ll share how I discovered three security issues on a subdomain belonging to NASA : Broken Access Control(IDOR) Sql Injection Reflected XSS Reconnaissance As usual, I started with basic reconnaissance to identify subdomains and potentially interesting targets. The tools I used include: subfinder assetfinder dnsx httpx Once I gathered all the subdomains a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · LLM10 Improper Output Handling · Infra: SQLi&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>TryHackMe: Understanding AI Supply Chains — Walkthrough</title>
-      <link>https://infosecwriteups.com/tryhackme-understanding-ai-supply-chains-walkthrough-dcfc8ce0124d?source=rss----7b722bfd1b8d---4</link>
-      <guid isPermaLink="true">https://infosecwriteups.com/tryhackme-understanding-ai-supply-chains-walkthrough-dcfc8ce0124d?source=rss----7b722bfd1b8d---4</guid>
-      <pubDate>Wed, 18 Nov 2026 18:24:56 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;How pickle files, poisoned data and stolen credentials turn AI dependencies into attack paths — with answers and a SOC perspective. Continue reading on InfoSec Write-ups »&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mattermost versions 11.7.x &lt;= 11.7.11, 11.10.x &lt;= 11.10.2, 11.11.x &lt;= 11.11.1 fail to enforce the configured GitLab group/namespace restrict… (CVE-2026-18399)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-18399</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-18399</guid>
-      <pubDate>Wed, 18 Nov 2026 17:17:48 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-863. Mattermost versions 11.7.x &amp;lt;= 11.7.11, 11.10.x &amp;lt;= 11.10.2, 11.11.x &amp;lt;= 11.11.1 fail to enforce the configured GitLab group/namespace restriction on the permalink code-preview feature and the {{get_projects}} MCP tool, which allows an authenticated user with a connected GitLab account to retrieve repository file content or project metadata from projects outside the restricted grou…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>sqlite-mcp: The default read-only mode can be bypassed through execute_query, which accepts a leading SELECT while the SQLite driver execute… (CVE-2026-130008)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130008</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130008</guid>
-      <pubDate>Wed, 18 Nov 2026 17:17:38 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-89, CWE-863. sqlite-mcp is a Model Context Protocol server for SQLite. Prior to 0.1.2, the default read-only mode can be bypassed through execute_query, which accepts a leading SELECT while the SQLite driver executes trailing statements, and through describe_table, which interpolates the caller-controlled table_name into PRAGMA table_info. Either path can issue ATTACH DATABASE, which…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Zyrabit Platform provides sovereign AI infrastructure for enterprise retrieval-augmented generation (CVE-2026-130154)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130154</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130154</guid>
-      <pubDate>Wed, 18 Nov 2026 17:17:38 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM09 Vector/Embedding</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.1) · CWE-22, CWE-306. Zyrabit Platform provides sovereign AI infrastructure for enterprise retrieval-augmented generation. Prior to 2.4.4, import_to_vault(source_path, destination_name) accepts both caller-controlled paths, but the content-pattern guard does not confine destination_name. The vulnerable tool is implemented in zyrabit-slm/api-rag/app/domain/services/mcp_service.py, where Path…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · LLM09 Vector/Embedding · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>k8s-mcp-server manages Kubernetes clusters through the Model Context Protocol (CVE-2026-130007)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130007</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130007</guid>
-      <pubDate>Wed, 18 Nov 2026 17:17:37 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.9) · CWE-306. k8s-mcp-server manages Kubernetes clusters through the Model Context Protocol. Prior to 1.1.0, SERVER_MODE defaults to SSE, with the listener on 0.0.0.0:8080, but main.go creates the SSE server without an authentication option or context function. The GET /sse handler creates a sessionId that is only a correlation value, and the POST /message handler accepts a loadable sessionId…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>VeroSecurity Raises $11 Million for AI Security Engineering Platform</title>
-      <link>https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/</guid>
-      <pubDate>Wed, 18 Nov 2026 15:30:42 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;AI Security Engineering is a new and essential security discipline now being brought into focus by VeroSecurity. The post VeroSecurity Raises $11 Million for AI Security Engineering Platform appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>From Deepfakes to Helpdesk Impersonation: Why Stronger Verification Matters</title>
-      <link>https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/</guid>
-      <pubDate>Wed, 18 Nov 2026 15:00:10 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Attackers are using deepfakes, helpdesk impersonation, and fake IT support requests to deceive employees and gain unauthorized access to corporate systems. Specops Software examines real-world attacks and explains how stronger identity verification can help organizations prevent social engineering threats. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-powered cyber threats are changing the rules of enterprise recovery</title>
-      <link>https://www.theregister.com/security/2026/11/18/sponsored-ai-powered-cyber-threats-are-changing-the-rules-of-enterprise-recovery/5310515</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/18/sponsored-ai-powered-cyber-threats-are-changing-the-rules-of-enterprise-recovery/5310515</guid>
-      <pubDate>Wed, 18 Nov 2026 15:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;SPONSORED POST: As cyberattacks become more sophisticated, organizations need to look beyond prevention and ensure they can recover critical data quickly and reliably&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
