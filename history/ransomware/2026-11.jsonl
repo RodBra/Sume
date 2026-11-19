@@ -872,3 +872,6 @@
 {"id":"2ceb2f6f2fcf4ba0","discovered":"2026-11-19T11:16:41Z","group":"hyflock","victim":"","sector":"Serviços empresariais","country":"Emirados Árabes","first_seen":"2026-11-19"}
 {"id":"5cc9c0f944f16a1f","discovered":"2026-11-19T11:16:40Z","group":"hyflock","victim":"","sector":"Varejo/Consumo","country":"França","first_seen":"2026-11-19"}
 {"id":"f8af58d32bfb146e","discovered":"2026-11-19T12:16:20Z","group":"ransomhouse","victim":"","sector":null,"country":"Alemanha","first_seen":"2026-11-19"}
+{"id":"9ad7066290167581","discovered":"2026-11-19T14:15:33Z","group":"whitearmor","victim":"","sector":"Saúde","country":"Colômbia","first_seen":"2026-11-19"}
+{"id":"9f09b44b8aa6789a","discovered":"2026-11-19T14:15:31Z","group":"rhysida","victim":"","sector":"Financeiro","country":"EUA","first_seen":"2026-11-19"}
+{"id":"ff6f7d919ce74e0b","discovered":"2026-11-19T14:15:01Z","group":"aurora","victim":"","sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-11-19"}
