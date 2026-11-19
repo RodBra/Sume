@@ -5,9 +5,64 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 19 Nov 2026 12:53:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 19 Nov 2026 15:18:11 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>In the Linux kernel, the following vulnerability has been resolved: net: usb: pegasus: do not advance rx_skb-&gt;data on dropped frames For the… (CVE-2026-99554)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99554</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99554</guid>
+      <pubDate>Thu, 19 Nov 2026 15:18:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: net: usb: pegasus: do not advance rx_skb-&amp;gt;data on dropped frames For the 0x8513 chip, read_bulk_callback() skips the 2-byte receive header by advancing pegasus-&amp;gt;rx_skb-&amp;gt;data in place. This is done before the pkt_len &amp;gt; PEGASUS_MTU check, and when that check drops the frame the good path resubmits the same skb with the advanced rx_…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In the Linux kernel, the following vulnerability has been resolved: cgroup: serialize migrations of newly forked processes With favordynmods… (CVE-2026-99530)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99530</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99530</guid>
+      <pubDate>Thu, 19 Nov 2026 15:18:08 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: cgroup: serialize migrations of newly forked processes With favordynmods enabled, a cgroup.procs migration takes the target threadgroup&amp;#39;s cgroup_threadgroup_rwsem for writing. A process fork holds the forking threadgroup&amp;#39;s semaphore for reading. These are different semaphores when fork creates a new process. copy_process() publis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In the Linux kernel, the following vulnerability has been resolved: mm/hugetlb: fix use-after-free of a new anon folio For a fault in a priv… (CVE-2026-99506)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99506</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99506</guid>
+      <pubDate>Thu, 19 Nov 2026 15:18:05 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: mm/hugetlb: fix use-after-free of a new anon folio For a fault in a private mapping with nothing in the page cache, hugetlb_no_page() allocates a folio, locks it and maps it. The folio has one reference, which belongs to the page table entry from then on. After dropping the page table lock the function still sets the migratable f…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In the Linux kernel, the following vulnerability has been resolved: mshv_vtl: detach poll waiter on POLLFREE MSHV_SET_POLL_FILE keeps a poll… (CVE-2026-99459)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99459</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99459</guid>
+      <pubDate>Thu, 19 Nov 2026 15:17:59 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: mshv_vtl: detach poll waiter on POLLFREE MSHV_SET_POLL_FILE keeps a poll wait entry after the ioctl returns. A file reference does not always pin the registered waitqueue: signalfd_poll() uses current-&amp;gt;sighand-&amp;gt;signalfd_wqh, whose lifetime is tied to the task. signalfd_cleanup() sends POLLFREE before the sighand is freed. The MSH…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In the Linux kernel, the following vulnerability has been resolved: ocfs2: fix chunk number of the first chunk in a local quota file Mountin… (CVE-2026-99430)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99430</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99430</guid>
+      <pubDate>Thu, 19 Nov 2026 15:17:56 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: ocfs2: fix chunk number of the first chunk in a local quota file Mounting a crafted OCFS2 image can corrupt kernel memory. When the local quota file header of such an image claims zero chunks, the first quota entry allocated during the mount gets a chunk number taken from a kernel pointer, and releasing that entry clears a bit fa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>### Summary ui With `strip_ansi=True`, Pydantic AI Harness&#39;s `ToolOutputLimits` capability removes ANSI escape sequences from tool output wi… (CVE-2026-133161)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133161</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133161</guid>
+      <pubDate>Thu, 19 Nov 2026 15:17:35 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-1333. ### Summary ui With `strip_ansi=True`, Pydantic AI Harness&amp;#39;s `ToolOutputLimits` capability removes ANSI escape sequences from tool output with a pattern that takes time quadratic in the length of a line. A tool result of a few hundred kilobytes, crafted with many unterminated escape sequences, can occupy the event loop for tens of seconds to minutes, delaying every other request…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Credential stealer slipped into Microsoft’s official Python agent framework</title>
       <link>https://www.helpnetsecurity.com/2026/11/19/microsoft-agent-framework-package-pypi-compromised/</link>
@@ -433,68 +488,6 @@
       <category>Fontes primárias</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Tenable One customers can now bring selected findings into OpenAI Daybreak Defense Factory through a local Codex Security CLI import with Tenable’s description and solution attached, so developers can fix them where they already work. OpenAI built the connector, one of the select supported integrations in the OpenAI Daybreak Defense Factory. Key takeaways Code security findings often lose their context in the handoff…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents</title>
-      <link>https://arxiv.org/abs/2611.24362v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.24362v1</guid>
-      <pubDate>Wed, 18 Nov 2026 12:56:06 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Lipeng He, Yihan Wang, Jiawen Zhang et al.] Large language model (LLM) agents routinely interact with untrusted external data, exposing them to indirect prompt injection (IPI) attacks that hijack agents into executing attacker-chosen tasks. To uncover these vulnerabilities at scale, automated red-teaming methods often leverage reinforcement learning (RL) to generate attacks that achieve high attack success rates (AS…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoPI: Taxonomy-Guided Adaptive Red Teaming for Prompt Injection in LLM Agents</title>
-      <link>https://arxiv.org/abs/2611.24313v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.24313v1</guid>
-      <pubDate>Wed, 18 Nov 2026 12:20:58 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Stavros Damianakis, Konstantinos Psounis] Prompt injection is the dominant unsolved security risk for LLM agents, and the community now agrees that robustness must be measured against adaptive attackers rather than fixed benchmark injections. Many adaptive red teamers exist, and most are built to maximize attack success rate (ASR). Yet ASR counts how often a target breaks, not in how many different ways. A red teame…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NocoDB before 2026.09.0 contains an authorization bypass vulnerability in extract-ids.middleware.ts that allows authenticated users to resol… (CVE-2026-130711)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130711</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130711</guid>
-      <pubDate>Wed, 18 Nov 2026 12:17:16 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-639. NocoDB before 2026.09.0 contains an authorization bypass vulnerability in extract-ids.middleware.ts that allows authenticated users to resolve roles against another base by supplying an MCP token id in the query string. Attackers with Viewer access on one base can mint an MCP token and pass its id to read another base&amp;#39;s metadata, including table lists and member email addresses.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>vLLM before 0.33.0 contains a path traversal vulnerability that allows malicious model publishers to redirect the served model and tokenizer… (CVE-2026-130684)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130684</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130684</guid>
-      <pubDate>Wed, 18 Nov 2026 12:17:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-22. vLLM before 0.33.0 contains a path traversal vulnerability that allows malicious model publishers to redirect the served model and tokenizer by setting speculators_config verifier.name_or_path in config.json. Attackers can point this field at another local checkpoint directory to leak its tokenizer vocabulary via unauthenticated /detokenize requests and gain query access to priva…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>vLLM from 0.28.0 before 0.33.0 contains an improper input validation vulnerability that allows unauthenticated attackers to crash the shared… (CVE-2026-130685)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130685</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130685</guid>
-      <pubDate>Wed, 18 Nov 2026 12:17:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-20. vLLM from 0.28.0 before 0.33.0 contains an improper input validation vulnerability that allows unauthenticated attackers to crash the shared EngineCore by sending out-of-range prompt token ids when served with --skip-tokenizer-init. Attackers can submit a large positive token id to /v1/completions, /v1/embeddings, or /pooling, bypassing the tokenizer-gated vocab check and causing…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>vLLM from 0.6.0 before 0.33.0 lacks a request-wide media budget, allowing remote inference clients to exhaust frontend resources by submitti… (CVE-2026-130686)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130686</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130686</guid>
-      <pubDate>Wed, 18 Nov 2026 12:17:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-400. vLLM from 0.6.0 before 0.33.0 lacks a request-wide media budget, allowing remote inference clients to exhaust frontend resources by submitting many remote image URLs in one request. Attackers can send a compact request to /v1/messages or /v1/responses that forces downloading and decoding of every image before prompt-length admission, exhausting memory, CPU, and connections.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
