@@ -879,3 +879,5 @@
 {"id":"8ececf94ad508312","discovered":"2026-11-19T18:20:11Z","group":"leakeddata","victim":"","sector":"Jurídico","country":null,"first_seen":"2026-11-19"}
 {"id":"b3e61c21435a2c4d","discovered":"2026-11-19T18:20:10Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-19"}
 {"id":"329c28aed1b40db9","discovered":"2026-11-19T18:20:06Z","group":"inc ransom","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-19"}
+{"id":"c54bf182be2d8d4e","discovered":"2026-11-19T21:16:27Z","group":"rhysida","victim":"","sector":"Financeiro","country":"EUA","first_seen":"2026-11-19"}
+{"id":"0420a8f5f4210bec","discovered":"2026-11-19T21:16:04Z","group":"inception","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-11-19"}
