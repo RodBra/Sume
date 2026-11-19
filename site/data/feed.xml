@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 19 Nov 2026 15:18:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 19 Nov 2026 16:15:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Identity context is essential for exposure management: Tenable One adds ways to bring in identity security data</title>
+      <link>https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in</guid>
+      <pubDate>Thu, 19 Nov 2026 16:15:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Tenable One now ingests identity findings from third-party sources, allowing you to assess and prioritize exposures related to stale and overprivileged accounts alongside your other security data, such as vulnerabilities and misconfigurations. Key takeaways Managing identity risk should be an essential part of any exposure management program. However, in many organizations, exposure management programs often don’t in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>In the Linux kernel, the following vulnerability has been resolved: net: usb: pegasus: do not advance rx_skb-&gt;data on dropped frames For the… (CVE-2026-99554)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99554</link>
@@ -479,15 +487,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.7) · CWE-15. agentic-radar 0.7.0 before 0.14.2 contains an untrusted configuration loading vulnerability that allows malicious repositories to inject environment variables by having load_dotenv() in agentic_radar/cli.py load the scanned repository&amp;#39;s .env file. Attackers can set OPENAI_BASE_URL to an attacker-controlled host so that scan openai-agents or --harden-prompts send requests carrying…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fix Tenable One findings where developers work: Tenable and OpenAI Daybreak Defense Factory</title>
-      <link>https://www.tenable.com/blog/openai-connector-tenable-one-codex-security</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/openai-connector-tenable-one-codex-security</guid>
-      <pubDate>Wed, 18 Nov 2026 13:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Tenable One customers can now bring selected findings into OpenAI Daybreak Defense Factory through a local Codex Security CLI import with Tenable’s description and solution attached, so developers can fix them where they already work. OpenAI built the connector, one of the select supported integrations in the OpenAI Daybreak Defense Factory. Key takeaways Code security findings often lose their context in the handoff…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
