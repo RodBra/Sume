@@ -871,3 +871,4 @@
 {"id":"52c7b9e4eba6e33a","discovered":"2026-11-19T01:17:26Z","group":"inc ransom","victim":"","sector":"Tecnologia/TI","country":"Japão","first_seen":"2026-11-19"}
 {"id":"2ceb2f6f2fcf4ba0","discovered":"2026-11-19T11:16:41Z","group":"hyflock","victim":"","sector":"Serviços empresariais","country":"Emirados Árabes","first_seen":"2026-11-19"}
 {"id":"5cc9c0f944f16a1f","discovered":"2026-11-19T11:16:40Z","group":"hyflock","victim":"","sector":"Varejo/Consumo","country":"França","first_seen":"2026-11-19"}
+{"id":"f8af58d32bfb146e","discovered":"2026-11-19T12:16:20Z","group":"ransomhouse","victim":"","sector":null,"country":"Alemanha","first_seen":"2026-11-19"}
