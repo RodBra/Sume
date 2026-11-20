@@ -881,3 +881,6 @@
 {"id":"329c28aed1b40db9","discovered":"2026-11-19T18:20:06Z","group":"inc ransom","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-19"}
 {"id":"c54bf182be2d8d4e","discovered":"2026-11-19T21:16:27Z","group":"rhysida","victim":"","sector":"Financeiro","country":"EUA","first_seen":"2026-11-19"}
 {"id":"0420a8f5f4210bec","discovered":"2026-11-19T21:16:04Z","group":"inception","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-11-19"}
+{"id":"9106f2baa5d917d4","discovered":"2026-11-19T22:05:24Z","group":"handsome boy hacking club","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-11-20"}
+{"id":"3a74dfe5b22efd57","discovered":"2026-11-19T22:05:24Z","group":"handsome boy hacking club","victim":"","sector":"Educação","country":"EUA","first_seen":"2026-11-20"}
+{"id":"9fcfd53d0ac98f87","discovered":"2026-11-19T22:05:24Z","group":"handsome boy hacking club","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-20"}
