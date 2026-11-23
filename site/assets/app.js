@@ -269,7 +269,8 @@
   var FRONT = ['lead', 'side', 'side'];
   var ROWS = [['half', 'half'], ['third', 'third', 'third'], ['wide', 'narrow'], ['third', 'third', 'third'], ['narrow', 'wide']];
   var MAX_BLOCKS = 14;   // além disso, "Mais nesta edição" em lista compacta
-  var MAX_PER_GROUP = 4; // capa de jornal mistura cadernos: nenhum ocupa mais que 4 blocos (o resto vai para "Mais")
+  var MAX_PER_GROUP = 4;  // capa de jornal mistura cadernos: nenhum ocupa mais que 4 blocos (o resto vai para "Mais")
+  var MAX_PER_SOURCE = 2; // nem uma fonte sozinha enche seu caderno (ex.: NVD lotava os 4 de "Avisos"); garante vaga p/ outras
   function blockSizes(n) {
     var out = FRONT.slice(0, n), r = 0;
     while (out.length < n) { ROWS[r % ROWS.length].forEach(function (s) { if (out.length < n) out.push(s); }); r++; }
@@ -506,12 +507,13 @@
       listHost.textContent = '';
       if (!list.length) { listHost.appendChild(h('div', { class: 'card empty', text: items.length ? 'Nenhuma notícia com esse filtro.' : 'Nada novo nesta edição.' })); return; }
 
-      var front = [], more = [], perGroup = {};
-      // filtrando um caderno específico, o limite por caderno não se aplica
+      var front = [], more = [], perGroup = {}, perSource = {};
+      // filtrando um caderno específico, os limites de capa não se aplicam (quer ver tudo daquele caderno)
       var cap = newsState.group ? MAX_BLOCKS : MAX_PER_GROUP;
+      var srcCap = newsState.group ? MAX_BLOCKS : MAX_PER_SOURCE;
       list.forEach(function (it) {
-        var n = perGroup[it.group] || 0;
-        if (front.length < MAX_BLOCKS && n < cap) { front.push(it); perGroup[it.group] = n + 1; } else more.push(it);
+        var n = perGroup[it.group] || 0, ns = perSource[it.source] || 0;
+        if (front.length < MAX_BLOCKS && n < cap && ns < srcCap) { front.push(it); perGroup[it.group] = n + 1; perSource[it.source] = ns + 1; } else more.push(it);
       });
       var sizes = blockSizes(front.length);
       listHost.appendChild(h('div', { class: 'front' }, front.map(function (it, i) { return newsBlock(it, sizes[i], groups); })));
