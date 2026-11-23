@@ -144,6 +144,7 @@ main { padding-top: 38px; padding-bottom: 40px; min-height: 70vh; }
   background: transparent;
   border: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
   border-radius: 8px;
+  margin-top: 16px;
   margin-bottom: 20px;
   box-shadow: none;
 }
