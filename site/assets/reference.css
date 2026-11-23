@@ -1,36 +1,594 @@
-/* reference.css — aba "Referência" OWASP LLM (escopado em #view-referencia).
-   Divulgação progressiva: cada risco é um card compacto; os incidentes ficam
-   recolhidos num <details> até o leitor querer ver. Fora do style.css de propósito. */
+/* reference.css — aba "Referência" (Base de Conhecimento OWASP LLM).
+   Escopado em #view-referencia. Posicionamento de autoridade, análise empírica
+   e catálogo técnico de segurança de IA em produção. */
 
-#view-referencia .ref-risk { padding: 16px 0; border-top: 1px solid var(--border); }
-#view-referencia .ref-risk:first-of-type { border-top: 0; padding-top: 4px; }
+/* ============================================================ HERO & METODOLOGIA */
+#view-referencia .ref-hero {
+  margin-bottom: 26px;
+}
+#view-referencia .ref-badge-top {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+#view-referencia .ref-hero h1 {
+  font-size: clamp(1.55rem, 2.6vw, 2.15rem);
+  letter-spacing: -.025em;
+  line-height: 1.18;
+  margin: 0 0 10px;
+  color: var(--ink);
+}
+#view-referencia .ref-lead {
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: var(--ink-2);
+  max-width: 84ch;
+  margin: 0 0 16px;
+}
 
-#view-referencia .ref-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 10px; }
-#view-referencia .ref-code { font-family: var(--mono); font-size: .76rem; font-weight: 600; letter-spacing: .02em; color: var(--accent-ink); }
-#view-referencia .ref-head h2 { margin: 0; font-size: 1.18rem; letter-spacing: -.01em; }
+/* Painel de Metodologia e Confiança */
+#view-referencia .ref-method-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 14px 18px;
+  box-shadow: var(--shadow);
+}
+#view-referencia .ref-method-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-bottom: 8px;
+}
+#view-referencia .ref-method-title {
+  font-size: .8rem;
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0;
+}
+#view-referencia .ref-method-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  font-size: .78rem;
+  color: var(--muted);
+  font-family: var(--mono);
+}
+#view-referencia .ref-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+#view-referencia .ref-meta-item:not(:last-child)::after {
+  content: "·";
+  margin-left: 8px;
+  color: var(--border);
+}
+#view-referencia .ref-method-desc {
+  font-size: .88rem;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0;
+  max-width: 92ch;
+}
 
-#view-referencia .ref-def { margin: 6px 0 8px; color: var(--muted); max-width: 74ch; line-height: 1.5; font-size: .92rem; }
-#view-referencia .ref-none { margin: 0; }
+/* ============================================================ EDITORIAL KPIS */
+#view-referencia .ref-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--border);
+  margin: 28px 0 34px;
+}
+#view-referencia .ref-kpi {
+  background: transparent;
+  border: 0;
+  border-left: 1px solid var(--border);
+  padding: 14px 18px;
+}
+#view-referencia .ref-kpi:first-child {
+  border-left: 0;
+  padding-left: 2px;
+}
+#view-referencia .ref-kpi-label {
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+#view-referencia .ref-kpi-val {
+  font-family: var(--display);
+  font-size: 1.85rem;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  color: var(--ink);
+  margin: 6px 0 2px;
+  line-height: 1.15;
+}
+#view-referencia .ref-kpi-sub {
+  font-size: .8rem;
+  color: var(--muted);
+}
 
-/* toggle dos incidentes */
-#view-referencia .ref-incidents > summary { cursor: pointer; width: fit-content; list-style: none; }
-#view-referencia .ref-incidents > summary::-webkit-details-marker { display: none; }
-#view-referencia .ref-count { display: inline-flex; align-items: center; gap: 6px; font-size: .8rem; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
-#view-referencia .ref-count::before { content: "▸"; font-size: .7em; transition: transform .15s; }
-#view-referencia .ref-incidents[open] > summary .ref-count::before { transform: rotate(90deg); }
-#view-referencia .ref-incidents > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+/* ============================================================ ANÁLISE DE PREVALÊNCIA */
+#view-referencia .ref-analysis {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  margin-bottom: 34px;
+  box-shadow: var(--shadow);
+}
+#view-referencia .ref-sec-head {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 18px;
+}
+#view-referencia .ref-sec-head h2 {
+  font-size: 1.25rem;
+  letter-spacing: -.015em;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+#view-referencia .ref-sec-head p {
+  font-size: .88rem;
+  color: var(--muted);
+  margin: 0;
+}
+#view-referencia .ref-insight {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  font-size: .88rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+#view-referencia .ref-insight-label {
+  font-weight: 700;
+  font-family: var(--display);
+  color: var(--accent-ink);
+  white-space: nowrap;
+  flex: none;
+}
+#view-referencia .ref-insight-text {
+  color: var(--ink);
+}
+#view-referencia .ref-prev-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+#view-referencia .ref-prev-row {
+  display: grid;
+  grid-template-columns: 85px minmax(130px, 210px) 1fr 110px;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: background-color .15s ease;
+}
+#view-referencia .ref-prev-row:hover {
+  background: color-mix(in srgb, var(--ink) 4%, transparent);
+  text-decoration: none;
+}
+#view-referencia .ref-prev-row:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+#view-referencia .ref-prev-code {
+  font-family: var(--mono);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: var(--accent-ink);
+}
+#view-referencia .ref-prev-name {
+  font-size: .88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#view-referencia .ref-prev-track {
+  height: 9px;
+  background: color-mix(in srgb, var(--ink) 9%, transparent);
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+}
+#view-referencia .ref-prev-bar {
+  display: block;
+  height: 100%;
+  background: color-mix(in srgb, var(--ink) 25%, transparent);
+  border-radius: 3px;
+  transition: width .25s ease;
+}
+#view-referencia .ref-prev-row.is-leader .ref-prev-bar {
+  background: var(--accent);
+}
+#view-referencia .ref-prev-row:hover .ref-prev-bar {
+  background: color-mix(in srgb, var(--accent) 70%, var(--ink));
+}
+#view-referencia .ref-prev-stats {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: .82rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  text-align: right;
+}
+#view-referencia .ref-prev-count {
+  font-weight: 700;
+  color: var(--ink);
+}
+#view-referencia .ref-prev-pct {
+  color: var(--muted);
+  font-size: .75rem;
+}
 
-/* lista de incidentes (visível só quando aberto) */
-#view-referencia .ref-list { list-style: none; margin: 8px 0 0; padding: 0; }
-#view-referencia .ref-list li { display: flex; gap: 14px; padding: 8px 0; border-top: 1px solid var(--border); font-size: .9rem; align-items: baseline; }
-#view-referencia .ref-date { flex: none; width: 82px; color: var(--muted); font-variant-numeric: tabular-nums; font-size: .8rem; }
-#view-referencia .ref-main { min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 8px; }
-#view-referencia .ref-title { color: var(--ink); }
-#view-referencia .ref-title:hover { color: var(--accent-ink); }
-#view-referencia .ref-src { color: var(--muted); font-size: .82rem; }
-#view-referencia .ref-more { margin: 8px 0 2px; }
+/* ============================================================ CATÁLOGO DE RISCOS */
+#view-referencia .ref-catalog {
+  margin-top: 36px;
+}
+#view-referencia .ref-catalog-head {
+  border-top: 1px solid var(--ink);
+  padding-top: 12px;
+  margin-bottom: 22px;
+}
+#view-referencia .ref-catalog-head h2 {
+  font-size: 1.35rem;
+  letter-spacing: -.015em;
+  margin: 0 0 4px;
+  color: var(--ink);
+}
+#view-referencia .ref-catalog-head p {
+  color: var(--muted);
+  font-size: .88rem;
+  margin: 0;
+}
+#view-referencia .ref-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Card individual de risco */
+#view-referencia .ref-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 76px;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+#view-referencia .ref-card:target,
+#view-referencia .ref-card.is-target {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 30%, transparent), var(--shadow);
+}
+
+/* Cabeçalho do card */
+#view-referencia .ref-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-bottom: 10px;
+}
+#view-referencia .ref-card-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#view-referencia .ref-code-tag {
+  font-family: var(--mono);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--accent-ink);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+#view-referencia .ref-stat-tag {
+  font-size: .76rem;
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+#view-referencia .ref-stat-tag.has-cases {
+  color: var(--ink-2);
+  background: var(--surface-2);
+}
+#view-referencia .ref-stat-tag.no-cases {
+  color: var(--muted);
+  background: transparent;
+  border-style: dashed;
+}
+
+/* Botão de citação / âncora */
+#view-referencia .ref-cite-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 3px 8px;
+  font-size: .76rem;
+  font-family: var(--mono);
+  color: var(--muted);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: all .15s ease;
+}
+#view-referencia .ref-cite-btn:hover {
+  color: var(--accent-ink);
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+#view-referencia .ref-cite-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+#view-referencia .ref-cite-btn.copied {
+  color: var(--accent-ink);
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+  font-weight: 600;
+}
+
+#view-referencia .ref-card h3 {
+  font-size: 1.28rem;
+  letter-spacing: -.015em;
+  margin: 0 0 14px;
+  color: var(--ink);
+}
+
+/* Caixa de Definição Técnica */
+#view-referencia .ref-def-box {
+  background: var(--page);
+  border-left: 3px solid color-mix(in srgb, var(--accent) 70%, var(--border));
+  border-radius: 0 6px 6px 0;
+  padding: 12px 16px;
+  margin-bottom: 18px;
+}
+#view-referencia .ref-def-label {
+  font-size: .7rem;
+  font-weight: 700;
+  font-family: var(--display);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+#view-referencia .ref-def-text {
+  font-size: .94rem;
+  line-height: 1.55;
+  color: var(--ink);
+  margin: 0;
+}
+
+/* Seção de Evidências Documentadas (<details>) */
+#view-referencia .ref-incidents {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  overflow: hidden;
+}
+#view-referencia .ref-incidents > summary {
+  padding: 11px 16px;
+  background: var(--surface-2);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  user-select: none;
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--ink);
+  transition: background-color .15s ease;
+}
+#view-referencia .ref-incidents > summary::-webkit-details-marker {
+  display: none;
+}
+#view-referencia .ref-summary-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+#view-referencia .ref-summary-title::before {
+  content: "▸";
+  font-size: .8em;
+  color: var(--accent-ink);
+  transition: transform .15s ease;
+}
+#view-referencia .ref-incidents[open] > summary .ref-summary-title::before {
+  transform: rotate(90deg);
+}
+#view-referencia .ref-summary-hint {
+  font-size: .78rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+#view-referencia .ref-incidents > summary:hover {
+  background: color-mix(in srgb, var(--surface-2) 90%, var(--accent));
+}
+#view-referencia .ref-incidents > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+#view-referencia .ref-incidents-body {
+  padding: 6px 16px 14px;
+}
+#view-referencia .ref-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#view-referencia .ref-list li {
+  display: flex;
+  gap: 14px;
+  padding: 9px 0;
+  border-top: 1px solid var(--border);
+  font-size: .88rem;
+  align-items: baseline;
+}
+#view-referencia .ref-list li:first-child {
+  border-top: 0;
+}
+#view-referencia .ref-date {
+  flex: none;
+  width: 86px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  font-family: var(--mono);
+  font-size: .78rem;
+}
+#view-referencia .ref-main {
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+}
+#view-referencia .ref-title {
+  color: var(--ink);
+  font-weight: 500;
+  line-height: 1.42;
+}
+#view-referencia .ref-title:hover {
+  color: var(--accent-ink);
+}
+#view-referencia .ref-src {
+  color: var(--muted);
+  font-size: .82rem;
+}
+#view-referencia .ref-more {
+  margin: 10px 0 2px;
+  font-size: .82rem;
+  color: var(--muted);
+}
+
+/* Estado vazio por risco */
+#view-referencia .ref-empty-box {
+  background: var(--surface-2);
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#view-referencia .ref-empty-icon {
+  color: var(--muted);
+  font-size: 1rem;
+  flex: none;
+}
+#view-referencia .ref-empty-text {
+  font-size: .84rem;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ============================================================ RESPONSIVIDADE */
+@media (max-width: 780px) {
+  #view-referencia .ref-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #view-referencia .ref-kpi:nth-child(2n+1) {
+    border-left: 0;
+    padding-left: 2px;
+  }
+  #view-referencia .ref-kpi:nth-child(n+3) {
+    border-top: 1px solid var(--border);
+  }
+}
+
+@media (max-width: 680px) {
+  #view-referencia .ref-prev-row {
+    grid-template-columns: 75px 1fr 80px;
+    grid-template-rows: auto auto;
+    gap: 4px 10px;
+    padding: 8px 6px;
+  }
+  #view-referencia .ref-prev-code {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  #view-referencia .ref-prev-name {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  #view-referencia .ref-prev-stats {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  #view-referencia .ref-prev-track {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-top: 2px;
+  }
+  #view-referencia .ref-analysis {
+    padding: 18px 16px;
+  }
+  #view-referencia .ref-insight {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
 
 @media (max-width: 560px) {
-  #view-referencia .ref-list li { flex-wrap: wrap; gap: 2px 10px; }
-  #view-referencia .ref-date { width: auto; }
+  #view-referencia .ref-card {
+    padding: 16px;
+  }
+  #view-referencia .ref-list li {
+    flex-wrap: wrap;
+    gap: 2px 10px;
+  }
+  #view-referencia .ref-date {
+    width: auto;
+  }
+  #view-referencia .ref-kpi-val {
+    font-size: 1.55rem;
+  }
+  #view-referencia .ref-summary-hint {
+    display: none;
+  }
 }

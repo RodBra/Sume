@@ -1439,35 +1439,218 @@
     var view = document.getElementById('view-referencia');
     view.textContent = '';
     if (!REF || !REF.risks) { view.appendChild(h('div', { class: 'card empty', text: t('no_data') })); return; }
-    var total = 0; REF.risks.forEach(function (r) { total += r.count; });
-    view.appendChild(h('div', { class: 'view-head' }, h('div', null,
+
+    var total = 0;
+    var activeCount = 0;
+    var topRisk = null;
+    REF.risks.forEach(function (r) {
+      total += r.count;
+      if (r.count > 0) activeCount++;
+      if (!topRisk || r.count > topRisk.count) topRisk = r;
+    });
+
+    var topPct = total > 0 && topRisk ? Math.round((topRisk.count / total) * 100) : 0;
+
+    // 1. Enquadramento autoral e Metodologia
+    var hero = h('header', { class: 'ref-hero' },
+      h('span', { class: 'ref-badge-top', text: t('ref_badge_top') }),
       h('h1', { text: t('ref_title') }),
-      h('p', { class: 'muted', text: t('ref_intro') }),
-      h('p', { class: 'muted small', text: nf(total) + ' ' + t('ref_tracked') + (REF.generated ? ' · ' + t('updated_label') + ' ' + ago(REF.generated) : '') }))));
+      h('p', { class: 'ref-lead', text: t('ref_intro') }),
+      h('section', { class: 'ref-method-card', 'aria-label': t('ref_methodology_label') },
+        h('div', { class: 'ref-method-head' },
+          h('h2', { class: 'ref-method-title', text: t('ref_methodology_label') }),
+          h('div', { class: 'ref-method-meta' },
+            h('span', { class: 'ref-meta-item', text: t('ref_taxonomy_badge') }),
+            REF.generated ? h('span', { class: 'ref-meta-item', text: t('updated_label') + ' ' + ago(REF.generated) }) : null
+          )
+        ),
+        h('p', { class: 'ref-method-desc', text: t('ref_methodology_text') })
+      )
+    );
+
+    // 2. Tira editorial de análise (KPIs)
+    var kpis = h('div', { class: 'ref-kpis', role: 'region', 'aria-label': 'KPIs da base de conhecimento' },
+      h('div', { class: 'ref-kpi' },
+        h('div', { class: 'ref-kpi-label', text: t('ref_kpi_total') }),
+        h('div', { class: 'ref-kpi-val', text: nf(total) }),
+        h('div', { class: 'ref-kpi-sub', text: t('ref_kpi_total_sub') })
+      ),
+      h('div', { class: 'ref-kpi' },
+        h('div', { class: 'ref-kpi-label', text: t('ref_kpi_leader') }),
+        h('div', { class: 'ref-kpi-val', text: topRisk ? topRisk.code + ' (' + topPct + '%)' : '—' }),
+        h('div', { class: 'ref-kpi-sub', text: topRisk ? topRisk.name : t('ref_kpi_leader_sub') })
+      ),
+      h('div', { class: 'ref-kpi' },
+        h('div', { class: 'ref-kpi-label', text: t('ref_kpi_coverage') }),
+        h('div', { class: 'ref-kpi-val', text: activeCount + ' / ' + REF.risks.length }),
+        h('div', { class: 'ref-kpi-sub', text: t('ref_kpi_coverage_sub') })
+      ),
+      h('div', { class: 'ref-kpi' },
+        h('div', { class: 'ref-kpi-label', text: t('ref_kpi_framework') }),
+        h('div', { class: 'ref-kpi-val', text: 'OWASP ' + OWASP_EDITION }),
+        h('div', { class: 'ref-kpi-sub', text: t('ref_kpi_framework_sub') })
+      )
+    );
+
+    // 3. Análise de Prevalência no Mundo Real (Gráfico comparativo)
+    var prevRows = REF.risks.map(function (r) {
+      var pct = total > 0 ? (r.count / total) * 100 : 0;
+      var pctFormatted = pct >= 10 ? pct.toFixed(0) : pct.toFixed(1);
+      var isLeader = topRisk && r.code === topRisk.code && r.count > 0;
+      var barWidth = r.count > 0 ? Math.max(pct, 2) : 0;
+
+      return h('a', {
+        href: '#ref-' + r.code.toLowerCase(),
+        class: 'ref-prev-row' + (isLeader ? ' is-leader' : ''),
+        'aria-label': r.code + ' ' + r.name + ': ' + nf(r.count) + ' ' + t('ref_tracked') + ' (' + pctFormatted + '%)',
+        onclick: function (e) {
+          e.preventDefault();
+          var targetId = 'ref-' + r.code.toLowerCase();
+          var el = document.getElementById(targetId);
+          if (el) {
+            var d = el.querySelector('details');
+            if (d) d.open = true;
+            history.replaceState(null, '', '#referencia/' + r.code.toLowerCase());
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            el.classList.add('is-target');
+            setTimeout(function () { el.classList.remove('is-target'); }, 2000);
+          }
+        }
+      },
+        h('span', { class: 'ref-prev-code', text: r.code }),
+        h('span', { class: 'ref-prev-name', text: r.name }),
+        h('span', { class: 'ref-prev-track', 'aria-hidden': 'true' },
+          h('span', { class: 'ref-prev-bar', style: 'width: ' + barWidth + '%;' })
+        ),
+        h('span', { class: 'ref-prev-stats' },
+          h('span', { class: 'ref-prev-count', text: nf(r.count) }),
+          h('span', { class: 'ref-prev-pct', text: '(' + pctFormatted + '%)' })
+        )
+      );
+    });
+
+    var analysis = h('section', { class: 'ref-analysis', 'aria-label': t('ref_prevalence_heading') },
+      h('div', { class: 'ref-sec-head' },
+        h('h2', { text: t('ref_prevalence_heading') }),
+        h('p', { text: t('ref_prevalence_desc') })
+      ),
+      h('div', { class: 'ref-insight', role: 'note' },
+        h('strong', { class: 'ref-insight-label', text: t('ref_insight_title') }),
+        h('span', { class: 'ref-insight-text', text: t('ref_insight_body') })
+      ),
+      h('div', { class: 'ref-prev-chart' }, prevRows)
+    );
+
+    // 4. Catálogo de Riscos & Evidências
+    var catalogHead = h('div', { class: 'ref-catalog-head' },
+      h('h2', { text: t('ref_catalog_heading') }),
+      h('p', { text: t('ref_catalog_desc') })
+    );
+
+    var cardsContainer = h('div', { class: 'ref-cards' });
 
     REF.risks.forEach(function (r) {
       var items = r.items || [];
-      var head = h('div', { class: 'ref-head' },
-        h('span', { class: 'ref-code', text: r.code + ':' + OWASP_EDITION }),
-        h('h2', { text: r.name }));
-      var body;
-      if (r.count) {
-        // incidentes recolhidos por padrão (divulgação progressiva: menos poluição)
+      var pct = total > 0 ? (r.count / total) * 100 : 0;
+      var pctFormatted = pct >= 10 ? pct.toFixed(0) : pct.toFixed(1);
+
+      // Botão citar / permalink
+      var citeBtnText = h('span', { class: 'ref-cite-txt', text: '#' + r.code });
+      var citeBtn = h('button', {
+        type: 'button',
+        class: 'ref-cite-btn',
+        title: t('ref_share_link'),
+        'aria-label': t('ref_share_link') + ' ' + r.code,
+        onclick: function (e) {
+          e.stopPropagation();
+          var permalink = location.origin + location.pathname + '#referencia/' + r.code.toLowerCase();
+          copyText(permalink, function () {
+            citeBtn.classList.add('copied');
+            citeBtnText.textContent = t('ref_share_copied');
+            setTimeout(function () {
+              citeBtn.classList.remove('copied');
+              citeBtnText.textContent = '#' + r.code;
+            }, 2000);
+          });
+          history.replaceState(null, '', '#referencia/' + r.code.toLowerCase());
+        }
+      }, citeBtnText);
+
+      // Tags de meta do card
+      var statTag = r.count > 0
+        ? h('span', { class: 'ref-stat-tag has-cases', text: nf(r.count) + ' ' + t('ref_tracked') + ' · ' + pctFormatted + '% ' + t('ref_pct_share') })
+        : h('span', { class: 'ref-stat-tag no-cases', text: t('ref_no_cases_badge') });
+
+      var cardMeta = h('div', { class: 'ref-card-meta' },
+        h('div', { class: 'ref-card-tags' },
+          h('span', { class: 'ref-code-tag', text: 'OWASP ' + r.code + ':' + OWASP_EDITION }),
+          statTag
+        ),
+        citeBtn
+      );
+
+      var cardHead = h('div', { class: 'ref-card-head' },
+        cardMeta,
+        h('h3', { text: r.name })
+      );
+
+      // Bloco de Definição técnica
+      var defBox = h('div', { class: 'ref-def-box' },
+        h('div', { class: 'ref-def-label', text: t('ref_def_heading') }),
+        h('p', { class: 'ref-def-text', text: owaspDef(r.code) })
+      );
+
+      // Seção de Evidências documentadas
+      var evidenceSection;
+      if (r.count > 0) {
         var list = h('ul', { class: 'ref-list' }, items.map(function (it) {
           return h('li', null,
             h('span', { class: 'ref-date', text: it.date }),
-            h('span', { class: 'ref-main' }, link(it.link, it.title, 'ref-title'),
+            h('span', { class: 'ref-main' },
+              link(it.link, it.title, 'ref-title'),
               h('span', { class: 'ref-src', text: it.source }),
-              (it.team && TEAMS[it.team]) ? teamBadge(it) : null));
+              (it.team && TEAMS[it.team]) ? teamBadge(it) : null
+            )
+          );
         }));
-        var more = r.count > items.length ? h('p', { class: 'ref-more muted small', text: t('ref_showing').replace('{n}', items.length) }) : null;
-        body = h('details', { class: 'ref-incidents' },
-          h('summary', null, h('span', { class: 'ref-count', text: nf(r.count) + ' ' + t('ref_tracked') })), list, more);
+
+        var more = r.count > items.length
+          ? h('p', { class: 'ref-more', text: t('ref_showing').replace('{n}', items.length) + ' (' + t('of') + ' ' + nf(r.count) + ')' })
+          : null;
+
+        var details = h('details', { class: 'ref-incidents' },
+          h('summary', null,
+            h('span', { class: 'ref-summary-title', text: t('ref_evidence_summary').replace('{n}', nf(r.count)) }),
+            h('span', { class: 'ref-summary-hint', text: t('click_expand') })
+          ),
+          h('div', { class: 'ref-incidents-body' }, list, more)
+        );
+        evidenceSection = details;
       } else {
-        body = h('p', { class: 'ref-none muted small', text: t('ref_none') });
+        evidenceSection = h('div', { class: 'ref-empty-box' },
+          h('span', { class: 'ref-empty-icon', 'aria-hidden': 'true', text: 'ⓘ' }),
+          h('p', { class: 'ref-empty-text', text: t('ref_evidence_empty') })
+        );
       }
-      view.appendChild(h('section', { class: 'ref-risk', id: 'ref-' + r.code.toLowerCase() }, head, h('p', { class: 'ref-def', text: owaspDef(r.code) }), body));
+
+      var card = h('article', { class: 'ref-card', id: 'ref-' + r.code.toLowerCase() },
+        cardHead,
+        defBox,
+        evidenceSection
+      );
+
+      cardsContainer.appendChild(card);
     });
+
+    var catalog = h('section', { class: 'ref-catalog', 'aria-label': t('ref_catalog_heading') },
+      catalogHead,
+      cardsContainer
+    );
+
+    view.appendChild(hero);
+    view.appendChild(kpis);
+    view.appendChild(analysis);
+    view.appendChild(catalog);
   }
 
   var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources, referencia: renderReference };
