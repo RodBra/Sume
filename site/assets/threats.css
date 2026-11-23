@@ -85,8 +85,9 @@
 /* ---- Acessibilidade (axe) ---- */
 /* Contraste do filtro selecionado: fundo é var(--accent-ink) (claro no tema escuro),
    então o texto acompanha o fundo da página (var(--page)) p/ contrastar nos dois temas. */
+#view-ameacas .apt-filter-btn.selected { background: var(--accent-ink); border-color: var(--accent-ink); }
 #view-ameacas .apt-filter-btn.selected,
-#view-ameacas .apt-filter-btn.selected .n { color: var(--page); }
+#view-ameacas .apt-filter-btn.selected .n { color: var(--page) !important; }
 
 /* Minibars interativos: o <li> é listitem; a interação é um <button> overlay transparente. */
 #view-ameacas .minibars li { position: relative; }
