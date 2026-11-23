@@ -1026,3 +1026,4 @@
 {"id":"9d9f0fec3ed4fe4e","discovered":"2026-11-23T17:20:37Z","group":"inc ransom","victim":"","sector":"Varejo/Consumo","country":"Polônia","first_seen":"2026-11-23"}
 {"id":"7839d4fd943d02f5","discovered":"2026-11-23T17:20:29Z","group":"aurora","victim":"","sector":"Tecnologia/TI","country":"Suíça","first_seen":"2026-11-23"}
 {"id":"f637e52b710e7621","discovered":"2026-11-23T17:20:28Z","group":"aurora","victim":"","sector":"Indústria","country":"Itália","first_seen":"2026-11-23"}
+{"id":"50001a596cea0d4f","discovered":"2026-11-23T18:16:30Z","group":"aurora","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-23"}
