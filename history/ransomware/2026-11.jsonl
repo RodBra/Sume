@@ -1027,3 +1027,7 @@
 {"id":"7839d4fd943d02f5","discovered":"2026-11-23T17:20:29Z","group":"aurora","victim":"","sector":"Tecnologia/TI","country":"Suíça","first_seen":"2026-11-23"}
 {"id":"f637e52b710e7621","discovered":"2026-11-23T17:20:28Z","group":"aurora","victim":"","sector":"Indústria","country":"Itália","first_seen":"2026-11-23"}
 {"id":"50001a596cea0d4f","discovered":"2026-11-23T18:16:30Z","group":"aurora","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-23"}
+{"id":"6d91593e8b2aff9d","discovered":"2026-11-23T20:24:32Z","group":"the gentlemen","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-11-23"}
+{"id":"0922236bf2ed3a07","discovered":"2026-11-23T20:24:31Z","group":"the gentlemen","victim":"","sector":"Construção","country":"México","first_seen":"2026-11-23"}
+{"id":"e0001e15e31b9686","discovered":"2026-11-23T20:12:58Z","group":"the gentlemen","victim":"","sector":"Varejo/Consumo","country":"Alemanha","first_seen":"2026-11-23"}
+{"id":"ef0b35a467f8e71b","discovered":"2026-11-23T20:12:57Z","group":"the gentlemen","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-11-23"}
