@@ -1439,26 +1439,34 @@
     var view = document.getElementById('view-referencia');
     view.textContent = '';
     if (!REF || !REF.risks) { view.appendChild(h('div', { class: 'card empty', text: t('no_data') })); return; }
+    var total = 0; REF.risks.forEach(function (r) { total += r.count; });
     view.appendChild(h('div', { class: 'view-head' }, h('div', null,
       h('h1', { text: t('ref_title') }),
       h('p', { class: 'muted', text: t('ref_intro') }),
-      REF.generated ? h('p', { class: 'muted small', text: t('updated_label') + ' ' + ago(REF.generated) }) : null)));
+      h('p', { class: 'muted small', text: nf(total) + ' ' + t('ref_tracked') + (REF.generated ? ' · ' + t('updated_label') + ' ' + ago(REF.generated) : '') }))));
 
     REF.risks.forEach(function (r) {
       var items = r.items || [];
       var head = h('div', { class: 'ref-head' },
         h('span', { class: 'ref-code', text: r.code + ':' + OWASP_EDITION }),
-        h('h2', { text: r.name }),
-        h('span', { class: 'ref-count' + (r.count ? '' : ' zero'), text: r.count ? (nf(r.count) + ' ' + t('ref_tracked')) : t('ref_none') }));
-      var list = items.length ? h('ul', { class: 'ref-list' }, items.map(function (it) {
-        return h('li', null,
-          h('span', { class: 'ref-date', text: it.date }),
-          h('span', { class: 'ref-main' }, link(it.link, it.title, 'ref-title'),
-            h('span', { class: 'ref-src', text: it.source }),
-            (it.team && TEAMS[it.team]) ? teamBadge(it) : null));
-      })) : null;
-      var more = r.count > items.length ? h('p', { class: 'ref-more muted small', text: t('ref_showing').replace('{n}', items.length) }) : null;
-      view.appendChild(h('section', { class: 'ref-risk', id: 'ref-' + r.code.toLowerCase() }, head, h('p', { class: 'ref-def', text: owaspDef(r.code) }), list, more));
+        h('h2', { text: r.name }));
+      var body;
+      if (r.count) {
+        // incidentes recolhidos por padrão (divulgação progressiva: menos poluição)
+        var list = h('ul', { class: 'ref-list' }, items.map(function (it) {
+          return h('li', null,
+            h('span', { class: 'ref-date', text: it.date }),
+            h('span', { class: 'ref-main' }, link(it.link, it.title, 'ref-title'),
+              h('span', { class: 'ref-src', text: it.source }),
+              (it.team && TEAMS[it.team]) ? teamBadge(it) : null));
+        }));
+        var more = r.count > items.length ? h('p', { class: 'ref-more muted small', text: t('ref_showing').replace('{n}', items.length) }) : null;
+        body = h('details', { class: 'ref-incidents' },
+          h('summary', null, h('span', { class: 'ref-count', text: nf(r.count) + ' ' + t('ref_tracked') })), list, more);
+      } else {
+        body = h('p', { class: 'ref-none muted small', text: t('ref_none') });
+      }
+      view.appendChild(h('section', { class: 'ref-risk', id: 'ref-' + r.code.toLowerCase() }, head, h('p', { class: 'ref-def', text: owaspDef(r.code) }), body));
     });
   }
 
@@ -1514,7 +1522,10 @@
     if (v === 'referencia' && sub) {
       setTimeout(function () {
         var el = document.getElementById('ref-' + sub.toLowerCase());
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (el) {
+          var d = el.querySelector('details'); if (d) d.open = true;
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
       }, 100);
     }
     hideTip();
