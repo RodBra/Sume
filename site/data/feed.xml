@@ -5,9 +5,55 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 23 Nov 2026 21:16:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 22:23:40 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Incorrect authorization in Azure Machine Learning allows an unauthorized attacker to disclose information over a network. (CVE-2026-81962)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-81962</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-81962</guid>
+      <pubDate>Mon, 23 Nov 2026 22:23:40 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-862. Incorrect authorization in Azure Machine Learning allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network. (CVE-2026-69437)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-69437</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-69437</guid>
+      <pubDate>Mon, 23 Nov 2026 22:21:30 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-862. Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges over a network. (CVE-2026-50691)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-50691</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-50691</guid>
+      <pubDate>Mon, 23 Nov 2026 22:20:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.9) · CWE-285. Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network. (CVE-2026-118285)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-118285</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-118285</guid>
+      <pubDate>Mon, 23 Nov 2026 22:19:30 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.6) · CWE-918. Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated assistant user to permanently delete… (CVE-2026-115296)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-115296</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-115296</guid>
+      <pubDate>Mon, 23 Nov 2026 22:19:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-862. Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated assistant user to permanently delete a shared or global conversation owned by another user in the same space. The individual-delete path can treat read access to a shared conversation as permission to delete it without checking ownership. The deleted conversation history is los…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hermes Agent: When Bot Desktop is hosted inside a non-local terminal backend, the agent process reads a backend-writable screen environment… (CVE-2026-130164)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130164</link>
@@ -436,49 +482,6 @@
       <pubDate>Fri, 20 Nov 2026 17:04:04 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;In this video, Dark Reading editors discuss some of the news they didn&amp;#39;t get a chance to cover, from Jensen Huang&amp;#39;s resignation from Nvidia to Microsoft&amp;#39;s recent cloud outage.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Forrester Recognizes Checkmarx in The Forrester Wave™: Agentic Development Security Tools, Q4 2026</title>
-      <link>https://checkmarx.com/blog/checkmarx-forrester-wave-agentic-development-security-tools-q4-2026/</link>
-      <guid isPermaLink="true">https://checkmarx.com/blog/checkmarx-forrester-wave-agentic-development-security-tools-q4-2026/</guid>
-      <pubDate>Fri, 20 Nov 2026 17:03:20 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Checkmarx received the highest score possible in the criteria of AI application flaws, autonomous proprietary code remediation, and ASPM for AI.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Checkmarx Zero&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control</title>
-      <link>https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html</guid>
-      <pubDate>Fri, 20 Nov 2026 16:58:16 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat in late October 2026 during an investigation into an NFC-relay banking Trojan. &amp;#34;Bazuka is a full malware framework,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dutch data watchdog highlights safety issues with AI glasses</title>
-      <link>https://www.theregister.com/security/2026/11/20/dutch-data-watchdog-highlights-safety-issues-with-ai-glasses/5311345</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/20/dutch-data-watchdog-highlights-safety-issues-with-ai-glasses/5311345</guid>
-      <pubDate>Fri, 20 Nov 2026 16:44:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Devices found to misinterpret medication instructions and other scenarios impacting human safety&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How exposure management can help public sector prepare for PHP2Shell-like vulnerabilities</title>
-      <link>https://www.tenable.com/blog/public-sector-exposure-management-php2shell</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/public-sector-exposure-management-php2shell</guid>
-      <pubDate>Fri, 20 Nov 2026 14:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;PHP2Shell showed how fast a runtime-level flaw can go from disclosure to confirmed exploitation. Here’s how federal, state, local, and education teams can prepare for PHP2Shell-like flaws. Key takeaways PHP2Shell went from disclosure to confirmed exploitation within days. With AI shortening the disclosure-to-exploitation window, new critical flaws will likely move just as fast. Most security teams’ primary challenge…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday</title>
-      <link>https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/</guid>
-      <pubDate>Fri, 20 Nov 2026 12:38:55 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Experts commented on whether AI-accelerated patching played a role, the need for tested rollback plans, and the fragility of interconnected systems. The post Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
