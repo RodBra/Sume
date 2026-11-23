@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 23 Nov 2026 18:17:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 21:16:56 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Hermes Agent: When Bot Desktop is hosted inside a non-local terminal backend, the agent process reads a backend-writable screen environment… (CVE-2026-130164)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130164</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130164</guid>
+      <pubDate>Mon, 23 Nov 2026 21:16:56 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-15, CWE-426. Hermes Agent is an open-source autonomous AI agent built by Nous Research for running tool-using workflows across CLI, desktop, and messaging interfaces. From 0.21.6 to 0.23.1, when Bot Desktop is hosted inside a non-local terminal backend, the agent process reads a backend-writable screen environment file without validating keys or values and merges its entries into the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated user with access to the assistant to… (CVE-2026-115291)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-115291</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-115291</guid>
+      <pubDate>Mon, 23 Nov 2026 21:16:52 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-862. Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated user with access to the assistant to delete other users&amp;#39; conversations in the same space. The delete-all operation can issue a query without an ownership filter using the assistant&amp;#39;s internal Elasticsearch client. A user can consequently delete conversation history that they do…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>sdcb Chats 1.10.0 before 1.17.1 contains an incorrect authorization vulnerability in GetAssignedUserDetails that allows assigned non-admin u… (CVE-2026-135432)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135432</link>
@@ -460,25 +479,6 @@
       <category>Comunidade</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Experts commented on whether AI-accelerated patching played a role, the need for tested rollback plans, and the fragility of interconnected systems. The post Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Path to AI Autonomy in the SOC</title>
-      <link>https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI agents act autonomously on low-risk security actions. In 12 months from now, 60% expect to be comfortable at that level. Overall, AI SOC was the highest ranking initiative for 2027. The pressure&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Assistant Persona Differs Across Languages in Activation Space</title>
-      <link>https://arxiv.org/abs/2611.27504v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.27504v1</guid>
-      <pubDate>Fri, 20 Nov 2026 11:52:33 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Daniel Yoo, Naama Rozen, Evan Harris] Large language models behave differently across languages, and are noticeably less safe in lower-resource languages. This gap is well established behaviorally, but not mechanistically. Directions in activation space, including the assistant persona direction, are almost always extracted from English and assumed to generalize across languages. We extract the assistant persona dir…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
