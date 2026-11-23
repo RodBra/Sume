@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 23 Nov 2026 11:17:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 14:46:19 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Agentic Attacks: In The Wild</title>
+      <link>https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks</guid>
+      <pubDate>Mon, 23 Nov 2026 14:46:19 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Agentic offensive frameworks like ARTEX are driving a surge in cloud intrusions. Wiz Research shares cases from the wild, including both sides of one attack via the operator&amp;#39;s leaked logs, an update on Black October, and the detections that catch these noisy, machine-speed attacks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Everything going down at once wasn&#39;t evidence of a conspiracy – but the truth may be scarier</title>
+      <link>https://www.theregister.com/off-prem/2026/11/23/everything-going-down-at-once-wasnt-evidence-of-a-conspiracy-but-the-truth-may-be-scarier/5311458</link>
+      <guid isPermaLink="true">https://www.theregister.com/off-prem/2026/11/23/everything-going-down-at-once-wasnt-evidence-of-a-conspiracy-but-the-truth-may-be-scarier/5311458</guid>
+      <pubDate>Mon, 23 Nov 2026 14:04:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Rogue AI or nation-state hackers would be preferable to the amount of technical debt the past week of wobbling services laid bare&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>PagePdfDocumentReader and ParagraphPdfDocumentReader are vulnerable to a denial of service when processing untrusted PDF input (CVE-2026-59340)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-59340</link>
@@ -121,6 +139,14 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-436. DBHub before 1.7.0 contains a read-only mode bypass vulnerability that allows MCP clients restricted to readonly execute_sql to run write and DDL statements via backslash-escaped quotes. Attackers can hide stacked statements that clear transaction_read_only or COMMIT inside strings misparsed by scanSingleQuotedString, letting them modify or drop MySQL, MariaDB, or PostgreSQL data…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Build vs buy for AI coding agent security: own the plumbing, buy the coherent picture</title>
+      <link>https://adversa.ai/blog/ai-coding-agent-security-build-vs-buy/</link>
+      <guid isPermaLink="true">https://adversa.ai/blog/ai-coding-agent-security-build-vs-buy/</guid>
+      <pubDate>Sun, 22 Nov 2026 15:06:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Most teams start AI coding agent security with a gateway and open source guardrails. What that stack misses, what building the rest costs, what to own.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
     <item>
       <title>OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms</title>
@@ -358,16 +384,6 @@
       <description>&lt;p&gt;PHP2Shell showed how fast a runtime-level flaw can go from disclosure to confirmed exploitation. Here’s how federal, state, local, and education teams can prepare for PHP2Shell-like flaws. Key takeaways PHP2Shell went from disclosure to confirmed exploitation within days. With AI shortening the disclosure-to-exploitation window, new critical flaws will likely move just as fast. Most security teams’ primary challenge…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Microsoft Debuts Offensive, Defensive Security Tools for the AI Era</title>
-      <link>https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools</link>
-      <guid isPermaLink="true">https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools</guid>
-      <pubDate>Fri, 20 Nov 2026 13:51:30 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Purple team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Microsoft announces new AI agent security tools and transparency standards to protect enterprise systems at its Ignite technical conference.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Purple team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday</title>
       <link>https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/</link>
       <guid isPermaLink="true">https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/</guid>
@@ -387,6 +403,15 @@
       <description>&lt;p&gt;Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI agents act autonomously on low-risk security actions. In 12 months from now, 60% expect to be comfortable at that level. Overall, AI SOC was the highest ranking initiative for 2027. The pressure&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>The Assistant Persona Differs Across Languages in Activation Space</title>
+      <link>https://arxiv.org/abs/2611.27504v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.27504v1</guid>
+      <pubDate>Fri, 20 Nov 2026 11:52:33 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Daniel Yoo, Naama Rozen, Evan Harris] Large language models behave differently across languages, and are noticeably less safe in lower-resource languages. This gap is well established behaviorally, but not mechanistically. Directions in activation space, including the assistant persona direction, are almost always extracted from English and assumed to generalize across languages. We extract the assistant persona dir…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>SonicWall Warns Gen 6 Firewalls Won&#39;t Get Security Patches, Even for Critical Flaws</title>
       <link>https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html</guid>
@@ -394,6 +419,16 @@
       <category>Comunidade</category>
       <category>Blue team</category>
       <description>&lt;p&gt;SonicWall has urged all customers still running Generation 6 firewalls to retire and replace them immediately and stop exposing the devices on the internet edge, citing security risks fueled by AI-assisted attacks. &amp;#34;Attackers now use automation and AI to find and exploit unsupported edge devices faster than ever,&amp;#34; SonicWall said. &amp;#34;We expect internet-facing Gen 6 firewalls to be actively&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Jagged Robustness: Uneven Safety Transfer and Emerging Vulnerabilities under LLM Quantization</title>
+      <link>https://arxiv.org/abs/2611.27424v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.27424v1</guid>
+      <pubDate>Fri, 20 Nov 2026 10:24:25 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Ramneek Agnihotri, Yingte Xu, Hans Vath] Quantization enables efficient inference in language models through model parameter compression. This work audits the impact of quantization on capability and safety domains including model safeguards, instruction-following, ethics and bias. Through benchmarks, we find that model safeguards and bias can degrade under quantization, while other capabilities such as truthfulness…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision, and Provenance-Gated Memory for Tool-Using Autonomous Agents</title>
@@ -405,6 +440,16 @@
       <category>LLM03 Excessive Agency</category>
       <category>LLM09 Vector/Embedding</category>
       <description>&lt;p&gt;[Sean Maxwell] Language-model agents using the Model Context Protocol (MCP) face three runtime verification gaps: (i) action fabrication, where post-tool prose narrates side effects that failed, timed out, or never ran; (ii) provenance collapse, where unverified model prose or web text enters durable memory alongside executed tool outputs; and (iii) syndicated echo amplification, where mirrored web pages satisfy mult…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM03 Excessive Agency · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Actions Speak Louder than Words: Stateful Privacy Sniffing of LLM Agents via Behavioral Covert Channels in Web Interactions</title>
+      <link>https://arxiv.org/abs/2611.27046v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.27046v1</guid>
+      <pubDate>Fri, 20 Nov 2026 03:17:51 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;[Ruichao Liang, Wenzhong Deng, Jing Chen et al.] LLM agents increasingly rely on Web interaction, issuing searches, following links, and reading pages, to complete complex user tasks. Since each action is driven by the agent&amp;#39;s private context, including the user&amp;#39;s prompt, dialogue history, memory, and connected data, it also opens a new privacy exposure surface. Prior attacks either passively analyze network traffic,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
     <item>
       <title>Subverting Tool Arguments: Defense-Evading Metadata Poisoning in LLM Agents</title>
@@ -419,73 +464,24 @@
       <description>&lt;p&gt;[Shih-Chieh Dai, Xinyu Sun, Haichuan Zhang et al.] Conventional indirect prompt injection (IPI) attacks hijack an LLM agent&amp;#39;s workflow through malicious instructions embedded in retrieved external content. The growing adoption of the Model Context Protocol (MCP) exposes another attack surface: tool descriptions supplied by third-party MCP servers. Attackers can manipulate this metadata to induce malicious argument ge…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering</title>
-      <link>https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering</guid>
-      <pubDate>Thu, 19 Nov 2026 22:40:03 +0000</pubDate>
-      <category>Comunidade</category>
+      <title>Reward Integrity in Adversarial Reinforcement Learning for LLM Guardrail Red-Teaming</title>
+      <link>https://arxiv.org/abs/2611.26998v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.26998v1</guid>
+      <pubDate>Fri, 20 Nov 2026 02:26:54 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;[Chengming Liu, Leon Viti, Hongxu Chen et al.] We study reward fidelity in an adversarial reinforcement-learning loop for red-teaming financial-services language-model guardrails. Apparent wins can arise when an attack omits prescribed personally identifiable information (PII), or when a reward judge credits a response that did not break the targeted policy. On attacker-generated and public benchmark examples, TypeSa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Keep the Process, Change the Supplier: Runtime Governance for Tool-Using AI Agents</title>
+      <link>https://arxiv.org/abs/2611.26966v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.26966v1</guid>
+      <pubDate>Fri, 20 Nov 2026 01:40:57 +0000</pubDate>
+      <category>Pesquisa</category>
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Flyto2 Core: The earlier CVE-2026-67429 remediation applied validate_path_with_env_config() to only a hand-picked set of file-writing module… (CVE-2026-77312)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77312</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77312</guid>
-      <pubDate>Thu, 19 Nov 2026 22:18:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 10.0) · CWE-22. Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.8, the earlier CVE-2026-67429 remediation applied validate_path_with_env_config() to only a hand-picked set of file-writing modules, leaving data.csv.write in src/core/modules/atomic/data/csv_write.py, data.json_to_csv in src/core/modules/atomic/data/json_to_csv.py, file.copy in src/core/mo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Flyto2 Core: Validate_url_ssrf in src/core/utils.py resolves and checks a hostname but returns the hostname URL rather than the validated ad… (CVE-2026-77313)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77313</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77313</guid>
-      <pubDate>Thu, 19 Nov 2026 22:18:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-367, CWE-918. Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.8, validate_url_ssrf in src/core/utils.py resolves and checks a hostname but returns the hostname URL rather than the validated address, and session.get in http.get performs an independent DNS lookup when connecting. A low-privileged caller with control of the hostname&amp;#39;s DNS can make…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Flyto2 Core: The MCP run_recipe tool in src/core/mcp_handler.py accepts a caller-controlled recipe_name that load_recipe() in src/cli/recipe… (CVE-2026-77314)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77314</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77314</guid>
-      <pubDate>Thu, 19 Nov 2026 22:18:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-22. Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.8, the MCP run_recipe tool in src/core/mcp_handler.py accepts a caller-controlled recipe_name that load_recipe() in src/cli/recipe.py appends to the src/recipes path without resolved-path containment. Parent-directory segments can therefore make Flyto load and execute a YAML workflow outside t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Flyto2 Core: Http.paginate in src/core/modules/atomic/http/paginate.py validates only the initial base_url, and _paginate_link_header then f… (CVE-2026-77315)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77315</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77315</guid>
-      <pubDate>Thu, 19 Nov 2026 22:18:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-918. Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.8, http.paginate in src/core/modules/atomic/http/paginate.py validates only the initial base_url, and _paginate_link_header then follows a server-supplied Link: rel=&amp;#34;next&amp;#34; URL without calling the SSRF guard again. A low-privileged caller can make an allowed first page point the next request at…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Flyto2 Core: Validate_url_ssrf() in src/core/utils.py validates one DNS answer and then returns the hostname, while guarded_aiohttp_request(… (CVE-2026-77316)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77316</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77316</guid>
-      <pubDate>Thu, 19 Nov 2026 22:18:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-918. Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.8, validate_url_ssrf() in src/core/utils.py validates one DNS answer and then returns the hostname, while guarded_aiohttp_request(), enforce_outbound_url(), and validate_url_with_env_config() allow the outbound connection to perform an independent second lookup. A caller with control of the ho…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ServiceNow has addressed an indirect prompt injection security issue that was identified in the Email Response AI Agent of Now Assist for CS… (CVE-2026-18883)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-18883</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-18883</guid>
-      <pubDate>Thu, 19 Nov 2026 20:17:51 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1). ServiceNow has addressed an indirect prompt injection security issue that was identified in the Email Response AI Agent of Now Assist for CSM. We are not currently aware of malicious exploitation against ServiceNow instances. This remediation was deployed centrally to the Email Response AI Agent (Now Assist for CSM) and does not require a platform version upgrade or hot fix; no version-spe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
+      <description>&lt;p&gt;[Deepak Waghmare, Shaad Sufi] Tool-using AI agents propose actions whose authorization and external effects cannot be inferred from generated text alone. We study an execution boundary that separates agent proposals from business-controlled authority, context disclosure, and supplier selection. The Open Process Control Plane (OPCP) mediates capability calls and records uncertain outcomes when a supplier may have acte…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

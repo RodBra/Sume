@@ -1019,3 +1019,6 @@
 {"id":"ec05ba3731b33a7b","discovered":"2026-11-15T23:00:00Z","group":"silentvault","victim":"","sector":null,"country":null,"first_seen":"2026-11-23"}
 {"id":"63b4f81dcfa89ff4","discovered":"2026-11-15T23:00:00Z","group":"silentvault","victim":"","sector":null,"country":null,"first_seen":"2026-11-23"}
 {"id":"0da22e5d1e4f6221","discovered":"2026-11-23T13:17:20Z","group":"eclipse","victim":"","sector":"Construção","country":"EUA","first_seen":"2026-11-23"}
+{"id":"35227dc67aefe58e","discovered":"2026-11-23T14:17:18Z","group":"qilin","victim":"","sector":"Mídia","country":null,"first_seen":"2026-11-23"}
+{"id":"6a5ca570d2f47d6f","discovered":"2026-11-23T14:16:56Z","group":"insomnia","victim":"","sector":"Governo","country":"EUA","first_seen":"2026-11-23"}
+{"id":"a58e286081c1ba01","discovered":"2026-11-23T14:16:55Z","group":"insomnia","victim":"","sector":"Governo","country":"EUA","first_seen":"2026-11-23"}
