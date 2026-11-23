@@ -484,7 +484,7 @@
       tagNames.length ? h('div', { class: 'chips', role: 'group', 'aria-label': t('filter_by_owasp') }, tagNames.map(function (t) {
         return h('button', { type: 'button', class: 'chip', title: t, 'aria-pressed': String(newsState.tag === t),
           onclick: function () { newsState.tag = newsState.tag === t ? null : t; renderNewsletter(); } },
-          shortTag(t), h('span', { class: 'n', text: String(tags[t]) }));
+          tagLabel(t), h('span', { class: 'n', text: String(tags[t]) }));
       })) : null));
 
     var listHost = h('div');
@@ -534,6 +534,11 @@
   function groupShort(g, label) { return GROUP_SHORT[g] || groupName(label); }
   // "LLM01 Prompt Injection" → "Prompt Injection" (o código fica no title)
   function shortTag(t) { return String(t).replace(/^LLM\d+\s+/, ''); }
+  // Código OWASP com a edição vigente (ex.: "LLM08 Hidden Context Exposure" → "LLM08:2026"); vazio p/ tags não-OWASP (Infra: …)
+  var OWASP_EDITION = '2026';
+  function owaspCode(t) { var m = /^(LLM\d+)\b/.exec(String(t)); return m ? m[1] + ':' + OWASP_EDITION : ''; }
+  // Rótulo com o código da edição ao lado do nome: "LLM08:2026 Hidden Context Exposure"
+  function tagLabel(t) { var c = owaspCode(t); return c ? c + ' ' + shortTag(t) : shortTag(t); }
 
   function newsBlock(it, size, groups) {
     // arXiv: "[Autor A, Autor B et al.] resumo…" → autores na meta, resumo limpo
@@ -604,7 +609,7 @@
         h('div', { class: 'kick' },
           size === 'lead' ? h('span', { class: 'lead-flag', text: t('lead') }) : null,
           h('span', { text: groupShort(it.group, groups[it.group]) }),
-          (it.tags || []).slice(0, size === 'lead' ? 3 : 1).map(function (t) { return h('span', { class: 'tag', title: t, text: shortTag(t) }); }),
+          (it.tags || []).slice(0, size === 'lead' ? 3 : 1).map(function (t) { return h('span', { class: 'tag', title: t, text: tagLabel(t) }); }),
           teamBadge(it)),
         h(Tag, { class: 'block-title' }, link(it.link, it.title)),
         p,
