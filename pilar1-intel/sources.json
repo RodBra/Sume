@@ -37,8 +37,8 @@
     { "name": "CISA KEV", "type": "kev", "group": "kev",
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json" },
 
-    { "name": "arXiv (cs.CR)", "type": "arxiv", "group": "research", "max": 60,
-      "query": "cat:cs.CR AND (abs:\"prompt injection\" OR abs:jailbreak OR abs:\"red teaming\" OR abs:\"Model Context Protocol\" OR abs:\"MCP server\" OR abs:\"LLM agent security\")" },
+    { "name": "arXiv (cs.CR)", "type": "arxiv", "group": "research", "max": 100,
+      "query": "(cat:cs.CR OR cat:cs.AI) AND (abs:\"prompt injection\" OR abs:\"indirect prompt injection\" OR abs:jailbreak OR abs:\"red teaming\" OR abs:\"red-teaming\" OR abs:\"Model Context Protocol\" OR abs:\"MCP server\" OR abs:\"LLM agent security\" OR abs:\"agent hijacking\" OR abs:\"adversarial prompt\" OR abs:\"system prompt leakage\" OR abs:\"LLM security\")" },
 
     { "name": "OWASP GenAI Security Project", "type": "feed", "group": "primary", "filter": false,
       "url": "https://genai.owasp.org/feed/" },
