@@ -95,7 +95,7 @@ h3 { font-size: 1rem; font-weight: 600; }
   border-radius: 50%; cursor: pointer; font-size: 1rem; flex: none; }
 
 /* ------------------------------------------------------------ layout */
-main { padding-top: 38px; padding-bottom: 40px; min-height: 70vh; }
+main { padding-top: 54px; padding-bottom: 40px; min-height: 70vh; }
 .view-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
 .view-head p { margin: 4px 0 0; }
 
@@ -144,7 +144,6 @@ main { padding-top: 38px; padding-bottom: 40px; min-height: 70vh; }
   background: transparent;
   border: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
   border-radius: 8px;
-  margin-top: 16px;
   margin-bottom: 20px;
   box-shadow: none;
 }
