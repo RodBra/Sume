@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 23 Nov 2026 15:41:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 16:17:29 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>In astro-airflow-mcp 0.5.0 through 0.9.1, the af CLI and the MCP server send telemetry from a Python subprocess that can import modules from… (CVE-2026-133632)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133632</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133632</guid>
+      <pubDate>Mon, 23 Nov 2026 16:17:29 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-427. In astro-airflow-mcp 0.5.0 through 0.9.1, the af CLI and the MCP server send telemetry from a Python subprocess that can import modules from the current working directory. If a user runs an af command or an MCP tool call from inside a project that contains an attacker-supplied json.py, that file runs with the user&amp;#39;s privileges. Users who only run the tool in projects they trust a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Re: aiohttp: half a fix — the CVE-2025-69224 header hardening covers the request parser, not the response parser (live-proven, low)</title>
       <link>https://seclists.org/oss-sec/2026/q4/838</link>
@@ -358,7 +368,7 @@
       <pubDate>Fri, 20 Nov 2026 17:30:00 +0000</pubDate>
       <category>Comunidade</category>
       <category>Red team</category>
-      <description>&lt;p&gt;Threat actors used the open-source AI penetration-testing framework Cairn to find a previously unknown vulnerability in a medical imaging application. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security, SecurityWeek (IA), The Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;Threat actors used the open-source AI penetration-testing framework Cairn to find a previously unknown vulnerability in a medical imaging application. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, Help Net Security, SecurityWeek (IA), The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server</title>
@@ -469,16 +479,6 @@
       <category>LLM03 Excessive Agency</category>
       <category>LLM09 Vector/Embedding</category>
       <description>&lt;p&gt;[Sean Maxwell] Language-model agents using the Model Context Protocol (MCP) face three runtime verification gaps: (i) action fabrication, where post-tool prose narrates side effects that failed, timed out, or never ran; (ii) provenance collapse, where unverified model prose or web text enters durable memory alongside executed tool outputs; and (iii) syndicated echo amplification, where mirrored web pages satisfy mult…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM03 Excessive Agency · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Actions Speak Louder than Words: Stateful Privacy Sniffing of LLM Agents via Behavioral Covert Channels in Web Interactions</title>
-      <link>https://arxiv.org/abs/2611.27046v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.27046v1</guid>
-      <pubDate>Fri, 20 Nov 2026 03:17:51 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;[Ruichao Liang, Wenzhong Deng, Jing Chen et al.] LLM agents increasingly rely on Web interaction, issuing searches, following links, and reading pages, to complete complex user tasks. Since each action is driven by the agent&amp;#39;s private context, including the user&amp;#39;s prompt, dialogue history, memory, and connected data, it also opens a new privacy exposure surface. Prior attacks either passively analyze network traffic,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
