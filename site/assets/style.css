@@ -95,7 +95,10 @@ h3 { font-size: 1rem; font-weight: 600; }
   border-radius: 50%; cursor: pointer; font-size: 1rem; flex: none; }
 
 /* ------------------------------------------------------------ layout */
-main { padding-top: 54px; padding-bottom: 40px; min-height: 70vh; }
+main { padding-bottom: 40px; min-height: 70vh; }
+/* respiro do topo via #app: a classe .wrap (padding: 0 16px) é mais específica que o seletor main e
+   zerava o padding-top; o id #app vence e aplica o respiro em todas as views (atuais e futuras). */
+#app { padding-top: 18px; }
 .view-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
 .view-head p { margin: 4px 0 0; }
 
