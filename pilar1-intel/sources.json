@@ -148,6 +148,7 @@
     { "name": "The Register (segurança)", "type": "feed", "group": "aggregator", "filter": true,
       "url": "https://www.theregister.com/security/headlines.atom" },
     { "name": "Hacker News (100+ pontos)", "type": "feed", "group": "aggregator", "filter": true,
+      "enabled": false, "note": "aposentada 2026-11-23: hnrss.org falha por timeout de conexão (dial tcp) e a fonte era baixo valor (frontpage genérica filtrada por IA+falha); reativar se achar endpoint estável.",
       "_comment": "Sinal de divulgação viral: só posts com 100+ pontos que falam de IA E de falha/ataque.",
       "mustMatch": "vulnerab|exploit|CVE-|injection|jailbreak|leak|breach|attack|backdoor|malicious|\\bRCE\\b|zero[- ]day|0-day|exfiltrat|compromis",
       "url": "https://hnrss.org/newest?points=100" }
