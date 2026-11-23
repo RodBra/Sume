@@ -1,0 +1,102 @@
+/* fontes.css — aba "Fontes" (escopado em #view-fontes). Substitui as tabelas planas por
+   resumo + grade compacta com status. Fora do style.css de propósito (como o threats.css). */
+
+#view-fontes .src-block { margin-bottom: 30px; }
+
+#view-fontes .src-block > h2 {
+  font-family: var(--display);
+  font-size: 15px;
+  letter-spacing: .01em;
+  margin: 0 0 10px;
+}
+
+/* tira de resumo: contadores por status + horário da coleta */
+#view-fontes .src-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px 22px;
+  padding: 0 2px 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+#view-fontes .src-stat { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+#view-fontes .src-stat b { font-family: var(--display); font-size: 18px; font-weight: 600; color: var(--ink); line-height: 1; }
+#view-fontes .src-when { margin-left: auto; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* bolinha de status */
+#view-fontes .dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+#view-fontes .dot.a { background: var(--accent); }
+#view-fontes .dot.q { background: var(--muted); opacity: .4; }
+#view-fontes .dot.o { background: var(--border); }
+#view-fontes .dot.f { background: var(--critical); }
+
+/* grade de fontes */
+#view-fontes .src-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(248px, 1fr));
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+#view-fontes .src-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 13px;
+  background: var(--surface);
+  font-size: 13.5px;
+  min-width: 0;
+  /* linhas internas via box-shadow: célula vazia (sem item) não ganha linha e se funde ao fundo */
+  box-shadow: inset -1px 0 0 var(--border), inset 0 -1px 0 var(--border);
+}
+#view-fontes .src-item .nm { color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+#view-fontes .src-item .val {
+  margin-left: auto;
+  padding-left: 10px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  font-weight: 600;
+  white-space: nowrap;
+  flex: none;
+}
+/* quietas: tudo esmaecido, "0" vira traço */
+#view-fontes .src-item.q .nm { color: var(--muted); }
+#view-fontes .src-item.q .val { color: var(--muted); font-weight: 400; opacity: .75; }
+/* desativada / falha: pílula no lugar do número */
+#view-fontes .src-item .pill {
+  margin-left: auto;
+  flex: none;
+  font-size: 10.5px;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  padding: 2px 9px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+#view-fontes .src-item .pill.o { background: var(--chip); color: var(--muted); }
+#view-fontes .src-item .pill.f { background: color-mix(in srgb, var(--critical) 16%, transparent); color: var(--critical); }
+#view-fontes .src-item.o .nm { color: var(--muted); }
+#view-fontes .src-item.f .nm { color: var(--ink); }
+
+/* linha de processamento (histórias/imagens/menções) — fora do grid de fontes */
+#view-fontes .src-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 10px;
+  padding: 0 2px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+#view-fontes .src-meta span b { color: var(--ink); font-weight: 600; }
+
+#view-fontes details.src-fails { margin-top: 10px; font-size: 12.5px; color: var(--muted); }
+#view-fontes details.src-fails summary { cursor: pointer; color: var(--critical); }
+#view-fontes details.src-fails p { margin: 6px 0 0; line-height: 1.5; }
+
+@media (max-width: 520px) {
+  #view-fontes .src-grid { grid-template-columns: 1fr; }
+  #view-fontes .src-when { margin-left: 0; width: 100%; }
+}

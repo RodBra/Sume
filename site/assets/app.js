@@ -1339,25 +1339,61 @@
   }
 
   // ------------------------------------------------------------ FONTES
+  var SRC_META = /^(Histórias repetidas|Imagens|Menções acumuladas)/;
+  function countNum(v) { var m = String(v).match(/^\s*(\d[\d.,]*)/); return m ? parseInt(m[1].replace(/[.,]/g, ''), 10) : 0; }
+  function srcStatus(v) { // a=ativa (trouxe algo), q=quieta (0), o=desativada, f=falhou
+    if (/desativad/i.test(v)) return 'o';
+    if (/falh/i.test(v)) return 'f';
+    return countNum(v) > 0 ? 'a' : 'q';
+  }
+  function srcRank(s) { return s === 'f' ? 0 : s === 'a' ? 1 : s === 'q' ? 2 : 3; }
+
+  function sourceBlock(title, obj, fails, gen) {
+    var keys = obj ? Object.keys(obj) : [];
+    var srcs = [], meta = [];
+    keys.forEach(function (k) { var v = String(obj[k]); (SRC_META.test(k) ? meta : srcs).push([k, v, srcStatus(v)]); });
+    srcs.sort(function (a, b) {
+      var r = srcRank(a[2]) - srcRank(b[2]);
+      if (r) return r;
+      if (a[2] === 'a') return countNum(b[1]) - countNum(a[1]);
+      return a[0].localeCompare(b[0]);
+    });
+    var tally = { a: 0, q: 0, o: 0, f: 0 };
+    srcs.forEach(function (s) { tally[s[2]]++; });
+    var stat = function (cls, n, label) { return n ? h('span', { class: 'src-stat' }, h('span', { class: 'dot ' + cls }), h('b', { text: String(n) }), label) : null; };
+
+    var grid = h('div', { class: 'src-grid' }, srcs.map(function (s) {
+      var st = s[2], right;
+      if (st === 'o') right = h('span', { class: 'pill o', text: t('src_disabled') });
+      else if (st === 'f') right = h('span', { class: 'pill f', text: t('src_failed') });
+      else right = h('span', { class: 'val', text: st === 'q' ? '–' : s[1] });
+      return h('div', { class: 'src-item ' + st, title: s[0] + ' — ' + s[1] },
+        h('span', { class: 'dot ' + st }), h('span', { class: 'nm', text: s[0] }), right);
+    }));
+
+    var metaLine = meta.length ? h('div', { class: 'src-meta' }, meta.map(function (m) {
+      return h('span', null, m[0].replace(/\s*\(.*\)/, '') + ': ', h('b', { text: m[1] }));
+    })) : null;
+
+    var failDetail = (fails && fails.length) ? h('details', { class: 'src-fails' },
+      h('summary', { text: t('failures') + fails.length }), fails.map(function (f) { return h('p', { text: f }); })) : null;
+
+    return h('section', { class: 'src-block' },
+      h('h2', { text: title }),
+      h('div', { class: 'src-summary' },
+        stat('a', tally.a, t('src_brought')), stat('q', tally.q, t('src_quiet')),
+        stat('o', tally.o, t('src_disabled_n')), stat('f', tally.f, t('src_failed_n')),
+        gen ? h('span', { class: 'src-when', text: t('execution') + fmtDate(gen, { dateStyle: 'medium', timeStyle: 'short' }) }) : null),
+      grid, metaLine, failDetail);
+  }
+
   function renderSources() {
     var view = document.getElementById('view-fontes');
     view.textContent = '';
     view.appendChild(h('div', { class: 'view-head' }, h('div', null, h('h1', { text: t('source_health') }),
       h('p', { class: 'muted', text: t('status_last_execution') }))));
-    function table(title, obj, fails, gen) {
-      var keys = obj ? Object.keys(obj) : [];
-      return h('section', { class: 'section' },
-        h('div', { class: 'section-title' }, h('h2', { text: title }), gen ? h('span', { class: 'muted', text: t('execution') + fmtDate(gen, { dateStyle: 'medium', timeStyle: 'short' }) }) : null),
-        h('div', { class: 'card table-wrap' }, h('table', null,
-          h('thead', null, h('tr', null, h('th', { text: t('source_col') }), h('th', { text: t('result_col') }))),
-          h('tbody', null, keys.map(function (k) {
-            var v = String(obj[k]);
-            return h('tr', null, h('td', { text: k }), h('td', { class: /falhou/.test(v) ? 'delta-up' : '', text: v }));
-          })))),
-        fails && fails.length ? h('p', { class: 'note', text: t('failures') + fails.join(' · ') }) : null);
-    }
-    view.appendChild(table('Newsletter (IA)', NEWS && NEWS.sources, NEWS && NEWS.failures, NEWS && NEWS.generated));
-    view.appendChild(table('Grupos de ameaça', THR && THR.sources, THR && THR.failures, THR && THR.generated));
+    view.appendChild(sourceBlock('Newsletter (IA)', NEWS && NEWS.sources, NEWS && NEWS.failures, NEWS && NEWS.generated));
+    view.appendChild(sourceBlock('Grupos de ameaça', THR && THR.sources, THR && THR.failures, THR && THR.generated));
     view.appendChild(h('section', { class: 'section' }, h('div', { class: 'card pad' },
       h('h2', { text: t('methodology') }),
       h('ul', null,

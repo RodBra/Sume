@@ -158,7 +158,7 @@ try {
   record(`link direto #ameacas/${slug} abre o grupo`, (await b.ev(OPEN_GROUPS)).join() === want || await b.ev(OPEN_GROUPS));
 
   await b.go('#fontes', 'fontes');
-  await check(b, 'fontes: tabelas da coleta', `document.querySelectorAll('#view-fontes table').length >= 2 || document.querySelectorAll('#view-fontes table').length`);
+  await check(b, 'fontes: grades da coleta', `(document.querySelectorAll('#view-fontes .src-grid').length >= 2 && document.querySelectorAll('#view-fontes .src-item').length > 20) || {grids: document.querySelectorAll('#view-fontes .src-grid').length, items: document.querySelectorAll('#view-fontes .src-item').length}`);
   await b.go('#xyz-inexistente', 'rota inexistente');
   await check(b, 'rota desconhecida cai na newsletter', `!document.getElementById('view-newsletter').hidden`);
 
