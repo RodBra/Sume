@@ -455,7 +455,7 @@
 
     var sections = Object.keys(groups).map(function (g) {
       var n = items.filter(function (it) { return it.group === g; }).length;
-      return n ? h('button', { type: 'button', class: 'section-link g-' + g, 'aria-pressed': String(newsState.group === g),
+      return n ? h('button', { type: 'button', class: 'section-link g-' + g, 'aria-pressed': String(newsState.group === g), title: cadernoInfo(g),
         onclick: function () { newsState.group = newsState.group === g ? null : g; renderNewsletter(); } },
         groupShort(g, groups[g]), h('span', { class: 'n', text: String(n) })) : null;
     }).filter(Boolean);
@@ -471,6 +471,14 @@
         (edIdx === 0 && NEWS && NEWS.generated) ? h('span', { class: 'ed-fresh', style: 'color: var(--accent-ink); font-weight: 600', title: fmtDate(NEWS.generated, { dateStyle: 'long', timeStyle: 'short' }), text: t('updated_label') + ' ' + ago(NEWS.generated) }) : null),
       h('h1', { text: 'Sumé Security HUB — ' + t('security_in_ai') }),
       sections.length ? h('nav', { class: 'sections', 'aria-label': t('sections') }, h('span', { class: 'muted', text: t('sections') }), sections) : null));
+
+    // informativo: o que é cada caderno (reaproveita details.more + .muted .small, sem CSS novo)
+    var presentGroups = Object.keys(groups).filter(function (g) { return items.some(function (it) { return it.group === g; }); });
+    if (presentGroups.length) main.appendChild(h('details', { class: 'more cadernos-help' },
+      h('summary', { class: 'muted small', text: t('what_are_cadernos') }),
+      h('ul', { class: 'muted small cadernos-legend' }, presentGroups.map(function (g) {
+        return h('li', null, h('b', { text: groupShort(g, groups[g]) }), ' — ' + cadernoInfo(g));
+      }))));
 
     var search = h('input', { class: 'search', type: 'search', placeholder: t('search'), value: newsState.q, 'aria-label': t('search') });
     search.addEventListener('input', function () { newsState.q = search.value; renderList(); });
@@ -536,6 +544,9 @@
   // nome curto do caderno, para o chapéu de cada bloco
   var GROUP_SHORT = { kev: 'Exploração ativa', advisory: 'Avisos', research: 'Pesquisa', primary: 'Fontes primárias', aggregator: 'Comunidade' };
   function groupShort(g, label) { return GROUP_SHORT[g] || groupName(label); }
+  // explicação de cada caderno (filtro da newsletter) — chave i18n por grupo
+  var CADERNO_KEY = { kev: 'cad_kev', advisory: 'cad_advisory', research: 'cad_research', primary: 'cad_primary', aggregator: 'cad_aggregator' };
+  function cadernoInfo(g) { return CADERNO_KEY[g] ? t(CADERNO_KEY[g]) : ''; }
   // "LLM01 Prompt Injection" → "Prompt Injection" (o código fica no title)
   function shortTag(t) { return String(t).replace(/^LLM\d+\s+/, ''); }
   // Código OWASP com a edição vigente (ex.: "LLM08 Hidden Context Exposure" → "LLM08:2026"); vazio p/ tags não-OWASP (Infra: …)
