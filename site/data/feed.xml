@@ -5,9 +5,419 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 19 Nov 2026 22:40:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 11:17:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>PagePdfDocumentReader and ParagraphPdfDocumentReader are vulnerable to a denial of service when processing untrusted PDF input (CVE-2026-59340)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-59340</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-59340</guid>
+      <pubDate>Mon, 23 Nov 2026 11:17:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5). PagePdfDocumentReader and ParagraphPdfDocumentReader are vulnerable to a denial of service when processing untrusted PDF input. The underlying text extraction logic reconstructs layout from a PDF&amp;#39;s glyph positions and limits how much memory can be allocated for any single computed gap, but does not limit the cumulative allocation across an entire page. A specially crafted PDF can exploit…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>TypesenseFilterExpressionConverter does not correctly translate grouped (parenthesized) filter expressions into the Typesense filter syntax (CVE-2026-59442)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-59442</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-59442</guid>
+      <pubDate>Mon, 23 Nov 2026 11:17:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5). TypesenseFilterExpressionConverter does not correctly translate grouped (parenthesized) filter expressions into the Typesense filter syntax. As a result, the filter sent to Typesense can have a different meaning than the one the application defined, and some conditions may not be applied as intended. An application is affected if it uses the Typesense vector store with filter expressions t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-Assisted Cyberattacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms</title>
+      <link>https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html</guid>
+      <pubDate>Mon, 23 Nov 2026 08:24:15 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country. This unsanctioned activity has resulted in unauthorized financial transactions at banking and financial services entities, as well as technology service providers&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Xalgorix: Open-source AI penetration testing tool</title>
+      <link>https://www.helpnetsecurity.com/2026/11/23/xalgorix-ai-penetration-testing-tool/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/23/xalgorix-ai-penetration-testing-tool/</guid>
+      <pubDate>Mon, 23 Nov 2026 06:30:08 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person to review. The check targets false positives, findings that look like vulnerabilities and turn out to be harmless. Krishna Kum…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>COBIT 7 adds AI risk scenarios to ISACA’s governance framework</title>
+      <link>https://www.helpnetsecurity.com/2026/11/23/isaca-cobit-7-released/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/23/isaca-cobit-7-released/</guid>
+      <pubDate>Mon, 23 Nov 2026 05:30:49 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;To help organizations strengthen how they govern information and technology, ISACA has released COBIT 7, the latest version of its globally recognized framework for information and technology (I&amp;amp;T) governance. COBIT 7 brings together trusted guidance, an intuitive digital platform, customizable resources, and practical tools. Together, these help practitioners turn technology into measurable value, align decisions wi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability has been found in xuxueli xxl-job 3.5.0/3.5.1-SNAPSHOT (CVE-2026-134783)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134783</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134783</guid>
+      <pubDate>Mon, 23 Nov 2026 02:16:37 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. A vulnerability has been found in xuxueli xxl-job 3.5.0/3.5.1-SNAPSHOT. Affected is the function difyWorkflowJobHandler of the file xxl-job-executor-sample-springboot-ai/src/main/java/com/xxl/job/executor/jobhandler/AIXxlJob.java of the component AI Executor. The manipulation of the argument baseUrl leads to server-side request forgery. The attack may be initiated remotely. The…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google’s semantic governance policies can block an AI agent’s tool call before it runs</title>
+      <link>https://www.helpnetsecurity.com/2026/11/23/google-semantic-governance-policies/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/23/google-semantic-governance-policies/</guid>
+      <pubDate>Mon, 23 Nov 2026 00:27:25 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Google lets enterprises put a checkpoint in front of an AI agent‘s actions. Semantic governance policies, in Preview on the Gemini platform, look at each tool call the agent’s model proposes and block it before it runs if the call doesn’t match the user’s request or breaks a company rule. The check sits outside the agent, at an enforcement point such as Agent Gateway. Permissions list the actions an agent is able to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>$1 of GPT-5.1 tokens finds new ways around China’s Great Firewall</title>
+      <link>https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/23/1-of-gpt-51-tokens-finds-new-ways-around-chinas-great-firewall/5311532</guid>
+      <pubDate>Mon, 23 Nov 2026 00:23:31 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;PLUS: Lenovo&amp;#39;s infra group finally makes big profit; Indonesia’s glaciers are gone; Australian bank releases its AI bug-finder; and more!&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gradio 6.27.0 before 6.32.0 contains an authentication bypass vulnerability in gradio/history.py that allows remote unauthenticated attacker… (CVE-2026-134825)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134825</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134825</guid>
+      <pubDate>Sun, 22 Nov 2026 22:17:37 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-290. Gradio 6.27.0 before 6.32.0 contains an authentication bypass vulnerability in gradio/history.py that allows remote unauthenticated attackers to use the operator&amp;#39;s locally saved Hugging Face token by sending a forged Host: localhost header. When ssr_mode is enabled, requests proxied through the local Node SSR server pass the loopback check, letting attackers call run history endp…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lightdash before 3.212.0 contains an insufficiently protected credentials vulnerability in getGitlabInstallationRepoReadAccess that sends th… (CVE-2026-134827)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134827</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134827</guid>
+      <pubDate>Sun, 22 Nov 2026 22:17:37 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-522. Lightdash before 3.212.0 contains an insufficiently protected credentials vulnerability in getGitlabInstallationRepoReadAccess that sends the organization GitLab app token to unverified hosts. Project developers can set the dbt connection host_domain to an attacker-controlled server and capture the token when the AI agent reads the repository, gaining access to every reachable re…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mcp-server-kubernetes before 4.2.0 contains an argument injection vulnerability that allows remote MCP clients to inject kubectl flags by su… (CVE-2026-134817)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134817</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134817</guid>
+      <pubDate>Sun, 22 Nov 2026 22:17:36 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-88. mcp-server-kubernetes before 4.2.0 contains an argument injection vulnerability that allows remote MCP clients to inject kubectl flags by supplying dash-prefixed values as positional operands in tools such as exec_in_pod, kubectl_patch, and kubectl_logs. Attackers connected over SSE or Streamable HTTP transport can supply values like --filename to make kubectl read files from the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DBHub before 1.7.0 contains a read-only mode bypass vulnerability that allows MCP clients restricted to readonly execute_sql to run write an… (CVE-2026-134803)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134803</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134803</guid>
+      <pubDate>Sun, 22 Nov 2026 22:17:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-436. DBHub before 1.7.0 contains a read-only mode bypass vulnerability that allows MCP clients restricted to readonly execute_sql to run write and DDL statements via backslash-escaped quotes. Attackers can hide stacked statements that clear transaction_read_only or COMMIT inside strings misparsed by scanSingleQuotedString, letting them modify or drop MySQL, MariaDB, or PostgreSQL data…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms</title>
+      <link>https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html</guid>
+      <pubDate>Sun, 22 Nov 2026 05:06:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of the stolen requests were flagged as Zero Data Retention, the setting that is supposed to mean a prompt is never stored. OpenRouter, a gateway that routes customers&amp;#39; AI requests to a pool of&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps</title>
+      <link>https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html</guid>
+      <pubDate>Sun, 22 Nov 2026 05:03:41 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;A now-patched flaw in Ghostscript allows a crafted file to escape the program&amp;#39;s security sandbox and run commands on the server that processes it. Ghostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScript files, and images into other formats, often without the application calling it directly. Security firm pwn.ai showed this week that ordinary upload,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Purple team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability was determined in wiroai Wiro-MCP up to 1.3.0 (CVE-2026-134553)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134553</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134553</guid>
+      <pubDate>Sun, 22 Nov 2026 01:16:52 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. A vulnerability was determined in wiroai Wiro-MCP up to 1.3.0. This affects the function upload_file of the file src/tools/upload-file.ts of the component File Upload. This manipulation of the argument url causes server-side request forgery. Remote exploitation of the attack is possible. Upgrading to version 1.3.1 is able to mitigate this issue. Patch name: ac61f79888fd36fae8e28…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A security vulnerability has been detected in ggml-org llama.cpp 0.7.0-dev (CVE-2026-134540)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134540</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134540</guid>
+      <pubDate>Sat, 21 Nov 2026 23:16:55 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-20. A security vulnerability has been detected in ggml-org llama.cpp 0.7.0-dev. This affects the function common_sampler_init of the file common/sampling.cpp of the component llama-server. Such manipulation of the argument grammar_triggers[].type leads to improper input validation. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A security flaw has been discovered in Skyvern-AI Skyvern 1.0.56 (CVE-2026-134534)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134534</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134534</guid>
+      <pubDate>Sat, 21 Nov 2026 23:16:54 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-918. A security flaw has been discovered in Skyvern-AI Skyvern 1.0.56. The affected element is the function classify_url of the file skyvern/forge/sdk/browser_egress_policy.py. The manipulation results in server-side request forgery. The attack may be performed from remote. Upgrading to version 1.0.57 is sufficient to fix this issue. The patch is identified as 10b8d829c2750ebf62f2b70…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability was identified in Skyvern-AI Skyvern 1.0.56 (CVE-2026-134533)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134533</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134533</guid>
+      <pubDate>Sat, 21 Nov 2026 20:16:35 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-918. A vulnerability was identified in Skyvern-AI Skyvern 1.0.56. Impacted is the function classify_url of the file skyvern/forge/sdk/browser_egress_policy.py. The manipulation leads to server-side request forgery. The attack is possible to be carried out remotely. Upgrading to version 1.0.57 is recommended to address this issue. The identifier of the patch is 10b8d829c2750ebf62f2b70…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A weakness has been identified in Moonshot AI Kimi Code up to 2.7.2 (CVE-2026-134006)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134006</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134006</guid>
+      <pubDate>Sat, 21 Nov 2026 19:16:32 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 1.9) · CWE-266, CWE-285. A weakness has been identified in Moonshot AI Kimi Code up to 2.7.2. This vulnerability affects the function guardToolExecution of the file packages/agent-core-v2/src/features/plan/planService.ts of the component Plan Mode Permission Guard. Executing a manipulation can lead to improper authorization. The attack requires local access. The exploit has been made available…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ArcadeDB 26.2.1 before 26.11.1 contains an observable response discrepancy in MCPToolUtils.resolveDatabase, which checks database existence… (CVE-2026-134329)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134329</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134329</guid>
+      <pubDate>Sat, 21 Nov 2026 17:16:54 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-204. ArcadeDB 26.2.1 before 26.11.1 contains an observable response discrepancy in MCPToolUtils.resolveDatabase, which checks database existence before authorization and returns distinct &amp;#39;not authorized&amp;#39; and &amp;#39;does not exist&amp;#39; errors; separately, a failed Bolt LOGON from READY leaves the previous principal bound after RESET. Authenticated MCP callers can enumerate names of databases the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ArcadeDB native-image server builds 26.8.1 before 26.11.1 contain an authorization bypass vulnerability that allows authenticated clients to… (CVE-2026-134337)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134337</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134337</guid>
+      <pubDate>Sat, 21 Nov 2026 17:16:54 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-693. ArcadeDB native-image server builds 26.8.1 before 26.11.1 contain an authorization bypass vulnerability that allows authenticated clients to perform writes through read-only query paths by nesting statements in SELECT. Missing reflection metadata leaves SqlAstInspector with an empty AST, letting INSERT in projections or LET clauses persist via the query endpoint, MCP read-only mo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ArcadeDB 26.3.1 before 26.11.1 contains a read-only bypass vulnerability that allows server administrators to commit writes through the MCP… (CVE-2026-134324)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134324</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134324</guid>
+      <pubDate>Sat, 21 Nov 2026 17:16:53 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-863. ArcadeDB 26.3.1 before 26.11.1 contains a read-only bypass vulnerability that allows server administrators to commit writes through the MCP read-only query tool by submitting Groovy-fallback Gremlin scripts. GremlinQueryEngine.analyze() evaluates scripts like Graph API addVertex calls on the auto or groovy engine and classifies them as READ, persisting writes the read-only restr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ArcadeDB before 26.11.1 contains an authorization bypass vulnerability that allows authenticated users to read schema definitions of denied… (CVE-2026-134327)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134327</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134327</guid>
+      <pubDate>Sat, 21 Nov 2026 17:16:53 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-862. ArcadeDB before 26.11.1 contains an authorization bypass vulnerability that allows authenticated users to read schema definitions of denied types through listings ignoring per-type ACLs. Attackers can query the PostgreSQL wire catalog, GraphQL introspection, or MCP get_schema to reveal property names, indexes, inheritance, and materialized view SQL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SurrealDB 3.1.0 before 4.0.0 contains an SQL injection vulnerability in its Model Context Protocol (MCP) server because the identifier valid… (CVE-2026-134293)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134293</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134293</guid>
+      <pubDate>Sat, 21 Nov 2026 17:16:49 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: SQLi</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-89. SurrealDB 3.1.0 before 4.0.0 contains an SQL injection vulnerability in its Model Context Protocol (MCP) server because the identifier validator (consume_backtick_ident and validate_identifier) treats the first backtick as the closing delimiter, ignoring escape characters that the SurrealQL parser honors. Attackers can supply MCP tool arguments containing an escaped backtick to br…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: SQLi&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI Red Teaming: Persistent Injection</title>
+      <link>https://infosecwriteups.com/ai-red-teaming-persistent-injection-f1f5c8aeffcf?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/ai-red-teaming-persistent-injection-f1f5c8aeffcf?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Sat, 21 Nov 2026 14:43:59 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM10 Improper Output Handling</category>
+      <description>&lt;p&gt;A Quick Word Before We Start It’s been a minute since my last technical post, but I’m back with plenty of field notes. Over the past year, I’ve spent the bulk of my time diving deep into the offensive security side of artificial intelligence, specifically, AI Red Teaming . After executing multiple complex adversarial assessments against enterprise-grade AI systems, I wanted to step back and share the architectural le…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · LLM10 Improper Output Handling&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS</title>
+      <link>https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html</guid>
+      <pubDate>Sat, 21 Nov 2026 08:49:20 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is &amp;#34;incomplete.&amp;#34; The feature applies to agentic systems built into iOS 27 and on Android versions where the encrypted messaging platform can detect an AI assistant attempting to read the Signal&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: Help Net Security, BleepingComputer&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How Security Vendors Are Tackling Access-Control Challenges for AI Agents</title>
+      <link>https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges</link>
+      <guid isPermaLink="true">https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges</guid>
+      <pubDate>Sat, 21 Nov 2026 01:31:23 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Identity, runtime and development controls are converging as enterprises are tasked with keeping agents within their assigned tasks. But vendors&amp;#39; approaches vary, so CISOs face a choice.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Signal slams door on prying AI agents to protect privacy</title>
+      <link>https://www.theregister.com/security/2026/11/20/signal-slams-door-on-prying-ai-agents-to-protect-privacy/5311466</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/20/signal-slams-door-on-prying-ai-agents-to-protect-privacy/5311466</guid>
+      <pubDate>Fri, 20 Nov 2026 20:42:04 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Apple, Google, and Microsoft called out for failing to provide developers with adequate AI agent controls&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bell Canada says &#39;agentic&#39; hacker stole enterprise customer data</title>
+      <link>https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/</guid>
+      <pubDate>Fri, 20 Nov 2026 18:51:43 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Bell Canada has confirmed that an &amp;#34;agentic&amp;#34; threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and provision telecommunications circuits. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Security, Words Matter as Much as Tools, Maybe More</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/security-words-matter</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/security-words-matter</guid>
+      <pubDate>Fri, 20 Nov 2026 18:35:40 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hackers use autonomous AI tool Cairn to find zero-day, take over server</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/</guid>
+      <pubDate>Fri, 20 Nov 2026 17:30:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Threat actors used the open-source AI penetration-testing framework Cairn to find a previously unknown vulnerability in a medical imaging application. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security, SecurityWeek (IA), The Hacker News&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server</title>
+      <link>https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382</guid>
+      <pubDate>Fri, 20 Nov 2026 17:30:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;&amp;#39;Agents kept adapting for nearly a full day without human direction,&amp;#39; Amazon CISO said&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What We Missed: Nvidia CEO Scandal Rocks AI Industry</title>
+      <link>https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry</guid>
+      <pubDate>Fri, 20 Nov 2026 17:04:04 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;In this video, Dark Reading editors discuss some of the news they didn&amp;#39;t get a chance to cover, from Jensen Huang&amp;#39;s resignation from Nvidia to Microsoft&amp;#39;s recent cloud outage.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Forrester Recognizes Checkmarx in The Forrester Wave™: Agentic Development Security Tools, Q4 2026</title>
+      <link>https://checkmarx.com/blog/checkmarx-forrester-wave-agentic-development-security-tools-q4-2026/</link>
+      <guid isPermaLink="true">https://checkmarx.com/blog/checkmarx-forrester-wave-agentic-development-security-tools-q4-2026/</guid>
+      <pubDate>Fri, 20 Nov 2026 17:03:20 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Checkmarx received the highest score possible in the criteria of AI application flaws, autonomous proprietary code remediation, and ASPM for AI.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Checkmarx Zero&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control</title>
+      <link>https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html</guid>
+      <pubDate>Fri, 20 Nov 2026 16:58:16 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat in late October 2026 during an investigation into an NFC-relay banking Trojan. &amp;#34;Bazuka is a full malware framework,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Dutch data watchdog highlights safety issues with AI glasses</title>
+      <link>https://www.theregister.com/security/2026/11/20/dutch-data-watchdog-highlights-safety-issues-with-ai-glasses/5311345</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/20/dutch-data-watchdog-highlights-safety-issues-with-ai-glasses/5311345</guid>
+      <pubDate>Fri, 20 Nov 2026 16:44:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Devices found to misinterpret medication instructions and other scenarios impacting human safety&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How exposure management can help public sector prepare for PHP2Shell-like vulnerabilities</title>
+      <link>https://www.tenable.com/blog/public-sector-exposure-management-php2shell</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/public-sector-exposure-management-php2shell</guid>
+      <pubDate>Fri, 20 Nov 2026 14:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;PHP2Shell showed how fast a runtime-level flaw can go from disclosure to confirmed exploitation. Here’s how federal, state, local, and education teams can prepare for PHP2Shell-like flaws. Key takeaways PHP2Shell went from disclosure to confirmed exploitation within days. With AI shortening the disclosure-to-exploitation window, new critical flaws will likely move just as fast. Most security teams’ primary challenge…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Microsoft Debuts Offensive, Defensive Security Tools for the AI Era</title>
+      <link>https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools</link>
+      <guid isPermaLink="true">https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools</guid>
+      <pubDate>Fri, 20 Nov 2026 13:51:30 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Microsoft announces new AI agent security tools and transparency standards to protect enterprise systems at its Ignite technical conference.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Purple team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday</title>
+      <link>https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/</guid>
+      <pubDate>Fri, 20 Nov 2026 12:38:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Experts commented on whether AI-accelerated patching played a role, the need for tested rollback plans, and the fragility of interconnected systems. The post Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Path to AI Autonomy in the SOC</title>
+      <link>https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html</guid>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI agents act autonomously on low-risk security actions. In 12 months from now, 60% expect to be comfortable at that level. Overall, AI SOC was the highest ranking initiative for 2027. The pressure&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SonicWall Warns Gen 6 Firewalls Won&#39;t Get Security Patches, Even for Critical Flaws</title>
+      <link>https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html</guid>
+      <pubDate>Fri, 20 Nov 2026 10:38:22 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;SonicWall has urged all customers still running Generation 6 firewalls to retire and replace them immediately and stop exposing the devices on the internet edge, citing security risks fueled by AI-assisted attacks. &amp;#34;Attackers now use automation and AI to find and exploit unsupported edge devices faster than ever,&amp;#34; SonicWall said. &amp;#34;We expect internet-facing Gen 6 firewalls to be actively&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision, and Provenance-Gated Memory for Tool-Using Autonomous Agents</title>
+      <link>https://arxiv.org/abs/2611.27095v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.27095v1</guid>
+      <pubDate>Fri, 20 Nov 2026 04:10:02 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;[Sean Maxwell] Language-model agents using the Model Context Protocol (MCP) face three runtime verification gaps: (i) action fabrication, where post-tool prose narrates side effects that failed, timed out, or never ran; (ii) provenance collapse, where unverified model prose or web text enters durable memory alongside executed tool outputs; and (iii) syndicated echo amplification, where mirrored web pages satisfy mult…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM03 Excessive Agency · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Subverting Tool Arguments: Defense-Evading Metadata Poisoning in LLM Agents</title>
+      <link>https://arxiv.org/abs/2611.27041v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.27041v1</guid>
+      <pubDate>Fri, 20 Nov 2026 03:13:56 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;[Shih-Chieh Dai, Xinyu Sun, Haichuan Zhang et al.] Conventional indirect prompt injection (IPI) attacks hijack an LLM agent&amp;#39;s workflow through malicious instructions embedded in retrieved external content. The growing adoption of the Model Context Protocol (MCP) exposes another attack surface: tool descriptions supplied by third-party MCP servers. Attackers can manipulate this metadata to induce malicious argument ge…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering</title>
       <link>https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering</link>
@@ -76,410 +486,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.1). ServiceNow has addressed an indirect prompt injection security issue that was identified in the Email Response AI Agent of Now Assist for CSM. We are not currently aware of malicious exploitation against ServiceNow instances. This remediation was deployed centrally to the Email Response AI Agent (Now Assist for CSM) and does not require a platform version upgrade or hot fix; no version-spe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &#34;admin&#34; or &#34;power&#34; Splunk roles could turn on the AI chat training… (CVE-2026-131302)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131302</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131302</guid>
-      <pubDate>Thu, 19 Nov 2026 20:17:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-862. In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &amp;#34;admin&amp;#34; or &amp;#34;power&amp;#34; Splunk roles could turn on the AI chat training-data consent setting through the Representational State Transfer (REST) API. The missing authorization is possible because the affected configuration endpoint does not enforce authorization checks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &#34;admin&#34; or &#34;power&#34; Splunk roles could obtain limited information a… (CVE-2026-131303)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131303</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131303</guid>
-      <pubDate>Thu, 19 Nov 2026 20:17:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-862. In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &amp;#34;admin&amp;#34; or &amp;#34;power&amp;#34; Splunk roles could obtain limited information about indexes and data sources outside their authorized scope through the assistant. The vulnerability is possible because Splunk AI Assistant does not fully apply authorization controls to all information that it retrieves.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In Splunk AI Assistant versions below 2.0.0 a user who does not hold the &#34;admin&#34; or &#34;power&#34; Splunk roles could access data associated with a… (CVE-2026-131304)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131304</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131304</guid>
-      <pubDate>Thu, 19 Nov 2026 20:17:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-639. In Splunk AI Assistant versions below 2.0.0 a user who does not hold the &amp;#34;admin&amp;#34; or &amp;#34;power&amp;#34; Splunk roles could access data associated with another tenant and cause actions to be attributed to that tenant through the Representational State Transfer (REST) API. The vulnerability is possible because Splunk AI Assistant accepted a client-controlled tenant identifier when selecting th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &#34;admin&#34; or &#34;power&#34; Splunk roles could submit client-controlled fea… (CVE-2026-131305)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131305</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131305</guid>
-      <pubDate>Thu, 19 Nov 2026 20:17:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-15. In Splunk AI Assistant versions below 2.0.0, a user who does not hold the &amp;#34;admin&amp;#34; or &amp;#34;power&amp;#34; Splunk roles could submit client-controlled feature settings through the Representational State Transfer (REST) API. This could modify limited response metadata outside the expected server-side configuration. The vulnerability is possible because the REST API processes client-supplied feat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ServiceNow has addressed a code injection security issue that was identified in the ServiceNow AI Platform (CVE-2026-125288)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125288</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125288</guid>
-      <pubDate>Thu, 19 Nov 2026 20:17:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-94. ServiceNow has addressed a code injection security issue that was identified in the ServiceNow AI Platform. This issue could enable an authenticated user with template editing privileges to execute code in the context of another user&amp;#39;s session. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. We are not currently…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Navigating Vulnerability Hysteria in the AI Era</title>
-      <link>https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era</link>
-      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era</guid>
-      <pubDate>Thu, 19 Nov 2026 19:46:44 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;This installment of the Reporters&amp;#39; Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Jupyter MCP Server: Standalone streamable-http mode can enforce MCP_TOKEN on /mcp while leaving the state-changing /api/connect and /api/sto… (CVE-2026-77318)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77318</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77318</guid>
-      <pubDate>Thu, 19 Nov 2026 17:18:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-306. Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 1.0.3, standalone streamable-http mode can enforce MCP_TOKEN on /mcp while leaving the state-changing /api/connect and /api/stop management routes unauthenticated. An unauthenticated network caller can use /api/connect to replace runtime_url and document_url values and their tokens, reset ServerContext, a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Jupyter MCP Server: Standalone streamable-http mode validates Host and Origin values for /mcp but does not apply the same browser-origin con… (CVE-2026-77359)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77359</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77359</guid>
-      <pubDate>Thu, 19 Nov 2026 17:18:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-350. Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 1.0.3, standalone streamable-http mode validates Host and Origin values for /mcp but does not apply the same browser-origin controls to the state-changing /api/connect and /api/stop management routes. A malicious website can use DNS rebinding so that its hostname resolves to a loopback, LAN, VPN, or pu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Identity context is essential for exposure management: Tenable One adds ways to bring in identity security data</title>
-      <link>https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in</guid>
-      <pubDate>Thu, 19 Nov 2026 16:15:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Tenable One now ingests identity findings from third-party sources, allowing you to assess and prioritize exposures related to stale and overprivileged accounts alongside your other security data, such as vulnerabilities and misconfigurations. Key takeaways Managing identity risk should be an essential part of any exposure management program. However, in many organizations, exposure management programs often don’t in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In the Linux kernel, the following vulnerability has been resolved: net: usb: pegasus: do not advance rx_skb-&gt;data on dropped frames For the… (CVE-2026-99554)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99554</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99554</guid>
-      <pubDate>Thu, 19 Nov 2026 15:18:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: net: usb: pegasus: do not advance rx_skb-&amp;gt;data on dropped frames For the 0x8513 chip, read_bulk_callback() skips the 2-byte receive header by advancing pegasus-&amp;gt;rx_skb-&amp;gt;data in place. This is done before the pkt_len &amp;gt; PEGASUS_MTU check, and when that check drops the frame the good path resubmits the same skb with the advanced rx_…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In the Linux kernel, the following vulnerability has been resolved: cgroup: serialize migrations of newly forked processes With favordynmods… (CVE-2026-99530)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99530</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99530</guid>
-      <pubDate>Thu, 19 Nov 2026 15:18:08 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: cgroup: serialize migrations of newly forked processes With favordynmods enabled, a cgroup.procs migration takes the target threadgroup&amp;#39;s cgroup_threadgroup_rwsem for writing. A process fork holds the forking threadgroup&amp;#39;s semaphore for reading. These are different semaphores when fork creates a new process. copy_process() publis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In the Linux kernel, the following vulnerability has been resolved: mm/hugetlb: fix use-after-free of a new anon folio For a fault in a priv… (CVE-2026-99506)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99506</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99506</guid>
-      <pubDate>Thu, 19 Nov 2026 15:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: mm/hugetlb: fix use-after-free of a new anon folio For a fault in a private mapping with nothing in the page cache, hugetlb_no_page() allocates a folio, locks it and maps it. The folio has one reference, which belongs to the page table entry from then on. After dropping the page table lock the function still sets the migratable f…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In the Linux kernel, the following vulnerability has been resolved: mshv_vtl: detach poll waiter on POLLFREE MSHV_SET_POLL_FILE keeps a poll… (CVE-2026-99459)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99459</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99459</guid>
-      <pubDate>Thu, 19 Nov 2026 15:17:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: mshv_vtl: detach poll waiter on POLLFREE MSHV_SET_POLL_FILE keeps a poll wait entry after the ioctl returns. A file reference does not always pin the registered waitqueue: signalfd_poll() uses current-&amp;gt;sighand-&amp;gt;signalfd_wqh, whose lifetime is tied to the task. signalfd_cleanup() sends POLLFREE before the sighand is freed. The MSH…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In the Linux kernel, the following vulnerability has been resolved: ocfs2: fix chunk number of the first chunk in a local quota file Mountin… (CVE-2026-99430)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99430</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99430</guid>
-      <pubDate>Thu, 19 Nov 2026 15:17:56 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: ocfs2: fix chunk number of the first chunk in a local quota file Mounting a crafted OCFS2 image can corrupt kernel memory. When the local quota file header of such an image claims zero chunks, the first quota entry allocated during the mount gets a chunk number taken from a kernel pointer, and releasing that entry clears a bit fa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>### Summary ui With `strip_ansi=True`, Pydantic AI Harness&#39;s `ToolOutputLimits` capability removes ANSI escape sequences from tool output wi… (CVE-2026-133161)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133161</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133161</guid>
-      <pubDate>Thu, 19 Nov 2026 15:17:35 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-1333. ### Summary ui With `strip_ansi=True`, Pydantic AI Harness&amp;#39;s `ToolOutputLimits` capability removes ANSI escape sequences from tool output with a pattern that takes time quadratic in the length of a line. A tool result of a few hundred kilobytes, crafted with many unterminated escape sequences, can occupy the event loop for tens of seconds to minutes, delaying every other request…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Credential stealer slipped into Microsoft’s official Python agent framework</title>
-      <link>https://www.helpnetsecurity.com/2026/11/19/microsoft-agent-framework-package-pypi-compromised/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/19/microsoft-agent-framework-package-pypi-compromised/</guid>
-      <pubDate>Thu, 19 Nov 2026 12:53:44 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Two releases of Microsoft’s official agent-framework package on the Python Package Index (PyPI) carried code that steals cloud and CI/CD credentials from developers’ systems. Agent Framework is Microsoft’s open-source toolkit for building AI agents and running them in workflows. Three supply chain security companies, StepSecurity, OX Security and Socket, caught the malicious versions and shared their analysis. “On No…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Governance Gap in Open-Weight AI and What to Do About It</title>
-      <link>https://www.securityweek.com/the-governance-gap-in-open-weight-ai-and-what-to-do-about-it/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/the-governance-gap-in-open-weight-ai-and-what-to-do-about-it/</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Lower costs, data privacy, and greater control are driving open-weight AI adoption, but many organizations are not addressing the risks that come with it. The post The Governance Gap in Open-Weight AI and What to Do About It appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks</title>
-      <link>https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html</guid>
-      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Synology DiskStation Manager (DSM), BerriAI LiteLLM, Apache Axis, and Vanderbilt University Research Electronic Data Capture (REDCap) to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI agents inherit employee access, and nobody’s watching how they use it</title>
-      <link>https://www.helpnetsecurity.com/2026/11/19/ai-agents-employee-credentials-nudge-security-report/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/19/ai-agents-employee-credentials-nudge-security-report/</guid>
-      <pubDate>Thu, 19 Nov 2026 05:00:37 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AI agents that employees build inside project trackers, CRMs and automation tools often run on the credentials of the person who created them and carry that person’s access to company data, according to Nudge Security. Source: Nudge Security The AI Adoption in Practice 2026 report draws on anonymized, aggregated telemetry from Nudge Security customer environments. It tracks which AI tools show up in organizations, wh…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Why the Harness Matters: Early Lessons From the Evo Code Scanning Agent Preview</title>
-      <link>https://snyk.io/blog/why-harness-matters-evo-code-scanning-agent/</link>
-      <guid isPermaLink="true">https://snyk.io/blog/why-harness-matters-evo-code-scanning-agent/</guid>
-      <pubDate>Thu, 19 Nov 2026 04:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;In early tests, Evo Code Scanning Agent’s security harness found more known vulnerabilities than Claude Security and Codex Security at the same compute budget, with lower precision. See what the results reveal about the role of the harness in AI code scanning.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Snyk&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Palo Alto Networks to Buy AI Startup Applied Compute for $4.5 Billion</title>
-      <link>https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/</guid>
-      <pubDate>Thu, 19 Nov 2026 03:25:23 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The all-stock deal will give the cybersecurity company a platform for fine-tuning and running open-weight AI models in public and sovereign clouds. The post Palo Alto Networks to Buy AI Startup Applied Compute for $4.5 Billion appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>VisualJevBench: A Benchmark and Black-Box Attacks for Visual Typed Decision Models</title>
-      <link>https://arxiv.org/abs/2611.25435v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.25435v1</guid>
-      <pubDate>Thu, 19 Nov 2026 03:16:43 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <description>&lt;p&gt;[Li Zeng, Yeqi Zeng, Hengkai Liang et al.] Typed decision models (TDMs) return structured decisions instead of generating free-text responses, enabling fast and cheap decisions in real-world applications. Recent support for image inputs extends Jev, a representative TDM, to visual decision-making. We refer to this setting as Visual Jev. However, red teaming of Visual Jev leaves two gaps: a systematic evaluation of di…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>_maybe_update_replicated_unlocked in mareforma/db/core.py does not check t_invalid in its new-claim gate, peer-selection query, or final upd… (CVE-2026-71500)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71500</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71500</guid>
-      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-754. Mareforma is a local verification layer for AI-assisted research. From 0.3.0 until 0.3.8, _maybe_update_replicated_unlocked in mareforma/db/core.py does not check t_invalid in its new-claim gate, peer-selection query, or final update, so a claim marked invalid by a signed contradiction verdict can still be promoted to REPLICATED through convergence. The invalidated claim can als…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Search_claims in mareforma/db/core.py does not call _row_verified_on_read and therefore does not provide the same high-trust verification pr… (CVE-2026-71533)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71533</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71533</guid>
-      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-347. Mareforma is a local verification layer for AI-assisted research. From 0.3.7 until 0.3.8, search_claims in mareforma/db/core.py does not call _row_verified_on_read and therefore does not provide the same high-trust verification projection as query_claims. A forged or tampered REPLICATED or ESTABLISHED row that query_claims excludes can be returned by search_claims at its persist…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Restore logic in mareforma/db/restore.py derives transparency_logged from the unsigned rekor.uuid field inside signature_bundle without requ… (CVE-2026-71534)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71534</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71534</guid>
-      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-345. Mareforma is a local verification layer for AI-assisted research. From 0.3.0 until 0.3.8, restore logic in mareforma/db/restore.py derives transparency_logged from the unsigned rekor.uuid field inside signature_bundle without requiring a verified claim-bound rekor_inclusions entry, so an attacker who modifies claims.toml can falsely make a claim eligible for REPLICATED convergen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The _maybe_update_replicated_unlocked convergence path in mareforma/db/core.py uses generated_by labels without requiring a valid signature_… (CVE-2026-71535)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71535</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71535</guid>
-      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-347. Mareforma is a local verification layer for AI-assisted research. From 0.3.0 until 0.3.7, the _maybe_update_replicated_unlocked convergence path in mareforma/db/core.py uses generated_by labels without requiring a valid signature_bundle from a distinct enrolled signer, so an unsigned claim written to a shared graph can converge with a signed peer and be promoted to REPLICATED. Th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Verify_bundle in mareforma/export_bundle.py validates the outer DSSE envelope and exporter-signed subject digests, but JSONLDExporter._claim… (CVE-2026-71536)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71536</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71536</guid>
-      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-347. Mareforma is a local verification layer for AI-assisted research. From 0.3.0 until 0.3.8, verify_bundle in mareforma/export_bundle.py validates the outer DSSE envelope and exporter-signed subject digests, but JSONLDExporter._claim_node in mareforma/exporters/jsonld.py supplies no signatureBundle for individual claims. Because the exporter signs both the predicate nodes and their…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>obsidian-sync-mcp: Deployments running without MCP_AUTH_TOKEN install no serverOptions.authenticate check for the HTTP /mcp endpoint, so req… (CVE-2026-77283)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77283</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77283</guid>
-      <pubDate>Wed, 18 Nov 2026 23:17:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-350. obsidian-sync-mcp is an MCP server that gives AI agents access to Obsidian vaults. Prior to 0.5.7, deployments running without MCP_AUTH_TOKEN install no serverOptions.authenticate check for the HTTP /mcp endpoint, so requests are dispatched without validating the Host or Origin headers. A malicious website visited by the operator can use DNS rebinding to reach loopback, LAN, VPN,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The DOMShell MCP server classifies the domshell_eval tool and eval command as read-tier operations that can run without --allow-write, even… (CVE-2026-75518)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-75518</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-75518</guid>
-      <pubDate>Wed, 18 Nov 2026 22:17:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.8) · CWE-266, CWE-863. DOMShell is a Chrome automation project whose MCP server exposes Unix-style tools for AI agents. Prior to 2.0.8, the DOMShell MCP server classifies the domshell_eval tool and eval command as read-tier operations that can run without --allow-write, even though eval shares the Runtime.evaluate dispatch path with the write-tier js command and has no side-effect gate. An MC…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>yt-mcp: Add_attachment in src/yt_mcp/tools/attachments.py accepts a caller-controlled file_path, checks only that the file exists, reads it… (CVE-2026-75612)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-75612</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-75612</guid>
-      <pubDate>Wed, 18 Nov 2026 22:17:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-22, CWE-73. yt-mcp is a YouTrack MCP server for Claude Code. Prior to 1.18.1, add_attachment in src/yt_mcp/tools/attachments.py accepts a caller-controlled file_path, checks only that the file exists, reads it without directory confinement, and uploads the bytes to a YouTrack issue. A compromised MCP client or an LLM steered by indirect prompt injection can read any file accessible to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Rtk-install in src/axon/context/rtk_bootstrap.py uses _http_download() to fetch a prebuilt rtkx release archive and _extract_binary() to mar… (CVE-2026-76818)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76818</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76818</guid>
-      <pubDate>Wed, 18 Nov 2026 22:17:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-494. Axon is an agent-agnostic context engine that gives AI coding agents continuous memory across sessions, tools, and machines. Prior to 0.1.1, rtk-install in src/axon/context/rtk_bootstrap.py uses _http_download() to fetch a prebuilt rtkx release archive and _extract_binary() to mark it executable, after which compress_text_with_rtk() invokes it without verifying a checksum, signat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gortex: ResolveFilePath in internal/mcp/tools_fileops.go accepts absolute paths without checking indexed repository roots, while write_file,… (CVE-2026-62964)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-62964</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-62964</guid>
-      <pubDate>Wed, 18 Nov 2026 22:17:22 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-22, CWE-73. Gortex is a high-performance code-intelligence engine for AI agents and integrated development environments. Prior to 0.55.0, resolveFilePath in internal/mcp/tools_fileops.go accepts absolute paths without checking indexed repository roots, while write_file, edit_file, and move_inline in internal/mcp/tools_move_inline.go omit guardSymlinkWithinRepo before reaching AtomicWr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Engineering AI Hub 1.0.0 through 1.4.0 could allow a remote attacker to obtain sensitive information and perform unauthorized actions du… (CVE-2026-76007)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76007</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76007</guid>
-      <pubDate>Wed, 18 Nov 2026 21:18:02 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-601. IBM Engineering AI Hub 1.0.0 through 1.4.0 could allow a remote attacker to obtain sensitive information and perform unauthorized actions due to improper validation of a redirect URL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SGLang through 0.5.23, fixed in commit 7b5fb39, contains a missing authorization vulnerability in the POST /load_lora_adapter_from_tensors H… (CVE-2026-127222)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127222</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-127222</guid>
-      <pubDate>Wed, 18 Nov 2026 21:17:48 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-862. SGLang through 0.5.23, fixed in commit 7b5fb39, contains a missing authorization vulnerability in the POST /load_lora_adapter_from_tensors HTTP endpoint, which lacks the @auth_level(AuthLevel.ADMIN_OPTIONAL) decorator applied to its sibling admin endpoints, allowing unauthenticated network-reachable attackers to invoke it without an API key. Attackers can load a LoRA adapter from…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Engineering AI Hub 1.0.0 through 1.4.0 could allow a remote authenticated attacker to obtain sensitive information due to a server-side… (CVE-2026-114585)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-114585</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-114585</guid>
-      <pubDate>Wed, 18 Nov 2026 21:17:47 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-918. IBM Engineering AI Hub 1.0.0 through 1.4.0 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Engineering AI Hub 1.0.0 through 1.4.0 is vulnerable to cross-site scripting (CVE-2026-110521)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-110521</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-110521</guid>
-      <pubDate>Wed, 18 Nov 2026 21:17:45 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.1) · CWE-79. IBM Engineering AI Hub 1.0.0 through 1.4.0 is vulnerable to cross-site scripting. This vulnerability allows an unauthenticated attacker to embed arbitrary JavaScript code in the Web UI thus altering the intended functionality potentially leading to credentials disclosure within a trusted session.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Engineering AI Hub 1.0.0 through 1.4.0 could allow a remote attacker to obtain sensitive information due to a Cross Origin Resource Shar… (CVE-2026-102434)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102434</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-102434</guid>
-      <pubDate>Wed, 18 Nov 2026 21:17:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-346. IBM Engineering AI Hub 1.0.0 through 1.4.0 could allow a remote attacker to obtain sensitive information due to a Cross Origin Resource Sharing (CORS) misconfiguration.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI found more critical bugs in another widely used technology running 225M websites</title>
-      <link>https://www.theregister.com/security/2026/11/18/ai-found-more-critical-bugs-in-another-widely-used-technology-running-225m-websites/5310887</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/18/ai-found-more-critical-bugs-in-another-widely-used-technology-running-225m-websites/5310887</guid>
-      <pubDate>Wed, 18 Nov 2026 21:11:04 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Open source NGINX joins patchapalooza&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam</title>
-      <link>https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/</guid>
-      <pubDate>Wed, 18 Nov 2026 20:49:32 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Coinbase says it blocked $4.7 million in cryptocurrency transfers to scammers promoting a fake giveaway using an AI-generated deepfake of Elon Musk during a Tesla livestream that attracted more than 500,000 viewers. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Strike Graph Launches Integration AI to Automate Continuous Compliance Evidence Using Any Existing Tool</title>
-      <link>https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool</guid>
-      <pubDate>Wed, 18 Nov 2026 20:45:49 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;New agentic AI solution leverages APIs to collect compliance evidence from systems and applies it to over 30 frameworks with no duplicate work.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Todoist MCP Server provides tools that allow AI agents to access and modify a Todoist account (CVE-2026-76807)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76807</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76807</guid>
-      <pubDate>Wed, 18 Nov 2026 20:19:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-346, CWE-350. Todoist MCP Server provides tools that allow AI agents to access and modify a Todoist account. Prior to 10.3.3, the optional todoist-mcp-http server accepts browser-origin requests to POST /mcp without validating the Host and Origin headers or authenticating the browser caller. A malicious website can use DNS rebinding to reach the loopback listener and invoke MCP too…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LLMKube: The ModelReconciler accepts arbitrary absolute paths and file:// URIs in Model.spec.source without restricting them to approved roo… (CVE-2026-68903)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-68903</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-68903</guid>
-      <pubDate>Wed, 18 Nov 2026 20:19:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-22. LLMKube is a Kubernetes operator for self-hosted large language model inference across heterogeneous hardware. Prior to 0.9.0, the ModelReconciler accepts arbitrary absolute paths and file:// URIs in Model.spec.source without restricting them to approved roots. A namespace user who can create or update Model and InferenceService resources can cause copyLocalModel to open an attack…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>mssql-mcp-core: Multiple database tools interpolate caller-controlled identifiers and predicates into T-SQL batches passed to Request.query(… (CVE-2026-63129)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-63129</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-63129</guid>
-      <pubDate>Wed, 18 Nov 2026 20:19:10 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-89. mssql-mcp-core is the shared library that powers MSSQL MCP servers. Prior to core and server 0.6.0 and reader and writer 0.5.0, multiple database tools interpolate caller-controlled identifiers and predicates into T-SQL batches passed to Request.query() while parameterizing only data values. update_data, delete_data, insert_data, execute_transaction, create_table, create_index, an…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
