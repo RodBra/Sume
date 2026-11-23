@@ -8,6 +8,24 @@
   // nota de destaque 0–10 dada por modelo local (internal/rank → data/rank.js); ausente = só as regras
   var RANK = (window.HUB_RANK && window.HUB_RANK.scores) || {};
   var THR  = window.HUB_THREATS || null;
+  var REF  = window.HUB_OWASP || null;   // referência OWASP LLM (internal/owaspref → data/owasp.js)
+
+  // definições autoritativas por risco OWASP LLM 2026. Conteúdo: PT agora; EN/ES caem no PT até serem traduzidas.
+  var OWASP_DEFS = {
+    'pt-BR': {
+      LLM01: 'Entradas manipuladas — diretas, ou indiretas vindas de conteúdo que o modelo lê — que subvertem as instruções do LLM.',
+      LLM02: 'O LLM expõe dados sensíveis na saída: PII, segredos, dados de treino ou de outros usuários.',
+      LLM03: 'O agente de IA tem permissões, ferramentas ou autonomia além do necessário, e uma ação indevida vira dano real.',
+      LLM04: 'Comprometimento por componentes da cadeia de suprimentos: modelos, pacotes, datasets ou plugins maliciosos ou vulneráveis.',
+      LLM05: 'Manipulação de dados de treino, fine-tuning ou embeddings para inserir backdoor, viés ou comportamento malicioso.',
+      LLM06: 'Uso sem limites que leva a exaustão de recursos, negação de serviço, "negação de carteira" (custo) ou extração do modelo.',
+      LLM07: 'Saídas incorretas ou alucinadas tratadas como confiáveis, levando a decisões erradas.',
+      LLM08: 'Vazamento do prompt de sistema, instruções ou contexto oculto que deveriam permanecer protegidos (antes "System Prompt Leakage").',
+      LLM09: 'Falhas em RAG e embeddings: envenenamento da base vetorial, vazamento entre tenants, inversão de embedding.',
+      LLM10: 'A saída do LLM é repassada a jusante sem validação, abrindo XSS, injeção, SSRF ou RCE.'
+    }
+  };
+  function owaspDef(code) { var m = OWASP_DEFS[currentLanguage] || OWASP_DEFS['pt-BR']; return m[code] || OWASP_DEFS['pt-BR'][code] || ''; }
 
   // ------------------------------------------------------------ utils
   function h(tag, attrs) {
@@ -1416,7 +1434,35 @@
   }
 
   // ------------------------------------------------------------ roteamento
-  var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources };
+  // ------------------------------------------------------------ REFERÊNCIA OWASP
+  function renderReference() {
+    var view = document.getElementById('view-referencia');
+    view.textContent = '';
+    if (!REF || !REF.risks) { view.appendChild(h('div', { class: 'card empty', text: t('no_data') })); return; }
+    view.appendChild(h('div', { class: 'view-head' }, h('div', null,
+      h('h1', { text: t('ref_title') }),
+      h('p', { class: 'muted', text: t('ref_intro') }),
+      REF.generated ? h('p', { class: 'muted small', text: t('updated_label') + ' ' + ago(REF.generated) }) : null)));
+
+    REF.risks.forEach(function (r) {
+      var items = r.items || [];
+      var head = h('div', { class: 'ref-head' },
+        h('span', { class: 'ref-code', text: r.code + ':' + OWASP_EDITION }),
+        h('h2', { text: r.name }),
+        h('span', { class: 'ref-count' + (r.count ? '' : ' zero'), text: r.count ? (nf(r.count) + ' ' + t('ref_tracked')) : t('ref_none') }));
+      var list = items.length ? h('ul', { class: 'ref-list' }, items.map(function (it) {
+        return h('li', null,
+          h('span', { class: 'ref-date', text: it.date }),
+          h('span', { class: 'ref-main' }, link(it.link, it.title, 'ref-title'),
+            h('span', { class: 'ref-src', text: it.source }),
+            (it.team && TEAMS[it.team]) ? teamBadge(it) : null));
+      })) : null;
+      var more = r.count > items.length ? h('p', { class: 'ref-more muted small', text: t('ref_showing').replace('{n}', items.length) }) : null;
+      view.appendChild(h('section', { class: 'ref-risk', id: 'ref-' + r.code.toLowerCase() }, head, h('p', { class: 'ref-def', text: owaspDef(r.code) }), list, more));
+    });
+  }
+
+  var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources, referencia: renderReference };
   var rendered = {};
   var lastRoutedHash = null;
 
@@ -1463,6 +1509,12 @@
             break;
           }
         }
+      }, 100);
+    }
+    if (v === 'referencia' && sub) {
+      setTimeout(function () {
+        var el = document.getElementById('ref-' + sub.toLowerCase());
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }, 100);
     }
     hideTip();

@@ -21,6 +21,7 @@ import (
 	"github.com/RodBra/Sume/internal/history"
 	"github.com/RodBra/Sume/internal/jsonio"
 	"github.com/RodBra/Sume/internal/news"
+	"github.com/RodBra/Sume/internal/owaspref"
 	"github.com/RodBra/Sume/internal/rank"
 	"github.com/RodBra/Sume/internal/teams"
 	"github.com/RodBra/Sume/internal/text"
@@ -44,6 +45,11 @@ func main() {
 		}
 	case "rank":
 		if err := cmdRank(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "erro:", err)
+			os.Exit(1)
+		}
+	case "owasp":
+		if err := cmdOwasp(os.Args[2:]); err != nil {
 			fmt.Fprintln(os.Stderr, "erro:", err)
 			os.Exit(1)
 		}
@@ -205,6 +211,20 @@ func cmdHistory(args []string) error {
 	fmt.Println("Histórico:", *hist)
 	fmt.Printf("  %-12s +%d registros\n  %-12s +%d registros\n  %-12s +%d registros\n  %-12s retrato de %s\n",
 		"news", sum.News, "ransomware", sum.Ransomware, "mentions", sum.Mentions, "daily", sum.Daily)
+	return nil
+}
+
+func cmdOwasp(args []string) error {
+	fs := flag.NewFlagSet("owasp", flag.ExitOnError)
+	site := fs.String("site", "site", "pasta do site (grava data/owasp.js)")
+	hist := fs.String("history", "history", "pasta do histórico (lê news/*.jsonl)")
+	max := fs.Int("max", 25, "itens listados por risco")
+	fs.Parse(args)
+	total, err := owaspref.Run(owaspref.Options{HistoryDir: *hist, SiteDir: *site, MaxPerRisk: *max, Now: time.Now()})
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Referência OWASP: site/data/owasp.js (%d incidentes por risco contabilizados)\n", total)
 	return nil
 }
 

@@ -1,0 +1,27 @@
+/* reference.css — aba "Referência" OWASP LLM (escopado em #view-referencia).
+   Fora do style.css de propósito (como threats.css/fontes.css). */
+
+#view-referencia .ref-risk { padding: 22px 0 8px; border-top: 1px solid var(--border); }
+#view-referencia .ref-risk:first-of-type { border-top: 0; padding-top: 6px; }
+
+#view-referencia .ref-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
+#view-referencia .ref-code { font-family: var(--mono); font-size: .78rem; font-weight: 600; letter-spacing: .02em; color: var(--accent-ink); }
+#view-referencia .ref-head h2 { margin: 0; font-size: 1.28rem; letter-spacing: -.01em; }
+#view-referencia .ref-count { margin-left: auto; font-size: .78rem; color: var(--ink); font-variant-numeric: tabular-nums; }
+#view-referencia .ref-count.zero { color: var(--muted); }
+
+#view-referencia .ref-def { margin: 8px 0 14px; color: var(--muted); max-width: 72ch; line-height: 1.55; }
+
+#view-referencia .ref-list { list-style: none; margin: 0; padding: 0; }
+#view-referencia .ref-list li { display: flex; gap: 14px; padding: 9px 0; border-top: 1px solid var(--border); font-size: .92rem; align-items: baseline; }
+#view-referencia .ref-date { flex: none; width: 82px; color: var(--muted); font-variant-numeric: tabular-nums; font-size: .82rem; }
+#view-referencia .ref-main { min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 8px; }
+#view-referencia .ref-title { color: var(--ink); }
+#view-referencia .ref-title:hover { color: var(--accent-ink); }
+#view-referencia .ref-src { color: var(--muted); font-size: .84rem; }
+#view-referencia .ref-more { margin: 10px 0 0; }
+
+@media (max-width: 560px) {
+  #view-referencia .ref-list li { flex-wrap: wrap; gap: 2px 10px; }
+  #view-referencia .ref-date { width: auto; }
+}
