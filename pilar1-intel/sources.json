@@ -53,7 +53,7 @@
       "url": "https://cloudsecurityalliance.org/feed/" },
 
     { "name": "Security Boulevard (ai-penetration-testing)", "type": "feed", "group": "aggregator", "filter": false,
-      "enabled": false, "note": "403 para clientes automatizados (bloqueio anti-bot); ler manualmente",
+      "enabled": false, "note": "desafio JS do Cloudflare ('Just a moment…') no domínio todo — 403 a qualquer cliente HTTP, independente de User-Agent/headers (testado 2026-11-23: collector/navegador/sem-UA todos 403). Só passaria com navegador headless, desproporcional p/ um agregador. Reativar inviável; substituir por fonte equivalente se quiser a cobertura.",
       "url": "https://securityboulevard.com/tag/ai-penetration-testing/feed/" },
     { "name": "InfoSec Write-ups", "type": "feed", "group": "aggregator", "filter": true,
       "url": "https://infosecwriteups.com/feed" },
