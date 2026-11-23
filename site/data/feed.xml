@@ -5,9 +5,38 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 23 Nov 2026 14:46:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 15:41:46 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Re: aiohttp: half a fix — the CVE-2025-69224 header hardening covers the request parser, not the response parser (live-proven, low)</title>
+      <link>https://seclists.org/oss-sec/2026/q4/838</link>
+      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/838</guid>
+      <pubDate>Mon, 23 Nov 2026 15:41:46 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Posted by Sam Bull on Nov 23 Also getting this off-list: Ur just mad cause that one is a fix on your work font feel beat up matt had one for drop bear too. Llm generated nah 😂 real human in the loop fixing your work its okay 😋 Sent from Proton Mail for Android. So, supposedly not even a bot, just an immature individual that refuses to follow security reporting practices, and lacks sufficient knowledge to validate the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sim 0.5.61 before 0.9.41 contains an incorrect authorization vulnerability that allows write-level workspace members to change workflow MCP… (CVE-2026-135162)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135162</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135162</guid>
+      <pubDate>Mon, 23 Nov 2026 15:17:44 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-863. Sim 0.5.61 before 0.9.41 contains an incorrect authorization vulnerability that allows write-level workspace members to change workflow MCP server visibility without admin permission. Attackers can set isPublic via POST or PATCH to /api/mcp/workflow-servers, exposing deployed workflows to unauthenticated invocation through /api/mcp/serve.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI Agents Are Creating a Shared Responsibility Gap</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/</guid>
+      <pubDate>Mon, 23 Nov 2026 15:00:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents operate across multiple platforms, creating security gaps when no single vendor can see or control their actions. Token Security examines the shared responsibility problem and explains how organizations can better manage agent identities, permissions, and accountability. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Agentic Attacks: In The Wild</title>
       <link>https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks</link>
@@ -450,38 +479,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;[Ruichao Liang, Wenzhong Deng, Jing Chen et al.] LLM agents increasingly rely on Web interaction, issuing searches, following links, and reading pages, to complete complex user tasks. Since each action is driven by the agent&amp;#39;s private context, including the user&amp;#39;s prompt, dialogue history, memory, and connected data, it also opens a new privacy exposure surface. Prior attacks either passively analyze network traffic,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Subverting Tool Arguments: Defense-Evading Metadata Poisoning in LLM Agents</title>
-      <link>https://arxiv.org/abs/2611.27041v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.27041v1</guid>
-      <pubDate>Fri, 20 Nov 2026 03:13:56 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;[Shih-Chieh Dai, Xinyu Sun, Haichuan Zhang et al.] Conventional indirect prompt injection (IPI) attacks hijack an LLM agent&amp;#39;s workflow through malicious instructions embedded in retrieved external content. The growing adoption of the Model Context Protocol (MCP) exposes another attack surface: tool descriptions supplied by third-party MCP servers. Attackers can manipulate this metadata to induce malicious argument ge…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Reward Integrity in Adversarial Reinforcement Learning for LLM Guardrail Red-Teaming</title>
-      <link>https://arxiv.org/abs/2611.26998v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.26998v1</guid>
-      <pubDate>Fri, 20 Nov 2026 02:26:54 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;[Chengming Liu, Leon Viti, Hongxu Chen et al.] We study reward fidelity in an adversarial reinforcement-learning loop for red-teaming financial-services language-model guardrails. Apparent wins can arise when an attack omits prescribed personally identifiable information (PII), or when a reward judge credits a response that did not break the targeted policy. On attacker-generated and public benchmark examples, TypeSa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Keep the Process, Change the Supplier: Runtime Governance for Tool-Using AI Agents</title>
-      <link>https://arxiv.org/abs/2611.26966v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.26966v1</guid>
-      <pubDate>Fri, 20 Nov 2026 01:40:57 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Deepak Waghmare, Shaad Sufi] Tool-using AI agents propose actions whose authorization and external effects cannot be inferred from generated text alone. We study an execution boundary that separates agent proposals from business-controlled authority, context disclosure, and supplier selection. The Open Process Control Plane (OPCP) mediates capability calls and records uncertain outcomes when a supplier may have acte…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
