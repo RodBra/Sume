@@ -81,3 +81,14 @@
   #view-ameacas .kpi .value { font-size: 1.7rem; }
   #view-ameacas .kpi .label { font-size: .68rem; }
 }
+
+/* ---- Acessibilidade (axe) ---- */
+/* Contraste do filtro selecionado: fundo é var(--accent-ink) (claro no tema escuro),
+   então o texto acompanha o fundo da página (var(--page)) p/ contrastar nos dois temas. */
+#view-ameacas .apt-filter-btn.selected,
+#view-ameacas .apt-filter-btn.selected .n { color: var(--page); }
+
+/* Minibars interativos: o <li> é listitem; a interação é um <button> overlay transparente. */
+#view-ameacas .minibars li { position: relative; }
+#view-ameacas .minibars .mbtn { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; background: transparent; cursor: pointer; }
+#view-ameacas .minibars li:has(.mbtn:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }

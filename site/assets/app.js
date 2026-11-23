@@ -167,19 +167,17 @@
       var sel = isSelected && isSelected(r.name);
       var cls = onSelect ? ('interactive' + (sel ? ' selected' : '')) : '';
       var tipTxt = r.name + ': ' + nf(r.count) + ' ' + unit + (total ? ' (' + pct(r.count, total) + '%)' : '') + (onSelect ? ' · clique para filtrar' : '');
-      var li = h('li', {
-        class: cls,
-        'data-name': r.name,
-        role: onSelect ? 'button' : null,
-        tabindex: onSelect ? '0' : null,
-        'aria-pressed': onSelect ? String(!!sel) : null,
-        title: onSelect ? 'Filtrar incidentes recentes por ' + r.name : null,
-        onclick: onSelect ? function () { onSelect(r.name); } : null,
-        onkeydown: onSelect ? function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(r.name); } } : null
-      },
+      // a11y: o <li> continua listitem; a interação fica num <button> overlay (role/teclado/aria nativos)
+      var li = h('li', { class: cls, 'data-name': r.name },
         h('span', { class: 'mname', text: r.name }),
         h('span', { class: 'mtrack' }, h('span', { class: 'mbar', style: 'width:' + (r.count / max * 100) + '%' })),
-        h('span', { class: 'mval', text: nf(r.count) }));
+        h('span', { class: 'mval', text: nf(r.count) }),
+        onSelect ? h('button', {
+          type: 'button', class: 'mbtn',
+          'aria-pressed': String(!!sel),
+          'aria-label': 'Filtrar incidentes recentes por ' + r.name,
+          onclick: function () { onSelect(r.name); }
+        }) : null);
       li.addEventListener('mousemove', function (e) { showTip(tipTxt, e.clientX, e.clientY); });
       li.addEventListener('mouseleave', hideTip);
       li.addEventListener('touchstart', function (e) {
@@ -766,13 +764,13 @@
           var name = li.getAttribute('data-name');
           var sel = name && threatState.sector === name;
           li.classList.toggle('selected', !!sel);
-          li.setAttribute('aria-pressed', String(!!sel));
+          var b = li.querySelector('.mbtn'); if (b) b.setAttribute('aria-pressed', String(!!sel));
         });
         view.querySelectorAll('.minibars-ctry li').forEach(function (li) {
           var name = li.getAttribute('data-name');
           var sel = name && threatState.country === name;
           li.classList.toggle('selected', !!sel);
-          li.setAttribute('aria-pressed', String(!!sel));
+          var b = li.querySelector('.mbtn'); if (b) b.setAttribute('aria-pressed', String(!!sel));
         });
       };
 

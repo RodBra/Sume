@@ -1,0 +1,32 @@
+/* a11y.css — melhorias de acessibilidade globais (carregado por último).
+   Fora do style.css de propósito (como threats.css/fontes.css). */
+
+/* WCAG 1.4.1: links dentro de texto (rodapé) distinguíveis sem depender da cor */
+.footer a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Skip link: pular a navegação e ir direto ao conteúdo (visível só ao focar via teclado) */
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -64px;
+  z-index: 2000;
+  padding: 9px 16px;
+  border-radius: 8px;
+  background: var(--accent-ink);
+  color: var(--page);                 /* contrasta com accent-ink nos dois temas */
+  font: 600 .9rem var(--sans);
+  text-decoration: none;
+  transition: top .15s ease;
+}
+.skip-link:focus { top: 8px; }
+#app:focus { outline: none; }          /* alvo do skip link; recebe foco sem mostrar contorno */
+
+/* Respeita quem pede menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
