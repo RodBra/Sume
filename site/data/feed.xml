@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 23 Nov 2026 16:17:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 17:17:54 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Pomerium from 0.30.0 before 0.34.0 contains an authentication bypass vulnerability in the MCP token endpoint that skips client secret verifi… (CVE-2026-135300)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135300</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135300</guid>
+      <pubDate>Mon, 23 Nov 2026 17:17:54 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.1) · CWE-287. Pomerium from 0.30.0 before 0.34.0 contains an authentication bypass vulnerability in the MCP token endpoint that skips client secret verification for client_secret_basic clients. Attackers holding an intercepted authorization code or refresh token can redeem it at /.pomerium/mcp/token with any secret to obtain the victim&amp;#39;s access tokens.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LiteLLM Proxy 1.62.4 before 1.84.0 contains a callback injection vulnerability that allows authenticated API key holders to register process… (CVE-2026-135287)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135287</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135287</guid>
+      <pubDate>Mon, 23 Nov 2026 17:17:52 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-15. LiteLLM Proxy 1.62.4 before 1.84.0 contains a callback injection vulnerability that allows authenticated API key holders to register process-wide logging callbacks by supplying callbacks fields in request bodies. Attackers can name an unenabled observability integration such as langsmith or langfuse to leak all users&amp;#39; prompts and responses, or suppress operator logging via litell…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>In astro-airflow-mcp 0.5.0 through 0.9.1, the af CLI and the MCP server send telemetry from a Python subprocess that can import modules from… (CVE-2026-133632)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133632</link>
@@ -458,27 +478,6 @@
       <category>Comunidade</category>
       <category>Blue team</category>
       <description>&lt;p&gt;SonicWall has urged all customers still running Generation 6 firewalls to retire and replace them immediately and stop exposing the devices on the internet edge, citing security risks fueled by AI-assisted attacks. &amp;#34;Attackers now use automation and AI to find and exploit unsupported edge devices faster than ever,&amp;#34; SonicWall said. &amp;#34;We expect internet-facing Gen 6 firewalls to be actively&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Jagged Robustness: Uneven Safety Transfer and Emerging Vulnerabilities under LLM Quantization</title>
-      <link>https://arxiv.org/abs/2611.27424v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.27424v1</guid>
-      <pubDate>Fri, 20 Nov 2026 10:24:25 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Ramneek Agnihotri, Yingte Xu, Hans Vath] Quantization enables efficient inference in language models through model parameter compression. This work audits the impact of quantization on capability and safety domains including model safeguards, instruction-following, ethics and bias. Through benchmarks, we find that model safeguards and bias can degrade under quantization, while other capabilities such as truthfulness…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision, and Provenance-Gated Memory for Tool-Using Autonomous Agents</title>
-      <link>https://arxiv.org/abs/2611.27095v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.27095v1</guid>
-      <pubDate>Fri, 20 Nov 2026 04:10:02 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;[Sean Maxwell] Language-model agents using the Model Context Protocol (MCP) face three runtime verification gaps: (i) action fabrication, where post-tool prose narrates side effects that failed, timed out, or never ran; (ii) provenance collapse, where unverified model prose or web text enters durable memory alongside executed tool outputs; and (iii) syndicated echo amplification, where mirrored web pages satisfy mult…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM03 Excessive Agency · LLM09 Vector/Embedding&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
