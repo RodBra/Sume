@@ -3,13 +3,15 @@ name: Go
 # CI dos coletores em Go: vet + testes a cada push/PR que mexe em Go.
 # "Run workflow" manual também roda um teste de fumaça no Linux: coleta de verdade (newsletter, ameaças e histórico)
 # gravando só em pastas temporárias — não commita nem publica nada.
+# Gatilhos automáticos pausados (2026-11-23) para não consumir minutos de Actions no repo privado.
+# Só roda manualmente (Actions → "Go" → Run workflow). Para religar o CI automático, descomente push/pull_request.
 on:
-  push:
-    branches: [main]
-    paths: ["cmd/**", "internal/**", "go.mod", "go.sum", ".github/workflows/go.yml"]
-  pull_request:
-    paths: ["cmd/**", "internal/**", "go.mod", "go.sum", ".github/workflows/go.yml"]
   workflow_dispatch:
+  # push:
+  #   branches: [main]
+  #   paths: ["cmd/**", "internal/**", "go.mod", "go.sum", ".github/workflows/go.yml"]
+  # pull_request:
+  #   paths: ["cmd/**", "internal/**", "go.mod", "go.sum", ".github/workflows/go.yml"]
 
 permissions:
   contents: read
