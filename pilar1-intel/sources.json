@@ -107,7 +107,7 @@
 
     { "name": "NVD — CVEs novos de IA", "type": "nvd", "group": "advisory", "lookbackDays": 2, "max": 30,
       "_comment": "CVEs publicados nas últimas 48 h (API 2.0 da NVD, 1 chamada por hora) cuja descrição cita tooling de IA. mustMatch diferencia maiúsculas (Cursor/Ray/AI não casam com 'cursor' de SQL ou 'X-Ray'); (?i:…) para os termos sem ambiguidade. CVE que já saiu via OSV/KEV não repete. excludeMatch tira plugins de WordPress com 'AI' só no nome.",
-      "excludeMatch": "plugin for WordPress|WordPress plugin",
+      "excludeMatch": "plugin for WordPress|WordPress plugin|In the Linux kernel",
       "mustMatch": "(?i:\\b(LLMs?|large language models?|language models?|Model Context Protocol|MCP (server|client|tool)s?|prompt injection|jailbreak|AI (agent|assistant|model|chatbot|gateway|workflow|application)s?|agentic|generative AI|GenAI|LangChain|LangGraph|LlamaIndex|LiteLLM|Langflow|Flowise|Dify|Ollama|vLLM|SGLang|llama\\.cpp|ComfyUI|Open WebUI|Gradio|MLflow|Hugging ?Face|PyTorch|TensorFlow|Keras|ONNX|TorchServe|Triton Inference|Kubeflow|KServe|BentoML|Anyscale|AutoGPT|CrewAI|AutoGen|ChatGPT|OpenAI|Anthropic|AnythingLLM|LocalAI|LobeChat|LibreChat|NextChat|text-generation-webui|retrieval[- ]augmented|vector (database|store)|Milvus|Qdrant|Weaviate|ChromaDB|machine learning|deep learning)\\b)|\\b(AI|MCP|RAG|Copilot|Claude|Gemini|Cursor|Windsurf|Transformers|Ray (Dashboard|cluster|Jobs?|Serve)|n8n)\\b" },
 
     { "name": "Zero Day Initiative (avisos)", "type": "feed", "group": "advisory", "filter": true,
