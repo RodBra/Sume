@@ -466,7 +466,9 @@
       h('div', { class: 'edline' },
         h('span', { class: 'ed-no', text: t('no_edition') + (editions.length - edIdx) }),
         h('span', { text: fmtEdition(newsState.edition) }),
-        h('span', { text: items.length + (items.length === 1 ? ' notícia' : ' notícias') })),
+        h('span', { text: items.length + (items.length === 1 ? ' notícia' : ' notícias') }),
+        // só na edição mais recente: sinaliza frescor da coleta (horário da última execução)
+        (edIdx === 0 && NEWS && NEWS.generated) ? h('span', { class: 'ed-fresh', style: 'color: var(--accent-ink); font-weight: 600', title: fmtDate(NEWS.generated, { dateStyle: 'long', timeStyle: 'short' }), text: t('updated_label') + ' ' + ago(NEWS.generated) }) : null),
       h('h1', { text: 'Sumé Security HUB — ' + t('security_in_ai') }),
       sections.length ? h('nav', { class: 'sections', 'aria-label': t('sections') }, h('span', { class: 'muted', text: t('sections') }), sections) : null));
 
