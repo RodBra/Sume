@@ -1,197 +1,486 @@
-/* Sumé Security HUB — página "Sobre nós" (#view-sobre).
-   Baseline legível escopado; a direção de arte fina fica para a rodada de design.
-   Cores vêm das variáveis globais (claro/escuro automático). Sem style inline (CSP). */
+/* Sumé Security HUB — aba institucional "Sobre nós" (#view-sobre).
+   Design editorial de alta credibilidade (padrão de autoridade técnica NIST/OWASP).
+   Cores e superfícies via variáveis CSS (compatível com tema claro e escuro).
+   Sem estilo inline nem recursos externos (conforme CSP estrita). */
 
-#view-sobre { display: block; }
-
-/* ---- 1. Hero / Missão ---- */
-#view-sobre .ab-hero {
-  max-width: 820px;
-  padding: 8px 0 32px;
-  border-bottom: 1px solid var(--border);
-  margin-bottom: 36px;
+#view-sobre {
+  display: block;
 }
+
+/* ============================================================
+   1. HERO / MISSÃO & POSICIONAMENTO
+   ============================================================ */
+#view-sobre .ab-hero {
+  padding: 8px 0 42px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 44px;
+}
+
 #view-sobre .ab-kicker {
-  display: inline-block;
-  font: 600 12px/1 var(--sans);
-  letter-spacing: .14em;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--mono);
+  font-size: .74rem;
+  font-weight: 600;
+  letter-spacing: .12em;
   text-transform: uppercase;
   color: var(--accent-ink);
-  margin-bottom: 14px;
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
+  padding: 4px 11px;
+  border-radius: 6px;
+  margin-bottom: 20px;
 }
+
+#view-sobre .ab-kicker::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
 #view-sobre .ab-title {
   font-family: var(--display);
   font-weight: 700;
-  font-size: clamp(1.7rem, 4.5vw, 2.6rem);
-  line-height: 1.12;
-  letter-spacing: -.01em;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  line-height: 1.14;
+  letter-spacing: -.025em;
   color: var(--ink);
-  margin: 0 0 20px;
+  margin: 0 0 22px;
+  max-width: 25ch;
 }
-#view-sobre .ab-lead {
-  font-size: 1.12rem;
-  line-height: 1.6;
-  color: var(--ink-2);
-  margin: 0 0 14px;
-}
-#view-sobre .ab-position {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: var(--muted);
-  margin: 0;
-}
-#view-sobre .ab-lead b,
-#view-sobre .ab-position b { color: var(--ink); font-weight: 600; }
 
-/* ---- 2. Números vivos ---- */
+#view-sobre .ab-lead {
+  font-size: 1.14rem;
+  line-height: 1.68;
+  color: var(--ink-2);
+  margin: 0 0 20px;
+  max-width: 82ch;
+}
+
+#view-sobre .ab-position {
+  background: color-mix(in srgb, var(--accent) 6%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--border));
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 18px 22px;
+  font-size: 1.02rem;
+  line-height: 1.62;
+  color: var(--ink-2);
+  margin: 24px 0 0;
+  max-width: 84ch;
+}
+
+#view-sobre .ab-lead b,
+#view-sobre .ab-position b {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ============================================================
+   2. NÚMEROS VIVOS (TIRA EDITORIAL DE KPIS)
+   ============================================================ */
 #view-sobre .ab-stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 14px;
-  margin-bottom: 44px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 54px;
 }
+
 #view-sobre .ab-stat {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 18px 16px;
-  box-shadow: var(--shadow);
+  background: transparent;
+  border: 0;
+  border-left: 1px solid var(--border);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 18px 22px;
+  display: flex;
+  flex-direction: column;
 }
+
+#view-sobre .ab-stat:first-child {
+  border-left: 0;
+  padding-left: 2px;
+}
+
 #view-sobre .ab-stat-val {
   font-family: var(--display);
   font-weight: 700;
-  font-size: 1.5rem;
-  line-height: 1.1;
-  color: var(--accent-ink);
-}
-#view-sobre .ab-stat-label {
-  font-size: .92rem;
-  font-weight: 600;
+  font-size: clamp(1.6rem, 2.4vw, 2.2rem);
+  line-height: 1.12;
+  letter-spacing: -.02em;
   color: var(--ink);
-  margin-top: 6px;
+  font-variant-numeric: tabular-nums;
 }
+
+#view-sobre .ab-stat-label {
+  font-family: var(--sans);
+  font-size: .84rem;
+  font-weight: 600;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 8px;
+  line-height: 1.35;
+}
+
 #view-sobre .ab-stat-sub {
   font-size: .8rem;
   color: var(--muted);
-  margin-top: 3px;
+  margin-top: 4px;
   line-height: 1.4;
+  opacity: .9;
 }
 
-/* ---- Seções genéricas ---- */
-#view-sobre .ab-section { margin-bottom: 44px; }
-#view-sobre .ab-section-head { max-width: 760px; margin-bottom: 22px; }
+/* ============================================================
+   3. SEÇÕES GENÉRICAS & CABEÇALHOS
+   ============================================================ */
+#view-sobre .ab-section {
+  margin-bottom: 54px;
+}
+
+#view-sobre .ab-section-head {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  margin-bottom: 24px;
+  max-width: 820px;
+}
+
 #view-sobre .ab-eyebrow {
-  display: inline-block;
-  font: 600 11px/1 var(--sans);
-  letter-spacing: .14em;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--mono);
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .12em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: var(--accent-ink);
   margin-bottom: 8px;
 }
+
+#view-sobre .ab-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 1px;
+  background: var(--accent);
+}
+
 #view-sobre .ab-section-title {
   font-family: var(--display);
   font-weight: 700;
-  font-size: clamp(1.3rem, 3vw, 1.7rem);
-  line-height: 1.2;
+  font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+  line-height: 1.22;
+  letter-spacing: -.02em;
   color: var(--ink);
   margin: 0 0 8px;
 }
+
 #view-sobre .ab-section-intro {
-  font-size: 1rem;
-  line-height: 1.55;
+  font-size: 1.02rem;
+  line-height: 1.6;
   color: var(--muted);
   margin: 0;
+  max-width: 80ch;
 }
 
-/* ---- 3. Metodologia ---- */
+/* ============================================================
+   4. METODOLOGIA (PILAR TÉCNICO AUDITÁVEL COM CONTADOR)
+   ============================================================ */
 #view-sobre .ab-items {
   list-style: none;
   margin: 0;
   padding: 0;
+  counter-reset: ab-step;
   display: grid;
-  gap: 18px;
+  gap: 16px;
 }
+
 #view-sobre .ab-item {
-  border-left: 2px solid var(--accent-soft);
-  padding: 2px 0 2px 18px;
+  counter-increment: ab-step;
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px 22px 76px;
+  box-shadow: none;
+  transition: border-color .15s ease;
 }
+
+#view-sobre .ab-item:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+#view-sobre .ab-item::before {
+  content: counter(ab-step, decimal-leading-zero);
+  position: absolute;
+  left: 20px;
+  top: 22px;
+  font-family: var(--mono);
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: var(--accent-ink);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
+  border-radius: 6px;
+  padding: 3px 8px;
+  line-height: 1.25;
+}
+
 #view-sobre .ab-item-title {
-  font-size: 1.02rem;
+  font-family: var(--display);
+  font-size: 1.08rem;
   font-weight: 600;
+  letter-spacing: -.01em;
   color: var(--ink);
-  margin: 0 0 5px;
+  margin: 0 0 6px;
 }
+
 #view-sobre .ab-item-body {
   font-size: .95rem;
-  line-height: 1.6;
+  line-height: 1.64;
   color: var(--ink-2);
   margin: 0;
-  max-width: 760px;
+  max-width: 82ch;
 }
-#view-sobre .ab-item-body b { color: var(--ink); font-weight: 600; }
 
-/* ---- 4. Princípios ---- */
+#view-sobre .ab-item-body b {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ============================================================
+   5. PRINCÍPIOS & ÉTICA (CARDS EDITORIAIS COM INDICADOR)
+   ============================================================ */
 #view-sobre .ab-principles {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
+  gap: 18px;
 }
+
 #view-sobre .ab-principle {
-  background: var(--surface-2);
+  background: var(--surface);
   border: 1px solid var(--border);
+  border-top: 2px solid var(--accent);
   border-radius: var(--radius);
-  padding: 18px;
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
 }
+
 #view-sobre .ab-principle-title {
-  font-size: 1rem;
+  font-family: var(--display);
+  font-size: 1.05rem;
   font-weight: 600;
-  color: var(--accent-ink);
-  margin: 0 0 6px;
+  letter-spacing: -.01em;
+  color: var(--ink);
+  margin: 0 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
 }
+
+#view-sobre .ab-principle-title::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex: none;
+}
+
 #view-sobre .ab-principle-body {
-  font-size: .92rem;
-  line-height: 1.55;
+  font-size: .93rem;
+  line-height: 1.62;
   color: var(--ink-2);
   margin: 0;
 }
 
-/* ---- 5. Quem somos ---- */
+/* ============================================================
+   6. QUEM SOMOS & CTAS INSTITUCIONAIS
+   ============================================================ */
 #view-sobre .ab-who {
   display: flex;
-  gap: 20px;
+  gap: 28px;
   align-items: flex-start;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 26px;
-  box-shadow: var(--shadow);
+  padding: 32px 34px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: none;
 }
-#view-sobre .ab-who-mark { flex: 0 0 auto; }
+
+/* Filete tricolor institucional na borda superior */
+#view-sobre .ab-who::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--accent) 38%, var(--gold) 50%, var(--blue) 62%, var(--blue) 100%);
+}
+
+#view-sobre .ab-who-mark {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 8px;
+  margin-top: 4px;
+}
+
+#view-sobre .ab-who-mark img {
+  width: 44px;
+  height: 44px;
+  display: block;
+  border-radius: 6px;
+}
+
+#view-sobre .ab-who-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+#view-sobre .ab-who-body .ab-eyebrow {
+  margin-bottom: 6px;
+}
+
+#view-sobre .ab-who-body .ab-section-title {
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+}
+
 #view-sobre .ab-who-body p {
   font-size: .98rem;
-  line-height: 1.6;
+  line-height: 1.68;
   color: var(--ink-2);
-  margin: 0 0 12px;
-  max-width: 720px;
+  margin: 0 0 16px;
+  max-width: 80ch;
 }
-#view-sobre .ab-who-body b { color: var(--ink); font-weight: 600; }
 
-/* links internos/CTA */
+#view-sobre .ab-who-body b {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Links internos e ações */
 #view-sobre .ab-inlink {
   color: var(--accent-ink);
   font-weight: 600;
   text-decoration: underline;
-  text-underline-offset: 2px;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: color .15s ease, text-decoration-color .15s ease;
 }
-#view-sobre .ab-cta { margin: 6px 0 0; }
-#view-sobre .ab-cta-sep { color: var(--border); margin: 0 10px; }
 
-/* ---- responsivo ---- */
-@media (max-width: 720px) {
-  #view-sobre .ab-stats { grid-template-columns: repeat(2, 1fr); }
-  #view-sobre .ab-principles { grid-template-columns: 1fr; }
-  #view-sobre .ab-who { flex-direction: column; gap: 14px; padding: 20px; }
+#view-sobre .ab-inlink:hover {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
 }
-@media (max-width: 420px) {
-  #view-sobre .ab-stats { grid-template-columns: 1fr; }
+
+#view-sobre .ab-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin: 20px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+#view-sobre .ab-cta-sep {
+  color: var(--border);
+  font-size: 1.1rem;
+  user-select: none;
+}
+
+/* ============================================================
+   7. RESPONSIVIDADE & ACESSIBILIDADE
+   ============================================================ */
+@media (max-width: 760px) {
+  #view-sobre .ab-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #view-sobre .ab-stats .ab-stat {
+    border-left: 1px solid var(--border);
+    padding: 14px 16px;
+  }
+  #view-sobre .ab-stats .ab-stat:nth-child(odd) {
+    border-left: 0;
+    padding-left: 2px;
+  }
+  #view-sobre .ab-stats .ab-stat:nth-child(n+3) {
+    border-top: 1px solid var(--border);
+  }
+  #view-sobre .ab-principles {
+    grid-template-columns: 1fr;
+  }
+  #view-sobre .ab-who {
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px 20px;
+  }
+  #view-sobre .ab-who-mark {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  #view-sobre .ab-item {
+    padding: 16px 18px;
+  }
+  #view-sobre .ab-item::before {
+    position: static;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+  #view-sobre .ab-position {
+    padding: 14px 16px;
+  }
+}
+
+@media (max-width: 440px) {
+  #view-sobre .ab-stats {
+    grid-template-columns: 1fr;
+  }
+  #view-sobre .ab-stats .ab-stat {
+    border-left: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  #view-sobre .ab-stats .ab-stat:not(:first-child) {
+    border-top: 1px solid var(--border);
+  }
+  #view-sobre .ab-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  #view-sobre .ab-cta-sep {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #view-sobre .ab-item,
+  #view-sobre .ab-inlink {
+    transition: none !important;
+  }
 }
