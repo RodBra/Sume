@@ -1075,3 +1075,6 @@
 {"id":"6db7b46ef22c6f56","discovered":"2026-11-24T20:17:08Z","group":"qilin","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-11-24"}
 {"id":"0a21e64cb745f4e1","discovered":"2026-11-24T20:16:49Z","group":"leakeddata","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-11-24"}
 {"id":"e0cafe423c4aad53","discovered":"2026-11-24T20:16:48Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"951463d7729d99bf","discovered":"2026-11-24T21:21:08Z","group":"rhysida","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-24"}
+{"id":"cef26c3d9990d8cd","discovered":"2026-11-24T21:20:41Z","group":"falcon","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"8542c3a7cb0d54f4","discovered":"2026-11-24T21:20:40Z","group":"falcon","victim":"","sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-11-24"}
