@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 24 Nov 2026 15:17:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 17:18:46 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Prismor before 1.57.0 contains a wildcard CORS misconfiguration and missing authentication in its local HTTP API that allows remote attacker… (CVE-2026-136185)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136185</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136185</guid>
+      <pubDate>Tue, 24 Nov 2026 17:18:46 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-942. Prismor before 1.57.0 contains a wildcard CORS misconfiguration and missing authentication in its local HTTP API that allows remote attackers to overwrite security policies via cross-origin requests. Attackers can lure a developer to a malicious page that sends PUT requests to /api/policy/global or /api/policy/project, disabling AI agent guardrails and reading session and event d…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An AI coding agent, a browser, and a Mac tool found a financial firm&#39;s access key in under 6 minutes</title>
+      <link>https://www.theregister.com/security/2026/11/24/an-ai-coding-agent-a-browser-and-a-mac-tool-found-a-financial-firms-access-key-in-under-6-minutes/5311922</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/24/an-ai-coding-agent-a-browser-and-a-mac-tool-found-a-financial-firms-access-key-in-under-6-minutes/5311922</guid>
+      <pubDate>Tue, 24 Nov 2026 17:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;No sophisticated malware or attack framework required&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NocoDB before 2026.10.2 contains a denial of service vulnerability in passwordForgot() that allows unauthenticated attackers to revoke a use… (CVE-2026-136133)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136133</link>
@@ -456,25 +475,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>LLM04 Supply Chain</category>
       <description>&lt;p&gt;[Kaixuan Li, Wenbo Guo, Sen Chen et al.] Agent skills are reusable packages that extend a large language model (LLM) agent with scripts, third-party dependencies, and natural-language instructions. An agent builds a skill&amp;#39;s arguments from user requests and untrusted external content, so a flaw left by a benign author can escalate a prompt injection to code execution. Existing studies target malicious skills or a sing…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In astro-airflow-mcp 0.5.0 through 0.9.1, the af CLI and the MCP server send telemetry from a Python subprocess that can import modules from… (CVE-2026-133632)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133632</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133632</guid>
-      <pubDate>Mon, 23 Nov 2026 16:17:29 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-427. In astro-airflow-mcp 0.5.0 through 0.9.1, the af CLI and the MCP server send telemetry from a Python subprocess that can import modules from the current working directory. If a user runs an af command or an MCP tool call from inside a project that contains an attacker-supplied json.py, that file runs with the user&amp;#39;s privileges. Users who only run the tool in projects they trust a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Re: aiohttp: half a fix — the CVE-2025-69224 header hardening covers the request parser, not the response parser (live-proven, low)</title>
-      <link>https://seclists.org/oss-sec/2026/q4/838</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/838</guid>
-      <pubDate>Mon, 23 Nov 2026 15:41:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Sam Bull on Nov 23 Also getting this off-list: Ur just mad cause that one is a fix on your work font feel beat up matt had one for drop bear too. Llm generated nah 😂 real human in the loop fixing your work its okay 😋 Sent from Proton Mail for Android. So, supposedly not even a bot, just an immature individual that refuses to follow security reporting practices, and lacks sufficient knowledge to validate the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

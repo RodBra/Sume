@@ -1055,3 +1055,5 @@
 {"id":"9380a7dc2be4a8d9","discovered":"2026-11-24T14:16:32Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
 {"id":"cd38bb0ca86debcc","discovered":"2026-11-24T14:16:26Z","group":"eclipse","victim":"","sector":"Tecnologia/TI","country":"Itália","first_seen":"2026-11-24"}
 {"id":"d28e5d49400135ed","discovered":"2026-11-24T15:15:29Z","group":"aurora","victim":"","sector":"Indústria","country":"Alemanha","first_seen":"2026-11-24"}
+{"id":"36e86df670b3cfb0","discovered":"2026-11-24T17:16:08Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"7a5eeedf8f899d9b","discovered":"2026-11-24T17:16:04Z","group":"inc ransom","victim":"","sector":"Tecnologia/TI","country":"Japão","first_seen":"2026-11-24"}
