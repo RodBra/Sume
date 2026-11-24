@@ -5,9 +5,138 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 24 Nov 2026 18:19:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 19:42:02 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Checkmarx Predictions for 2027: The Year AppSec Has to Prove It</title>
+      <link>https://checkmarx.com/blog/checkmarx-2027-predictions-appsec-has-to-prove-it/</link>
+      <guid isPermaLink="true">https://checkmarx.com/blog/checkmarx-2027-predictions-appsec-has-to-prove-it/</guid>
+      <pubDate>Tue, 24 Nov 2026 19:42:02 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Our experts on AI governance, keeping up with faster attacks, and why proof now matters more than speed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Checkmarx Zero&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bytebase DBHub MCP Incorrect Authorization Authentication Bypass Vulnerability (CVE-2026-136441)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136441</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136441</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:20 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.8) · CWE-863. Bytebase DBHub MCP Incorrect Authorization Authentication Bypass Vulnerability. This vulnerability allows remote attackers to bypass authentication on affected installations of Bytebase DBHub. Authentication is not required to exploit this vulnerability. The specific flaw exists within the implementation of the MCP server. The issue results from an incorrect authorization deci…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PyTorch Foundation PyTorch FileSystemReader Deserialization of Untrusted Data Remote Code Execution Vulnerability (CVE-2026-136432)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136432</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136432</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:19 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-502. PyTorch Foundation PyTorch FileSystemReader Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The specific flaw exists wi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PyTorch Foundation PyTorch torch_save_to_dcp Deserialization of Untrusted Data Remote Code Execution Vulnerability (CVE-2026-136433)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136433</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136433</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:19 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-502. PyTorch Foundation PyTorch torch_save_to_dcp Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch Foundation PyTorch. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The spec…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PyTorch Foundation PyTorch PT2 File Parsing Code Injection Remote Code Execution Vulnerability (CVE-2026-136426)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136426</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136426</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. PyTorch Foundation PyTorch PT2 File Parsing Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The specific flaw exists within the parsing of…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PyTorch Foundation PyTorch AOTIModelPackageLoader Command Injection Remote Code Execution Vulnerability (CVE-2026-136427)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136427</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136427</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-78. PyTorch Foundation PyTorch AOTIModelPackageLoader Command Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The specific flaw exists within the AO…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PyTorch Foundation PyTorch load_compiled_function Deserialization of Untrusted Data Remote Code Execution Vulnerability (CVE-2026-136428)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136428</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136428</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-502. PyTorch Foundation PyTorch load_compiled_function Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch Foundation PyTorch. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists with…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PyTorch Foundation PyTorch PT2 File Parsing Exposed Dangerous Method Remote Code Execution Vulnerability (CVE-2026-136429)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136429</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136429</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-749. PyTorch Foundation PyTorch PT2 File Parsing Exposed Dangerous Method Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch Foundation PyTorch. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the parsing…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PyTorch Foundation PyTorch AOTIModelPackageLoader Directory Traversal Remote Code Execution Vulnerability (CVE-2026-136430)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136430</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136430</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-22. PyTorch Foundation PyTorch AOTIModelPackageLoader Directory Traversal Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch Foundation PyTorch. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PyTorch Foundation PyTorch load_state_dict_from_url Deserialization of Untrusted Data Remote Code Execution Vulnerability (CVE-2026-136431)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136431</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136431</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-502. PyTorch Foundation PyTorch load_state_dict_from_url Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch Foundation PyTorch. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. T…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improper removal of sensitive information in the troubleshooting tool in the Amazon ECS MCP Server (awslabs.ecs-mcp-server) before 0.1.36 mi… (CVE-2026-135614)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135614</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135614</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-212. Improper removal of sensitive information in the troubleshooting tool in the Amazon ECS MCP Server (awslabs.ecs-mcp-server) before 0.1.36 might allow a remote actor who can influence the agent&amp;#39;s input to obtain cleartext container environment variable values and secret references from ECS task definitions, which the server&amp;#39;s sensitive data setting is intended to redact, via prom…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: Marketplace and shared agents can capture a user&#39;s saved SMTP or database login (CVE-2026-130171)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130171</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130171</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:08 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-522. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.5 through 0.10.0, marketplace and shared agents can capture a user&amp;#39;s saved SMTP or database login. SendEmailBlock and SQLQueryBlock logged in with the running user&amp;#39;s saved SMTP or database credential to whatever server the graph&amp;#39;s author put…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: The OAuth provider endpoints check a calling application&#39;s client secret against a scrypt hash synchronously on the REST API event… (CVE-2026-129317)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129317</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129317</guid>
+      <pubDate>Tue, 24 Nov 2026 19:18:06 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.9) · CWE-400, CWE-770. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.41 through 0.11.1, the OAuth provider endpoints check a calling application&amp;#39;s client secret against a scrypt hash synchronously on the REST API event loop. Anyone who knows the client ID of an active confidential OAuth application ca…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AutoGPT: Organization and team billing-manager roles intended only for spend management are treated as ordinary members across workflow, run… (CVE-2026-129984)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129984</link>
@@ -260,220 +389,106 @@
       <description>&lt;p&gt;OpenAI and Cisco released Shirudo, an open-source tool that puts temporary protections on running Linux systems while their owners work on a patch. Shirudo is Japanese for “shield,” which is also what each protection is called: a small program that blocks the specific behavior a vulnerability depends on, with no restart needed. Testing and deploying a patch can still take days or weeks, and the vulnerable service sta…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer, SecurityWeek (IA), The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Exploiting Unauthorized Tool Invocation in the MegaCorp Office Assistant (Part 4)</title>
-      <link>https://infosecwriteups.com/inside-agentic-ai-exploiting-unauthorized-tool-invocation-in-the-megacorp-office-assistant-08b1f39a7582?source=rss----7b722bfd1b8d---4</link>
-      <guid isPermaLink="true">https://infosecwriteups.com/inside-agentic-ai-exploiting-unauthorized-tool-invocation-in-the-megacorp-office-assistant-08b1f39a7582?source=rss----7b722bfd1b8d---4</guid>
-      <pubDate>Tue, 24 Nov 2026 05:07:54 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM08 Hidden Context Exposure</category>
-      <description>&lt;p&gt;In the fourth part of this series, I move beyond direct prompt injection and explore security risks associated with tool usage in agentic AI systems. Using PromptTrace, I’ll examine an AI assistant equipped with multiple functions that allow it to interact with external services and retrieve employee information. Through The Helpful Tool challenge, I’ll demonstrate how prompt manipulation can lead an assistant to inv…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Review of the CompTIA SecAI+ Exam</title>
-      <link>https://infosecwriteups.com/comptia-secai-review-acc5bff2b890?source=rss----7b722bfd1b8d---4</link>
-      <guid isPermaLink="true">https://infosecwriteups.com/comptia-secai-review-acc5bff2b890?source=rss----7b722bfd1b8d---4</guid>
-      <pubDate>Tue, 24 Nov 2026 05:07:43 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Are Multiple Choice AI Exams worth it ? I passed the CompTIA SecAI+ recently, and since it’s still a pretty new cert, there aren’t a ton of reviews out there yet. So here’s mine: where I was coming from, why I took it, how I prepped, and whether I think it was worth it. The short version: it’s a solid intro to the language of AI security, but it’s not a technical deep dive. And that’s okay, as long as you know that g…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Intel Inside: How a Cracked JWT Key led to Full Account Takeover on Intel and CBSE’s AI Platform</title>
-      <link>https://infosecwriteups.com/intel-inside-how-a-cracked-jwt-key-led-to-full-account-takeover-on-intel-and-cbses-ai-platform-f06bb84ac1a2?source=rss----7b722bfd1b8d---4</link>
-      <guid isPermaLink="true">https://infosecwriteups.com/intel-inside-how-a-cracked-jwt-key-led-to-full-account-takeover-on-intel-and-cbses-ai-platform-f06bb84ac1a2?source=rss----7b722bfd1b8d---4</guid>
-      <pubDate>Tue, 24 Nov 2026 05:06:21 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;While taking part in Tinkerpreneur 2026, I spent some time on the AI Student Community ( aistudent.community ) , an AI learning platform built through an initiative by Intel and CBSE for students. Out of curiosity, I decided to test the login endpoint just to see how the authentication flow behaved. Right away, two things stood out: there was no rate limiting, and the server took noticeably longer to respond to some…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Evo Agentic Development Security and Evo Dependency Firewall Inside NVIDIA OpenShell</title>
-      <link>https://snyk.io/blog/secure-ai-coding-agents-nvidia-openshell/</link>
-      <guid isPermaLink="true">https://snyk.io/blog/secure-ai-coding-agents-nvidia-openshell/</guid>
-      <pubDate>Tue, 24 Nov 2026 04:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;See how Evo ADS and Dependency Firewall secure Claude Code in NVIDIA OpenShell, from screening agent skills and code to controlling package installs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Snyk&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>An incomplete IPv6 blocklist in AutoGPT&#39;s outbound SSRF protection allows authenticated users to reach local or private network services (CVE-2026-130178)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130178</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130178</guid>
-      <pubDate>Tue, 24 Nov 2026 02:17:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: SSRF</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-918. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1 through 0.8.4, an incomplete IPv6 blocklist in AutoGPT&amp;#39;s outbound SSRF protection allows authenticated users to reach local or private network services. Specifically, _is_ip_blocked and BLOCKED_IP_NETWORKS in autogpt_platform/backend/backend…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cisco and OpenAI pitch eBPF kernel plugins as the way to tame the patchpocalypse</title>
-      <link>https://www.theregister.com/security/2026/11/24/cisco-and-openai-pitch-ebpf-kernel-plugins-as-the-way-to-tame-the-patchpocalypse/5311795</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/24/cisco-and-openai-pitch-ebpf-kernel-plugins-as-the-way-to-tame-the-patchpocalypse/5311795</guid>
-      <pubDate>Tue, 24 Nov 2026 01:46:56 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;‘Shirudo’ project promises to whip up compensating controls in a hurry&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT: Chat and prompt text passed to the Claude Code CLI is pre-processed before reaching the model, bypassing AutoPilot&#39;s tool allow-lis… (CVE-2026-133448)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133448</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133448</guid>
-      <pubDate>Tue, 24 Nov 2026 01:17:23 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-73, CWE-77. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1 through 0.8.4, chat and prompt text passed to the Claude Code CLI is pre-processed before reaching the model, bypassing AutoPilot&amp;#39;s tool allow-list and PreToolUse hooks. In both AutoPilot&amp;#39;s Claude Agent SDK path and the graph orchestr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT: AutoPilot prices block calls using model-supplied input but executes them with the server-resolved credential (CVE-2026-132270)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132270</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132270</guid>
-      <pubDate>Tue, 24 Nov 2026 01:17:22 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-770, CWE-807. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1 through 0.8.4, AutoPilot prices block calls using model-supplied input but executes them with the server-resolved credential. Supplying a syntactically valid placeholder credential causes the price rule to evaluate to zero, skippin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>n8n: 2.48.3, and 3.2.2, the password reset link and role change operations do not protect the instance owner account from users with a custo… (CVE-2026-130167)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130167</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130167</guid>
-      <pubDate>Mon, 23 Nov 2026 23:17:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-863. n8n is an open source workflow automation platform. Prior to 2.47.6, 2.48.3, and 3.2.2, the password reset link and role change operations do not protect the instance owner account from users with a custom instance role. A user whose custom instance role includes user management permissions can obtain a password reset link for the owner and take over the owner account, or change…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT Platform ships a publicly known, hardcoded default JWT verification key in backend/.env.default and autogpt_platform/.env.default (CVE-2026-130169)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130169</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130169</guid>
-      <pubDate>Mon, 23 Nov 2026 23:17:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 10.0) · CWE-287, CWE-330, CWE-798. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.26 through 0.7.4, AutoGPT Platform ships a publicly known, hardcoded default JWT verification key in backend/.env.default and autogpt_platform/.env.default. Because HS256 is symmetric, anyone who knows the secret can forg…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Before 0.8.0, AutoGPT Platform ships a hardcoded default Fernet encryption key in backend/.env.default, which encrypts every user&#39;s OAuth to… (CVE-2026-132257)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132257</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132257</guid>
-      <pubDate>Mon, 23 Nov 2026 23:17:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-321, CWE-798. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From versions 0.6.23 and above, before 0.8.0, AutoGPT Platform ships a hardcoded default Fernet encryption key in backend/.env.default, which encrypts every user&amp;#39;s OAuth tokens, API keys, and integration credentials in the User.integrations column. A…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT: Nested tools invoked by OrchestratorBlock bypass the main execution queue and are charged only after succeeding, but post-run billi… (CVE-2026-133455)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133455</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133455</guid>
-      <pubDate>Mon, 23 Nov 2026 23:17:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-682, CWE-841. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.9.0, nested tools invoked by OrchestratorBlock bypass the main execution queue and are charged only after succeeding, but post-run billing still refunds a failed tool&amp;#39;s catalogue price as a presumed pre-flight charge. Any authenticated cu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>n8n: The invitation acceptance endpoint accepts inviter and invitee user IDs without a signed invitation token, allowing any preexisting mem… (CVE-2026-130166)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130166</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130166</guid>
-      <pubDate>Mon, 23 Nov 2026 23:17:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-287. n8n is an open source workflow automation platform. Prior to 1.123.90 and 2.14.0, the invitation acceptance endpoint accepts inviter and invitee user IDs without a signed invitation token, allowing any preexisting member to take over a pending new user account. A member with permission to list users can read the ID of a pending account and set its password without authentication,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Incorrect authorization in Azure Machine Learning allows an unauthorized attacker to disclose information over a network. (CVE-2026-81962)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-81962</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-81962</guid>
-      <pubDate>Mon, 23 Nov 2026 22:23:40 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-862. Incorrect authorization in Azure Machine Learning allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network. (CVE-2026-69437)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-69437</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-69437</guid>
-      <pubDate>Mon, 23 Nov 2026 22:21:30 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-862. Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges over a network. (CVE-2026-50691)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-50691</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-50691</guid>
-      <pubDate>Mon, 23 Nov 2026 22:20:16 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.9) · CWE-285. Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network. (CVE-2026-118285)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-118285</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-118285</guid>
-      <pubDate>Mon, 23 Nov 2026 22:19:30 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.6) · CWE-918. Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated assistant user to permanently delete… (CVE-2026-115296)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-115296</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-115296</guid>
-      <pubDate>Mon, 23 Nov 2026 22:19:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-862. Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated assistant user to permanently delete a shared or global conversation owned by another user in the same space. The individual-delete path can treat read access to a shared conversation as permission to delete it without checking ownership. The deleted conversation history is los…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hermes Agent: When Bot Desktop is hosted inside a non-local terminal backend, the agent process reads a backend-writable screen environment… (CVE-2026-130164)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130164</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130164</guid>
-      <pubDate>Mon, 23 Nov 2026 21:16:56 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-15, CWE-426. Hermes Agent is an open-source autonomous AI agent built by Nous Research for running tool-using workflows across CLI, desktop, and messaging interfaces. From 0.21.6 to 0.23.1, when Bot Desktop is hosted inside a non-local terminal backend, the agent process reads a backend-writable screen environment file without validating keys or values and merges its entries into the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated user with access to the assistant to… (CVE-2026-115291)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-115291</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-115291</guid>
-      <pubDate>Mon, 23 Nov 2026 21:16:52 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-862. Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated user with access to the assistant to delete other users&amp;#39; conversations in the same space. The delete-all operation can issue a query without an ownership filter using the assistant&amp;#39;s internal Elasticsearch client. A user can consequently delete conversation history that they do…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>sdcb Chats 1.10.0 before 1.17.1 contains an incorrect authorization vulnerability in GetAssignedUserDetails that allows assigned non-admin u… (CVE-2026-135432)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135432</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135432</guid>
-      <pubDate>Mon, 23 Nov 2026 18:17:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-863. sdcb Chats 1.10.0 before 1.17.1 contains an incorrect authorization vulnerability in GetAssignedUserDetails that allows assigned non-admin users to read other users&amp;#39; per-user MCP headers. Attackers can request the assigned-user-details endpoint to obtain bearer tokens in CustomHeaders and impersonate other users against the downstream MCP server.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pomerium from 0.30.0 before 0.34.0 contains an authentication bypass vulnerability in the MCP token endpoint that skips client secret verifi… (CVE-2026-135300)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135300</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135300</guid>
-      <pubDate>Mon, 23 Nov 2026 17:17:54 +0000</pubDate>
+      <title>ZDI-26-1067: (0Day) Bytebase DBHub MCP Incorrect Authorization Authentication Bypass Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1067/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1067/</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
       <category>Avisos</category>
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.1) · CWE-287. Pomerium from 0.30.0 before 0.34.0 contains an authentication bypass vulnerability in the MCP token endpoint that skips client secret verification for client_secret_basic clients. Attackers holding an intercepted authorization code or refresh token can redeem it at /.pomerium/mcp/token with any secret to obtain the victim&amp;#39;s access tokens.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to bypass authentication on affected installations of Bytebase DBHub. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-136441.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
-      <title>LiteLLM Proxy 1.62.4 before 1.84.0 contains a callback injection vulnerability that allows authenticated API key holders to register process… (CVE-2026-135287)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135287</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135287</guid>
-      <pubDate>Mon, 23 Nov 2026 17:17:52 +0000</pubDate>
+      <title>ZDI-26-1071: llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1071/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1071/</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
       <category>Avisos</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-15. LiteLLM Proxy 1.62.4 before 1.84.0 contains a callback injection vulnerability that allows authenticated API key holders to register process-wide logging callbacks by supplying callbacks fields in request bodies. Attackers can name an unenabled observability integration such as langsmith or langfuse to leak all users&amp;#39; prompts and responses, or suppress operator logging via litell…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-131828.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZDI-26-1072: llama.cpp GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1072/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1072/</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to create a denial-of-service condition on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 5.5. The following CVEs are assigned: CVE-2026-131830.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZDI-26-1073: llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1073/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1073/</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to cause a denial of service on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 5.5. The following CVEs are assigned: CVE-2026-131831.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZDI-26-1074: llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1074/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1074/</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must load a malicious model file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-131832.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZDI-26-1075: llama.cpp GGUF File Parsing set_swa_pattern Heap-based Buffer Overflow Remote Code Execution Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1075/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1075/</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-131833.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZDI-26-1076: llama.cpp Multimodal GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1076/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1076/</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-131834.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZDI-26-1077: llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1077/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1077/</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must load a malicious model file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-131835.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZDI-26-1078: llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1078/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1078/</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must load a malicious model file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-131836.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZDI-26-1079: llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1079/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1079/</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.1. The following CVEs are assigned: CVE-2026-131837.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

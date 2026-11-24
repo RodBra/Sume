@@ -1064,3 +1064,11 @@
 {"id":"7bd9e92415181764","discovered":"2026-11-13T23:00:00Z","group":"barracuda","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
 {"id":"5093e5564ea36a1d","discovered":"2026-11-11T23:00:00Z","group":"barracuda","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
 {"id":"7a6f7329b7bf2f69","discovered":"2026-11-07T23:00:00Z","group":"barracuda","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"0e1b6b7c6c719f80","discovered":"2026-11-24T19:18:30Z","group":"play","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-24"}
+{"id":"099dea5a6b8cbc28","discovered":"2026-11-24T19:18:29Z","group":"play","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"683c2f9d346285a5","discovered":"2026-11-24T19:18:28Z","group":"play","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"5fc5cbd15a5deb32","discovered":"2026-11-24T19:18:27Z","group":"play","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"bcb7f6c81457215f","discovered":"2026-11-24T19:18:26Z","group":"play","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"050e255ae4bdffcd","discovered":"2026-11-24T19:18:08Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"87097366178574f4","discovered":"2026-11-24T19:18:07Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"4f667eb9640bddc7","discovered":"2026-11-24T19:18:06Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
