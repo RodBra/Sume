@@ -1653,10 +1653,129 @@
     view.appendChild(catalog);
   }
 
-  // Conteúdo "Sobre nós" — copy PT-BR (identidade). EN/ES caem no PT até serem traduzidos (ver backlog Pilar 1.5).
+  // Conteúdo "Sobre nós" por idioma (identidade). EN/ES com fallback no PT, igual OWASP_DEFS.
+  var ABOUT = {
+    'pt-BR': {
+      kicker: 'Quem somos',
+      title: 'Inteligência de segurança para a era da IA — em português.',
+      lead: ['A Sumé Security HUB é uma plataforma independente e de código aberto que coleta, classifica e analisa, todos os dias, o que acontece em segurança de inteligência artificial. Nossa meta é ser a ', { b: 'primeira fonte que um profissional de cibersegurança consulta quando tem uma dúvida sobre IA' }, ' — com a profundidade técnica do ecossistema global e a lente que falta nele: a do Brasil e da América Latina, em português claro.'],
+      position: ['Não competimos com OWASP, NIST ou MITRE. ', { b: 'Operamos a taxonomia deles sobre dados reais' }, ', com rigor, transparência e memória — para transformar o fluxo de notícias e CVEs em referência consultável.'],
+      statsAria: 'Números da plataforma',
+      stat: {
+        s1: ['incidentes catalogados', 'classificados por risco OWASP LLM'],
+        s2: ['riscos OWASP cobertos', 'com evidências reais tagueadas'],
+        s3: ['fontes monitoradas', 'ativas no último ciclo'],
+        s4val: 'de hora em hora', s4label: 'cadência da coleta', s4sub: 'último ciclo ', s4fallback: 'coletor próprio em Go'
+      },
+      method: {
+        eyebrow: 'Metodologia & transparência', title: 'Como a Sumé funciona',
+        intro: 'Processo aberto, automatizado e auditável — e honesto sobre os próprios limites.',
+        items: [
+          { t: 'Coleta aberta e automatizada', parts: ['Cerca de 40 fontes — veículos, labs de pesquisa ofensiva, feeds de CVE/aviso (NVD, OSV, KEV) e o arXiv — varridas de hora em hora por um coletor próprio em Go. Deduplicação, agrupamento de histórias repetidas e ', { link: '#fontes', label: 'feed RSS próprio' }, '.'] },
+          { t: 'Classificação pela taxonomia da indústria', parts: ['Cada notícia e incidente recebe o risco correspondente do ', { b: 'OWASP Top 10 for LLM Apps (edição 2026)' }, ' — a mesma linguagem que a indústria usa. Veja a ', { link: '#referencia', label: 'base de referência' }, ' com os 10 riscos e as evidências reais que taguamos.'] },
+          { t: 'Destaque por IA local, nunca na nuvem', body: 'Um modelo de linguagem roda 100% na máquina (apenas loopback) para ajudar a ordenar a capa pela relevância de segurança. Nenhum dado sai daqui, o endpoint nunca é exposto e o texto gerado pelo modelo jamais é publicado.' },
+          { t: 'Memória que só cresce', body: 'Mantemos um histórico mensal versionado, com ids estáveis, desde setembro de 2026. É isso que permite medir tendência — quais riscos avançam, quais grupos de ameaça aceleram — em vez de só reagir à manchete do dia.' },
+          { t: 'Honestidade dos números', body: 'Publicamos a precisão medida dos nossos classificadores e marcamos claramente o que é estimativa automática (por exemplo, setor e país de vítimas de ransomware). Erramos às vezes; quando erramos, dizemos — porque autoridade se constrói com transparência, não com certeza fingida.' }
+        ]
+      },
+      principles: {
+        eyebrow: 'Princípios & ética', title: 'No que nos apoiamos',
+        cards: [
+          ['Escopo autorizado', 'Só se ataca o que é próprio ou explicitamente autorizado — com escopo documentado antes de qualquer teste. Segurança ofensiva com ética, não oportunismo.'],
+          ['Taxonomia séria', 'Todo achado é classificado por OWASP Top 10 for LLM Apps, MITRE ATLAS e CVE/CWE. Padrões reconhecidos, não rótulos caseiros.'],
+          ['Código aberto', 'Coletor, site e metodologia são auditáveis (licença MIT). Qualquer um pode conferir como a informação é produzida.'],
+          ['Lente PT-BR / LATAM', 'Priorizamos o que afeta o Brasil e a região, em português direto — o recorte que os agregadores globais não dão.']
+        ]
+      },
+      who: {
+        title: 'Um projeto independente',
+        para: ['A Sumé Security HUB é mantida de forma independente, sem vínculo com os fornecedores que cobrimos. O nome vem de ', { b: 'Sumé' }, ', a divindade tupi-guarani da sabedoria e do ensino; o ', { b: 'Cruzeiro do Sul' }, ' no símbolo é a constelação que orienta quem navega no Sul — exatamente o que queremos ser para quem navega a segurança de IA por aqui.'],
+        ctas: ['Ler a edição de hoje', 'Explorar a base de referência', 'Assinar o RSS']
+      }
+    },
+    'en': {
+      kicker: 'Who we are',
+      title: 'Security intelligence for the AI era — with a Latin American lens.',
+      lead: ['Sumé Security HUB is an independent, open-source platform that collects, classifies and analyzes what happens in AI security — every day. Our goal is to be the ', { b: 'first source a cybersecurity professional turns to when they have a question about AI' }, ' — with the technical depth of the global ecosystem and the lens it lacks: that of Brazil and Latin America, in plain language.'],
+      position: ["We don't compete with OWASP, NIST or MITRE. ", { b: 'We operate their taxonomy over real-world data' }, ', with rigor, transparency and memory — turning the stream of news and CVEs into a reference you can consult.'],
+      statsAria: 'Platform numbers',
+      stat: {
+        s1: ['catalogued incidents', 'classified by OWASP LLM risk'],
+        s2: ['OWASP risks covered', 'with real tagged evidence'],
+        s3: ['sources monitored', 'active in the latest cycle'],
+        s4val: 'every hour', s4label: 'collection cadence', s4sub: 'latest cycle ', s4fallback: 'our own collector in Go'
+      },
+      method: {
+        eyebrow: 'Methodology & transparency', title: 'How Sumé works',
+        intro: 'An open, automated and auditable process — and honest about its own limits.',
+        items: [
+          { t: 'Open, automated collection', parts: ['Around 40 sources — outlets, offensive-research labs, CVE/advisory feeds (NVD, OSV, KEV) and arXiv — swept every hour by our own collector written in Go. Deduplication, grouping of repeated stories and our ', { link: '#fontes', label: 'own RSS feed' }, '.'] },
+          { t: 'Classified by the industry taxonomy', parts: ['Every news item and incident is tagged with the matching risk from the ', { b: 'OWASP Top 10 for LLM Apps (2026 edition)' }, ' — the same language the industry uses. See the ', { link: '#referencia', label: 'reference base' }, ' with the 10 risks and the real evidence we tag.'] },
+          { t: 'Ranking by local AI, never the cloud', body: "A language model runs entirely on the machine (loopback only) to help rank the front page by security relevance. No data leaves here, the endpoint is never exposed and the model's generated text is never published." },
+          { t: 'Memory that only grows', body: "We keep a versioned monthly history, with stable ids, since September 2026. That's what lets us measure trends — which risks are rising, which threat groups are accelerating — instead of just reacting to the day's headline." },
+          { t: 'Honesty about the numbers', body: 'We publish the measured accuracy of our classifiers and clearly mark what is an automatic estimate (for example, the sector and country of ransomware victims). We get it wrong sometimes; when we do, we say so — because authority is built on transparency, not on feigned certainty.' }
+        ]
+      },
+      principles: {
+        eyebrow: 'Principles & ethics', title: 'What we stand on',
+        cards: [
+          ['Authorized scope', 'We only test what is ours or explicitly authorized — with scope documented before any probe. Offensive security with ethics, not opportunism.'],
+          ['Serious taxonomy', 'Every finding is classified by OWASP Top 10 for LLM Apps, MITRE ATLAS and CVE/CWE. Recognized standards, not homemade labels.'],
+          ['Open source', 'Collector, site and methodology are auditable (MIT license). Anyone can check how the information is produced.'],
+          ['Brazil / LATAM lens', "We prioritize what affects Brazil and the region, in direct language — the angle global aggregators don't offer."]
+        ]
+      },
+      who: {
+        title: 'An independent project',
+        para: ['Sumé Security HUB is maintained independently, with no ties to the vendors we cover. The name comes from ', { b: 'Sumé' }, ', the Tupi-Guarani deity of wisdom and teaching; the ', { b: 'Southern Cross' }, ' in the mark is the constellation that guides those who navigate the South — exactly what we want to be for those navigating AI security here.'],
+        ctas: ["Read today's edition", 'Explore the reference base', 'Subscribe to the RSS']
+      }
+    },
+    'es': {
+      kicker: 'Quiénes somos',
+      title: 'Inteligencia de seguridad para la era de la IA — con mirada latinoamericana.',
+      lead: ['Sumé Security HUB es una plataforma independiente y de código abierto que recopila, clasifica y analiza, todos los días, lo que ocurre en seguridad de inteligencia artificial. Nuestra meta es ser la ', { b: 'primera fuente que un profesional de ciberseguridad consulta cuando tiene una duda sobre IA' }, ' — con la profundidad técnica del ecosistema global y la mirada que le falta: la de Brasil y América Latina, en lenguaje claro.'],
+      position: ['No competimos con OWASP, NIST ni MITRE. ', { b: 'Operamos su taxonomía sobre datos reales' }, ', con rigor, transparencia y memoria — para convertir el flujo de noticias y CVE en una referencia consultable.'],
+      statsAria: 'Números de la plataforma',
+      stat: {
+        s1: ['incidentes catalogados', 'clasificados por riesgo OWASP LLM'],
+        s2: ['riesgos OWASP cubiertos', 'con evidencias reales etiquetadas'],
+        s3: ['fuentes monitoreadas', 'activas en el último ciclo'],
+        s4val: 'cada hora', s4label: 'cadencia de la recolección', s4sub: 'último ciclo ', s4fallback: 'colector propio en Go'
+      },
+      method: {
+        eyebrow: 'Metodología y transparencia', title: 'Cómo funciona Sumé',
+        intro: 'Un proceso abierto, automatizado y auditable — y honesto sobre sus propios límites.',
+        items: [
+          { t: 'Recolección abierta y automatizada', parts: ['Cerca de 40 fuentes — medios, labs de investigación ofensiva, feeds de CVE/aviso (NVD, OSV, KEV) y arXiv — recorridas cada hora por un colector propio en Go. Deduplicación, agrupación de historias repetidas y ', { link: '#fontes', label: 'feed RSS propio' }, '.'] },
+          { t: 'Clasificación con la taxonomía de la industria', parts: ['Cada noticia e incidente recibe el riesgo correspondiente del ', { b: 'OWASP Top 10 for LLM Apps (edición 2026)' }, ' — el mismo lenguaje que usa la industria. Mira la ', { link: '#referencia', label: 'base de referencia' }, ' con los 10 riesgos y las evidencias reales que etiquetamos.'] },
+          { t: 'Destacado por IA local, nunca en la nube', body: 'Un modelo de lenguaje corre 100% en la máquina (solo loopback) para ayudar a ordenar la portada por relevancia de seguridad. Ningún dato sale de aquí, el endpoint nunca se expone y el texto generado por el modelo jamás se publica.' },
+          { t: 'Memoria que solo crece', body: 'Mantenemos un histórico mensual versionado, con ids estables, desde septiembre de 2026. Eso es lo que permite medir tendencias — qué riesgos avanzan, qué grupos de amenaza se aceleran — en vez de solo reaccionar al titular del día.' },
+          { t: 'Honestidad con los números', body: 'Publicamos la precisión medida de nuestros clasificadores y marcamos claramente lo que es una estimación automática (por ejemplo, el sector y el país de las víctimas de ransomware). A veces nos equivocamos; cuando lo hacemos, lo decimos — porque la autoridad se construye con transparencia, no con certeza fingida.' }
+        ]
+      },
+      principles: {
+        eyebrow: 'Principios y ética', title: 'En qué nos apoyamos',
+        cards: [
+          ['Alcance autorizado', 'Solo se ataca lo que es propio o está explícitamente autorizado — con alcance documentado antes de cualquier prueba. Seguridad ofensiva con ética, no oportunismo.'],
+          ['Taxonomía seria', 'Todo hallazgo se clasifica por OWASP Top 10 for LLM Apps, MITRE ATLAS y CVE/CWE. Estándares reconocidos, no etiquetas caseras.'],
+          ['Código abierto', 'Colector, sitio y metodología son auditables (licencia MIT). Cualquiera puede verificar cómo se produce la información.'],
+          ['Mirada Brasil / LATAM', 'Priorizamos lo que afecta a Brasil y la región, en lenguaje directo — el enfoque que los agregadores globales no dan.']
+        ]
+      },
+      who: {
+        title: 'Un proyecto independiente',
+        para: ['Sumé Security HUB se mantiene de forma independiente, sin vínculo con los proveedores que cubrimos. El nombre viene de ', { b: 'Sumé' }, ', la divinidad tupí-guaraní de la sabiduría y la enseñanza; la ', { b: 'Cruz del Sur' }, ' en el símbolo es la constelación que orienta a quien navega el Sur — exactamente lo que queremos ser para quien navega la seguridad de IA por aquí.'],
+        ctas: ['Leer la edición de hoy', 'Explorar la base de referencia', 'Suscribirse al RSS']
+      }
+    }
+  };
+  function aboutContent() { return ABOUT[currentLanguage] || ABOUT['pt-BR']; }
+
   function renderSobre() {
     var view = document.getElementById('view-sobre');
     view.textContent = '';
+    var C = aboutContent();
 
     // números vivos (derivados dos dados carregados — nada hardcodado)
     var incidents = 0, risksTotal = 0, risksActive = 0;
@@ -1678,23 +1797,24 @@
     var gen = (NEWS && NEWS.generated) || (REF && REF.generated) || null;
 
     function intLink(href, label) {
-      return h('a', { href: href, class: 'ab-inlink', onclick: function () { /* roteamento via hashchange */ }, text: label });
+      return h('a', { href: href, class: 'ab-inlink', text: label });
+    }
+    // segmentos de texto: string | {b:'...'} (negrito) | {link,label} (link interno)
+    function seg(parts) {
+      return parts.map(function (p) {
+        if (typeof p === 'string') return p;
+        if (p.b != null) return h('b', { text: p.b });
+        if (p.link != null) return intLink(p.link, p.label);
+        return null;
+      });
     }
 
     // 1 — Missão & visão (hero)
     var hero = h('header', { class: 'ab-hero' },
-      h('span', { class: 'ab-kicker', text: 'Quem somos' }),
-      h('h1', { class: 'ab-title', text: 'Inteligência de segurança para a era da IA — em português.' }),
-      h('p', { class: 'ab-lead' },
-        'A Sumé Security HUB é uma plataforma independente e de código aberto que coleta, classifica e analisa, todos os dias, o que acontece em segurança de inteligência artificial. Nossa meta é ser a ',
-        h('b', { text: 'primeira fonte que um profissional de cibersegurança consulta quando tem uma dúvida sobre IA' }),
-        ' — com a profundidade técnica do ecossistema global e a lente que falta nele: a do Brasil e da América Latina, em português claro.'
-      ),
-      h('p', { class: 'ab-position' },
-        'Não competimos com OWASP, NIST ou MITRE. ',
-        h('b', { text: 'Operamos a taxonomia deles sobre dados reais' }),
-        ', com rigor, transparência e memória — para transformar o fluxo de notícias e CVEs em referência consultável.'
-      )
+      h('span', { class: 'ab-kicker', text: C.kicker }),
+      h('h1', { class: 'ab-title', text: C.title }),
+      h('p', { class: 'ab-lead' }, seg(C.lead)),
+      h('p', { class: 'ab-position' }, seg(C.position))
     );
 
     // 2 — Números vivos (credibilidade honesta)
@@ -1704,11 +1824,11 @@
         h('div', { class: 'ab-stat-label', text: label }),
         sub ? h('div', { class: 'ab-stat-sub', text: sub }) : null);
     }
-    var stats = h('div', { class: 'ab-stats', role: 'region', 'aria-label': 'Números da plataforma' },
-      stat(incidents ? nf(incidents) : '—', 'incidentes catalogados', 'classificados por risco OWASP LLM'),
-      stat(risksTotal ? risksActive + ' / ' + risksTotal : '10', 'riscos OWASP cobertos', 'com evidências reais tagueadas'),
-      stat(srcTotal ? nf(srcActive) + ' / ' + srcTotal : '~40', 'fontes monitoradas', 'ativas no último ciclo'),
-      stat('de hora em hora', 'cadência da coleta', gen ? 'último ciclo ' + ago(gen) : 'coletor próprio em Go')
+    var stats = h('div', { class: 'ab-stats', role: 'region', 'aria-label': C.statsAria },
+      stat(incidents ? nf(incidents) : '—', C.stat.s1[0], C.stat.s1[1]),
+      stat(risksTotal ? risksActive + ' / ' + risksTotal : '10', C.stat.s2[0], C.stat.s2[1]),
+      stat(srcTotal ? nf(srcActive) + ' / ' + srcTotal : '~40', C.stat.s3[0], C.stat.s3[1]),
+      stat(C.stat.s4val, C.stat.s4label, gen ? C.stat.s4sub + ago(gen) : C.stat.s4fallback)
     );
 
     // 3 — Metodologia & transparência
@@ -1719,22 +1839,13 @@
     }
     var method = h('section', { class: 'ab-section ab-method' },
       h('div', { class: 'ab-section-head' },
-        h('span', { class: 'ab-eyebrow', text: 'Metodologia & transparência' }),
-        h('h2', { class: 'ab-section-title', text: 'Como a Sumé funciona' }),
-        h('p', { class: 'ab-section-intro', text: 'Processo aberto, automatizado e auditável — e honesto sobre os próprios limites.' })
+        h('span', { class: 'ab-eyebrow', text: C.method.eyebrow }),
+        h('h2', { class: 'ab-section-title', text: C.method.title }),
+        h('p', { class: 'ab-section-intro', text: C.method.intro })
       ),
-      h('ul', { class: 'ab-items' },
-        item('Coleta aberta e automatizada',
-          ['Cerca de 40 fontes — veículos, labs de pesquisa ofensiva, feeds de CVE/aviso (NVD, OSV, KEV) e o arXiv — varridas de hora em hora por um coletor próprio em Go. Deduplicação, agrupamento de histórias repetidas e ', intLink('#fontes', 'feed RSS próprio'), '.']),
-        item('Classificação pela taxonomia da indústria',
-          ['Cada notícia e incidente recebe o risco correspondente do ', h('b', { text: 'OWASP Top 10 for LLM Apps (edição 2026)' }), ' — a mesma linguagem que a indústria usa. Veja a ', intLink('#referencia', 'base de referência'), ' com os 10 riscos e as evidências reais que taguamos.']),
-        item('Destaque por IA local, nunca na nuvem',
-          'Um modelo de linguagem roda 100% na máquina (apenas loopback) para ajudar a ordenar a capa pela relevância de segurança. Nenhum dado sai daqui, o endpoint nunca é exposto e o texto gerado pelo modelo jamais é publicado.'),
-        item('Memória que só cresce',
-          'Mantemos um histórico mensal versionado, com ids estáveis, desde setembro de 2026. É isso que permite medir tendência — quais riscos avançam, quais grupos de ameaça aceleram — em vez de só reagir à manchete do dia.'),
-        item('Honestidade dos números',
-          'Publicamos a precisão medida dos nossos classificadores e marcamos claramente o que é estimativa automática (por exemplo, setor e país de vítimas de ransomware). Erramos às vezes; quando erramos, dizemos — porque autoridade se constrói com transparência, não com certeza fingida.')
-      )
+      h('ul', { class: 'ab-items' }, C.method.items.map(function (it) {
+        return item(it.t, it.parts ? seg(it.parts) : it.body);
+      }))
     );
 
     // 4 — Princípios & ética
@@ -1745,15 +1856,12 @@
     }
     var principles = h('section', { class: 'ab-section ab-principles-sec' },
       h('div', { class: 'ab-section-head' },
-        h('span', { class: 'ab-eyebrow', text: 'Princípios & ética' }),
-        h('h2', { class: 'ab-section-title', text: 'No que nos apoiamos' })
+        h('span', { class: 'ab-eyebrow', text: C.principles.eyebrow }),
+        h('h2', { class: 'ab-section-title', text: C.principles.title })
       ),
-      h('div', { class: 'ab-principles' },
-        principle('Escopo autorizado', 'Só se ataca o que é próprio ou explicitamente autorizado — com escopo documentado antes de qualquer teste. Segurança ofensiva com ética, não oportunismo.'),
-        principle('Taxonomia séria', 'Todo achado é classificado por OWASP Top 10 for LLM Apps, MITRE ATLAS e CVE/CWE. Padrões reconhecidos, não rótulos caseiros.'),
-        principle('Código aberto', 'Coletor, site e metodologia são auditáveis (licença MIT). Qualquer um pode conferir como a informação é produzida.'),
-        principle('Lente PT-BR / LATAM', 'Priorizamos o que afeta o Brasil e a região, em português direto — o recorte que os agregadores globais não dão.')
-      )
+      h('div', { class: 'ab-principles' }, C.principles.cards.map(function (c) {
+        return principle(c[0], c[1]);
+      }))
     );
 
     // 5 — Quem somos
@@ -1761,15 +1869,15 @@
       h('div', { class: 'ab-who-mark', 'aria-hidden': 'true' },
         h('img', { src: 'assets/logo.svg', alt: '', width: '48', height: '48' })),
       h('div', { class: 'ab-who-body' },
-        h('span', { class: 'ab-eyebrow', text: 'Quem somos' }),
-        h('h2', { class: 'ab-section-title', text: 'Um projeto independente' }),
-        h('p', null, 'A Sumé Security HUB é mantida de forma independente, sem vínculo com os fornecedores que cobrimos. O nome vem de ', h('b', { text: 'Sumé' }), ', a divindade tupi-guarani da sabedoria e do ensino; o ', h('b', { text: 'Cruzeiro do Sul' }), ' no símbolo é a constelação que orienta quem navega no Sul — exatamente o que queremos ser para quem navega a segurança de IA por aqui.'),
+        h('span', { class: 'ab-eyebrow', text: C.kicker }),
+        h('h2', { class: 'ab-section-title', text: C.who.title }),
+        h('p', null, seg(C.who.para)),
         h('p', { class: 'ab-cta' },
-          intLink('#newsletter', 'Ler a edição de hoje'),
+          intLink('#newsletter', C.who.ctas[0]),
           h('span', { class: 'ab-cta-sep', 'aria-hidden': 'true', text: '·' }),
-          intLink('#referencia', 'Explorar a base de referência'),
+          intLink('#referencia', C.who.ctas[1]),
           h('span', { class: 'ab-cta-sep', 'aria-hidden': 'true', text: '·' }),
-          h('a', { class: 'ab-inlink', href: 'data/feed.xml', type: 'application/rss+xml', rel: 'alternate', text: 'Assinar o RSS' })
+          h('a', { class: 'ab-inlink', href: 'data/feed.xml', type: 'application/rss+xml', rel: 'alternate', text: C.who.ctas[2] })
         )
       )
     );
