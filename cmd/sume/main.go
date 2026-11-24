@@ -27,6 +27,7 @@ import (
 	"github.com/RodBra/Sume/internal/text"
 	"github.com/RodBra/Sume/internal/threats"
 	"github.com/RodBra/Sume/internal/toolsdb"
+	"github.com/RodBra/Sume/internal/underground"
 	"github.com/RodBra/Sume/internal/vulndb"
 )
 
@@ -65,6 +66,11 @@ func main() {
 			fmt.Fprintln(os.Stderr, "erro:", err)
 			os.Exit(1)
 		}
+	case "underground":
+		if err := cmdUnderground(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "erro:", err)
+			os.Exit(1)
+		}
 	case "run":
 		if err := cmdRun(os.Args[2:]); err != nil {
 			fmt.Fprintln(os.Stderr, "erro:", err)
@@ -88,6 +94,7 @@ func usage() {
 	fmt.Fprintln(os.Stderr, "     sume owasp [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume vulns [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume tools [-site dir] [-history dir]")
+	fmt.Fprintln(os.Stderr, "     sume underground [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume run [-root dir] [-commit] [-branch main] [-skip-news] [-skip-threats] [-skip-history] [-log arquivo]")
 	os.Exit(2)
 }
@@ -266,6 +273,22 @@ func cmdTools(args []string) error {
 		return err
 	}
 	fmt.Printf("Avanços de IA para segurança: site/data/tools.js (%d ferramentas no catálogo)\n", n)
+	return nil
+}
+
+func cmdUnderground(args []string) error {
+	fs := flag.NewFlagSet("underground", flag.ExitOnError)
+	site := fs.String("site", "site", "pasta do site (grava data/underground.js)")
+	hist := fs.String("history", "history", "pasta do histórico (lê news/*.jsonl p/ cruzamento)")
+	fs.Parse(args)
+	n, err := underground.Run(underground.Options{
+		HistoryDir: *hist, SiteDir: *site, Now: time.Now(),
+		Logf: func(f string, a ...any) { fmt.Printf(f+"\n", a...) },
+	})
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Sinais underground: site/data/underground.js (%d sinais)\n", n)
 	return nil
 }
 
