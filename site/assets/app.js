@@ -11,6 +11,7 @@
   var REF  = window.HUB_OWASP || null;   // referência OWASP LLM (internal/owaspref → data/owasp.js)
   var VULNS = window.HUB_VULNS || null;  // base de vulns de tooling de IA (internal/vulndb → data/vulns.js)
   var TOOLS = window.HUB_TOOLS || null;  // avanços de IA p/ segurança + catálogo (internal/toolsdb → data/tools.js)
+  var UND = window.HUB_UNDERGROUND || null; // sinais underground c/ confiança (internal/underground → data/underground.js)
 
   // definições autoritativas por risco OWASP LLM 2026. Conteúdo: PT agora; EN/ES caem no PT até serem traduzidas.
   var OWASP_DEFS = {
@@ -1209,6 +1210,80 @@
 
       updateRecent();
     }
+
+    renderUnderground(view);
+  }
+
+  // ----- Sinais underground (Telegram público, cruzados com o histórico/rastreador) -----
+  function undConfLabel(c) {
+    return c === 'confirmado' ? t('ug_conf_confirmado')
+      : c === 'corroborado' ? t('ug_conf_corroborado')
+      : t('ug_conf_nao_confirmado');
+  }
+  function undRefText(r) {
+    if (r.kind === 'tracker') return t('ug_ref_tracker');
+    if (r.source === 'canal de ator') return t('ug_ref_actor');
+    return (r.source || t('ug_ref_mainstream'));
+  }
+  function undItem(sig) {
+    var head = h('div', { class: 'ug-head' },
+      h('span', { class: 'ug-badge conf-' + sig.confidence, text: undConfLabel(sig.confidence) }),
+      sig.date ? h('span', { class: 'ug-date', text: fmtDate(sig.date, { day: '2-digit', month: '2-digit', year: '2-digit' }) }) : null,
+      h('span', { class: 'ug-src' }, '@', link('https://t.me/' + sig.source, sig.source, 'ug-src-link'))
+    );
+    var claim = h('p', { class: 'ug-claim' }, sig.link ? link(sig.link, sig.title, 'ug-claim-link') : sig.title);
+    var refs = null;
+    if (sig.corroboration && sig.corroboration.length) {
+      refs = h('div', { class: 'ug-refs' },
+        h('span', { class: 'ug-refs-label', text: t('ug_corroboration') }),
+        sig.corroboration.map(function (r, i) {
+          var txt = undRefText(r);
+          var node = (r.link && r.title) ? link(r.link, txt, 'ug-ref-link') : h('span', { class: 'ug-ref', text: txt });
+          return h('span', { class: 'ug-ref-wrap' }, i > 0 ? h('span', { class: 'ug-ref-sep', text: ' · ' }) : null, node);
+        })
+      );
+    }
+    return h('article', { class: 'ug-item conf-' + sig.confidence }, head, claim, refs);
+  }
+  function renderUnderground(view) {
+    if (!UND || !UND.signals || !UND.signals.length) return;
+    var sigs = UND.signals;
+    var strong = sigs.filter(function (s) { return s.confidence !== 'nao_confirmado'; });
+    var weak = sigs.filter(function (s) { return s.confidence === 'nao_confirmado'; });
+
+    var sec = h('section', { class: 'section ug', id: 'sec-underground' });
+    sec.appendChild(h('div', { class: 'section-title' },
+      h('h2', { text: t('ug_h') }),
+      h('span', { class: 'muted', text: UND.generated ? (t('updated_label') + ' ' + ago(UND.generated)) : t('ug_sub_short') })
+    ));
+    sec.appendChild(h('p', { class: 'ug-note', text: t('ug_note') }));
+
+    // legenda de confiança
+    sec.appendChild(h('div', { class: 'ug-legend' },
+      h('span', { class: 'ug-badge conf-confirmado', text: t('ug_conf_confirmado') }), h('span', { class: 'ug-legend-x', text: t('ug_legend_confirmed') }),
+      h('span', { class: 'ug-badge conf-corroborado', text: t('ug_conf_corroborado') }), h('span', { class: 'ug-legend-x', text: t('ug_legend_corrob') }),
+      h('span', { class: 'ug-badge conf-nao_confirmado', text: t('ug_conf_nao_confirmado') }), h('span', { class: 'ug-legend-x', text: t('ug_legend_unconf') })
+    ));
+
+    var list = h('div', { class: 'ug-list' });
+    if (strong.length) {
+      strong.forEach(function (s) { list.appendChild(undItem(s)); });
+    } else {
+      list.appendChild(h('p', { class: 'note', text: t('ug_none_corrob') }));
+    }
+    sec.appendChild(list);
+
+    if (weak.length) {
+      var weakList = h('div', { class: 'ug-list' });
+      weak.forEach(function (s) { weakList.appendChild(undItem(s)); });
+      var det = h('details', { class: 'more ug-weak' },
+        h('summary', { text: t('ug_show_unconf').replace('{n}', weak.length) }),
+        weakList
+      );
+      sec.appendChild(det);
+    }
+
+    view.appendChild(sec);
   }
 
   function kpi(label, value, sub) {

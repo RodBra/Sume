@@ -107,6 +107,49 @@
 #view-ameacas .apt-filter-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 #view-ameacas .apt-filter-btn .n { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .72rem; }
 
+/* ---- Sinais underground (Telegram público, com selo de confiança) ---- */
+#view-ameacas .ug-note {
+  font-size: .86rem; line-height: 1.5; color: var(--muted);
+  max-width: 760px; margin: -4px 0 14px;
+}
+#view-ameacas .ug-legend {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px;
+  margin-bottom: 14px; font-size: .8rem;
+}
+#view-ameacas .ug-legend-x { color: var(--muted); margin-right: 6px; }
+
+/* selo de confiança: texto em tinta, cor só na borda+fundo (contraste AA) */
+#view-ameacas .ug-badge {
+  color: var(--ink); font: 700 .62rem/1 var(--sans); letter-spacing: .04em; text-transform: uppercase;
+  padding: 3px 8px; border-radius: 999px; border: 1px solid var(--border); white-space: nowrap;
+}
+#view-ameacas .ug-badge.conf-confirmado { border-color: color-mix(in srgb, var(--good) 55%, var(--border)); background: color-mix(in srgb, var(--good) 15%, transparent); }
+#view-ameacas .ug-badge.conf-corroborado { border-color: color-mix(in srgb, var(--blue) 55%, var(--border)); background: color-mix(in srgb, var(--blue) 15%, transparent); }
+#view-ameacas .ug-badge.conf-nao_confirmado { color: var(--muted); border-color: var(--border); background: var(--surface-2); }
+
+#view-ameacas .ug-list { display: flex; flex-direction: column; gap: 8px; }
+#view-ameacas .ug-item {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 11px 14px;
+}
+#view-ameacas .ug-item.conf-confirmado { box-shadow: inset 3px 0 0 var(--good); }
+#view-ameacas .ug-item.conf-corroborado { box-shadow: inset 3px 0 0 var(--blue); }
+
+#view-ameacas .ug-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 5px; }
+#view-ameacas .ug-date { font: 600 .72rem/1 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+#view-ameacas .ug-src { font-size: .78rem; color: var(--muted); margin-left: auto; }
+#view-ameacas .ug-src-link { color: var(--ink-2); text-decoration: none; }
+#view-ameacas .ug-src-link:hover { color: var(--accent-ink); text-decoration: underline; }
+#view-ameacas .ug-claim { font-size: .9rem; line-height: 1.45; color: var(--ink-2); margin: 0; }
+#view-ameacas .ug-claim-link { color: var(--ink); text-decoration: none; }
+#view-ameacas .ug-claim-link:hover { color: var(--accent-ink); text-decoration: underline; }
+#view-ameacas .ug-refs { margin-top: 6px; font-size: .78rem; color: var(--muted); }
+#view-ameacas .ug-refs-label { font-weight: 600; color: var(--ink-2); }
+#view-ameacas .ug-ref-link { color: var(--accent-ink); text-decoration: none; }
+#view-ameacas .ug-ref-link:hover { text-decoration: underline; }
+#view-ameacas .ug-weak { margin-top: 12px; }
+#view-ameacas .ug-weak > summary { cursor: pointer; color: var(--accent-ink); font-size: .85rem; }
+#view-ameacas .ug-weak[open] > summary { margin-bottom: 8px; }
+
 /* ---- mobile: tira de números em 2×2 (4 colunas não cabem em 390px) ---- */
 @media (max-width: 560px) {
   #view-ameacas .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }

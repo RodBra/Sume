@@ -30,6 +30,8 @@ const (
 	maxPageBytes   = 3 << 20 // páginas t.me/s/ ~130 KB; folga ampla
 	msgsPerChannel = 12      // posts recentes considerados por canal
 	maxSignals     = 48      // teto de sinais publicados
+	maxAgeDays     = 45      // ignora posts mais antigos (fixados/promocionais velhos)
+	minTextRunes   = 15      // ignora posts curtos demais ("available", nomes truncados)
 )
 
 // Run coleta os canais públicos, cruza com o histórico de notícias e grava
@@ -53,6 +55,7 @@ func Run(o Options) (int, error) {
 	var signals []Signal
 	var actorTexts []string // conteúdo de canais de ator: SÓ corroboração, nunca publicado
 	seen := map[string]bool{}
+	cutoff := o.Now.AddDate(0, 0, -maxAgeDays).Format("2006-01-02")
 
 	for _, ch := range channels {
 		msgs, ok := fetchChannel(ch.Handle, logf)
@@ -63,6 +66,10 @@ func Run(o Options) (int, error) {
 		for _, m := range msgs {
 			if n >= msgsPerChannel {
 				break
+			}
+			// pula posts fixados/promocionais antigos e textos curtos demais (ruído)
+			if m.Date == "" || m.Date < cutoff || len([]rune(strings.TrimSpace(m.Text))) < minTextRunes {
+				continue
 			}
 			if ch.Kind == KindActor {
 				actorTexts = append(actorTexts, m.Text)
