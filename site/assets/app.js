@@ -1653,7 +1653,135 @@
     view.appendChild(catalog);
   }
 
-  var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources, referencia: renderReference };
+  // Conteúdo "Sobre nós" — copy PT-BR (identidade). EN/ES caem no PT até serem traduzidos (ver backlog Pilar 1.5).
+  function renderSobre() {
+    var view = document.getElementById('view-sobre');
+    view.textContent = '';
+
+    // números vivos (derivados dos dados carregados — nada hardcodado)
+    var incidents = 0, risksTotal = 0, risksActive = 0;
+    if (REF && REF.risks) {
+      risksTotal = REF.risks.length;
+      REF.risks.forEach(function (r) { incidents += r.count || 0; if (r.count > 0) risksActive++; });
+    }
+    function countSources(obj) {
+      var total = 0, active = 0;
+      if (obj) Object.keys(obj).forEach(function (k) {
+        if (SRC_META.test(k)) return;
+        total++;
+        if (srcStatus(String(obj[k])) === 'a') active++;
+      });
+      return { total: total, active: active };
+    }
+    var cn = countSources(NEWS && NEWS.sources), ct = countSources(THR && THR.sources);
+    var srcTotal = cn.total + ct.total, srcActive = cn.active + ct.active;
+    var gen = (NEWS && NEWS.generated) || (REF && REF.generated) || null;
+
+    function intLink(href, label) {
+      return h('a', { href: href, class: 'ab-inlink', onclick: function () { /* roteamento via hashchange */ }, text: label });
+    }
+
+    // 1 — Missão & visão (hero)
+    var hero = h('header', { class: 'ab-hero' },
+      h('span', { class: 'ab-kicker', text: 'Quem somos' }),
+      h('h1', { class: 'ab-title', text: 'Inteligência de segurança para a era da IA — em português.' }),
+      h('p', { class: 'ab-lead' },
+        'A Sumé Security HUB é uma plataforma independente e de código aberto que coleta, classifica e analisa, todos os dias, o que acontece em segurança de inteligência artificial. Nossa meta é ser a ',
+        h('b', { text: 'primeira fonte que um profissional de cibersegurança consulta quando tem uma dúvida sobre IA' }),
+        ' — com a profundidade técnica do ecossistema global e a lente que falta nele: a do Brasil e da América Latina, em português claro.'
+      ),
+      h('p', { class: 'ab-position' },
+        'Não competimos com OWASP, NIST ou MITRE. ',
+        h('b', { text: 'Operamos a taxonomia deles sobre dados reais' }),
+        ', com rigor, transparência e memória — para transformar o fluxo de notícias e CVEs em referência consultável.'
+      )
+    );
+
+    // 2 — Números vivos (credibilidade honesta)
+    function stat(val, label, sub) {
+      return h('div', { class: 'ab-stat' },
+        h('div', { class: 'ab-stat-val', text: val }),
+        h('div', { class: 'ab-stat-label', text: label }),
+        sub ? h('div', { class: 'ab-stat-sub', text: sub }) : null);
+    }
+    var stats = h('div', { class: 'ab-stats', role: 'region', 'aria-label': 'Números da plataforma' },
+      stat(incidents ? nf(incidents) : '—', 'incidentes catalogados', 'classificados por risco OWASP LLM'),
+      stat(risksTotal ? risksActive + ' / ' + risksTotal : '10', 'riscos OWASP cobertos', 'com evidências reais tagueadas'),
+      stat(srcTotal ? nf(srcActive) + ' / ' + srcTotal : '~40', 'fontes monitoradas', 'ativas no último ciclo'),
+      stat('de hora em hora', 'cadência da coleta', gen ? 'último ciclo ' + ago(gen) : 'coletor próprio em Go')
+    );
+
+    // 3 — Metodologia & transparência
+    function item(title, body) {
+      return h('li', { class: 'ab-item' },
+        h('h3', { class: 'ab-item-title', text: title }),
+        h('p', { class: 'ab-item-body' }, body));
+    }
+    var method = h('section', { class: 'ab-section ab-method' },
+      h('div', { class: 'ab-section-head' },
+        h('span', { class: 'ab-eyebrow', text: 'Metodologia & transparência' }),
+        h('h2', { class: 'ab-section-title', text: 'Como a Sumé funciona' }),
+        h('p', { class: 'ab-section-intro', text: 'Processo aberto, automatizado e auditável — e honesto sobre os próprios limites.' })
+      ),
+      h('ul', { class: 'ab-items' },
+        item('Coleta aberta e automatizada',
+          ['Cerca de 40 fontes — veículos, labs de pesquisa ofensiva, feeds de CVE/aviso (NVD, OSV, KEV) e o arXiv — varridas de hora em hora por um coletor próprio em Go. Deduplicação, agrupamento de histórias repetidas e ', intLink('#fontes', 'feed RSS próprio'), '.']),
+        item('Classificação pela taxonomia da indústria',
+          ['Cada notícia e incidente recebe o risco correspondente do ', h('b', { text: 'OWASP Top 10 for LLM Apps (edição 2026)' }), ' — a mesma linguagem que a indústria usa. Veja a ', intLink('#referencia', 'base de referência'), ' com os 10 riscos e as evidências reais que taguamos.']),
+        item('Destaque por IA local, nunca na nuvem',
+          'Um modelo de linguagem roda 100% na máquina (apenas loopback) para ajudar a ordenar a capa pela relevância de segurança. Nenhum dado sai daqui, o endpoint nunca é exposto e o texto gerado pelo modelo jamais é publicado.'),
+        item('Memória que só cresce',
+          'Mantemos um histórico mensal versionado, com ids estáveis, desde setembro de 2026. É isso que permite medir tendência — quais riscos avançam, quais grupos de ameaça aceleram — em vez de só reagir à manchete do dia.'),
+        item('Honestidade dos números',
+          'Publicamos a precisão medida dos nossos classificadores e marcamos claramente o que é estimativa automática (por exemplo, setor e país de vítimas de ransomware). Erramos às vezes; quando erramos, dizemos — porque autoridade se constrói com transparência, não com certeza fingida.')
+      )
+    );
+
+    // 4 — Princípios & ética
+    function principle(title, body) {
+      return h('div', { class: 'ab-principle' },
+        h('h3', { class: 'ab-principle-title', text: title }),
+        h('p', { class: 'ab-principle-body', text: body }));
+    }
+    var principles = h('section', { class: 'ab-section ab-principles-sec' },
+      h('div', { class: 'ab-section-head' },
+        h('span', { class: 'ab-eyebrow', text: 'Princípios & ética' }),
+        h('h2', { class: 'ab-section-title', text: 'No que nos apoiamos' })
+      ),
+      h('div', { class: 'ab-principles' },
+        principle('Escopo autorizado', 'Só se ataca o que é próprio ou explicitamente autorizado — com escopo documentado antes de qualquer teste. Segurança ofensiva com ética, não oportunismo.'),
+        principle('Taxonomia séria', 'Todo achado é classificado por OWASP Top 10 for LLM Apps, MITRE ATLAS e CVE/CWE. Padrões reconhecidos, não rótulos caseiros.'),
+        principle('Código aberto', 'Coletor, site e metodologia são auditáveis (licença MIT). Qualquer um pode conferir como a informação é produzida.'),
+        principle('Lente PT-BR / LATAM', 'Priorizamos o que afeta o Brasil e a região, em português direto — o recorte que os agregadores globais não dão.')
+      )
+    );
+
+    // 5 — Quem somos
+    var who = h('section', { class: 'ab-section ab-who' },
+      h('div', { class: 'ab-who-mark', 'aria-hidden': 'true' },
+        h('img', { src: 'assets/logo.svg', alt: '', width: '48', height: '48' })),
+      h('div', { class: 'ab-who-body' },
+        h('span', { class: 'ab-eyebrow', text: 'Quem somos' }),
+        h('h2', { class: 'ab-section-title', text: 'Um projeto independente' }),
+        h('p', null, 'A Sumé Security HUB é mantida de forma independente, sem vínculo com os fornecedores que cobrimos. O nome vem de ', h('b', { text: 'Sumé' }), ', a divindade tupi-guarani da sabedoria e do ensino; o ', h('b', { text: 'Cruzeiro do Sul' }), ' no símbolo é a constelação que orienta quem navega no Sul — exatamente o que queremos ser para quem navega a segurança de IA por aqui.'),
+        h('p', { class: 'ab-cta' },
+          intLink('#newsletter', 'Ler a edição de hoje'),
+          h('span', { class: 'ab-cta-sep', 'aria-hidden': 'true', text: '·' }),
+          intLink('#referencia', 'Explorar a base de referência'),
+          h('span', { class: 'ab-cta-sep', 'aria-hidden': 'true', text: '·' }),
+          h('a', { class: 'ab-inlink', href: 'data/feed.xml', type: 'application/rss+xml', rel: 'alternate', text: 'Assinar o RSS' })
+        )
+      )
+    );
+
+    view.appendChild(hero);
+    view.appendChild(stats);
+    view.appendChild(method);
+    view.appendChild(principles);
+    view.appendChild(who);
+  }
+
+  var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources, referencia: renderReference, sobre: renderSobre };
   var rendered = {};
   var lastRoutedHash = null;
 

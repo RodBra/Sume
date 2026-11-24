@@ -87,6 +87,7 @@ const LANGUAGES = {
     'nav_newsletter': 'Newsletter',
     'nav_threats': 'Grupos de ameaça',
     'nav_sources': 'Fontes',
+    'nav_about': 'Sobre',
     // Navigation and UI elements
     'edition': 'Edição',
     'download': 'Baixar .md',
@@ -253,6 +254,7 @@ const LANGUAGES = {
     'nav_newsletter': 'Newsletter',
     'nav_threats': 'Threat groups',
     'nav_sources': 'Sources',
+    'nav_about': 'About',
     // Navigation and UI elements
     'edition': 'Edition',
     'download': 'Download .md',
@@ -419,6 +421,7 @@ const LANGUAGES = {
     'nav_newsletter': 'Boletín',
     'nav_threats': 'Grupos de amenazas',
     'nav_sources': 'Fuentes',
+    'nav_about': 'Acerca de',
     // Navigation and UI elements
     'edition': 'Edición',
     'download': 'Descargar .md',
