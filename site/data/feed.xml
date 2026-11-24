@@ -5,9 +5,30 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 24 Nov 2026 19:42:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 20:18:53 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>browser-use before 1.0.0 contains a URL parser differential vulnerability in SecurityWatchdog that allows attackers to bypass allowed_domain… (CVE-2026-136452)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136452</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136452</guid>
+      <pubDate>Tue, 24 Nov 2026 20:18:53 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3). browser-use before 1.0.0 contains a URL parser differential vulnerability in SecurityWatchdog that allows attackers to bypass allowed_domains, prohibited_domains, and block_ip_addresses checks by crafting a URL with a backslash before the allowed host, exploiting the mismatch between urllib.parse hostname extraction and Chromium&amp;#39;s WHATWG-style URL parsing. Attackers can influence an LLM-c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>browser-use before 1.0.0 contains an allowlist bypass vulnerability in the SecurityWatchdog&#39;s _is_url_match function that allows attackers t… (CVE-2026-136453)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136453</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136453</guid>
+      <pubDate>Tue, 24 Nov 2026 20:18:53 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-187. browser-use before 1.0.0 contains an allowlist bypass vulnerability in the SecurityWatchdog&amp;#39;s _is_url_match function that allows attackers to bypass domain restrictions by exploiting a raw-string startswith() comparison instead of parsed hostname validation. Attackers can craft URLs using userinfo injection or domain prefix confusion (e.g..com@attacker.com or .com.attacker.com) t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Checkmarx Predictions for 2027: The Year AppSec Has to Prove It</title>
       <link>https://checkmarx.com/blog/checkmarx-2027-predictions-appsec-has-to-prove-it/</link>
@@ -468,27 +489,6 @@
       <category>LLM04 Supply Chain</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must load a malicious model file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-131835.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ZDI-26-1078: llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability</title>
-      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1078/</link>
-      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1078/</guid>
-      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must load a malicious model file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-131836.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ZDI-26-1079: llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability</title>
-      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1079/</link>
-      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1079/</guid>
-      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.1. The following CVEs are assigned: CVE-2026-131837.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

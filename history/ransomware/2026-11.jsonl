@@ -1072,3 +1072,6 @@
 {"id":"050e255ae4bdffcd","discovered":"2026-11-24T19:18:08Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
 {"id":"87097366178574f4","discovered":"2026-11-24T19:18:07Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
 {"id":"4f667eb9640bddc7","discovered":"2026-11-24T19:18:06Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"6db7b46ef22c6f56","discovered":"2026-11-24T20:17:08Z","group":"qilin","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-11-24"}
+{"id":"0a21e64cb745f4e1","discovered":"2026-11-24T20:16:49Z","group":"leakeddata","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-11-24"}
+{"id":"e0cafe423c4aad53","discovered":"2026-11-24T20:16:48Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
