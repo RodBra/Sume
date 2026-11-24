@@ -98,9 +98,10 @@ func cmdRun(args []string) error {
 		"-history", filepath.Join(r.root, "history"), "-threats-config", filepath.Join(h, "threats.json")) {
 		ok = false
 	}
-	// referência OWASP (lê o histórico, por isso depois dele); não falha o run se der erro
+	// referência OWASP e base de vulnerabilidades (leem o histórico, por isso depois dele); não falham o run
 	if !*skipHistory {
 		r.step("owasp", "owasp", "-site", s, "-history", filepath.Join(r.root, "history"))
+		r.step("vulns", "vulns", "-site", s, "-history", filepath.Join(r.root, "history"))
 	}
 	if *commit && !r.dataCommit(*branch) {
 		ok = false

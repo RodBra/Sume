@@ -9,6 +9,7 @@
   var RANK = (window.HUB_RANK && window.HUB_RANK.scores) || {};
   var THR  = window.HUB_THREATS || null;
   var REF  = window.HUB_OWASP || null;   // referência OWASP LLM (internal/owaspref → data/owasp.js)
+  var VULNS = window.HUB_VULNS || null;  // base de vulns de tooling de IA (internal/vulndb → data/vulns.js)
 
   // definições autoritativas por risco OWASP LLM 2026. Conteúdo: PT agora; EN/ES caem no PT até serem traduzidas.
   var OWASP_DEFS = {
@@ -1889,7 +1890,130 @@
     view.appendChild(who);
   }
 
-  var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources, referencia: renderReference, sobre: renderSobre };
+  // Base pesquisável de vulnerabilidades de tooling de IA (internal/vulndb → data/vulns.js)
+  function renderVulns() {
+    var view = document.getElementById('view-vulnerabilidades');
+    view.textContent = '';
+    if (!VULNS || !VULNS.vulns || !VULNS.vulns.length) {
+      view.appendChild(h('div', { class: 'card empty', text: t('no_data') }));
+      return;
+    }
+    var all = VULNS.vulns;
+    var total = VULNS.total || all.length;
+    var kevN = VULNS.kevCount || 0;
+    var PAGE = 40;
+
+    function distinct(arr) { var seen = {}, out = []; arr.forEach(function (x) { if (x && !seen[x]) { seen[x] = 1; out.push(x); } }); return out; }
+    function sevLabel(s) { return s ? t('sev_' + s) : t('vuln_nosev'); }
+
+    // 1 — cabeçalho autoral
+    var hero = h('header', { class: 'vuln-hero' },
+      h('span', { class: 'vuln-eyebrow', text: t('vuln_eyebrow') }),
+      h('h1', { class: 'vuln-h1', text: t('vuln_title') }),
+      h('p', { class: 'vuln-lead' },
+        h('b', { text: nf(total) + ' ' }), t('vuln_lead'),
+        kevN ? h('span', { class: 'vuln-lead-kev', text: ' · ' + kevN + ' ' + t('vuln_kev_exploited') }) : null,
+        VULNS.generated ? h('span', { class: 'vuln-fresh', text: ' · ' + t('updated_label') + ' ' + ago(VULNS.generated) }) : null
+      )
+    );
+
+    // 2 — estado + controles
+    var state = { q: '', sev: '', source: '', eco: '', infra: '', owasp: '', kev: false, limit: PAGE };
+    var severities = ['critica', 'alta', 'media', 'baixa'];
+    var sources = distinct(all.map(function (v) { return v.source; })).sort();
+    var ecos = distinct(all.map(function (v) { return v.ecosystem; })).sort();
+    var infras = distinct(all.map(function (v) { return v.infra; })).sort();
+    var owasps = distinct(all.map(function (v) { return v.owasp; })).sort();
+
+    function facet(labelKey, opts, key) {
+      var sel = h('select', { class: 'vuln-sel', 'aria-label': t(labelKey) });
+      sel.appendChild(h('option', { value: '', text: t(labelKey) + ': ' + t('vuln_all') }));
+      opts.forEach(function (o) { sel.appendChild(h('option', { value: o.value, text: o.label })); });
+      sel.addEventListener('change', function () { state[key] = sel.value; state.limit = PAGE; apply(); });
+      return sel;
+    }
+    var search = h('input', { type: 'search', class: 'vuln-search', placeholder: t('vuln_search_ph'), 'aria-label': t('vuln_search_ph') });
+    search.addEventListener('input', function () { state.q = search.value.toLowerCase().trim(); state.limit = PAGE; apply(); });
+
+    var selSev = facet('vuln_sev', severities.map(function (s) { return { value: s, label: sevLabel(s) }; }), 'sev');
+    var selSrc = facet('vuln_source', sources.map(function (s) { return { value: s, label: s }; }), 'source');
+    var selOwasp = facet('vuln_owasp', owasps.map(function (s) { return { value: s, label: s }; }), 'owasp');
+    var selInfra = facet('vuln_infra', infras.map(function (s) { return { value: s, label: s }; }), 'infra');
+    var selEco = ecos.length ? facet('vuln_eco', ecos.map(function (s) { return { value: s, label: s }; }), 'eco') : null;
+
+    var kevChk = h('input', { type: 'checkbox', id: 'vulnKev' });
+    kevChk.addEventListener('change', function () { state.kev = kevChk.checked; state.limit = PAGE; apply(); });
+    var kevToggle = h('label', { class: 'vuln-kevtoggle', for: 'vulnKev' }, kevChk, h('span', { text: t('vuln_kev_only') }));
+
+    var clearBtn = h('button', { type: 'button', class: 'vuln-clear', text: t('vuln_clear') });
+    clearBtn.addEventListener('click', function () {
+      state = { q: '', sev: '', source: '', eco: '', infra: '', owasp: '', kev: false, limit: PAGE };
+      search.value = ''; kevChk.checked = false;
+      [selSev, selSrc, selOwasp, selInfra, selEco].forEach(function (s) { if (s) s.value = ''; });
+      apply();
+    });
+
+    var filterBar = h('div', { class: 'vuln-filters', role: 'search' },
+      search,
+      h('div', { class: 'vuln-facets' }, selSev, selSrc, selOwasp, selInfra, selEco, kevToggle, clearBtn)
+    );
+    var countEl = h('p', { class: 'vuln-count', role: 'status', 'aria-live': 'polite' });
+    var results = h('div', { class: 'vuln-results' });
+
+    // 3 — card de vulnerabilidade
+    function vulnCard(v) {
+      var head = h('div', { class: 'vuln-head' },
+        h('span', { class: 'vuln-sev sev-' + (v.severity || 'none') },
+          sevLabel(v.severity) + (v.cvss ? ' · ' + v.cvss : '')),
+        v.cve ? h('span', { class: 'vuln-cve', text: v.cve }) : null,
+        v.kev ? h('span', { class: 'vuln-kevbadge', title: t('vuln_kev_title'), text: t('vuln_kev_badge') }) : null,
+        h('span', { class: 'vuln-date', text: v.date })
+      );
+      var heading = link(v.link, v.product || v.title, 'vuln-name');
+      var desc = v.desc ? h('p', { class: 'vuln-desc', text: v.desc }) : null;
+      var meta = h('div', { class: 'vuln-meta' },
+        (v.ecosystem ? h('span', { class: 'vuln-tag eco', text: v.ecosystem + '/' + v.package }) : null),
+        v.owasp ? h('span', { class: 'vuln-tag owasp', text: v.owasp }) : null,
+        v.infra ? h('span', { class: 'vuln-tag infra', text: v.infra }) : null,
+        h('span', { class: 'vuln-src', text: v.source })
+      );
+      return h('article', { class: 'vuln-card' }, head, heading, desc, meta);
+    }
+
+    function matches(v) {
+      if (state.sev && v.severity !== state.sev) return false;
+      if (state.source && v.source !== state.source) return false;
+      if (state.eco && v.ecosystem !== state.eco) return false;
+      if (state.infra && v.infra !== state.infra) return false;
+      if (state.owasp && v.owasp !== state.owasp) return false;
+      if (state.kev && !v.kev) return false;
+      if (state.q) {
+        var hay = (v.cve + ' ' + (v.product || '') + ' ' + (v.package || '') + ' ' + v.title + ' ' + (v.desc || '') + ' ' + (v.ecosystem || '')).toLowerCase();
+        if (hay.indexOf(state.q) < 0) return false;
+      }
+      return true;
+    }
+    function apply() {
+      var filtered = all.filter(matches);
+      countEl.textContent = nf(filtered.length) + ' / ' + nf(all.length) + ' ' + t('vuln_results_suffix');
+      results.textContent = '';
+      if (!filtered.length) { results.appendChild(h('div', { class: 'card empty', text: t('vuln_empty') })); return; }
+      filtered.slice(0, state.limit).forEach(function (v) { results.appendChild(vulnCard(v)); });
+      if (filtered.length > state.limit) {
+        var more = h('button', { type: 'button', class: 'vuln-more', text: t('vuln_more') + ' (' + (filtered.length - state.limit) + ')' });
+        more.addEventListener('click', function () { state.limit += PAGE; apply(); });
+        results.appendChild(more);
+      }
+    }
+
+    view.appendChild(hero);
+    view.appendChild(filterBar);
+    view.appendChild(countEl);
+    view.appendChild(results);
+    apply();
+  }
+
+  var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources, referencia: renderReference, vulnerabilidades: renderVulns, sobre: renderSobre };
   var rendered = {};
   var lastRoutedHash = null;
 

@@ -26,6 +26,7 @@ import (
 	"github.com/RodBra/Sume/internal/teams"
 	"github.com/RodBra/Sume/internal/text"
 	"github.com/RodBra/Sume/internal/threats"
+	"github.com/RodBra/Sume/internal/vulndb"
 )
 
 func main() {
@@ -50,6 +51,11 @@ func main() {
 		}
 	case "owasp":
 		if err := cmdOwasp(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "erro:", err)
+			os.Exit(1)
+		}
+	case "vulns":
+		if err := cmdVulns(os.Args[2:]); err != nil {
 			fmt.Fprintln(os.Stderr, "erro:", err)
 			os.Exit(1)
 		}
@@ -225,6 +231,19 @@ func cmdOwasp(args []string) error {
 		return err
 	}
 	fmt.Printf("Referência OWASP: site/data/owasp.js (%d incidentes por risco contabilizados)\n", total)
+	return nil
+}
+
+func cmdVulns(args []string) error {
+	fs := flag.NewFlagSet("vulns", flag.ExitOnError)
+	site := fs.String("site", "site", "pasta do site (grava data/vulns.js)")
+	hist := fs.String("history", "history", "pasta do histórico (lê news/*.jsonl)")
+	fs.Parse(args)
+	n, err := vulndb.Run(vulndb.Options{HistoryDir: *hist, SiteDir: *site, Now: time.Now()})
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Base de vulnerabilidades: site/data/vulns.js (%d vulns de tooling de IA catalogadas)\n", n)
 	return nil
 }
 
