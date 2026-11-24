@@ -1050,3 +1050,7 @@
 {"id":"723dbe494168d974","discovered":"2026-11-24T07:16:44Z","group":"aoqin leaks","victim":"","sector":"Governo","country":"EUA","first_seen":"2026-11-24"}
 {"id":"705c1664e4a3349a","discovered":"2026-11-24T06:17:02Z","group":"safepay","victim":"","sector":null,"country":"EUA","first_seen":"2026-11-24"}
 {"id":"c30d03fd6a3563f0","discovered":"2026-11-24T03:16:54Z","group":"soul","victim":"","sector":"Governo","country":"EUA","first_seen":"2026-11-24"}
+{"id":"2c7557b36974eb9c","discovered":"2026-11-24T14:16:53Z","group":"secp0","victim":"","sector":"Construção","country":"Canadá","first_seen":"2026-11-24"}
+{"id":"256e1b78efe3b10d","discovered":"2026-11-24T14:16:50Z","group":"qilin","victim":"","sector":"Educação","country":null,"first_seen":"2026-11-24"}
+{"id":"9380a7dc2be4a8d9","discovered":"2026-11-24T14:16:32Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"cd38bb0ca86debcc","discovered":"2026-11-24T14:16:26Z","group":"eclipse","victim":"","sector":"Tecnologia/TI","country":"Itália","first_seen":"2026-11-24"}

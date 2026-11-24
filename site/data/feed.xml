@@ -5,9 +5,62 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 24 Nov 2026 13:30:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 14:33:35 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Cloudera helps enterprises deploy sovereign AI without proprietary lock-in</title>
+      <link>https://www.helpnetsecurity.com/2026/11/24/cloudera-digital-sovereignty/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/cloudera-digital-sovereignty/</guid>
+      <pubDate>Tue, 24 Nov 2026 14:33:35 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Cloudera has announced Cloudera for Digital Sovereignty, a solution and partner ecosystem designed to give organizations jurisdictional, operational, and technical control across their data, cloud, and AI lifecycle. Bringing together Cloudera Anywhere Cloud, Cloudera’s Open Data Lakehouse and Unified Data Fabric, and natively integrated Mistral open-weight models and Mistral Forge, the solution enables organizations…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Astelia blocks attack paths to vulnerabilities without waiting for patches</title>
+      <link>https://www.helpnetsecurity.com/2026/11/24/astelia-autonomous-network-mitigation/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/astelia-autonomous-network-mitigation/</guid>
+      <pubDate>Tue, 24 Nov 2026 14:24:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Astelia has announced autonomous network mitigation, a new capability that defends against AI-driven exploits by blocking attack paths to reachable vulnerabilities at the network level. Organizations can now eliminate the 1% of vulnerabilities attackers can reach without waiting for a patch. The mitigation workflow · 6 steps, 1 approval branch (Source: Astelia) Frontier AI models have cut the time to exploit to almos…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sandbox escape due to use-after-free in the Machine Learning: On Device component (CVE-2026-135578)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135578</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135578</guid>
+      <pubDate>Tue, 24 Nov 2026 14:18:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS. Sandbox escape due to use-after-free in the Machine Learning: On Device component. This vulnerability was fixed in Firefox 161.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mitigation bypass in the Machine Learning: Frontend component (CVE-2026-135564)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135564</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135564</guid>
+      <pubDate>Tue, 24 Nov 2026 14:18:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS. Mitigation bypass in the Machine Learning: Frontend component. This vulnerability was fixed in Firefox 161.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NVIDIA Triton Inference Server for Linux contains a vulnerability where an attacker could cause an uncaught exception (CVE-2026-100965)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-100965</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-100965</guid>
+      <pubDate>Tue, 24 Nov 2026 14:18:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-248. NVIDIA Triton Inference Server for Linux contains a vulnerability where an attacker could cause an uncaught exception. A successful exploit of this vulnerability might lead to denial of service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NVIDIA Triton Inference Server for Linux contains a vulnerability where an attacker could cause a NULL pointer dereference (CVE-2026-100969)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-100969</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-100969</guid>
+      <pubDate>Tue, 24 Nov 2026 14:18:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-476. NVIDIA Triton Inference Server for Linux contains a vulnerability where an attacker could cause a NULL pointer dereference. A successful exploit of this vulnerability might lead to denial of service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Anthropic Expands Enterprise Safeguards for Detecting AI Misuse</title>
       <link>https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/</link>
@@ -176,6 +229,15 @@
       <pubDate>Tue, 24 Nov 2026 05:06:21 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;While taking part in Tinkerpreneur 2026, I spent some time on the AI Student Community ( aistudent.community ) , an AI learning platform built through an initiative by Intel and CBSE for students. Out of curiosity, I decided to test the login endpoint just to see how the authentication flow behaved. Right away, two things stood out: there was no rate limiting, and the server took noticeably longer to respond to some…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Evo Agentic Development Security and Evo Dependency Firewall Inside NVIDIA OpenShell</title>
+      <link>https://snyk.io/blog/secure-ai-coding-agents-nvidia-openshell/</link>
+      <guid isPermaLink="true">https://snyk.io/blog/secure-ai-coding-agents-nvidia-openshell/</guid>
+      <pubDate>Tue, 24 Nov 2026 04:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;See how Evo ADS and Dependency Firewall secure Claude Code in NVIDIA OpenShell, from screening agent skills and code to controlling package installs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Snyk&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>An incomplete IPv6 blocklist in AutoGPT&#39;s outbound SSRF protection allows authenticated users to reach local or private network services (CVE-2026-130178)</title>
@@ -414,71 +476,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Agentic offensive frameworks like ARTEX are driving a surge in cloud intrusions. Wiz Research shares cases from the wild, including both sides of one attack via the operator&amp;#39;s leaked logs, an update on Black October, and the detections that catch these noisy, machine-speed attacks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SchemaCaps: When a Compatible Tool Update Silently Widens an AI Agent&#39;s Authority</title>
-      <link>https://arxiv.org/abs/2611.30750v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.30750v1</guid>
-      <pubDate>Mon, 23 Nov 2026 14:24:36 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Yulliwas Ameur, Samia Bouzefrane, Soumya Banerjee] The tools users approve for their AI agents keep changing their JSON input schemas. Of 8 surveyed MCP clients and scanners, none is observed or documented to re-approve a tool whose input schema widens (two not determinable). We define non-amplification over the coordinates visible in the schema (declared arguments and undeclared fields, on effective values) and a r…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Everything going down at once wasn&#39;t evidence of a conspiracy – but the truth may be scarier</title>
-      <link>https://www.theregister.com/off-prem/2026/11/23/everything-going-down-at-once-wasnt-evidence-of-a-conspiracy-but-the-truth-may-be-scarier/5311458</link>
-      <guid isPermaLink="true">https://www.theregister.com/off-prem/2026/11/23/everything-going-down-at-once-wasnt-evidence-of-a-conspiracy-but-the-truth-may-be-scarier/5311458</guid>
-      <pubDate>Mon, 23 Nov 2026 14:04:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Rogue AI or nation-state hackers would be preferable to the amount of technical debt the past week of wobbling services laid bare&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AgentBouncer: Defending Software Engineering Agents via Dynamic System-Call Mediation</title>
-      <link>https://arxiv.org/abs/2611.30621v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.30621v1</guid>
-      <pubDate>Mon, 23 Nov 2026 12:54:45 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;[Pascal Joos, Michael Pradel] Software engineering (SE) agents can complete diverse engineering tasks by interacting with the development environment via tools that access files, run commands, and download resources. Unfortunately, the same ability that makes SE agents useful also makes them prone to performing unintended malicious actions through prompt injections, malicious tools, or supply-chain attacks. Existing…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PagePdfDocumentReader and ParagraphPdfDocumentReader are vulnerable to a denial of service when processing untrusted PDF input (CVE-2026-59340)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-59340</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-59340</guid>
-      <pubDate>Mon, 23 Nov 2026 11:17:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5). PagePdfDocumentReader and ParagraphPdfDocumentReader are vulnerable to a denial of service when processing untrusted PDF input. The underlying text extraction logic reconstructs layout from a PDF&amp;#39;s glyph positions and limits how much memory can be allocated for any single computed gap, but does not limit the cumulative allocation across an entire page. A specially crafted PDF can exploit…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>TypesenseFilterExpressionConverter does not correctly translate grouped (parenthesized) filter expressions into the Typesense filter syntax (CVE-2026-59442)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-59442</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-59442</guid>
-      <pubDate>Mon, 23 Nov 2026 11:17:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5). TypesenseFilterExpressionConverter does not correctly translate grouped (parenthesized) filter expressions into the Typesense filter syntax. As a result, the filter sent to Typesense can have a different meaning than the one the application defined, and some conditions may not be applied as intended. An application is affected if it uses the Typesense vector store with filter expressions t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-Assisted Cyberattacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms</title>
-      <link>https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html</guid>
-      <pubDate>Mon, 23 Nov 2026 08:24:15 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country. This unsanctioned activity has resulted in unauthorized financial transactions at banking and financial services entities, as well as technology service providers&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Xalgorix: Open-source AI penetration testing tool</title>
-      <link>https://www.helpnetsecurity.com/2026/11/23/xalgorix-ai-penetration-testing-tool/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/23/xalgorix-ai-penetration-testing-tool/</guid>
-      <pubDate>Mon, 23 Nov 2026 06:30:08 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person to review. The check targets false positives, findings that look like vulnerabilities and turn out to be harmless. Krishna Kum…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
