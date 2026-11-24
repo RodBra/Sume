@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 24 Nov 2026 17:18:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 18:19:02 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AutoGPT: Organization and team billing-manager roles intended only for spend management are treated as ordinary members across workflow, run… (CVE-2026-129984)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129984</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129984</guid>
+      <pubDate>Tue, 24 Nov 2026 18:19:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-862. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.67 to 0.11.2, organization and team billing-manager roles intended only for spend management are treated as ordinary members across workflow, run, library, and marketplace routes. Although the role matrix in autogpt_platform/autogpt_libs/auto…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Prismor before 1.57.0 contains a wildcard CORS misconfiguration and missing authentication in its local HTTP API that allows remote attacker… (CVE-2026-136185)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136185</link>
@@ -465,16 +474,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-15. LiteLLM Proxy 1.62.4 before 1.84.0 contains a callback injection vulnerability that allows authenticated API key holders to register process-wide logging callbacks by supplying callbacks fields in request bodies. Attackers can name an unenabled observability integration such as langsmith or langfuse to leak all users&amp;#39; prompts and responses, or suppress operator logging via litell…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills</title>
-      <link>https://arxiv.org/abs/2611.30932v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.30932v1</guid>
-      <pubDate>Mon, 23 Nov 2026 16:20:29 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;[Kaixuan Li, Wenbo Guo, Sen Chen et al.] Agent skills are reusable packages that extend a large language model (LLM) agent with scripts, third-party dependencies, and natural-language instructions. An agent builds a skill&amp;#39;s arguments from user requests and untrusted external content, so a flaw left by a benign author can escalate a prompt injection to code execution. Existing studies target malicious skills or a sing…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1119,3 +1119,7 @@
 {"id":"df53001fc16b8c3c","discovered":"2026-10-01T07:12:00Z","group":"emperador","victim":"","sector":"Agro","country":"Venezuela","first_seen":"2026-11-16"}
 {"id":"1834d5dcb65cb6ea","discovered":"2026-10-01T01:45:14Z","group":"lockbit5","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-16"}
 {"id":"045e656e4e29f6d7","discovered":"2026-10-01T01:44:38Z","group":"black x","victim":"","sector":null,"country":null,"first_seen":"2026-11-16"}
+{"id":"f7b7fd5249f9b7ab","discovered":"2026-10-31T23:00:00Z","group":"barracuda","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"615528a33e2bec75","discovered":"2026-10-27T23:00:00Z","group":"barracuda","victim":"","sector":"Construção","country":null,"first_seen":"2026-11-24"}
+{"id":"5507a28dd82d8138","discovered":"2026-10-08T22:00:00Z","group":"barracuda","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"e9c1455d1b44fffc","discovered":"2026-10-01T22:00:00Z","group":"barracuda","victim":"","sector":null,"country":"Equador","first_seen":"2026-11-24"}

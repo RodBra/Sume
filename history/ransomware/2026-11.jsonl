@@ -1057,3 +1057,10 @@
 {"id":"d28e5d49400135ed","discovered":"2026-11-24T15:15:29Z","group":"aurora","victim":"","sector":"Indústria","country":"Alemanha","first_seen":"2026-11-24"}
 {"id":"36e86df670b3cfb0","discovered":"2026-11-24T17:16:08Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
 {"id":"7a5eeedf8f899d9b","discovered":"2026-11-24T17:16:04Z","group":"inc ransom","victim":"","sector":"Tecnologia/TI","country":"Japão","first_seen":"2026-11-24"}
+{"id":"4128d77e35a276e9","discovered":"2026-11-24T18:16:31Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"5c30cf4351dd659e","discovered":"2026-11-24T18:16:21Z","group":"aurora","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-11-24"}
+{"id":"22cad816a6bc3551","discovered":"2026-11-20T23:00:00Z","group":"barracuda","victim":"","sector":null,"country":"EUA","first_seen":"2026-11-24"}
+{"id":"b713b31204553bfa","discovered":"2026-11-19T23:00:00Z","group":"barracuda","victim":"","sector":null,"country":"EUA","first_seen":"2026-11-24"}
+{"id":"7bd9e92415181764","discovered":"2026-11-13T23:00:00Z","group":"barracuda","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"5093e5564ea36a1d","discovered":"2026-11-11T23:00:00Z","group":"barracuda","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
+{"id":"7a6f7329b7bf2f69","discovered":"2026-11-07T23:00:00Z","group":"barracuda","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
