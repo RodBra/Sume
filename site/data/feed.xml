@@ -5,9 +5,30 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 24 Nov 2026 12:17:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 12:34:02 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Bedrock Data enhances AI agent governance with intent-aware DLP</title>
+      <link>https://www.helpnetsecurity.com/2026/11/24/bedrock-data-agent-dlp/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/bedrock-data-agent-dlp/</guid>
+      <pubDate>Tue, 24 Nov 2026 12:34:02 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Bedrock Data has announced that Agent DLP, its runtime data loss prevention for AI agents, now infers a user’s intent (the business purpose behind the task) and evaluates the agent’s behavior (the sum of its actions across every tool and LLM call) against that intent and the organization’s policy. By weighing both intent and behavior, Agent DLP lets employees keep working with AI agents while sensitive data stays pro…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Elastic puts AI agents to work on the SOC alert backlog</title>
+      <link>https://www.helpnetsecurity.com/2026/11/24/elastic-security-9-6-features/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/elastic-security-9-6-features/</guid>
+      <pubDate>Tue, 24 Nov 2026 12:27:45 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Elastic announced Elastic Security 9.6, which introduces AlertZero, a set of AI agents that triage alerts, hunt threats and tune detection rules in the background. The release also adds ransomware protection for Linux, expanded entity resolution and an expanded set of 143 detection rules covering AI agents and large language model platforms. AlertZero takes on the alert queue AlertZero organizes its agents, called Wo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Apache IoTDB MCP Server logs the IoTDB connection password in plaintext during startup, allowing anyone with access to the logs to obtain th… (CVE-2026-135747)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135747</link>
@@ -148,7 +169,7 @@
       <pubDate>Tue, 24 Nov 2026 01:46:56 +0000</pubDate>
       <category>Comunidade</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;‘Shirudo’ project promises to whip up compensating controls in a hurry&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: The Hacker News, Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;‘Shirudo’ project promises to whip up compensating controls in a hurry&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA), The Hacker News, Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>AutoGPT: Chat and prompt text passed to the Claude Code CLI is pre-processed before reaching the model, bypassing AutoPilot&#39;s tool allow-lis… (CVE-2026-133448)</title>
@@ -462,25 +483,6 @@
       <category>Purple team</category>
       <category>LLM09 Vector/Embedding</category>
       <description>&lt;p&gt;[Hao Fu, Degang Sun, Jinxia Wei et al.] Anomaly-based malicious traffic detection learns decision boundaries for normal behavior and identifies deviations as anomalies. However, normal behavior varies across networks and changes dynamically, limiting adaptability and increasing retraining costs. Despite this variability, our measurements show that clients accessing the same service exhibit consistent flow structures…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tracing Attacker Diversity Reduction in Adaptive LLM Red Teaming</title>
-      <link>https://arxiv.org/abs/2611.29960v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.29960v1</guid>
-      <pubDate>Mon, 23 Nov 2026 03:23:01 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;[Chris Tava] Reinforcement learning can increase the success of automated red teaming but it also narrows the attack vector. This study asks where in the attacker-defender-judge learning loop does the narrowing begin and which mechanisms lead to a narrowing attack. Six mechanisms (defender adaptation, success edge, reward reinforcement, row cap, update size, and measurement) are tested across three experiment arms (c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability has been found in xuxueli xxl-job 3.5.0/3.5.1-SNAPSHOT (CVE-2026-134783)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134783</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134783</guid>
-      <pubDate>Mon, 23 Nov 2026 02:16:37 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. A vulnerability has been found in xuxueli xxl-job 3.5.0/3.5.1-SNAPSHOT. Affected is the function difyWorkflowJobHandler of the file xxl-job-executor-sample-springboot-ai/src/main/java/com/xxl/job/executor/jobhandler/AIXxlJob.java of the component AI Executor. The manipulation of the argument baseUrl leads to server-side request forgery. The attack may be initiated remotely. The…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
