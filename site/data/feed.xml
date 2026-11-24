@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 24 Nov 2026 12:34:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 13:30:23 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Anthropic Expands Enterprise Safeguards for Detecting AI Misuse</title>
+      <link>https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/</guid>
+      <pubDate>Tue, 24 Nov 2026 13:30:23 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;EFS helps zero-retention customers spot Claude misuse spread across many requests while keeping conversation data in their own cloud. The post Anthropic Expands Enterprise Safeguards for Detecting AI Misuse appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Powering the OpenAI Daybreak Defense Factory with Wiz Security Intelligence</title>
+      <link>https://www.wiz.io/blog/wiz-openai-codex-integration</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/wiz-openai-codex-integration</guid>
+      <pubDate>Tue, 24 Nov 2026 13:00:03 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Bringing cloud security intelligence to AI-driven vulnerability investigation and code remediation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Bedrock Data enhances AI agent governance with intent-aware DLP</title>
       <link>https://www.helpnetsecurity.com/2026/11/24/bedrock-data-agent-dlp/</link>
@@ -123,6 +141,15 @@
       <description>&lt;p&gt;The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The critical vulnerabilities are listed below - CVE-2026-134624 (CVSS score: 9.3) - A server-side request forgery (SSRF) vulnerability in N-able MailAssure&amp;#39;s LDAP&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · Infra: SSRF&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Linux patches can take weeks, and OpenAI and Cisco built Shirudo to help in the meantime</title>
+      <link>https://www.helpnetsecurity.com/2026/11/24/cisco-openai-shirudo/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/cisco-openai-shirudo/</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;OpenAI and Cisco released Shirudo, an open-source tool that puts temporary protections on running Linux systems while their owners work on a patch. Shirudo is Japanese for “shield,” which is also what each protection is called: a small program that blocks the specific behavior a vulnerability depends on, with no restart needed. Testing and deploying a patch can still take days or weeks, and the vulnerable service sta…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer, SecurityWeek (IA), The Hacker News&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Exploiting Unauthorized Tool Invocation in the MegaCorp Office Assistant (Part 4)</title>
       <link>https://infosecwriteups.com/inside-agentic-ai-exploiting-unauthorized-tool-invocation-in-the-megacorp-office-assistant-08b1f39a7582?source=rss----7b722bfd1b8d---4</link>
       <guid isPermaLink="true">https://infosecwriteups.com/inside-agentic-ai-exploiting-unauthorized-tool-invocation-in-the-megacorp-office-assistant-08b1f39a7582?source=rss----7b722bfd1b8d---4</guid>
@@ -169,7 +196,7 @@
       <pubDate>Tue, 24 Nov 2026 01:46:56 +0000</pubDate>
       <category>Comunidade</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;‘Shirudo’ project promises to whip up compensating controls in a hurry&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA), The Hacker News, Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;‘Shirudo’ project promises to whip up compensating controls in a hurry&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>AutoGPT: Chat and prompt text passed to the Claude Code CLI is pre-processed before reaching the model, bypassing AutoPilot&#39;s tool allow-lis… (CVE-2026-133448)</title>
@@ -452,37 +479,6 @@
       <pubDate>Mon, 23 Nov 2026 06:30:08 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person to review. The check targets false positives, findings that look like vulnerabilities and turn out to be harmless. Krishna Kum…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>COBIT 7 adds AI risk scenarios to ISACA’s governance framework</title>
-      <link>https://www.helpnetsecurity.com/2026/11/23/isaca-cobit-7-released/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/23/isaca-cobit-7-released/</guid>
-      <pubDate>Mon, 23 Nov 2026 05:30:49 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;To help organizations strengthen how they govern information and technology, ISACA has released COBIT 7, the latest version of its globally recognized framework for information and technology (I&amp;amp;T) governance. COBIT 7 brings together trusted guidance, an intuitive digital platform, customizable resources, and practical tools. Together, these help practitioners turn technology into measurable value, align decisions wi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Conartist: Adaptive Agentic Red-Teaming of Computer-Using Agents against Multi-Step Prompt Injection</title>
-      <link>https://arxiv.org/abs/2611.29977v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.29977v1</guid>
-      <pubDate>Mon, 23 Nov 2026 03:41:22 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;[Jiaqi Rong, Yunchen Lu, Lihai Nie et al.] Harnesses secure Computer-Using Agents by enforcing security constraints and defending against prompt injection attacks. However, we find that two core security mechanisms of agent harnesses remain vulnerable. First, consistency checking prevents agents from deviating from legitimate user objectives, while attackers can bypass it by embedding malicious actions that appear lo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IDSMorph: Self-Adaptive Malicious Traffic Detection through Consistency-Guided Dynamic Decision Boundaries</title>
-      <link>https://arxiv.org/abs/2611.29964v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.29964v1</guid>
-      <pubDate>Mon, 23 Nov 2026 03:26:31 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;[Hao Fu, Degang Sun, Jinxia Wei et al.] Anomaly-based malicious traffic detection learns decision boundaries for normal behavior and identifies deviations as anomalies. However, normal behavior varies across networks and changes dynamically, limiting adaptability and increasing retraining costs. Despite this variability, our measurements show that clients accessing the same service exhibit consistent flow structures…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM09 Vector/Embedding&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
