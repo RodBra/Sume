@@ -87,6 +87,26 @@
 #view-ameacas .btn-more-news:focus-visible,
 #view-ameacas .btn-more-aliases:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 
+/* ---- filtros de perfil (Todos / Espionagem estatal / Ransomware-Crime) ----
+   Sem chrome de botão default; pílulas editoriais, mesma linguagem dos chips de caderno.
+   O estado .selected é definido na seção de acessibilidade abaixo (vence por ordem). */
+#view-ameacas .apt-filter-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+#view-ameacas .apt-filter-btn {
+  appearance: none; -webkit-appearance: none;
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 12px; border-radius: 999px;
+  border: 1px solid var(--border); background: transparent;
+  color: var(--ink-2); font: inherit; font-size: .8rem; font-weight: 500;
+  cursor: pointer; white-space: nowrap;
+  transition: border-color .15s ease, color .15s ease, background .15s ease;
+}
+#view-ameacas .apt-filter-btn:hover {
+  border-color: var(--accent); color: var(--ink);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+#view-ameacas .apt-filter-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+#view-ameacas .apt-filter-btn .n { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .72rem; }
+
 /* ---- mobile: tira de números em 2×2 (4 colunas não cabem em 390px) ---- */
 @media (max-width: 560px) {
   #view-ameacas .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
