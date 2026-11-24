@@ -1078,3 +1078,12 @@
 {"id":"951463d7729d99bf","discovered":"2026-11-24T21:21:08Z","group":"rhysida","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-24"}
 {"id":"cef26c3d9990d8cd","discovered":"2026-11-24T21:20:41Z","group":"falcon","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
 {"id":"8542c3a7cb0d54f4","discovered":"2026-11-24T21:20:40Z","group":"falcon","victim":"","sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-11-24"}
+{"id":"78659cb145c56104","discovered":"2026-11-24T22:17:08Z","group":"scarlettgroup","victim":"","sector":"Saúde","country":"Canadá","first_seen":"2026-11-24"}
+{"id":"28df7deba23ee8be","discovered":"2026-11-24T22:17:07Z","group":"scarlettgroup","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-11-24"}
+{"id":"415415c5b7c9e1f7","discovered":"2026-11-24T22:17:06Z","group":"scarlettgroup","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-11-24"}
+{"id":"b8f3fdf9c9964e9e","discovered":"2026-11-24T22:17:05Z","group":"scarlettgroup","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-24"}
+{"id":"0da00b5c4044a2d7","discovered":"2026-11-24T22:17:04Z","group":"scarlettgroup","victim":"","sector":"Saúde","country":"Reino Unido","first_seen":"2026-11-24"}
+{"id":"6abab29a27cbf24f","discovered":"2026-11-24T22:17:03Z","group":"scarlettgroup","victim":"","sector":"Educação","country":"França","first_seen":"2026-11-24"}
+{"id":"7d9cabfef962ef61","discovered":"2026-11-24T22:17:02Z","group":"scarlettgroup","victim":"","sector":"Educação","country":"EUA","first_seen":"2026-11-24"}
+{"id":"7695f6d68d5e4263","discovered":"2026-11-24T22:16:59Z","group":"pixelleaks","victim":"","sector":"Indústria","country":"Índia","first_seen":"2026-11-24"}
+{"id":"a353fba5db26a33f","discovered":"2026-11-24T22:16:40Z","group":"leakeddata","victim":"","sector":"Jurídico","country":null,"first_seen":"2026-11-24"}
