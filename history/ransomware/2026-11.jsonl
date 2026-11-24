@@ -1042,3 +1042,11 @@
 {"id":"f91209979b2f1a1d","discovered":"2026-11-23T22:17:25Z","group":"rhysida","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-23"}
 {"id":"6308edbad27f1a72","discovered":"2026-11-23T22:17:22Z","group":"qilin","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-11-23"}
 {"id":"52f4125b6d2b6549","discovered":"2026-11-24T00:18:08Z","group":"dark project","victim":"","sector":"Educação","country":null,"first_seen":"2026-11-24"}
+{"id":"b86e81caa04eca56","discovered":"2026-11-24T11:15:46Z","group":"inc ransom","victim":"","sector":"Financeiro","country":"EUA","first_seen":"2026-11-24"}
+{"id":"d55a54e466c39f07","discovered":"2026-11-24T09:15:13Z","group":"black x","victim":"","sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-11-24"}
+{"id":"ead7eded1c37a8f8","discovered":"2026-11-24T08:16:38Z","group":"qilin","victim":"","sector":"Construção","country":"Alemanha","first_seen":"2026-11-24"}
+{"id":"0e5aa2a5fc39db71","discovered":"2026-11-24T07:17:14Z","group":"pixelleaks","victim":"","sector":"Governo","country":"Índia","first_seen":"2026-11-24"}
+{"id":"bea61c189b756934","discovered":"2026-11-24T07:17:13Z","group":"pixelleaks","victim":"","sector":"Financeiro","country":"Índia","first_seen":"2026-11-24"}
+{"id":"723dbe494168d974","discovered":"2026-11-24T07:16:44Z","group":"aoqin leaks","victim":"","sector":"Governo","country":"EUA","first_seen":"2026-11-24"}
+{"id":"705c1664e4a3349a","discovered":"2026-11-24T06:17:02Z","group":"safepay","victim":"","sector":null,"country":"EUA","first_seen":"2026-11-24"}
+{"id":"c30d03fd6a3563f0","discovered":"2026-11-24T03:16:54Z","group":"soul","victim":"","sector":"Governo","country":"EUA","first_seen":"2026-11-24"}
