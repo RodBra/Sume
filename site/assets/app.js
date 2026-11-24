@@ -10,6 +10,7 @@
   var THR  = window.HUB_THREATS || null;
   var REF  = window.HUB_OWASP || null;   // referência OWASP LLM (internal/owaspref → data/owasp.js)
   var VULNS = window.HUB_VULNS || null;  // base de vulns de tooling de IA (internal/vulndb → data/vulns.js)
+  var TOOLS = window.HUB_TOOLS || null;  // avanços de IA p/ segurança + catálogo (internal/toolsdb → data/tools.js)
 
   // definições autoritativas por risco OWASP LLM 2026. Conteúdo: PT agora; EN/ES caem no PT até serem traduzidas.
   var OWASP_DEFS = {
@@ -2013,7 +2014,153 @@
     apply();
   }
 
-  var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources, referencia: renderReference, vulnerabilidades: renderVulns, sobre: renderSobre };
+  // ------------------------------------------------------------ Ferramentas (avanços de IA p/ segurança + catálogo)
+  function renderTools() {
+    var view = document.getElementById('view-ferramentas');
+    view.textContent = '';
+    if (!TOOLS || !TOOLS.tools || !TOOLS.tools.length) {
+      view.appendChild(h('div', { class: 'card empty', text: t('no_data') }));
+      return;
+    }
+    var all = TOOLS.tools;
+    var featuredN = TOOLS.featured || 0;
+    var catOrder = ['redteam', 'aitest', 'discovery', 'defense'];
+    var teamOrder = ['red', 'blue', 'purple'];
+    var licOrder = ['oss', 'commercial', 'research'];
+
+    function catLabel(c) { return t('tool_cat_' + c); }
+    function teamLabel(m) { return t('tool_team_' + m); }
+    function licLabel(l) { return t('tool_lic_' + l); }
+    function distinct(arr) { var seen = {}, out = []; arr.forEach(function (x) { if (x && !seen[x]) { seen[x] = 1; out.push(x); } }); return out; }
+    function inOrder(present, order) { return order.filter(function (x) { return present.indexOf(x) >= 0; }); }
+
+    // 1 — cabeçalho
+    var hero = h('header', { class: 'tools-hero' },
+      h('span', { class: 'tools-eyebrow', text: t('tool_eyebrow') }),
+      h('h1', { class: 'tools-h1', text: t('tool_title') }),
+      h('p', { class: 'tools-lead' },
+        t('tool_lead_a'), h('b', { text: ' ' + all.length + ' ' }), t('tool_lead_b'),
+        h('b', { class: 'tools-lead-red', text: ' ' + featuredN + ' ' }), t('tool_lead_c'),
+        TOOLS.generated ? h('span', { class: 'tools-fresh', text: ' · ' + t('updated_label') + ' ' + ago(TOOLS.generated) }) : null
+      )
+    );
+
+    // 2 — marcos (linha do tempo dos avanços)
+    var timeline = null;
+    if (TOOLS.milestones && TOOLS.milestones.length) {
+      var tl = h('ol', { class: 'tl-list' });
+      TOOLS.milestones.forEach(function (m) {
+        tl.appendChild(h('li', { class: 'tl-item tl-' + m.kind },
+          h('span', { class: 'tl-date', text: m.date }),
+          h('div', { class: 'tl-body' },
+            h('h3', { class: 'tl-title' }, m.link ? link(m.link, m.title, 'tl-link') : m.title),
+            h('p', { class: 'tl-text', text: m.body })
+          )
+        ));
+      });
+      timeline = h('section', { class: 'tools-timeline', 'aria-labelledby': 'tl-h' },
+        h('h2', { class: 'tools-sec-h', id: 'tl-h', text: t('tool_timeline_h') }),
+        h('p', { class: 'tools-sec-sub', text: t('tool_timeline_sub') }),
+        tl
+      );
+    }
+
+    // 3 — catálogo: controles
+    var state = { q: '', cat: '', team: '', lic: '' };
+    var cats = inOrder(distinct(all.map(function (x) { return x.category; })), catOrder);
+    var teams = inOrder(distinct(all.map(function (x) { return x.team; })), teamOrder);
+    var lics = inOrder(distinct(all.map(function (x) { return x.license; })), licOrder);
+
+    function facet(labelKey, opts, key, labelFn) {
+      var sel = h('select', { class: 'tool-sel', 'aria-label': t(labelKey) });
+      sel.appendChild(h('option', { value: '', text: t(labelKey) + ': ' + t('tool_all') }));
+      opts.forEach(function (o) { sel.appendChild(h('option', { value: o, text: labelFn(o) })); });
+      sel.addEventListener('change', function () { state[key] = sel.value; apply(); });
+      return sel;
+    }
+    var search = h('input', { type: 'search', class: 'tool-search', placeholder: t('tool_search_ph'), 'aria-label': t('tool_search_ph') });
+    search.addEventListener('input', function () { state.q = search.value.toLowerCase().trim(); apply(); });
+    var selCat = facet('tool_cat', cats, 'cat', catLabel);
+    var selTeam = facet('tool_team', teams, 'team', teamLabel);
+    var selLic = facet('tool_lic', lics, 'lic', licLabel);
+    var clearBtn = h('button', { type: 'button', class: 'tool-clear', text: t('tool_clear') });
+    clearBtn.addEventListener('click', function () {
+      state = { q: '', cat: '', team: '', lic: '' };
+      search.value = ''; [selCat, selTeam, selLic].forEach(function (s) { s.value = ''; });
+      apply();
+    });
+    var filterBar = h('div', { class: 'tool-filters', role: 'search' },
+      search,
+      h('div', { class: 'tool-facets' }, selCat, selTeam, selLic, clearBtn)
+    );
+    var countEl = h('p', { class: 'tool-count', role: 'status', 'aria-live': 'polite' });
+    var results = h('div', { class: 'tool-results' });
+
+    // 4 — card de ferramenta
+    function toolCard(tl2) {
+      var head = h('div', { class: 'tool-head' },
+        h('span', { class: 'tool-cat cat-' + tl2.category, text: catLabel(tl2.category) }),
+        tl2.featured ? h('span', { class: 'tool-redbadge', text: t('tool_redteam_badge') }) : null,
+        tl2.year ? h('span', { class: 'tool-year', text: String(tl2.year) }) : null
+      );
+      var name = link(tl2.link, tl2.name, 'tool-name');
+      var maker = h('p', { class: 'tool-maker' },
+        tl2.maker,
+        h('span', { class: 'tool-lic lic-' + tl2.license, text: licLabel(tl2.license) })
+      );
+      var desc = h('p', { class: 'tool-desc', text: tl2.desc });
+      var tags = h('div', { class: 'tool-tags' },
+        h('span', { class: 'tool-teamtag team-' + tl2.team, text: teamLabel(tl2.team) }),
+        (tl2.tags || []).map(function (x) { return h('span', { class: 'tool-tag', text: x }); })
+      );
+      var news = null;
+      if (tl2.news && tl2.news.length) {
+        var ul = h('ul', { class: 'tool-news' });
+        tl2.news.forEach(function (n) {
+          ul.appendChild(h('li', {},
+            link(n.link, n.title, 'tool-news-link'),
+            h('span', { class: 'tool-news-src', text: ' — ' + n.source })
+          ));
+        });
+        news = h('details', { class: 'tool-newsbox' },
+          h('summary', { class: 'tool-news-sum', text: t('tool_coverage') + ' (' + tl2.mentions + ')' }),
+          ul
+        );
+      }
+      return h('article', { class: 'tool-card' + (tl2.featured ? ' is-red' : '') }, head, name, maker, desc, tags, news);
+    }
+
+    function matches(x) {
+      if (state.cat && x.category !== state.cat) return false;
+      if (state.team && x.team !== state.team) return false;
+      if (state.lic && x.license !== state.lic) return false;
+      if (state.q) {
+        var hay = (x.name + ' ' + x.maker + ' ' + x.desc + ' ' + (x.tags || []).join(' ')).toLowerCase();
+        if (hay.indexOf(state.q) < 0) return false;
+      }
+      return true;
+    }
+    function apply() {
+      var filtered = all.filter(matches);
+      countEl.textContent = nf(filtered.length) + ' / ' + nf(all.length) + ' ' + t('tool_count_suffix');
+      results.textContent = '';
+      if (!filtered.length) { results.appendChild(h('div', { class: 'card empty', text: t('tool_empty') })); return; }
+      filtered.forEach(function (x) { results.appendChild(toolCard(x)); });
+    }
+
+    var catalogSec = h('section', { class: 'tools-catalog', 'aria-labelledby': 'cat-h' },
+      h('h2', { class: 'tools-sec-h', id: 'cat-h', text: t('tool_catalog_h') }),
+      h('p', { class: 'tools-sec-sub', text: t('tool_catalog_sub') }),
+      filterBar, countEl, results
+    );
+
+    view.appendChild(hero);
+    if (timeline) view.appendChild(timeline);
+    view.appendChild(catalogSec);
+    apply();
+  }
+
+  var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources, referencia: renderReference, vulnerabilidades: renderVulns, ferramentas: renderTools, sobre: renderSobre };
   var rendered = {};
   var lastRoutedHash = null;
 

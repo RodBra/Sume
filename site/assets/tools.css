@@ -1,0 +1,317 @@
+/* Sumé Security HUB — avanços de IA para segurança + catálogo (#view-ferramentas).
+   Escopado; cores via variáveis globais (claro/escuro). Sem estilo inline (CSP estrita). */
+
+/* ---- cabeçalho ---- */
+#view-ferramentas .tools-hero {
+  max-width: 880px;
+  padding: 4px 0 24px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 26px;
+}
+#view-ferramentas .tools-eyebrow {
+  display: inline-block;
+  font: 600 11px/1 var(--mono);
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--critical);
+  margin-bottom: 10px;
+}
+#view-ferramentas .tools-h1 {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+  line-height: 1.15;
+  letter-spacing: -.02em;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+#view-ferramentas .tools-lead {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0;
+}
+#view-ferramentas .tools-lead b { color: var(--ink); }
+#view-ferramentas .tools-lead-red { color: var(--critical); }
+#view-ferramentas .tools-fresh { color: var(--accent-ink); font-weight: 600; }
+
+/* ---- títulos de seção ---- */
+#view-ferramentas .tools-sec-h {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -.01em;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+#view-ferramentas .tools-sec-sub {
+  font-size: .92rem;
+  line-height: 1.5;
+  color: var(--muted);
+  margin: 0 0 18px;
+  max-width: 680px;
+}
+
+/* ---- linha do tempo dos marcos ---- */
+#view-ferramentas .tools-timeline { margin-bottom: 38px; }
+#view-ferramentas .tl-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 2px solid var(--border);
+}
+#view-ferramentas .tl-item {
+  position: relative;
+  padding: 0 0 20px 22px;
+  margin-left: 2px;
+}
+#view-ferramentas .tl-item:last-child { padding-bottom: 0; }
+#view-ferramentas .tl-item::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: 4px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--page);
+}
+#view-ferramentas .tl-alert::before { background: var(--critical); }
+#view-ferramentas .tl-date {
+  display: inline-block;
+  font: 600 .72rem/1 var(--mono);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+  margin-bottom: 5px;
+}
+#view-ferramentas .tl-alert .tl-date { color: var(--critical); }
+#view-ferramentas .tl-title {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.04rem;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 0 0 5px;
+}
+#view-ferramentas .tl-link { color: var(--ink); text-decoration: none; }
+#view-ferramentas .tl-link:hover { color: var(--accent-ink); text-decoration: underline; }
+#view-ferramentas .tl-text {
+  font-size: .9rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+  margin: 0;
+  max-width: 660px;
+}
+
+/* ---- filtros do catálogo ---- */
+#view-ferramentas .tool-filters { margin-bottom: 14px; }
+#view-ferramentas .tool-search {
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  font-size: 1rem;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+#view-ferramentas .tool-search::placeholder { color: var(--muted); }
+#view-ferramentas .tool-search:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+#view-ferramentas .tool-facets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+#view-ferramentas .tool-sel {
+  font: inherit;
+  font-size: .86rem;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink-2);
+  cursor: pointer;
+  max-width: 100%;
+}
+#view-ferramentas .tool-sel:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+#view-ferramentas .tool-clear {
+  font: inherit;
+  font-size: .84rem;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+#view-ferramentas .tool-clear:hover { background: var(--surface-2); color: var(--ink); }
+#view-ferramentas .tool-count {
+  font-size: .85rem;
+  color: var(--muted);
+  margin: 0 0 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- grade de ferramentas ---- */
+#view-ferramentas .tool-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+#view-ferramentas .tool-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+#view-ferramentas .tool-card.is-red {
+  border-color: color-mix(in srgb, var(--critical) 38%, var(--border));
+  box-shadow: inset 3px 0 0 var(--critical);
+}
+
+#view-ferramentas .tool-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+#view-ferramentas .tool-cat {
+  /* texto sempre em alto contraste; a cor da categoria vem da borda + fundo (decorativos) */
+  color: var(--ink);
+  font: 700 .66rem/1 var(--sans);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid;
+  white-space: nowrap;
+}
+#view-ferramentas .cat-redteam { border-color: color-mix(in srgb, var(--critical) 55%, var(--border)); background: color-mix(in srgb, var(--critical) 14%, transparent); }
+#view-ferramentas .cat-aitest { border-color: color-mix(in srgb, var(--c-advisory) 55%, var(--border)); background: color-mix(in srgb, var(--c-advisory) 16%, transparent); }
+#view-ferramentas .cat-discovery { border-color: color-mix(in srgb, var(--blue) 55%, var(--border)); background: color-mix(in srgb, var(--blue) 16%, transparent); }
+#view-ferramentas .cat-defense { border-color: color-mix(in srgb, var(--accent) 50%, var(--border)); background: color-mix(in srgb, var(--accent) 14%, transparent); }
+
+#view-ferramentas .tool-redbadge {
+  font: 700 .62rem/1 var(--sans);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--page);
+  background: var(--critical);
+  padding: 4px 7px;
+  border-radius: 4px;
+}
+#view-ferramentas .tool-year {
+  margin-left: auto;
+  font: 600 .76rem/1 var(--mono);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+#view-ferramentas .tool-name {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.1rem;
+  line-height: 1.25;
+  color: var(--ink);
+  text-decoration: none;
+}
+#view-ferramentas .tool-name:hover { color: var(--accent-ink); text-decoration: underline; }
+
+#view-ferramentas .tool-maker {
+  font-size: .8rem;
+  color: var(--muted);
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+#view-ferramentas .tool-lic {
+  font: 600 .68rem/1 var(--sans);
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  padding: 3px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--ink-2);
+  background: var(--surface-2);
+}
+#view-ferramentas .lic-oss { color: var(--good); border-color: color-mix(in srgb, var(--good) 35%, var(--border)); }
+
+#view-ferramentas .tool-desc {
+  font-size: .9rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+  margin: 0;
+}
+
+#view-ferramentas .tool-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+#view-ferramentas .tool-tag {
+  font: 500 .72rem/1 var(--sans);
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  background: var(--surface-2);
+}
+#view-ferramentas .tool-teamtag {
+  /* idem: texto em alto contraste, cor do time só na borda */
+  color: var(--ink-2);
+  background: var(--surface-2);
+  font: 700 .68rem/1 var(--sans);
+  letter-spacing: .03em;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid;
+}
+#view-ferramentas .team-red { border-color: color-mix(in srgb, var(--critical) 55%, var(--border)); }
+#view-ferramentas .team-blue { border-color: color-mix(in srgb, var(--blue) 58%, var(--border)); }
+#view-ferramentas .team-purple { border-color: color-mix(in srgb, var(--blue) 30%, var(--critical)); }
+
+/* ---- cobertura recente (híbrido com o histórico) ---- */
+#view-ferramentas .tool-newsbox { margin-top: 4px; }
+#view-ferramentas .tool-news-sum {
+  font: 600 .78rem/1 var(--sans);
+  color: var(--accent-ink);
+  cursor: pointer;
+  padding: 4px 0;
+}
+#view-ferramentas .tool-news-sum:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+#view-ferramentas .tool-news {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+#view-ferramentas .tool-news li { font-size: .82rem; line-height: 1.4; }
+#view-ferramentas .tool-news-link { color: var(--ink-2); text-decoration: none; }
+#view-ferramentas .tool-news-link:hover { color: var(--accent-ink); text-decoration: underline; }
+#view-ferramentas .tool-news-src { color: var(--muted); }
+
+#view-ferramentas .tool-results .empty { grid-column: 1 / -1; }
+
+@media (max-width: 560px) {
+  #view-ferramentas .tool-results { grid-template-columns: 1fr; }
+  #view-ferramentas .tool-sel { flex: 1 1 42%; }
+}

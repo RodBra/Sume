@@ -102,6 +102,7 @@ func cmdRun(args []string) error {
 	if !*skipHistory {
 		r.step("owasp", "owasp", "-site", s, "-history", filepath.Join(r.root, "history"))
 		r.step("vulns", "vulns", "-site", s, "-history", filepath.Join(r.root, "history"))
+		r.step("tools", "tools", "-site", s, "-history", filepath.Join(r.root, "history"))
 	}
 	if *commit && !r.dataCommit(*branch) {
 		ok = false
