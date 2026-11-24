@@ -578,6 +578,7 @@ button.chip[aria-pressed="true"] .n {
 .b-lead .block-body {
   padding: 24px 28px;
   gap: 14px;
+  flex: 0 0 auto; /* não estica: a imagem (flex:1) é quem preenche o vão das 2 linhas */
 }
 .b-half { grid-column: span 3; }
 .b-wide { grid-column: span 4; }
@@ -796,6 +797,9 @@ button.chip[aria-pressed="true"] .n {
 .b-lead .media {
   aspect-ratio: 21 / 9;
 }
+/* a manchete ocupa 2 linhas da grade; se o conteúdo for curto, a imagem cresce
+   para preencher o vão (lead de revista) em vez de deixar espaço vazio */
+.b-lead.has-media .media { flex: 1 1 auto; aspect-ratio: auto; min-height: clamp(200px, 26vw, 320px); }
 .media img {
   display: block;
   width: 100%;
@@ -1384,6 +1388,9 @@ td.grp { text-transform: capitalize; font-weight: 600; }
   .block { grid-column: span 1; }
   .b-lead, .b-half, .b-wide, .b-full { grid-column: span 2; }
   .b-lead { grid-row: auto; }
+  /* manchete vira linha única aqui: a imagem volta à proporção fixa (sem crescer) */
+  .b-lead.has-media .media { flex: none; aspect-ratio: 21 / 9; min-height: 0; }
+  .b-lead .block-body { flex: 1; }
   .b-wide.has-media, .b-full.has-media { flex-direction: column; }
   .b-wide .media, .b-full .media { width: auto; min-height: 0; aspect-ratio: 2 / 1; border-right: 0; border-bottom: 1px solid var(--border); }
   .detail { padding-left: 14px; }

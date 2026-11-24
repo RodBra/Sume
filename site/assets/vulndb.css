@@ -168,6 +168,11 @@
   line-height: 1.3;
   color: var(--ink);
   text-decoration: none;
+  /* alguns títulos são a descrição inteira do CVE; limita a 2 linhas p/ cards uniformes */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 #view-vulnerabilidades .vuln-name:hover { color: var(--accent-ink); text-decoration: underline; }
 
