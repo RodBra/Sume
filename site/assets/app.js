@@ -1543,6 +1543,28 @@
       h('div', { class: 'ref-prev-chart' }, prevRows)
     );
 
+    // 3.5. Evolução: marcos da IA em segurança ofensiva (dados vêm de HUB_TOOLS)
+    var timeline = null;
+    if (TOOLS && TOOLS.milestones && TOOLS.milestones.length) {
+      var tl = h('ol', { class: 'tl-list' });
+      TOOLS.milestones.forEach(function (m) {
+        tl.appendChild(h('li', { class: 'tl-item tl-' + m.kind },
+          h('span', { class: 'tl-date', text: m.date }),
+          h('div', { class: 'tl-body' },
+            h('h3', { class: 'tl-title' }, m.link ? link(m.link, m.title, 'tl-link') : m.title),
+            h('p', { class: 'tl-text', text: m.body })
+          )
+        ));
+      });
+      timeline = h('section', { class: 'ref-timeline', 'aria-labelledby': 'ref-tl-h' },
+        h('div', { class: 'ref-sec-head' },
+          h('h2', { id: 'ref-tl-h', text: t('tool_timeline_h') }),
+          h('p', { text: t('tool_timeline_sub') })
+        ),
+        tl
+      );
+    }
+
     // 4. Catálogo de Riscos & Evidências
     var catalogHead = h('div', { class: 'ref-catalog-head' },
       h('h2', { text: t('ref_catalog_heading') }),
@@ -1652,6 +1674,7 @@
     view.appendChild(hero);
     view.appendChild(kpis);
     view.appendChild(analysis);
+    if (timeline) view.appendChild(timeline);
     view.appendChild(catalog);
   }
 
@@ -2045,27 +2068,9 @@
       )
     );
 
-    // 2 — marcos (linha do tempo dos avanços)
-    var timeline = null;
-    if (TOOLS.milestones && TOOLS.milestones.length) {
-      var tl = h('ol', { class: 'tl-list' });
-      TOOLS.milestones.forEach(function (m) {
-        tl.appendChild(h('li', { class: 'tl-item tl-' + m.kind },
-          h('span', { class: 'tl-date', text: m.date }),
-          h('div', { class: 'tl-body' },
-            h('h3', { class: 'tl-title' }, m.link ? link(m.link, m.title, 'tl-link') : m.title),
-            h('p', { class: 'tl-text', text: m.body })
-          )
-        ));
-      });
-      timeline = h('section', { class: 'tools-timeline', 'aria-labelledby': 'tl-h' },
-        h('h2', { class: 'tools-sec-h', id: 'tl-h', text: t('tool_timeline_h') }),
-        h('p', { class: 'tools-sec-sub', text: t('tool_timeline_sub') }),
-        tl
-      );
-    }
+    // (a linha do tempo dos avanços foi movida para a aba "Referência")
 
-    // 3 — catálogo: controles
+    // 2 — catálogo: controles
     var state = { q: '', cat: '', team: '', lic: '' };
     var cats = inOrder(distinct(all.map(function (x) { return x.category; })), catOrder);
     var teams = inOrder(distinct(all.map(function (x) { return x.team; })), teamOrder);
@@ -2096,7 +2101,7 @@
     var countEl = h('p', { class: 'tool-count', role: 'status', 'aria-live': 'polite' });
     var results = h('div', { class: 'tool-results' });
 
-    // 4 — card de ferramenta
+    // 3 — card de ferramenta
     function toolCard(tl2) {
       var head = h('div', { class: 'tool-head' },
         h('span', { class: 'tool-cat cat-' + tl2.category, text: catLabel(tl2.category) }),
@@ -2155,7 +2160,6 @@
     );
 
     view.appendChild(hero);
-    if (timeline) view.appendChild(timeline);
     view.appendChild(catalogSec);
     apply();
   }
