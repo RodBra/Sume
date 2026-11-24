@@ -5,9 +5,54 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 23 Nov 2026 22:23:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 23:17:04 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>n8n: 2.48.3, and 3.2.2, the password reset link and role change operations do not protect the instance owner account from users with a custo… (CVE-2026-130167)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130167</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130167</guid>
+      <pubDate>Mon, 23 Nov 2026 23:17:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-863. n8n is an open source workflow automation platform. Prior to 2.47.6, 2.48.3, and 3.2.2, the password reset link and role change operations do not protect the instance owner account from users with a custom instance role. A user whose custom instance role includes user management permissions can obtain a password reset link for the owner and take over the owner account, or change…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT Platform ships a publicly known, hardcoded default JWT verification key in backend/.env.default and autogpt_platform/.env.default (CVE-2026-130169)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130169</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130169</guid>
+      <pubDate>Mon, 23 Nov 2026 23:17:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 10.0) · CWE-287, CWE-330, CWE-798. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.26 through 0.7.4, AutoGPT Platform ships a publicly known, hardcoded default JWT verification key in backend/.env.default and autogpt_platform/.env.default. Because HS256 is symmetric, anyone who knows the secret can forg…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Before 0.8.0, AutoGPT Platform ships a hardcoded default Fernet encryption key in backend/.env.default, which encrypts every user&#39;s OAuth to… (CVE-2026-132257)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132257</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132257</guid>
+      <pubDate>Mon, 23 Nov 2026 23:17:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-321, CWE-798. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From versions 0.6.23 and above, before 0.8.0, AutoGPT Platform ships a hardcoded default Fernet encryption key in backend/.env.default, which encrypts every user&amp;#39;s OAuth tokens, API keys, and integration credentials in the User.integrations column. A…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: Nested tools invoked by OrchestratorBlock bypass the main execution queue and are charged only after succeeding, but post-run billi… (CVE-2026-133455)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133455</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133455</guid>
+      <pubDate>Mon, 23 Nov 2026 23:17:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-682, CWE-841. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.9.0, nested tools invoked by OrchestratorBlock bypass the main execution queue and are charged only after succeeding, but post-run billing still refunds a failed tool&amp;#39;s catalogue price as a presumed pre-flight charge. Any authenticated cu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>n8n: The invitation acceptance endpoint accepts inviter and invitee user IDs without a signed invitation token, allowing any preexisting mem… (CVE-2026-130166)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130166</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130166</guid>
+      <pubDate>Mon, 23 Nov 2026 23:17:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-287. n8n is an open source workflow automation platform. Prior to 1.123.90 and 2.14.0, the invitation acceptance endpoint accepts inviter and invitee user IDs without a signed invitation token, allowing any preexisting member to take over a pending new user account. A member with permission to list users can read the ID of a pending account and set its password without authentication,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Incorrect authorization in Azure Machine Learning allows an unauthorized attacker to disclose information over a network. (CVE-2026-81962)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-81962</link>
@@ -438,50 +483,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Apple, Google, and Microsoft called out for failing to provide developers with adequate AI agent controls&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bell Canada says &#39;agentic&#39; hacker stole enterprise customer data</title>
-      <link>https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/</guid>
-      <pubDate>Fri, 20 Nov 2026 18:51:43 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Bell Canada has confirmed that an &amp;#34;agentic&amp;#34; threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and provision telecommunications circuits. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In Security, Words Matter as Much as Tools, Maybe More</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/security-words-matter</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/security-words-matter</guid>
-      <pubDate>Fri, 20 Nov 2026 18:35:40 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers use autonomous AI tool Cairn to find zero-day, take over server</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/</guid>
-      <pubDate>Fri, 20 Nov 2026 17:30:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Threat actors used the open-source AI penetration-testing framework Cairn to find a previously unknown vulnerability in a medical imaging application. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, Help Net Security, SecurityWeek (IA), The Hacker News&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server</title>
-      <link>https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382</guid>
-      <pubDate>Fri, 20 Nov 2026 17:30:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;&amp;#39;Agents kept adapting for nearly a full day without human direction,&amp;#39; Amazon CISO said&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>What We Missed: Nvidia CEO Scandal Rocks AI Industry</title>
-      <link>https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry</guid>
-      <pubDate>Fri, 20 Nov 2026 17:04:04 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;In this video, Dark Reading editors discuss some of the news they didn&amp;#39;t get a chance to cover, from Jensen Huang&amp;#39;s resignation from Nvidia to Microsoft&amp;#39;s recent cloud outage.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
