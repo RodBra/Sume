@@ -1148,3 +1148,6 @@
 {"id":"6cf4a0736b2719f1","discovered":"2026-11-09T23:00:00Z","group":"osiris2026","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-11-25"}
 {"id":"8e6fa0bff16ec6c6","discovered":"2026-11-05T23:00:00Z","group":"osiris2026","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-11-25"}
 {"id":"c3f30201ebfb15e2","discovered":"2026-11-05T23:00:00Z","group":"osiris2026","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-11-25"}
+{"id":"3b165935c9e6e938","discovered":"2026-11-25T16:21:16Z","group":"n0n","victim":"","sector":"Construção","country":"Alemanha","first_seen":"2026-11-25"}
+{"id":"e70fbd02e95b8dab","discovered":"2026-11-25T16:21:15Z","group":"n0n","victim":"","sector":"Tecnologia/TI","country":"Alemanha","first_seen":"2026-11-25"}
+{"id":"7aa1b6257cf9f2b9","discovered":"2026-11-25T16:20:57Z","group":"leakeddata","victim":"","sector":"Jurídico","country":null,"first_seen":"2026-11-25"}
