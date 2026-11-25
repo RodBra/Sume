@@ -5,9 +5,38 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 25 Nov 2026 15:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 19:39:31 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Italy and Switzerland warn of autonomous AI-driven cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/</guid>
+      <pubDate>Wed, 25 Nov 2026 19:39:31 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GitLab has remediated an issue in GitLab EE affecting all versions from 18.10 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 tha… (CVE-2026-135221)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135221</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135221</guid>
+      <pubDate>Wed, 25 Nov 2026 19:17:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-918. GitLab has remediated an issue in GitLab EE affecting all versions from 18.10 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user to perform server-side request forgery against internal network resources due to insufficient URL validation in MCP server OAuth handling.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What defenders need to know about ARTEX, the agentic AI framework threat actors abuse</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/</guid>
+      <pubDate>Wed, 25 Nov 2026 18:09:06 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. The post What defenders need to know about ARTEX, the agentic AI framework threat actors abuse appeared first on Microso…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>More Pentests Without More Pentesters: Where AI Safely Helps</title>
       <link>https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/</link>
@@ -452,37 +481,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-22. PyTorch Foundation PyTorch AOTIModelPackageLoader Directory Traversal Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch Foundation PyTorch. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PyTorch Foundation PyTorch load_state_dict_from_url Deserialization of Untrusted Data Remote Code Execution Vulnerability (CVE-2026-136431)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136431</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136431</guid>
-      <pubDate>Tue, 24 Nov 2026 19:18:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-502. PyTorch Foundation PyTorch load_state_dict_from_url Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch Foundation PyTorch. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. T…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper removal of sensitive information in the troubleshooting tool in the Amazon ECS MCP Server (awslabs.ecs-mcp-server) before 0.1.36 mi… (CVE-2026-135614)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135614</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135614</guid>
-      <pubDate>Tue, 24 Nov 2026 19:18:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-212. Improper removal of sensitive information in the troubleshooting tool in the Amazon ECS MCP Server (awslabs.ecs-mcp-server) before 0.1.36 might allow a remote actor who can influence the agent&amp;#39;s input to obtain cleartext container environment variable values and secret references from ECS task definitions, which the server&amp;#39;s sensitive data setting is intended to redact, via prom…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT: Marketplace and shared agents can capture a user&#39;s saved SMTP or database login (CVE-2026-130171)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130171</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130171</guid>
-      <pubDate>Tue, 24 Nov 2026 19:18:08 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-522. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.5 through 0.10.0, marketplace and shared agents can capture a user&amp;#39;s saved SMTP or database login. SendEmailBlock and SQLQueryBlock logged in with the running user&amp;#39;s saved SMTP or database credential to whatever server the graph&amp;#39;s author put…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
