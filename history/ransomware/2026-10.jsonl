@@ -1123,3 +1123,7 @@
 {"id":"615528a33e2bec75","discovered":"2026-10-27T23:00:00Z","group":"barracuda","victim":"","sector":"Construção","country":null,"first_seen":"2026-11-24"}
 {"id":"5507a28dd82d8138","discovered":"2026-10-08T22:00:00Z","group":"barracuda","victim":"","sector":null,"country":null,"first_seen":"2026-11-24"}
 {"id":"e9c1455d1b44fffc","discovered":"2026-10-01T22:00:00Z","group":"barracuda","victim":"","sector":null,"country":"Equador","first_seen":"2026-11-24"}
+{"id":"5a511f53e4cf6a8d","discovered":"2026-10-26T23:00:00Z","group":"osiris2026","victim":"","sector":"Logística","country":"Alemanha","first_seen":"2026-11-25"}
+{"id":"705d729c8da4f469","discovered":"2026-10-25T23:00:00Z","group":"osiris2026","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-25"}
+{"id":"20d98255e7dac1be","discovered":"2026-10-25T23:00:00Z","group":"osiris2026","victim":"","sector":"Indústria","country":"Reino Unido","first_seen":"2026-11-25"}
+{"id":"01c91bc2bf2ea125","discovered":"2026-10-21T22:00:00Z","group":"osiris2026","victim":"","sector":"Saúde","country":"Alemanha","first_seen":"2026-11-25"}

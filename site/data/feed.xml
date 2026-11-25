@@ -5,9 +5,229 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 24 Nov 2026 22:18:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 15:00:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>More Pentests Without More Pentesters: Where AI Safely Helps</title>
+      <link>https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/</guid>
+      <pubDate>Wed, 25 Nov 2026 15:00:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Penetration testers spend a significant portion of their engagements on documentation, reporting, and other tasks outside of testing. PentestPad explains how AI can reduce this workload, help teams handle more engagements, and keep sensitive client data within their own infrastructure. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense</title>
+      <link>https://unit42.paloaltonetworks.com/ai-threat-horizon/</link>
+      <guid isPermaLink="true">https://unit42.paloaltonetworks.com/ai-threat-horizon/</guid>
+      <pubDate>Wed, 25 Nov 2026 15:00:09 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first on Unit 42 .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Unit 42&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cyber Insurers See New Divide: AI Defense &#39;Haves&#39; &amp; &#39;Have Nots&#39;</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide</guid>
+      <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Inside Agentic Offensive Frameworks: Intent IDs</title>
+      <link>https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn</guid>
+      <pubDate>Wed, 25 Nov 2026 14:27:03 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Intent IDs (iNNNN) from agentic offensive frameworks like ARTEX and Cairn are leaking into victim logs. We break down how these counters work in code, how defenders can use them to pace and deconflict attacker activity, and where the signal breaks down.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Great Escape: Tradecraft insights from an agentic swarm</title>
+      <link>https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/</link>
+      <guid isPermaLink="true">https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/</guid>
+      <pubDate>Wed, 25 Nov 2026 11:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes its tradecraft and compares it to early signals and behaviors from current agentic attack activity seen in the wild.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cisco Talos&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail</title>
+      <link>https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html</guid>
+      <pubDate>Wed, 25 Nov 2026 10:43:07 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;A former OpenAI employee accused of concealing a covert recording device at the company&amp;#39;s San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company&amp;#39;s offices with the aim&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pydantic AI Harness&#39;s PlaywrightBrowser enforces its egress policy on HTTP requests and page WebSockets, but not on WebRTC or WebTransport c… (CVE-2026-136641)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136641</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136641</guid>
+      <pubDate>Wed, 25 Nov 2026 10:17:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-918. Pydantic AI Harness&amp;#39;s PlaywrightBrowser enforces its egress policy on HTTP requests and page WebSockets, but not on WebRTC or WebTransport connections, WebSockets opened with WebSocketStream, or the requests the browser itself sends for FedCM. A page the agent opens can make the browser send WebRTC (STUN and TURN), WebTransport and WebSocketStream traffic, and FedCM requests, to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic wants to catch rogue AI activity without retaining your data</title>
+      <link>https://www.helpnetsecurity.com/2026/11/25/anthropic-enterprise-frontier-safeguards-public-beta/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/25/anthropic-enterprise-frontier-safeguards-public-beta/</guid>
+      <pubDate>Wed, 25 Nov 2026 09:20:14 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Anthropic has launched a public beta of Enterprise Frontier Safeguards (EFS), enabling organizations to detect potentially harmful AI activity across multiple interactions while maintaining zero data retention (ZDR). The capability uses automated safety systems to analyze conversations stored in customer-controlled cloud environments and flag suspicious behavior for security teams to investigate. “With EFS, customers…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Meow Apps AI Engine ai-engine allows S… (CVE-2026-134484)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134484</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134484</guid>
+      <pubDate>Wed, 25 Nov 2026 09:17:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM10 Improper Output Handling</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in Meow Apps AI Engine ai-engine allows Stored XSS.This issue affects AI Engine: from n/a through 3.9.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cross-Site Request Forgery (CSRF) vulnerability in Soroseo Soro – SEO Autopilot &amp; AI Content Writer soro-seo allows Cross Site Request Forge… (CVE-2026-134706)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134706</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134706</guid>
+      <pubDate>Wed, 25 Nov 2026 09:17:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-352. Cross-Site Request Forgery (CSRF) vulnerability in Soroseo Soro – SEO Autopilot &amp;amp; AI Content Writer soro-seo allows Cross Site Request Forgery.This issue affects Soro – SEO Autopilot &amp;amp; AI Content Writer: from n/a through 1.4.3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Drupal Flaw Found by Anthropic Scanner Exploited in Attacks</title>
+      <link>https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/</guid>
+      <pubDate>Wed, 25 Nov 2026 08:01:06 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days. The post Drupal Flaw Found by Anthropic Scanner Exploited in Attacks appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign</title>
+      <link>https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html</guid>
+      <pubDate>Wed, 25 Nov 2026 06:50:19 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13), is assessed to have targeted organizations in the financial services, energy, government,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>gputaskman: Open-source task manager for GPUs</title>
+      <link>https://www.helpnetsecurity.com/2026/11/25/gputaskman-open-source-gpu-task-manager/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/25/gputaskman-open-source-gpu-task-manager/</guid>
+      <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;gputaskman is an open-source task manager for GPUs that runs in a terminal on Windows, Linux, WSL, and Apple Silicon Macs. It shows which process is holding a machine’s GPU memory, how busy each process keeps the card, and which AI model sits behind the numbers, where it can find evidence for one. Windows Task Manager can report a figure like 15 GB used. It cannot say whether those bytes are model weights, KV cache ……&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Electerm before 5.9.0 contains an origin validation vulnerability in the MCP Server widget that allows remote attackers to execute commands… (CVE-2026-136630)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136630</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136630</guid>
+      <pubDate>Wed, 25 Nov 2026 03:17:49 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: RCE</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-346. Electerm before 5.9.0 contains an origin validation vulnerability in the MCP Server widget that allows remote attackers to execute commands by bypassing Host and Origin checks through DNS rebinding. Attackers can lure users to a page that rebinds to 127.0.0.1 and calls unauthenticated MCP tools on port 30837 to run OS commands locally and on open SSH sessions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>pain001-mcp 0.0.72 before 0.0.80 contains a path traversal vulnerability in the commit_payment_batch MCP tool that allows attackers to write… (CVE-2026-136620)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136620</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136620</guid>
+      <pubDate>Wed, 25 Nov 2026 03:17:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-73. pain001-mcp 0.0.72 before 0.0.80 contains a path traversal vulnerability in the commit_payment_batch MCP tool that allows attackers to write files outside any output directory via output_file_path. Attackers can stage a batch, reuse the self-issued confirmation_token, and supply absolute, dot-dot, or symlinked paths to create or overwrite server-writable files with generated XML.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: LLM and other dynamically priced blocks run without charge when a priced input is left at its schema default (CVE-2026-132255)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132255</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132255</guid>
+      <pubDate>Wed, 25 Nov 2026 01:16:48 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-682. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.3.4 before 0.11.0, LLM and other dynamically priced blocks run without charge when a priced input is left at its schema default. An account with a credit balance of zero can make unlimited language-model, code-generation, and image-generation calls at…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: The format Jinja filter in TextFormatter accepts an unbounded width (CVE-2026-132256)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132256</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132256</guid>
+      <pubDate>Wed, 25 Nov 2026 01:16:48 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.10.0, the format Jinja filter in TextFormatter accepts an unbounded width. An authenticated user who can author or run a workflow, or supply its input, can trigger a single synchronous multi-gigabyte allocation that exhausts the executor worker&amp;#39;s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: The E2B code-execution blocks ExecuteCodeBlock, InstantiateCodeSandboxBlock, and ClaudeCodeBlock can leave sandboxes running on the… (CVE-2026-132260)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132260</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132260</guid>
+      <pubDate>Wed, 25 Nov 2026 01:16:48 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-770. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.4.2 before 0.11.0, the E2B code-execution blocks ExecuteCodeBlock, InstantiateCodeSandboxBlock, and ClaudeCodeBlock can leave sandboxes running on the operator&amp;#39;s shared E2B credential for up to the sandbox&amp;#39;s full timeout, while users are billed only f…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: Template rendering is not bounded in size or time (CVE-2026-132271)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132271</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132271</guid>
+      <pubDate>Wed, 25 Nov 2026 01:16:48 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-770, CWE-1322. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.11.0, template rendering is not bounded in size or time. Any signed-up user who can reach a block that takes a format string, such as Fill Text Template or Agent Output, through POST /api/blocks/{id}/execute or the external API&amp;#39;…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: The OAuth authorize endpoint redirects to unvalidated error redirect targets (CVE-2026-133461)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133461</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133461</guid>
+      <pubDate>Wed, 25 Nov 2026 01:16:48 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-601. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.10.0, the OAuth authorize endpoint redirects to unvalidated error redirect targets. An attacker can craft a link on the platform&amp;#39;s own domain that redirects a signed-in user to an attacker-controlled site, which can present a lookalike consent or…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: The Office preview expands an embedded ZIP thumbnail without a size limit (CVE-2026-133459)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133459</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133459</guid>
+      <pubDate>Wed, 25 Nov 2026 00:17:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-409, CWE-770. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.63 before 0.11.0, the Office preview expands an embedded ZIP thumbnail without a size limit. A signed-in user with access to workspace file previews can exhaust the memory of a platform API worker with one small crafted DOCX, XLSX, or PPTX…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: The MCPToolBlock auto-lookup allows a shared agent&#39;s author to use the MCP credentials of the user who runs it (CVE-2026-133462)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133462</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133462</guid>
+      <pubDate>Wed, 25 Nov 2026 00:17:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-441, CWE-863. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.49 before 0.11.0, the MCPToolBlock auto-lookup allows a shared agent&amp;#39;s author to use the MCP credentials of the user who runs it. Anyone who ran a shared agent containing an MCPToolBlock node, and had already connected the MCP server URL tha…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: The value of a host-scoped credential header was exposed to other hosts via HTTP redirects (CVE-2026-133458)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133458</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133458</guid>
+      <pubDate>Tue, 24 Nov 2026 23:17:31 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.8) · CWE-522. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From versions 0.6.15 through 0.10.0, the value of a host-scoped credential header was exposed to other hosts via HTTP redirects. SendAuthenticatedWebRequestBlock attaches a host-scoped credential&amp;#39;s headers to a request, but once a redirect took that request…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: Public webhook endpoints woould buffer request bodies in full before verifying them (CVE-2026-133460)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133460</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133460</guid>
+      <pubDate>Tue, 24 Nov 2026 23:17:31 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-770. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.11.0, public webhook endpoints woould buffer request bodies in full before verifying them. Anyone with network access to the API ccould exhaust the memory of platform API workers without an account or a valid signature. The chat-bot webhook routes…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AutoGPT: Anyone with an Exa Search Monitor trigger&#39;s URL can start one run of the owner&#39;s workflow per request with fake event data, even wh… (CVE-2026-133456)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133456</link>
@@ -263,230 +483,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.9) · CWE-400, CWE-770. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.41 through 0.11.1, the OAuth provider endpoints check a calling application&amp;#39;s client secret against a scrypt hash synchronously on the REST API event loop. Anyone who knows the client ID of an active confidential OAuth application ca…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT: Organization and team billing-manager roles intended only for spend management are treated as ordinary members across workflow, run… (CVE-2026-129984)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129984</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129984</guid>
-      <pubDate>Tue, 24 Nov 2026 18:19:02 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-862. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.67 to 0.11.2, organization and team billing-manager roles intended only for spend management are treated as ordinary members across workflow, run, library, and marketplace routes. Although the role matrix in autogpt_platform/autogpt_libs/auto…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Prismor before 1.57.0 contains a wildcard CORS misconfiguration and missing authentication in its local HTTP API that allows remote attacker… (CVE-2026-136185)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136185</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136185</guid>
-      <pubDate>Tue, 24 Nov 2026 17:18:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-942. Prismor before 1.57.0 contains a wildcard CORS misconfiguration and missing authentication in its local HTTP API that allows remote attackers to overwrite security policies via cross-origin requests. Attackers can lure a developer to a malicious page that sends PUT requests to /api/policy/global or /api/policy/project, disabling AI agent guardrails and reading session and event d…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>An AI coding agent, a browser, and a Mac tool found a financial firm&#39;s access key in under 6 minutes</title>
-      <link>https://www.theregister.com/security/2026/11/24/an-ai-coding-agent-a-browser-and-a-mac-tool-found-a-financial-firms-access-key-in-under-6-minutes/5311922</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/24/an-ai-coding-agent-a-browser-and-a-mac-tool-found-a-financial-firms-access-key-in-under-6-minutes/5311922</guid>
-      <pubDate>Tue, 24 Nov 2026 17:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;No sophisticated malware or attack framework required&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NocoDB before 2026.10.2 contains a denial of service vulnerability in passwordForgot() that allows unauthenticated attackers to revoke a use… (CVE-2026-136133)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136133</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136133</guid>
-      <pubDate>Tue, 24 Nov 2026 15:17:33 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-640. NocoDB before 2026.10.2 contains a denial of service vulnerability in passwordForgot() that allows unauthenticated attackers to revoke a user&amp;#39;s sessions by requesting a password reset. Attackers who know a user&amp;#39;s email can repeatedly request resets to sign out users, including super-admins, and permanently destroy their OAuth and MCP application authorizations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Deserialization of Untrusted Data vulnerability in woylie flop allows a remote attacker to execute code on the server via a crafted paginati… (CVE-2026-130411)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130411</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130411</guid>
-      <pubDate>Tue, 24 Nov 2026 15:17:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-502. Deserialization of Untrusted Data vulnerability in woylie flop allows a remote attacker to execute code on the server via a crafted pagination cursor. Flop.Cursor.decode/2 in lib/flop/cursor.ex decodes the after and before parameters with :erlang.binary_to_term/2 in :safe mode. Its check rejects functions, PIDs, ports and references, but it accepts maps, and therefore structs…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>From Vulnerability Noise to Resilience: Rethinking Security in the AI Era</title>
-      <link>https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/</guid>
-      <pubDate>Tue, 24 Nov 2026 15:01:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;AI-driven development is adding complexity to software supply chains, leaving security teams overwhelmed by vulnerabilities that may pose little actual risk. RapidFort explains how runtime visibility, container hardening, and automated remediation can reduce vulnerability noise and improve software resilience. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Recent Trends and Tactics of Agentic AI Attacks</title>
-      <link>https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/</link>
-      <guid isPermaLink="true">https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/</guid>
-      <pubDate>Tue, 24 Nov 2026 15:00:19 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;We tracked campaigns where attackers deployed autonomous AI agents to automate multi-platform intrusions, using standard tools while leaving distinct operational traces. The post Recent Trends and Tactics of Agentic AI Attacks appeared first on Unit 42 .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Unit 42&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cloudera helps enterprises deploy sovereign AI without proprietary lock-in</title>
-      <link>https://www.helpnetsecurity.com/2026/11/24/cloudera-digital-sovereignty/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/cloudera-digital-sovereignty/</guid>
-      <pubDate>Tue, 24 Nov 2026 14:33:35 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Cloudera has announced Cloudera for Digital Sovereignty, a solution and partner ecosystem designed to give organizations jurisdictional, operational, and technical control across their data, cloud, and AI lifecycle. Bringing together Cloudera Anywhere Cloud, Cloudera’s Open Data Lakehouse and Unified Data Fabric, and natively integrated Mistral open-weight models and Mistral Forge, the solution enables organizations…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Astelia blocks attack paths to vulnerabilities without waiting for patches</title>
-      <link>https://www.helpnetsecurity.com/2026/11/24/astelia-autonomous-network-mitigation/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/astelia-autonomous-network-mitigation/</guid>
-      <pubDate>Tue, 24 Nov 2026 14:24:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Astelia has announced autonomous network mitigation, a new capability that defends against AI-driven exploits by blocking attack paths to reachable vulnerabilities at the network level. Organizations can now eliminate the 1% of vulnerabilities attackers can reach without waiting for a patch. The mitigation workflow · 6 steps, 1 approval branch (Source: Astelia) Frontier AI models have cut the time to exploit to almos…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sandbox escape due to use-after-free in the Machine Learning: On Device component (CVE-2026-135578)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135578</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135578</guid>
-      <pubDate>Tue, 24 Nov 2026 14:18:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. Sandbox escape due to use-after-free in the Machine Learning: On Device component. This vulnerability was fixed in Firefox 161.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mitigation bypass in the Machine Learning: Frontend component (CVE-2026-135564)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135564</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135564</guid>
-      <pubDate>Tue, 24 Nov 2026 14:18:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. Mitigation bypass in the Machine Learning: Frontend component. This vulnerability was fixed in Firefox 161.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NVIDIA Triton Inference Server for Linux contains a vulnerability where an attacker could cause an uncaught exception (CVE-2026-100965)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-100965</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-100965</guid>
-      <pubDate>Tue, 24 Nov 2026 14:18:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-248. NVIDIA Triton Inference Server for Linux contains a vulnerability where an attacker could cause an uncaught exception. A successful exploit of this vulnerability might lead to denial of service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NVIDIA Triton Inference Server for Linux contains a vulnerability where an attacker could cause a NULL pointer dereference (CVE-2026-100969)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-100969</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-100969</guid>
-      <pubDate>Tue, 24 Nov 2026 14:18:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-476. NVIDIA Triton Inference Server for Linux contains a vulnerability where an attacker could cause a NULL pointer dereference. A successful exploit of this vulnerability might lead to denial of service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic Expands Enterprise Safeguards for Detecting AI Misuse</title>
-      <link>https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/</guid>
-      <pubDate>Tue, 24 Nov 2026 13:30:23 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;EFS helps zero-retention customers spot Claude misuse spread across many requests while keeping conversation data in their own cloud. The post Anthropic Expands Enterprise Safeguards for Detecting AI Misuse appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Powering the OpenAI Daybreak Defense Factory with Wiz Security Intelligence</title>
-      <link>https://www.wiz.io/blog/wiz-openai-codex-integration</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/wiz-openai-codex-integration</guid>
-      <pubDate>Tue, 24 Nov 2026 13:00:03 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Bringing cloud security intelligence to AI-driven vulnerability investigation and code remediation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bedrock Data enhances AI agent governance with intent-aware DLP</title>
-      <link>https://www.helpnetsecurity.com/2026/11/24/bedrock-data-agent-dlp/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/bedrock-data-agent-dlp/</guid>
-      <pubDate>Tue, 24 Nov 2026 12:34:02 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Bedrock Data has announced that Agent DLP, its runtime data loss prevention for AI agents, now infers a user’s intent (the business purpose behind the task) and evaluates the agent’s behavior (the sum of its actions across every tool and LLM call) against that intent and the organization’s policy. By weighing both intent and behavior, Agent DLP lets employees keep working with AI agents while sensitive data stays pro…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Elastic puts AI agents to work on the SOC alert backlog</title>
-      <link>https://www.helpnetsecurity.com/2026/11/24/elastic-security-9-6-features/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/24/elastic-security-9-6-features/</guid>
-      <pubDate>Tue, 24 Nov 2026 12:27:45 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Elastic announced Elastic Security 9.6, which introduces AlertZero, a set of AI agents that triage alerts, hunt threats and tune detection rules in the background. The release also adds ransomware protection for Linux, expanded entity resolution and an expanded set of 143 detection rules covering AI agents and large language model platforms. AlertZero takes on the alert queue AlertZero organizes its agents, called Wo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Apache IoTDB MCP Server logs the IoTDB connection password in plaintext during startup, allowing anyone with access to the logs to obtain th… (CVE-2026-135747)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135747</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135747</guid>
-      <pubDate>Tue, 24 Nov 2026 12:17:22 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-532. Apache IoTDB MCP Server logs the IoTDB connection password in plaintext during startup, allowing anyone with access to the logs to obtain the credential. This issue affects Apache IoTDB MCP Server: through 0.2.0. Users are recommended to upgrade to version 0.3.0, which fixes the issue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>European Commission confirms personal data stolen in AI-assisted cyberattack</title>
-      <link>https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834</link>
-      <guid isPermaLink="true">https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834</guid>
-      <pubDate>Tue, 24 Nov 2026 11:32:41 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Description `CookieConverter.getCookies` decides which stored cookies to attach to an outbound request (CVE-2026-82444)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-82444</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-82444</guid>
-      <pubDate>Tue, 24 Nov 2026 11:17:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-201. Description `CookieConverter.getCookies` decides which stored cookies to attach to an outbound request. The applicability check is nested inside a test for the presence of a `Domain` attribute, so a cookie without one, which is the ordinary form of a session cookie, skips scoping entirely and is returned for whatever target URL was passed. RFC 6265 requires the opposite: a cookie with n…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Description The SQL status backend serialises per-URL metadata into a single column by concatenating a tabulation, the key, an equals sign a… (CVE-2026-82445)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-82445</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-82445</guid>
-      <pubDate>Tue, 24 Nov 2026 11:17:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-915. Description The SQL status backend serialises per-URL metadata into a single column by concatenating a tabulation, the key, an equals sign and the value, with no escaping. On read-back the string is split on the same two characters, so the round trip is not injective: a value that contains a tabulation returns as one or more additional keys that were never written. Values on that path a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Description When StormCrawler fetches a host&#39;s `/robots.txt` and receives a redirect, `HttpRobotRulesParser` resolves the `Location` header… (CVE-2026-82446)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-82446</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-82446</guid>
-      <pubDate>Tue, 24 Nov 2026 11:17:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-918. Description When StormCrawler fetches a host&amp;#39;s `/robots.txt` and receives a redirect, `HttpRobotRulesParser` resolves the `Location` header and re-fetches the target for up to five hops. The loop checks neither the scheme, the host nor the port of the resolved target, and it is not governed by `http.allow.redirects`, which only affects the page fetch. A crawled site can therefore point…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Description `HostURLFilter.configure` reads the `ignoreOutsideDomain` parameter but tests the node belonging to `ignoreOutsideHost` when dec… (CVE-2026-82442)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-82442</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-82442</guid>
-      <pubDate>Tue, 24 Nov 2026 11:17:20 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-1025. Description `HostURLFilter.configure` reads the `ignoreOutsideDomain` parameter but tests the node belonging to `ignoreOutsideHost` when deciding whether the domain mode was configured. A filter configuration that names only `ignoreOutsideDomain`, which the class documentation presents as an independent mode, is therefore discarded: the flag is forced to false, `filter` short-circuits…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-135747: Apache IoTDB MCP Server: Connection password logged during startup in iotdb-mcp-server</title>
-      <link>https://seclists.org/oss-sec/2026/q4/864</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/864</guid>
-      <pubDate>Tue, 24 Nov 2026 09:16:47 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Posted by Haonan Hou on Nov 24 Severity: low Affected versions: - Apache IoTDB MCP Server through 0.2.0 Description: Apache IoTDB MCP Server logs the IoTDB connection password in plaintext during startup, allowing anyone with access to the logs to obtain the credential. This issue affects Apache IoTDB MCP Server: through 0.2.0. Users are recommended to upgrade to version 0.3.0, which fixes the issue. Credit: Syed Ana…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
