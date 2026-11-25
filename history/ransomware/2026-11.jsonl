@@ -1156,3 +1156,4 @@
 {"id":"de214c388d020c85","discovered":"2026-11-25T18:16:41Z","group":"aurora","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-25"}
 {"id":"d309a28a8d77c25d","discovered":"2026-11-25T19:25:55Z","group":"rhysida","victim":"","sector":"Construção","country":"EUA","first_seen":"2026-11-25"}
 {"id":"8457520548ce5a10","discovered":"2026-11-25T19:21:48Z","group":"anubis","victim":"","sector":null,"country":null,"first_seen":"2026-11-25"}
+{"id":"a15bcc86ba8e2462","discovered":"2026-11-25T20:17:09Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-25"}
