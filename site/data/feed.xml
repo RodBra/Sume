@@ -147,6 +147,15 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-73. pain001-mcp 0.0.72 before 0.0.80 contains a path traversal vulnerability in the commit_payment_batch MCP tool that allows attackers to write files outside any output directory via output_file_path. Attackers can stage a batch, reuse the self-issued confirmation_token, and supply absolute, dot-dot, or symlinked paths to create or overwrite server-writable files with generated XML.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>After FBI Alert on ARTEX, CISOs Report What Worked Against AI-Run Attacks: Cloud Security Alliance CISO Community Releases “The Third Wave”</title>
+      <link>https://cloudsecurityalliance.org/articles/after-fbi-alert-on-artex-cloud-security-alliance-ciso-community-releases-the-third-wave</link>
+      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/after-fbi-alert-on-artex-cloud-security-alliance-ciso-community-releases-the-third-wave</guid>
+      <pubDate>Wed, 25 Nov 2026 02:00:28 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Organizations must empower autonomous, machine-speed security responses; expand CISO authority to contain threats immediately; and rapidly adopt new defensive technologies to keep pace with AI-driven attacks. The free paper, drawn from an emergency briefing of more than 800 CISOs, gives 20 controls and three steps to take this week SEATTLE – Nov. 25, 2026 – Cyberattacks that plan and run themselves are now hitting re…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AutoGPT: LLM and other dynamically priced blocks run without charge when a priced input is left at its schema default (CVE-2026-132255)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132255</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132255</guid>
@@ -474,15 +483,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-522. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.5 through 0.10.0, marketplace and shared agents can capture a user&amp;#39;s saved SMTP or database login. SendEmailBlock and SQLQueryBlock logged in with the running user&amp;#39;s saved SMTP or database credential to whatever server the graph&amp;#39;s author put…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT: The OAuth provider endpoints check a calling application&#39;s client secret against a scrypt hash synchronously on the REST API event… (CVE-2026-129317)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129317</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129317</guid>
-      <pubDate>Tue, 24 Nov 2026 19:18:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.9) · CWE-400, CWE-770. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.41 through 0.11.1, the OAuth provider endpoints check a calling application&amp;#39;s client secret against a scrypt hash synchronously on the REST API event loop. Anyone who knows the client ID of an active confidential OAuth application ca…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
