@@ -1184,3 +1184,6 @@
 {"id":"268097de08eaecbd","discovered":"2026-11-25T21:18:16Z","group":"n0n","victim":"","sector":"Financeiro","country":"EUA","first_seen":"2026-11-25"}
 {"id":"2ea81440d05f3e47","discovered":"2026-11-25T21:17:58Z","group":"interlock","victim":"","sector":"Educação","country":"EUA","first_seen":"2026-11-25"}
 {"id":"faf608685289a5e0","discovered":"2026-11-25T21:17:49Z","group":"brain cipher","victim":"","sector":null,"country":null,"first_seen":"2026-11-25"}
+{"id":"af82ac44244f707e","discovered":"2026-11-25T22:23:12Z","group":"inception","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-11-25"}
+{"id":"8eca51eadda0e506","discovered":"2026-11-25T22:23:09Z","group":"dark project","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-11-25"}
+{"id":"2c207b42d5683842","discovered":"2026-11-25T22:00:31Z","group":"the gentlemen","victim":"","sector":"Mídia","country":"Coreia do Sul","first_seen":"2026-11-25"}
