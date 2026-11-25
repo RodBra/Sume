@@ -1153,3 +1153,4 @@
 {"id":"7aa1b6257cf9f2b9","discovered":"2026-11-25T16:20:57Z","group":"leakeddata","victim":"","sector":"Jurídico","country":null,"first_seen":"2026-11-25"}
 {"id":"703064a9be0d9887","discovered":"2026-11-25T17:17:15Z","group":"scarlettgroup","victim":"","sector":"Educação","country":"Reino Unido","first_seen":"2026-11-25"}
 {"id":"a16c1fc5d9fd943c","discovered":"2026-11-25T17:17:10Z","group":"n0n","victim":"","sector":"Indústria","country":"Alemanha","first_seen":"2026-11-25"}
+{"id":"de214c388d020c85","discovered":"2026-11-25T18:16:41Z","group":"aurora","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-25"}
