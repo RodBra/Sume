@@ -71,6 +71,13 @@ type Summary struct {
 
 func normKey(k string) string { return strings.TrimRight(strings.ToLower(k), "/") }
 
+// editionDate devolve a edição a que um instante pertence. Cada edição é uma janela de 24h que
+// começa às 08:00 LOCAIS: a edição "D" cobre [D 08:00, D+1 08:00). Basta subtrair 8h e tomar a data —
+// ex.: 25/11 06:00 → "2026-11-24" (ainda na janela do dia 24); 25/11 08:00 → "2026-11-25".
+func editionDate(t time.Time, loc *time.Location) string {
+	return t.In(loc).Add(-8 * time.Hour).Format("2006-01-02")
+}
+
 // Run executa a coleta completa e grava estado, digest e dados do site.
 func Run(ctx context.Context, o Options) (*Summary, error) {
 	if o.LookbackDays == 0 {
@@ -86,7 +93,8 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 		o.Now = time.Now()
 	}
 	nowUTC, local := o.Now.UTC(), o.Now.Local()
-	today := local.Format("2006-01-02")
+	loc := local.Location()
+	curEd := editionDate(local, loc) // edição atual (janela de 24h ancorada às 08:00 locais)
 	seenPath := filepath.Join(o.StateDir, "seen.json")
 	archivePath := filepath.Join(o.StateDir, "news-archive.json")
 
@@ -136,23 +144,54 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 		fresh = append(fresh, r)
 	}
 
-	// ---------------------------------------------------------------- digest do dia (edição inteira, não só as novidades)
+	// ---------------------------------------------------------------- arquivo de edições
+	// Edição pela DATA DE PUBLICAÇÃO (não a de coleta), em janela de 24h ancorada às 08:00 locais.
+	for _, r := range fresh {
+		tags := r.Tags
+		if tags == nil {
+			tags = []string{}
+		}
+		ed := curEd // sem data de publicação → entra na edição atual
+		if !r.Date.IsZero() {
+			ed = editionDate(r.Date, loc)
+		}
+		archive = append(archive, Item{Edition: ed, Group: r.Group, Source: r.Source, Title: text.Clean(r.Title, 220),
+			Link: text.SafeURL(r.Link), Published: text.ISO(r.Date), Summary: text.Clean(r.Summary, 420), Tags: tags,
+			ImageSrc: text.SafeURL(r.Image)})
+	}
+	// recalcula a edição de TODO o arquivo pela data de publicação (a regra 08:00 vale retroativamente,
+	// como já acontece com time/histórias); itens sem data de publicação mantêm a edição que já tinham.
+	for i := range archive {
+		if archive[i].Tags == nil {
+			archive[i].Tags = []string{}
+		}
+		if t, err := time.Parse(time.RFC3339, archive[i].Published); err == nil {
+			archive[i].Edition = editionDate(t, loc)
+		}
+	}
+	minEdition := local.AddDate(0, 0, -o.ArchiveDays).Format("2006-01-02")
+	kept := archive[:0]
+	for _, a := range archive {
+		if a.Edition >= minEdition {
+			kept = append(kept, a)
+		}
+	}
+	archive = kept
+
+	// ---------------------------------------------------------------- digest da edição atual (08:00→08:00)
 	var digestItems []digestItem
 	for _, a := range archive {
-		if a.Edition != today {
+		if a.Edition != curEd {
 			continue
 		}
 		d, _ := text.ParseDate(a.Published)
 		digestItems = append(digestItems, digestItem{a.Group, a.Source, a.Title, a.Link, d, a.Summary, a.Tags})
 	}
-	for _, r := range fresh {
-		digestItems = append(digestItems, digestItem{r.Group, r.Source, r.Title, r.Link, r.Date, r.Summary, r.Tags})
-	}
-	md := renderDigest(digestItems, len(fresh), today, local, o.LookbackDays, rules, res.Stats, res.Failures)
+	md := renderDigest(digestItems, len(fresh), curEd, local, o.LookbackDays, rules, res.Stats, res.Failures)
 	if err := os.MkdirAll(o.DigestDir, 0o755); err != nil {
 		return nil, err
 	}
-	digestFile := filepath.Join(o.DigestDir, today+".md")
+	digestFile := filepath.Join(o.DigestDir, curEd+".md")
 	if _, statErr := os.Stat(digestFile); len(fresh) > 0 || os.IsNotExist(statErr) {
 		if err := os.WriteFile(digestFile, []byte(md), 0o644); err != nil {
 			return nil, err
@@ -175,28 +214,6 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 	if err := jsonio.WriteJSON(seenPath, seen); err != nil {
 		return nil, err
 	}
-
-	// ---------------------------------------------------------------- arquivo de edições
-	for _, r := range fresh {
-		tags := r.Tags
-		if tags == nil {
-			tags = []string{}
-		}
-		archive = append(archive, Item{Edition: today, Group: r.Group, Source: r.Source, Title: text.Clean(r.Title, 220),
-			Link: text.SafeURL(r.Link), Published: text.ISO(r.Date), Summary: text.Clean(r.Summary, 420), Tags: tags,
-			ImageSrc: text.SafeURL(r.Image)})
-	}
-	minEdition := local.AddDate(0, 0, -o.ArchiveDays).Format("2006-01-02")
-	kept := archive[:0]
-	for _, a := range archive {
-		if a.Edition >= minEdition {
-			if a.Tags == nil {
-				a.Tags = []string{}
-			}
-			kept = append(kept, a)
-		}
-	}
-	archive = kept
 
 	// time: recalculado para o arquivo todo a cada execução — mudar as regras vale retroativamente
 	for i := range archive {

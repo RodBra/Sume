@@ -8,7 +8,9 @@
   - A tarefa chama "bin\sume-task.exe run -commit" direto: build do sume sem console (-H=windowsgui), então
     nada pisca na tela. Se o executável não existir (ou com -Build), compila antes com o Go instalado.
   - Sem sobreposição: se uma execução ainda estiver rodando, a seguinte é ignorada (MultipleInstances=IgnoreNew).
-  - StartWhenAvailable: se o PC estava desligado/dormindo no horário, roda assim que voltar.
+  - StartWhenAvailable: se o PC estava desligado no horário, roda assim que voltar.
+  - WakeToRun: acorda o PC da suspensão para rodar de hora em hora (exige "Permitir temporizadores de
+    ativação" ligado no plano de energia; em bateria o Windows pode adiar).
 
 .EXAMPLE
   .\Register-IntelTask.ps1                    # de hora em hora
@@ -61,7 +63,7 @@ if ($Daily) {
   $quando  = "a cada $EveryHours h (primeira: $($start.ToString('dd/MM HH:mm')))"
 }
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
-              -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 30)
+              -WakeToRun -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 30)
 
 Register-ScheduledTask -TaskName $TaskName -Action $action -Trigger $trigger -Settings $settings `
   -Description "Coletor do Sumé Security HUB (newsletter + grupos de ameaça) — $quando" -Force | Out-Null
