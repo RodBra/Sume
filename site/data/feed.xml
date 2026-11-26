@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 26 Nov 2026 09:17:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 14:17:27 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>LibreChat 0.7.3: improper input type validation (CVE-2026-137586)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137586</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137586</guid>
+      <pubDate>Thu, 26 Nov 2026 14:17:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-1287. LibreChat 0.7.3 before 0.8.9 contains an improper input type validation vulnerability in the requireLdapAuth middleware of the /api/auth/login route that allows unauthenticated attackers to crash the server. Attackers can send a JSON login request with an existing directory user&amp;#39;s email and a non-string password, triggering an ldapjs assertion error that terminates the Node.js p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>llama.cpp b11450 before b12658 contains an out-of-bounds write vulnerability in the ggml RPC server that allows… (CVE-2026-137567)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137567</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137567</guid>
+      <pubDate>Thu, 26 Nov 2026 14:17:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-787. llama.cpp b11450 before b12658 contains an out-of-bounds write vulnerability in the ggml RPC server that allows unauthenticated attackers to write to arbitrary heap addresses via zero-element destination tensors. Attackers can learn buffer bases with BUFFER_GET_BASE, then send RPC_CMD_COPY_TENSOR with a destination pointer below the buffer base to crash the server or execute c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Pydantic AI Harness&#39;s PlaywrightBrowser applies an egress policy to the requests a page makes (CVE-2026-136638)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136638</link>
@@ -453,25 +473,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-347. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.11.1 before 0.11.3, anyone with an Exa Search Monitor trigger&amp;#39;s URL can start one run of the owner&amp;#39;s workflow per request with fake event data, even when a secret is set. The workflow runs with the owner&amp;#39;s saved credentials and credits, and nothing is…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LiteLLM Virtual Key Model Alias Incorrect Authorization Privilege Escalation Vulnerability (CVE-2026-136538)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136538</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136538</guid>
-      <pubDate>Tue, 24 Nov 2026 21:18:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-863. LiteLLM Virtual Key Model Alias Incorrect Authorization Privilege Escalation Vulnerability. This vulnerability allows remote attackers to escalate privileges on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The specific flaw exists within the handling of virtual key model aliases. The issue results from incorrect authorization. An a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LiteLLM Pass-Through Endpoint Code Injection Remote Code Execution Vulnerability (CVE-2026-136539)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136539</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136539</guid>
-      <pubDate>Tue, 24 Nov 2026 21:18:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-94. LiteLLM Pass-Through Endpoint Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The specific flaw exists within the handling of pass_through_endpoints. The issue results from the lack of proper validation of code bef…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
