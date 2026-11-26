@@ -7,15 +7,18 @@ import (
 	"sort"
 	"strings"
 	"testing"
-	"time"
 )
 
-// Paridade com o PowerShell: o arquivo já tem "story" calculado pelo lib/Stories.ps1 (tag ps-final) (edições recentes).
-// Compara a PARTIÇÃO (quem está junto de quem) — o id depende do desempate de datas iguais.
-func TestParityWithPowerShell(t *testing.T) {
-	raw, err := os.ReadFile(filepath.Join("..", "..", "pilar1-intel", "state", "news-archive.json"))
+// Golden de agrupamento: janela real de 4 dias congelada em testdata/window.json. O campo
+// "Story" é a partição esperada (grupos validados na era do lib/Stories.ps1, tag ps-final, e
+// conferidos contra o Go atual ao congelar); Map() tem de reproduzir quem fica junto de quem.
+// Determinístico de propósito — NÃO lê o news-archive.json ao vivo, que muda a cada coleta (o
+// corpus da janela desloca o TF-IDF, então a versão ao vivo quebrava sem haver regressão real).
+// Se um dia o algoritmo mudar o agrupamento de propósito, regerar o fixture e revisar os grupos.
+func TestGroupingGolden(t *testing.T) {
+	raw, err := os.ReadFile(filepath.Join("testdata", "window.json"))
 	if err != nil {
-		t.Skip("sem news-archive.json:", err)
+		t.Fatal(err)
 	}
 	var arch []struct {
 		Edition, Title, Summary, Source, Group, Published, Link, Story string
@@ -23,19 +26,9 @@ func TestParityWithPowerShell(t *testing.T) {
 	if err := json.Unmarshal(raw, &arch); err != nil {
 		t.Fatal(err)
 	}
-	// mesma janela do coletor: edições dos últimos 4 dias a partir da mais recente do arquivo
-	latest := ""
-	for _, a := range arch {
-		if a.Edition > latest {
-			latest = a.Edition
-		}
-	}
 	var items []Item
 	ps := map[string]string{}
 	for _, a := range arch {
-		if a.Edition < shiftDays(latest, -4) {
-			continue
-		}
 		items = append(items, Item{a.Title, a.Summary, a.Source, a.Group, a.Published, a.Link})
 		if a.Story != "" {
 			ps[a.Link] = a.Story
@@ -43,9 +36,9 @@ func TestParityWithPowerShell(t *testing.T) {
 	}
 	got := Map(items, Options{})
 	if a, b := partition(ps), partition(got); a != b {
-		t.Fatalf("partições diferentes\nPowerShell: %s\nGo:         %s", a, b)
+		t.Fatalf("partições diferentes\nesperado: %s\nGo:       %s", a, b)
 	}
-	t.Logf("%d notícias na janela · %d agrupadas em histórias (igual ao PowerShell)", len(items), len(got))
+	t.Logf("%d notícias na janela · %d agrupadas em histórias (igual ao esperado)", len(items), len(got))
 }
 
 // Casos calibrados em 2026-11-16: mesma história em veículos diferentes junta; mesmo veículo e avisos não.
@@ -84,12 +77,4 @@ func partition(m map[string]string) string {
 	}
 	sort.Strings(parts)
 	return strings.Join(parts, " ")
-}
-
-func shiftDays(date string, d int) string {
-	t, err := time.Parse("2006-01-02", date)
-	if err != nil {
-		return date
-	}
-	return t.AddDate(0, 0, d).Format("2006-01-02")
 }
