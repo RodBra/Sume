@@ -1220,3 +1220,4 @@
 {"id":"978d3f8a327e36a0","discovered":"2026-11-26T20:00:42Z","group":"the gentlemen","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-26"}
 {"id":"83dcdb898f68f1b4","discovered":"2026-11-26T20:23:08Z","group":"anubis","victim":"","sector":null,"country":null,"first_seen":"2026-11-26"}
 {"id":"ec15d5c24dafc1fb","discovered":"2026-11-26T20:12:32Z","group":"the gentlemen","victim":"","sector":"Financeiro","country":"EUA","first_seen":"2026-11-26"}
+{"id":"940abdaa6c4a57eb","discovered":"2026-11-26T22:16:54Z","group":"whitearmor","victim":"","sector":"Energia/Utilities","country":"EUA","first_seen":"2026-11-26"}
