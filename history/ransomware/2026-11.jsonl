@@ -1191,3 +1191,15 @@
 {"id":"695e06bd0691196e","discovered":"2026-11-26T00:17:41Z","group":"dark project","victim":"","sector":"Educação","country":"Itália","first_seen":"2026-11-26"}
 {"id":"21be7105178e4b95","discovered":"2026-11-26T02:21:14Z","group":"everest","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-26"}
 {"id":"e4485cc354a8f333","discovered":"2026-11-26T02:21:13Z","group":"everest","victim":"","sector":null,"country":null,"first_seen":"2026-11-26"}
+{"id":"fc61c46fd1840a9c","discovered":"2026-11-26T12:24:49Z","group":"rhysida","victim":"","sector":"Governo","country":"EUA","first_seen":"2026-11-26"}
+{"id":"feab2d01744e41ea","discovered":"2026-11-26T10:18:37Z","group":"rhysida","victim":"","sector":null,"country":null,"first_seen":"2026-11-26"}
+{"id":"618f73eba0713529","discovered":"2026-11-26T09:19:55Z","group":"rhysida","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-11-26"}
+{"id":"1d757fdd7d537781","discovered":"2026-11-26T09:19:52Z","group":"puppeteer","victim":"","sector":null,"country":"Espanha","first_seen":"2026-11-26"}
+{"id":"0bd70a2f622e4b58","discovered":"2026-11-26T09:19:51Z","group":"puppeteer","victim":"","sector":null,"country":null,"first_seen":"2026-11-26"}
+{"id":"37623ffe743d2f17","discovered":"2026-11-26T09:19:50Z","group":"pixelleaks","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-11-26"}
+{"id":"34e885e9f3253242","discovered":"2026-11-26T09:19:49Z","group":"pixelleaks","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-11-26"}
+{"id":"a22c4a1b10a96a1f","discovered":"2026-11-26T09:19:48Z","group":"pixelleaks","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-11-26"}
+{"id":"d0f256729ae3ac83","discovered":"2026-11-26T09:19:47Z","group":"pixelleaks","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-11-26"}
+{"id":"e785b82360863e20","discovered":"2026-11-26T09:19:46Z","group":"pixelleaks","victim":"","sector":"Financeiro","country":"EUA","first_seen":"2026-11-26"}
+{"id":"52ef1c294a185e1a","discovered":"2026-11-26T08:25:38Z","group":"rhysida","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-11-26"}
+{"id":"bc44f72f1bde1856","discovered":"2026-11-26T08:25:13Z","group":"hyflock","victim":"","sector":null,"country":"Indonésia","first_seen":"2026-11-26"}
