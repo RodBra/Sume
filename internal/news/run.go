@@ -10,6 +10,7 @@ import (
 	"os"
 	"path/filepath"
 	"regexp"
+	"slices"
 	"sort"
 	"strings"
 	"time"
@@ -111,6 +112,19 @@ func refreshNVDTitles(archive []Item) {
 	}
 }
 
+// retagExcessiveAgency remove "LLM03 Excessive Agency" de itens já no arquivo quando a regra atualizada não
+// casa mais o texto — o caso típico é um SSRF/RCE/infra num SERVIDOR MCP que só ganhou a tag por mencionar
+// "MCP" (nome de ecossistema, não risco de agência). Só REMOVE essa tag: nunca mexe nas outras nem adiciona,
+// para a correção valer retroativamente sem risco de perder classificações legítimas. Idempotente.
+func retagExcessiveAgency(c *Collector, archive []Item) {
+	const ea = "LLM03 Excessive Agency"
+	for i := range archive {
+		if slices.Contains(archive[i].Tags, ea) && !slices.Contains(c.Tags(archive[i].Title+" "+archive[i].Summary), ea) {
+			archive[i].Tags = slices.DeleteFunc(archive[i].Tags, func(t string) bool { return t == ea })
+		}
+	}
+}
+
 // Run executa a coleta completa e grava estado, digest e dados do site.
 func Run(ctx context.Context, o Options) (*Summary, error) {
 	if o.LookbackDays == 0 {
@@ -202,7 +216,8 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 			archive[i].Edition = editionDate(t, loc)
 		}
 	}
-	refreshNVDTitles(archive) // manchetes limpas valem retroativamente (determinístico, idempotente)
+	refreshNVDTitles(archive)         // manchetes limpas valem retroativamente (determinístico, idempotente)
+	retagExcessiveAgency(c, archive)  // tira "Excessive Agency" falso (só menção de MCP) de itens já no arquivo
 	minEdition := local.AddDate(0, 0, -o.ArchiveDays).Format("2006-01-02")
 	kept := archive[:0]
 	for _, a := range archive {

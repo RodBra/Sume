@@ -20,7 +20,7 @@
   "tags": {
     "LLM01 Prompt Injection": "prompt injection|jailbreak|indirect injection|crescendo",
     "LLM02 Sensitive Info Disclosure": "data leak|leakage|\\bPII\\b|exfiltrat|sensitive (data|information)",
-    "LLM03 Excessive Agency": "excessive agency|tool[- ]calling|function[- ]calling|agentic|\\bMCP\\b|Model Context Protocol|AI agents?",
+    "LLM03 Excessive Agency": "excessive agency|tool[- ]calling|function[- ]calling|agentic|autonomous agent|AI agents?",
     "LLM04 Supply Chain": "supply[- ]chain|malicious (model|package)|pickle|typosquat",
     "LLM05 Data/Model Poisoning": "poisoning|backdoor",
     "LLM06 Unbounded Consumption": "denial of wallet|resource exhaustion|model extraction|model theft",
