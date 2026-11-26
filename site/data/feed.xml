@@ -5,9 +5,39 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 26 Nov 2026 01:17:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 02:17:02 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>markdownify-mcp: server-side request forgery (CVE-2026-137308)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137308</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137308</guid>
+      <pubDate>Thu, 26 Nov 2026 02:17:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-918. markdownify-mcp before 1.2.0 contains a server-side request forgery vulnerability that allows attackers to bypass URL validation by supplying DNS names, bracketed IPv6 literals, or IPv4-mapped IPv6 addresses. Attackers can influence URLs passed to webpage-to-markdown or git-repo-to-markdown through prompt injection to fetch loopback services, internal hosts, and cloud metadata en…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NetBird: improper privilege management (CVE-2026-115576)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-115576</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-115576</guid>
+      <pubDate>Thu, 26 Nov 2026 02:16:59 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-269. NetBird is a zero-trust networking platform that connects people, machines, and AI agents across any network. From versions 0.5.0 through 0.75.1, the client daemon exposes its gRPC control interface to any local process without authentication. On Linux, macOS, and FreeBSD, the interface is a Unix domain socket that is accessible to all local users, allowing any of them to control…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Feast for AI: What Wiz Agents are Thankful For</title>
+      <link>https://www.wiz.io/blog/what-wiz-agents-are-thankful-for</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/what-wiz-agents-are-thankful-for</guid>
+      <pubDate>Thu, 26 Nov 2026 02:10:58 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Grab a slice of Data Pie and pull up a chair. Here’s how Wiz’s Red, Green, and Blue Agents celebrate a quieter, smarter security season.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>LightRAG provides simple and fast retrieval-augmented generation (CVE-2026-114507)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-114507</link>
@@ -83,9 +113,8 @@
       <pubDate>Wed, 25 Nov 2026 19:17:33 +0000</pubDate>
       <category>Avisos</category>
       <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
       <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-918. GitLab has remediated an issue in GitLab EE affecting all versions from 18.10 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user to perform server-side request forgery against internal network resources due to insufficient URL validation in MCP server OAuth handling.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: SSRF&lt;/p&gt;</description>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-918. GitLab has remediated an issue in GitLab EE affecting all versions from 18.10 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user to perform server-side request forgery against internal network resources due to insufficient URL validation in MCP server OAuth handling.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
     <item>
       <title>What defenders need to know about ARTEX, the agentic AI framework threat actors abuse</title>
@@ -219,10 +248,9 @@
       <pubDate>Wed, 25 Nov 2026 03:17:49 +0000</pubDate>
       <category>Avisos</category>
       <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
       <category>Infra: RCE</category>
       <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-346. Electerm before 5.9.0 contains an origin validation vulnerability in the MCP Server widget that allows remote attackers to execute commands by bypassing Host and Origin checks through DNS rebinding. Attackers can lure users to a page that rebinds to 127.0.0.1 and calls unauthenticated MCP tools on port 30837 to run OS commands locally and on open SSH sessions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-346. Electerm before 5.9.0 contains an origin validation vulnerability in the MCP Server widget that allows remote attackers to execute commands by bypassing Host and Origin checks through DNS rebinding. Attackers can lure users to a page that rebinds to 127.0.0.1 and calls unauthenticated MCP tools on port 30837 to run OS commands locally and on open SSH sessions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
       <title>pain001-mcp: path traversal (CVE-2026-136620)</title>
@@ -231,8 +259,7 @@
       <pubDate>Wed, 25 Nov 2026 03:17:33 +0000</pubDate>
       <category>Avisos</category>
       <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-73. pain001-mcp 0.0.72 before 0.0.80 contains a path traversal vulnerability in the commit_payment_batch MCP tool that allows attackers to write files outside any output directory via output_file_path. Attackers can stage a batch, reuse the self-issued confirmation_token, and supply absolute, dot-dot, or symlinked paths to create or overwrite server-writable files with generated XML.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-73. pain001-mcp 0.0.72 before 0.0.80 contains a path traversal vulnerability in the commit_payment_batch MCP tool that allows attackers to write files outside any output directory via output_file_path. Attackers can stage a batch, reuse the self-issued confirmation_token, and supply absolute, dot-dot, or symlinked paths to create or overwrite server-writable files with generated XML.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>After FBI Alert on ARTEX, CISOs Report What Worked Against AI-Run Attacks: Cloud Security Alliance CISO Community Releases “The Third Wave”</title>
@@ -242,6 +269,15 @@
       <category>Fontes primárias</category>
       <category>Red team</category>
       <description>&lt;p&gt;Organizations must empower autonomous, machine-speed security responses; expand CISO authority to contain threats immediately; and rapidly adopt new defensive technologies to keep pace with AI-driven attacks. The free paper, drawn from an emergency briefing of more than 800 CISOs, gives 20 controls and three steps to take this week SEATTLE – Nov. 25, 2026 – Cyberattacks that plan and run themselves are now hitting re…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Detour Is the Danger: Preserving Security During LLM Agent Recovery</title>
+      <link>https://arxiv.org/abs/2611.33605v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.33605v1</guid>
+      <pubDate>Wed, 25 Nov 2026 01:23:57 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Boyang Ma, Jinku Li, Hao Wu et al.] LLM agents increasingly rely on external tools and reusable Skills to execute complex workflows, autonomously replanning when operations fail. However, such recovery may preserve task functionality while silently discarding the security protections required by the original workflow. In this paper, we investigate workflow security downgrade, a failure-induced security threat in whi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>AutoGPT: LLM and other dynamically priced blocks run without charge when a priced input is left at its schema default (CVE-2026-132255)</title>
@@ -304,8 +340,7 @@
       <pubDate>Wed, 25 Nov 2026 00:17:10 +0000</pubDate>
       <category>Avisos</category>
       <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-441, CWE-863. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.49 before 0.11.0, the MCPToolBlock auto-lookup allows a shared agent&amp;#39;s author to use the MCP credentials of the user who runs it. Anyone who ran a shared agent containing an MCPToolBlock node, and had already connected the MCP server URL tha…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-441, CWE-863. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.49 before 0.11.0, the MCPToolBlock auto-lookup allows a shared agent&amp;#39;s author to use the MCP credentials of the user who runs it. Anyone who ran a shared agent containing an MCPToolBlock node, and had already connected the MCP server URL tha…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>AutoGPT: insufficiently protected credentials (CVE-2026-133458)</title>
@@ -370,9 +405,8 @@
       <pubDate>Tue, 24 Nov 2026 21:18:20 +0000</pubDate>
       <category>Avisos</category>
       <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
       <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-78. LiteLLM MCP Command Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The specific flaw exists within the handling of MCP stdio configurations. The issue results from the lack of proper validation of a user-supplied strin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: RCE&lt;/p&gt;</description>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-78. LiteLLM MCP Command Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The specific flaw exists within the handling of MCP stdio configurations. The issue results from the lack of proper validation of a user-supplied strin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
     <item>
       <title>LiteLLM is_request_body_safe Server-Side Request Forgery Information Disclosure Vulnerability (CVE-2026-136536)</title>
@@ -428,8 +462,7 @@
       <pubDate>Tue, 24 Nov 2026 21:18:17 +0000</pubDate>
       <category>Avisos</category>
       <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-436. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.1 through 0.10.0, credentials are sent to a third party when a redirect&amp;#39;s Location header hides the new host behind a backslash. A signed-in user who connects an MCP server URL, or runs a shared or marketplace workflow with a host-scoped cred…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-436. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.1 through 0.10.0, credentials are sent to a third party when a redirect&amp;#39;s Location header hides the new host behind a backslash. A signed-in user who connects an MCP server URL, or runs a shared or marketplace workflow with a host-scoped cred…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>browser-use: URL parser differential (CVE-2026-136452)</title>
@@ -441,45 +474,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>Infra: SSRF</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.3). browser-use before 1.0.0 contains a URL parser differential vulnerability in SecurityWatchdog that allows attackers to bypass allowed_domains, prohibited_domains, and block_ip_addresses checks by crafting a URL with a backslash before the allowed host, exploiting the mismatch between urllib.parse hostname extraction and Chromium&amp;#39;s WHATWG-style URL parsing. Attackers can influence an LLM-c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>browser-use: allowlist bypass (CVE-2026-136453)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136453</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136453</guid>
-      <pubDate>Tue, 24 Nov 2026 20:18:53 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-187. browser-use before 1.0.0 contains an allowlist bypass vulnerability in the SecurityWatchdog&amp;#39;s _is_url_match function that allows attackers to bypass domain restrictions by exploiting a raw-string startswith() comparison instead of parsed hostname validation. Attackers can craft URLs using userinfo injection or domain prefix confusion (e.g..com@attacker.com or .com.attacker.com) t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Checkmarx Predictions for 2027: The Year AppSec Has to Prove It</title>
-      <link>https://checkmarx.com/blog/checkmarx-2027-predictions-appsec-has-to-prove-it/</link>
-      <guid isPermaLink="true">https://checkmarx.com/blog/checkmarx-2027-predictions-appsec-has-to-prove-it/</guid>
-      <pubDate>Tue, 24 Nov 2026 19:42:02 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Our experts on AI governance, keeping up with faster attacks, and why proof now matters more than speed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Checkmarx Zero&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bytebase DBHub MCP Incorrect Authorization Authentication Bypass Vulnerability (CVE-2026-136441)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136441</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136441</guid>
-      <pubDate>Tue, 24 Nov 2026 19:18:20 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.8) · CWE-863. Bytebase DBHub MCP Incorrect Authorization Authentication Bypass Vulnerability. This vulnerability allows remote attackers to bypass authentication on affected installations of Bytebase DBHub. Authentication is not required to exploit this vulnerability. The specific flaw exists within the implementation of the MCP server. The issue results from an incorrect authorization deci…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PyTorch Foundation PyTorch FileSystemReader Deserialization of Untrusted Data Remote Code Execution Vulnerability (CVE-2026-136432)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136432</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136432</guid>
-      <pubDate>Tue, 24 Nov 2026 19:18:19 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-502. PyTorch Foundation PyTorch FileSystemReader Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The specific flaw exists wi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
