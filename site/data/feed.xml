@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 26 Nov 2026 16:18:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 19:17:09 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The Apache Airflow TaskFlow decorators @task.bash, @task.sql, @task.analytics, @task.kubernetes_cmd and the common.ai… (CVE-2026-120353)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120353</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-120353</guid>
+      <pubDate>Thu, 26 Nov 2026 19:17:09 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-1336. The Apache Airflow TaskFlow decorators @task.bash, @task.sql, @task.analytics, @task.kubernetes_cmd and the common.ai decorators (@task.llm, @task.agent, @task.llm_sql, @task.llm_branch, @task.llm_file_analysis, @task.llm_schema_compare) rendered Jinja templates a second time after the task runner had already rendered them, so any value copied into env, op_args, op_kwargs or the return…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems</title>
+      <link>https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433</guid>
+      <pubDate>Thu, 26 Nov 2026 19:04:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Coder: improper input validation (CVE-2026-137548)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137548</link>
@@ -462,24 +480,6 @@
       <category>Pesquisa</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Boyang Ma, Jinku Li, Hao Wu et al.] LLM agents increasingly rely on external tools and reusable Skills to execute complex workflows, autonomously replanning when operations fail. However, such recovery may preserve task functionality while silently discarding the security protections required by the original workflow. In this paper, we investigate workflow security downgrade, a failure-induced security threat in whi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT: LLM and other dynamically priced blocks run without charge when a priced input is left at its schema default (CVE-2026-132255)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132255</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132255</guid>
-      <pubDate>Wed, 25 Nov 2026 01:16:48 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-682. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.3.4 before 0.11.0, LLM and other dynamically priced blocks run without charge when a priced input is left at its schema default. An account with a credit balance of zero can make unlimited language-model, code-generation, and image-generation calls at…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT: uncontrolled resource consumption (CVE-2026-132256)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132256</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132256</guid>
-      <pubDate>Wed, 25 Nov 2026 01:16:48 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.10.0, the format Jinja filter in TextFormatter accepts an unbounded width. An authenticated user who can author or run a workflow, or supply its input, can trigger a single synchronous multi-gigabyte allocation that exhausts the executor worker&amp;#39;s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
