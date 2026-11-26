@@ -1214,3 +1214,4 @@
 {"id":"03e8108092a8a3df","discovered":"2026-11-26T15:23:17Z","group":"inception","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-11-26"}
 {"id":"335d8eba240ae168","discovered":"2026-11-26T15:23:16Z","group":"inception","victim":"","sector":"Construção","country":"EUA","first_seen":"2026-11-26"}
 {"id":"4dc648d4dab0aabb","discovered":"2026-11-26T15:23:09Z","group":"aurora","victim":"","sector":"Varejo/Consumo","country":"Áustria","first_seen":"2026-11-26"}
+{"id":"04cddf7735ac653e","discovered":"2026-11-26T16:26:38Z","group":"aurora","victim":"","sector":"Serviços empresariais","country":"Suíça","first_seen":"2026-11-26"}
