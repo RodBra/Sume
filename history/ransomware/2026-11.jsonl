@@ -1207,3 +1207,10 @@
 {"id":"d38301bdf86ef27f","discovered":"2026-11-26T13:22:37Z","group":"orova","victim":"","sector":"Indústria","country":"Singapura","first_seen":"2026-11-26"}
 {"id":"0e5f1e14b3820dbe","discovered":"2026-11-26T13:22:36Z","group":"orova","victim":"","sector":"Energia/Utilities","country":"Índia","first_seen":"2026-11-26"}
 {"id":"9ce738be3d6d8abd","discovered":"2026-11-26T14:19:49Z","group":"metaencryptor","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-11-26"}
+{"id":"f5a3048ec78ed16d","discovered":"2026-11-26T15:23:41Z","group":"orova","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-26"}
+{"id":"8b5627290c3df437","discovered":"2026-11-26T15:23:40Z","group":"orova","victim":"","sector":"Saúde","country":"Malásia","first_seen":"2026-11-26"}
+{"id":"9f5678f0f7869e9e","discovered":"2026-11-26T15:23:19Z","group":"inception","victim":"","sector":"Construção","country":null,"first_seen":"2026-11-26"}
+{"id":"bc1fdb62edd9d0dc","discovered":"2026-11-26T15:23:18Z","group":"inception","victim":"","sector":"Financeiro","country":"Reino Unido","first_seen":"2026-11-26"}
+{"id":"03e8108092a8a3df","discovered":"2026-11-26T15:23:17Z","group":"inception","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-11-26"}
+{"id":"335d8eba240ae168","discovered":"2026-11-26T15:23:16Z","group":"inception","victim":"","sector":"Construção","country":"EUA","first_seen":"2026-11-26"}
+{"id":"4dc648d4dab0aabb","discovered":"2026-11-26T15:23:09Z","group":"aurora","victim":"","sector":"Varejo/Consumo","country":"Áustria","first_seen":"2026-11-26"}
