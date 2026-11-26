@@ -1216,3 +1216,4 @@
 {"id":"4dc648d4dab0aabb","discovered":"2026-11-26T15:23:09Z","group":"aurora","victim":"","sector":"Varejo/Consumo","country":"Áustria","first_seen":"2026-11-26"}
 {"id":"04cddf7735ac653e","discovered":"2026-11-26T16:26:38Z","group":"aurora","victim":"","sector":"Serviços empresariais","country":"Suíça","first_seen":"2026-11-26"}
 {"id":"f9f4e215c9173eda","discovered":"2026-11-26T17:28:26Z","group":"qilin","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-26"}
+{"id":"1dc201cc92e63c60","discovered":"2026-11-26T18:16:21Z","group":"inception","victim":"","sector":null,"country":null,"first_seen":"2026-11-26"}
