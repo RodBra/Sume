@@ -1218,3 +1218,5 @@
 {"id":"f9f4e215c9173eda","discovered":"2026-11-26T17:28:26Z","group":"qilin","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-26"}
 {"id":"1dc201cc92e63c60","discovered":"2026-11-26T18:16:21Z","group":"inception","victim":"","sector":null,"country":null,"first_seen":"2026-11-26"}
 {"id":"978d3f8a327e36a0","discovered":"2026-11-26T20:00:42Z","group":"the gentlemen","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-26"}
+{"id":"83dcdb898f68f1b4","discovered":"2026-11-26T20:23:08Z","group":"anubis","victim":"","sector":null,"country":null,"first_seen":"2026-11-26"}
+{"id":"ec15d5c24dafc1fb","discovered":"2026-11-26T20:12:32Z","group":"the gentlemen","victim":"","sector":"Financeiro","country":"EUA","first_seen":"2026-11-26"}
