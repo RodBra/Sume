@@ -209,5 +209,13 @@
     "model": "qwen3:4b",
     "days": 7,
     "maxPerRun": 40
+  },
+  "why": {
+    "_comment": "\"Por que importa\" PT-BR por IA local (sume why, internal/why): o mesmo modelo do rank escreve uma frase curta em português dizendo o impacto/risco de cada item recente (cache em state/why.json) e o site mostra a frase no card. SÓ nos cadernos estruturados (CVE/aviso: kev, advisory) — o 4b traduz CVE com fidelidade mas erra em prosa, e PT-BR torto arranha a credibilidade (ver whyGroups no código). DIFERENTE do rank, o texto do modelo É publicado — por isso passa por saneamento (sem HTML/URL/markdown, ≤180 chars) e o conteúdo é tratado como não confiável (LLM01). Ollama desligado/ocupado → etapa pulada. endpoint/model vazios herdam do rank. Endpoint só local.",
+    "enabled": true,
+    "endpoint": "",
+    "model": "",
+    "days": 7,
+    "maxPerRun": 40
   }
 }

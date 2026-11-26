@@ -12,13 +12,27 @@ import (
 )
 
 func TestNvdTitle(t *testing.T) {
-	cases := map[string]string{
-		"Flowise is an open source low-code tool. Prior to 3.1.5, the API leaks MCP bearer tokens. Fixed in 3.1.5.": "Flowise: The API leaks MCP bearer tokens (CVE-1)",
-		"Ollama before 0.9 allows path traversal via model names. Other text.":                                      "Ollama before 0.9 allows path traversal via model names (CVE-1)",
+	cases := []struct {
+		desc string
+		cwes []string
+		want string
+	}{
+		// sem CWE: caminho por sentença (comportamento preservado)
+		{"Flowise is an open source low-code tool. Prior to 3.1.5, the API leaks MCP bearer tokens. Fixed in 3.1.5.", nil,
+			"Flowise: The API leaks MCP bearer tokens (CVE-1)"},
+		{"Ollama before 0.9 allows path traversal via model names. Other text.", nil,
+			"Ollama before 0.9 allows path traversal via model names (CVE-1)"},
+		// com CWE: caminho "crisp" (produto + classe) — mata o despejo truncado da descrição
+		{"GitLab has remediated an issue in GitLab EE affecting all versions from 18.10 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user to perform server-side request forgery against internal network resources due to insufficient URL validation in MCP server OAuth handling.",
+			[]string{"CWE-918"}, "GitLab EE: server-side request forgery (CVE-1)"},
+		{"Ollama before 0.9 allows path traversal via model names.", []string{"CWE-22"},
+			"Ollama: path traversal (CVE-1)"},
+		{"In LangChain, a crafted document triggers deserialization of untrusted data in the loader.", []string{"CWE-502"},
+			"LangChain: deserialization of untrusted data (CVE-1)"},
 	}
-	for in, want := range cases {
-		if got := nvdTitle("CVE-1", in); got != want {
-			t.Errorf("%q\n  → %q\n  quer %q", in, got, want)
+	for _, c := range cases {
+		if got := nvdTitle("CVE-1", c.desc, c.cwes); got != c.want {
+			t.Errorf("%.60q…\n  → %q\n  quer %q", c.desc, got, c.want)
 		}
 	}
 }

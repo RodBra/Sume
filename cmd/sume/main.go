@@ -3,6 +3,7 @@
 //	sume news                                 coleta, deduplica e grava estado, digest e site/data/news.js
 //	sume news -dry-run -out candidatos.json   só coleta e grava os candidatos, sem tocar em estado/site
 //	sume rank                                 nota de destaque (0–10) por modelo local no Ollama → site/data/rank.js
+//	sume why                                  frase "por que importa" PT-BR por modelo local → site/data/why.js
 //	sume threats                              ransomware + grupos ATT&CK → site/data/threats.js
 //	sume history                              acumula history/ (JSON Lines por mês, só cresce)
 //	sume run [-commit] [-log arquivo]         as etapas em processos separados + commit/push só dos dados
@@ -29,6 +30,7 @@ import (
 	"github.com/RodBra/Sume/internal/toolsdb"
 	"github.com/RodBra/Sume/internal/underground"
 	"github.com/RodBra/Sume/internal/vulndb"
+	"github.com/RodBra/Sume/internal/why"
 )
 
 func main() {
@@ -48,6 +50,11 @@ func main() {
 		}
 	case "rank":
 		if err := cmdRank(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "erro:", err)
+			os.Exit(1)
+		}
+	case "why":
+		if err := cmdWhy(os.Args[2:]); err != nil {
 			fmt.Fprintln(os.Stderr, "erro:", err)
 			os.Exit(1)
 		}
@@ -89,6 +96,7 @@ func main() {
 func usage() {
 	fmt.Fprintln(os.Stderr, "uso: sume news [-config pilar1-intel/sources.json] [-digests dir] [-state dir] [-site dir] [-lookback 7] [-dry-run -out arquivo.json]")
 	fmt.Fprintln(os.Stderr, "     sume rank [-config pilar1-intel/sources.json] [-state dir] [-site dir] [-model nome] [-max 40]")
+	fmt.Fprintln(os.Stderr, "     sume why [-config pilar1-intel/sources.json] [-state dir] [-site dir] [-model nome] [-max 40]")
 	fmt.Fprintln(os.Stderr, "     sume threats [-config pilar1-intel/threats.json] [-state dir] [-site dir] [-refresh-attack] [-posts-file arquivo.json]")
 	fmt.Fprintln(os.Stderr, "     sume history [-state dir] [-site dir] [-history dir] [-threats-config pilar1-intel/threats.json]")
 	fmt.Fprintln(os.Stderr, "     sume owasp [-site dir] [-history dir]")
@@ -328,6 +336,56 @@ func cmdRank(args []string) error {
 	}
 	fmt.Printf("Destaque por IA (%s): %d avaliada(s), %d falha(s), %d pendente(s), %d nota(s) no site · %.1fs\n",
 		o.Model, sum.Scored, sum.Failed, sum.Pending, sum.Total, sum.Elapsed.Seconds())
+	for _, e := range sum.Examples {
+		fmt.Println("  " + e)
+	}
+	return nil
+}
+
+func cmdWhy(args []string) error {
+	fs := flag.NewFlagSet("why", flag.ExitOnError)
+	cfgPath := fs.String("config", filepath.Join("pilar1-intel", "sources.json"), "sources.json (bloco why, cai no rank)")
+	state := fs.String("state", filepath.Join("pilar1-intel", "state"), "pasta de estado (news-archive.json, why.json)")
+	site := fs.String("site", "site", "pasta do site (grava data/why.js)")
+	model := fs.String("model", "", "modelo do Ollama (padrão: why.model ou rank.model)")
+	max := fs.Int("max", 0, "teto de notícias por execução (padrão: why.maxPerRun)")
+	fs.Parse(args)
+	cfg, err := config.LoadSources(*cfgPath)
+	if err != nil {
+		return err
+	}
+	wc := cfg.Why
+	if wc == nil || (wc.Enabled != nil && !*wc.Enabled) {
+		fmt.Println("Por que importa (PT-BR): desligado (sources.json → why)")
+		return nil
+	}
+	o := why.Options{StateDir: *state, SiteDir: *site, Endpoint: wc.Endpoint, Model: wc.Model, Days: wc.Days, MaxPerRun: wc.MaxPerRun, Now: time.Now()}
+	if cfg.Rank != nil { // herda do rank o que o bloco why deixar vazio (mesmo modelo/endpoint, uma GPU só)
+		if o.Model == "" {
+			o.Model = cfg.Rank.Model
+		}
+		if o.Endpoint == "" {
+			o.Endpoint = cfg.Rank.Endpoint
+		}
+	}
+	if *model != "" {
+		o.Model = *model
+	}
+	if *max > 0 {
+		o.MaxPerRun = *max
+	}
+	if o.Endpoint == "" {
+		o.Endpoint = "http://127.0.0.1:11434"
+	}
+	sum, err := why.Run(context.Background(), o)
+	if err != nil {
+		return err
+	}
+	if sum.Skipped != "" {
+		fmt.Printf("Por que importa (%s): pulado — %s · %d pendente(s)\n", o.Model, sum.Skipped, sum.Pending)
+	}
+	fmt.Printf("Por que importa (%s): %d gerada(s), %d falha(s), %d pendente(s), %d no site · %.1fs\n",
+		o.Model, sum.Written, sum.Failed, sum.Pending, sum.Total, sum.Elapsed.Seconds())
 	for _, e := range sum.Examples {
 		fmt.Println("  " + e)
 	}

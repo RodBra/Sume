@@ -5,11 +5,22 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 25 Nov 2026 21:17:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 01:17:04 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
     <item>
-      <title>AutoGPT: AutoPilot does not remove the media files that its block runs write to the executor&#39;s disk, leading to exhaustion (CVE-2026-133451)</title>
+      <title>LightRAG provides simple and fast retrieval-augmented generation (CVE-2026-114507)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-114507</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-114507</guid>
+      <pubDate>Thu, 26 Nov 2026 01:17:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-349. LightRAG provides simple and fast retrieval-augmented generation. Prior to 1.5.5, query responses are cached under a key that omits conversation_history, so an unauthenticated attacker can poison the cached answers returned to other users who send the same query. This issue is fixed in version 1.5.5.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: AutoPilot does not remove the media files that its block runs write to the executor&#39;s disk, leading to… (CVE-2026-133451)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133451</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133451</guid>
       <pubDate>Wed, 25 Nov 2026 21:17:18 +0000</pubDate>
@@ -18,7 +29,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-459. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.46 through 0.11.1, AutoPilot does not remove the media files that its block runs write to the executor&amp;#39;s disk, leading to exhaustion. A signed-in user who can use AutoPilot can grow the temporary storage used by AutoPilot&amp;#39;s tool process by ab…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>DeepSeek-Reasonix before 2.53.0 contains a command execution vulnerability that allows attackers to run commands without user approval becau… (CVE-2026-137056)</title>
+      <title>DeepSeek-Reasonix: command execution (CVE-2026-137056)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137056</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137056</guid>
       <pubDate>Wed, 25 Nov 2026 20:18:39 +0000</pubDate>
@@ -28,7 +39,7 @@
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-184. DeepSeek-Reasonix before 2.53.0 contains a command execution vulnerability that allows attackers to run commands without user approval because the shellsafe classifier treats git blame and git whatchanged as read-only. Attackers can plant a diff textconv driver in .gitattributes and .git/config so that git blame, triggered via prompt injection or routine use, executes attacker-ch…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
-      <title>llama.cpp from b7118 before b12604 contains an integer underflow vulnerability in llama_grammar_parser::parse_sequence() that allows unauthe… (CVE-2026-137057)</title>
+      <title>llama.cpp: integer underflow (CVE-2026-137057)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137057</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137057</guid>
       <pubDate>Wed, 25 Nov 2026 20:18:39 +0000</pubDate>
@@ -38,7 +49,7 @@
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-191. llama.cpp from b7118 before b12604 contains an integer underflow vulnerability in llama_grammar_parser::parse_sequence() that allows unauthenticated remote attackers to cause denial of service by supplying GBNF repetitions with max lower than min. Attackers can send a grammar like {5,2} in the grammar field of a llama-server /completion request, wrapping n_opt to generate endless…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
-      <title>ToolJet from 3.16.0 before 3.20.256 contains an improper signature verification vulnerability in StripeWebhookGuard that validates webhooks… (CVE-2026-137059)</title>
+      <title>ToolJet: improper signature verification (CVE-2026-137059)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137059</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137059</guid>
       <pubDate>Wed, 25 Nov 2026 20:18:39 +0000</pubDate>
@@ -48,7 +59,7 @@
       <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-347. ToolJet from 3.16.0 before 3.20.256 contains an improper signature verification vulnerability in StripeWebhookGuard that validates webhooks against a self-generated signature instead of the Stripe-Signature header. Unauthenticated attackers can post forged Stripe events to the POST /api/organization/payment/webhooks route to activate subscriptions, generate licenses, change plans…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: Sandbox file extraction has no cumulative byte or file-count limit (CVE-2026-132265)</title>
+      <title>AutoGPT: resource allocation without limits (CVE-2026-132265)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132265</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132265</guid>
       <pubDate>Wed, 25 Nov 2026 20:18:33 +0000</pubDate>
@@ -66,7 +77,7 @@
       <description>&lt;p&gt;Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
-      <title>GitLab has remediated an issue in GitLab EE affecting all versions from 18.10 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 tha… (CVE-2026-135221)</title>
+      <title>GitLab EE: server-side request forgery (CVE-2026-135221)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135221</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135221</guid>
       <pubDate>Wed, 25 Nov 2026 19:17:33 +0000</pubDate>
@@ -139,7 +150,7 @@
       <description>&lt;p&gt;A former OpenAI employee accused of concealing a covert recording device at the company&amp;#39;s San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company&amp;#39;s offices with the aim&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Pydantic AI Harness&#39;s PlaywrightBrowser enforces its egress policy on HTTP requests and page WebSockets, but not on WebRTC or WebTransport c… (CVE-2026-136641)</title>
+      <title>Pydantic AI Harness&#39;s PlaywrightBrowser enforces its egress policy on HTTP requests and page WebSockets, but not on… (CVE-2026-136641)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136641</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136641</guid>
       <pubDate>Wed, 25 Nov 2026 10:17:14 +0000</pubDate>
@@ -157,7 +168,7 @@
       <description>&lt;p&gt;Anthropic has launched a public beta of Enterprise Frontier Safeguards (EFS), enabling organizations to detect potentially harmful AI activity across multiple interactions while maintaining zero data retention (ZDR). The capability uses automated safety systems to analyze conversations stored in customer-controlled cloud environments and flag suspicious behavior for security teams to investigate. “With EFS, customers…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Meow Apps AI Engine ai-engine allows S… (CVE-2026-134484)</title>
+      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Meow Apps AI… (CVE-2026-134484)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134484</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134484</guid>
       <pubDate>Wed, 25 Nov 2026 09:17:12 +0000</pubDate>
@@ -167,7 +178,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in Meow Apps AI Engine ai-engine allows Stored XSS.This issue affects AI Engine: from n/a through 3.9.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Cross-Site Request Forgery (CSRF) vulnerability in Soroseo Soro – SEO Autopilot &amp; AI Content Writer soro-seo allows Cross Site Request Forge… (CVE-2026-134706)</title>
+      <title>Cross-Site Request Forgery (CSRF) vulnerability in Soroseo Soro – SEO Autopilot &amp; AI Content Writer soro-seo allows… (CVE-2026-134706)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134706</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134706</guid>
       <pubDate>Wed, 25 Nov 2026 09:17:12 +0000</pubDate>
@@ -202,7 +213,7 @@
       <description>&lt;p&gt;gputaskman is an open-source task manager for GPUs that runs in a terminal on Windows, Linux, WSL, and Apple Silicon Macs. It shows which process is holding a machine’s GPU memory, how busy each process keeps the card, and which AI model sits behind the numbers, where it can find evidence for one. Windows Task Manager can report a figure like 15 GB used. It cannot say whether those bytes are model weights, KV cache ……&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Electerm before 5.9.0 contains an origin validation vulnerability in the MCP Server widget that allows remote attackers to execute commands… (CVE-2026-136630)</title>
+      <title>Electerm: origin validation error (CVE-2026-136630)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136630</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136630</guid>
       <pubDate>Wed, 25 Nov 2026 03:17:49 +0000</pubDate>
@@ -214,7 +225,7 @@
       <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-346. Electerm before 5.9.0 contains an origin validation vulnerability in the MCP Server widget that allows remote attackers to execute commands by bypassing Host and Origin checks through DNS rebinding. Attackers can lure users to a page that rebinds to 127.0.0.1 and calls unauthenticated MCP tools on port 30837 to run OS commands locally and on open SSH sessions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
-      <title>pain001-mcp 0.0.72 before 0.0.80 contains a path traversal vulnerability in the commit_payment_batch MCP tool that allows attackers to write… (CVE-2026-136620)</title>
+      <title>pain001-mcp: path traversal (CVE-2026-136620)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136620</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136620</guid>
       <pubDate>Wed, 25 Nov 2026 03:17:33 +0000</pubDate>
@@ -242,7 +253,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-682. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.3.4 before 0.11.0, LLM and other dynamically priced blocks run without charge when a priced input is left at its schema default. An account with a credit balance of zero can make unlimited language-model, code-generation, and image-generation calls at…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: The format Jinja filter in TextFormatter accepts an unbounded width (CVE-2026-132256)</title>
+      <title>AutoGPT: uncontrolled resource consumption (CVE-2026-132256)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132256</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132256</guid>
       <pubDate>Wed, 25 Nov 2026 01:16:48 +0000</pubDate>
@@ -251,7 +262,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.10.0, the format Jinja filter in TextFormatter accepts an unbounded width. An authenticated user who can author or run a workflow, or supply its input, can trigger a single synchronous multi-gigabyte allocation that exhausts the executor worker&amp;#39;s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: The E2B code-execution blocks ExecuteCodeBlock, InstantiateCodeSandboxBlock, and ClaudeCodeBlock can leave sandboxes running on the… (CVE-2026-132260)</title>
+      <title>AutoGPT: resource allocation without limits (CVE-2026-132260)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132260</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132260</guid>
       <pubDate>Wed, 25 Nov 2026 01:16:48 +0000</pubDate>
@@ -260,7 +271,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-770. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.4.2 before 0.11.0, the E2B code-execution blocks ExecuteCodeBlock, InstantiateCodeSandboxBlock, and ClaudeCodeBlock can leave sandboxes running on the operator&amp;#39;s shared E2B credential for up to the sandbox&amp;#39;s full timeout, while users are billed only f…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: Template rendering is not bounded in size or time (CVE-2026-132271)</title>
+      <title>AutoGPT: uncontrolled resource consumption (CVE-2026-132271)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132271</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132271</guid>
       <pubDate>Wed, 25 Nov 2026 01:16:48 +0000</pubDate>
@@ -269,7 +280,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-770, CWE-1322. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.11.0, template rendering is not bounded in size or time. Any signed-up user who can reach a block that takes a format string, such as Fill Text Template or Agent Output, through POST /api/blocks/{id}/execute or the external API&amp;#39;…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: The OAuth authorize endpoint redirects to unvalidated error redirect targets (CVE-2026-133461)</title>
+      <title>AutoGPT: open redirect (CVE-2026-133461)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133461</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133461</guid>
       <pubDate>Wed, 25 Nov 2026 01:16:48 +0000</pubDate>
@@ -278,7 +289,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-601. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.10.0, the OAuth authorize endpoint redirects to unvalidated error redirect targets. An attacker can craft a link on the platform&amp;#39;s own domain that redirects a signed-in user to an attacker-controlled site, which can present a lookalike consent or…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: The Office preview expands an embedded ZIP thumbnail without a size limit (CVE-2026-133459)</title>
+      <title>AutoGPT: data amplification (CVE-2026-133459)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133459</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133459</guid>
       <pubDate>Wed, 25 Nov 2026 00:17:10 +0000</pubDate>
@@ -287,7 +298,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-409, CWE-770. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.63 before 0.11.0, the Office preview expands an embedded ZIP thumbnail without a size limit. A signed-in user with access to workspace file previews can exhaust the memory of a platform API worker with one small crafted DOCX, XLSX, or PPTX…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: The MCPToolBlock auto-lookup allows a shared agent&#39;s author to use the MCP credentials of the user who runs it (CVE-2026-133462)</title>
+      <title>AutoGPT: incorrect authorization (CVE-2026-133462)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133462</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133462</guid>
       <pubDate>Wed, 25 Nov 2026 00:17:10 +0000</pubDate>
@@ -297,7 +308,7 @@
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-441, CWE-863. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.49 before 0.11.0, the MCPToolBlock auto-lookup allows a shared agent&amp;#39;s author to use the MCP credentials of the user who runs it. Anyone who ran a shared agent containing an MCPToolBlock node, and had already connected the MCP server URL tha…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: The value of a host-scoped credential header was exposed to other hosts via HTTP redirects (CVE-2026-133458)</title>
+      <title>AutoGPT: insufficiently protected credentials (CVE-2026-133458)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133458</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133458</guid>
       <pubDate>Tue, 24 Nov 2026 23:17:31 +0000</pubDate>
@@ -306,7 +317,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 4.8) · CWE-522. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From versions 0.6.15 through 0.10.0, the value of a host-scoped credential header was exposed to other hosts via HTTP redirects. SendAuthenticatedWebRequestBlock attaches a host-scoped credential&amp;#39;s headers to a request, but once a redirect took that request…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: Public webhook endpoints woould buffer request bodies in full before verifying them (CVE-2026-133460)</title>
+      <title>AutoGPT: resource allocation without limits (CVE-2026-133460)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133460</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133460</guid>
       <pubDate>Tue, 24 Nov 2026 23:17:31 +0000</pubDate>
@@ -315,7 +326,7 @@
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-770. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.11.0, public webhook endpoints woould buffer request bodies in full before verifying them. Anyone with network access to the API ccould exhaust the memory of platform API workers without an account or a valid signature. The chat-bot webhook routes…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: Anyone with an Exa Search Monitor trigger&#39;s URL can start one run of the owner&#39;s workflow per request with fake event data, even wh… (CVE-2026-133456)</title>
+      <title>AutoGPT: Anyone with an Exa Search Monitor trigger&#39;s URL can start one run of the owner&#39;s workflow per request with… (CVE-2026-133456)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133456</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133456</guid>
       <pubDate>Tue, 24 Nov 2026 22:18:50 +0000</pubDate>
@@ -384,7 +395,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-862. LiteLLM key_management_endpoints Missing Authorization Security Feature Bypass Vulnerability. This vulnerability allows remote attackers to bypass security features on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The specific flaw exists within the key_management_endpoints module. The issue results from the lack of authorization pr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: A user can add a version under another user&#39;s workflow ID and take over its Marketplace listing (CVE-2026-133453)</title>
+      <title>AutoGPT: authorization bypass (CVE-2026-133453)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133453</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133453</guid>
       <pubDate>Tue, 24 Nov 2026 21:18:18 +0000</pubDate>
@@ -393,7 +404,7 @@
       <description>&lt;p&gt;Severidade crítica (CVSS 9.1) · CWE-639. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1 through 0.10.0, a user can add a version under another user&amp;#39;s workflow ID and take over its Marketplace listing. An attacker with an account and the target&amp;#39;s workflow ID can replace the creator&amp;#39;s pending Marketplace submission with their…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: An External API key created while a user was a member of an organization keeps working in that organization after the user is remov… (CVE-2026-132254)</title>
+      <title>AutoGPT: insufficient session expiration (CVE-2026-132254)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132254</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132254</guid>
       <pubDate>Tue, 24 Nov 2026 21:18:17 +0000</pubDate>
@@ -402,7 +413,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-613. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.67 through 0.11.2, an External API key created while a user was a member of an organization keeps working in that organization after the user is removed. A former member holding such a key with the WRITE_GRAPH and WRITE_LIBRARY scopes, or USE…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AutoGPT: An external API key or OAuth token that has only the EXECUTE_BLOCK permission can run AutoPilotBlock through the external API and r… (CVE-2026-132264)</title>
+      <title>AutoGPT: incorrect authorization (CVE-2026-132264)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132264</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132264</guid>
       <pubDate>Tue, 24 Nov 2026 21:18:17 +0000</pubDate>
@@ -421,7 +432,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-436. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.1 through 0.10.0, credentials are sent to a third party when a redirect&amp;#39;s Location header hides the new host behind a backslash. A signed-in user who connects an MCP server URL, or runs a shared or marketplace workflow with a host-scoped cred…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
-      <title>browser-use before 1.0.0 contains a URL parser differential vulnerability in SecurityWatchdog that allows attackers to bypass allowed_domain… (CVE-2026-136452)</title>
+      <title>browser-use: URL parser differential (CVE-2026-136452)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136452</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136452</guid>
       <pubDate>Tue, 24 Nov 2026 20:18:53 +0000</pubDate>
@@ -432,7 +443,7 @@
       <description>&lt;p&gt;Severidade média (CVSS 5.3). browser-use before 1.0.0 contains a URL parser differential vulnerability in SecurityWatchdog that allows attackers to bypass allowed_domains, prohibited_domains, and block_ip_addresses checks by crafting a URL with a backslash before the allowed host, exploiting the mismatch between urllib.parse hostname extraction and Chromium&amp;#39;s WHATWG-style URL parsing. Attackers can influence an LLM-c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF&lt;/p&gt;</description>
     </item>
     <item>
-      <title>browser-use before 1.0.0 contains an allowlist bypass vulnerability in the SecurityWatchdog&#39;s _is_url_match function that allows attackers t… (CVE-2026-136453)</title>
+      <title>browser-use: allowlist bypass (CVE-2026-136453)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136453</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136453</guid>
       <pubDate>Tue, 24 Nov 2026 20:18:53 +0000</pubDate>
@@ -469,16 +480,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-502. PyTorch Foundation PyTorch FileSystemReader Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The specific flaw exists wi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PyTorch Foundation PyTorch torch_save_to_dcp Deserialization of Untrusted Data Remote Code Execution Vulnerability (CVE-2026-136433)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136433</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136433</guid>
-      <pubDate>Tue, 24 Nov 2026 19:18:19 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-502. PyTorch Foundation PyTorch torch_save_to_dcp Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of PyTorch Foundation PyTorch. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The spec…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

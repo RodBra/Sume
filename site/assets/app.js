@@ -7,6 +7,8 @@
   var NEWS = window.HUB_NEWS || null;
   // nota de destaque 0–10 dada por modelo local (internal/rank → data/rank.js); ausente = só as regras
   var RANK = (window.HUB_RANK && window.HUB_RANK.scores) || {};
+  // "por que importa" PT-BR por modelo local (internal/why → data/why.js); ausente = card só com o resumo da fonte
+  var WHY = (window.HUB_WHY && window.HUB_WHY.notes) || {};
   var THR  = window.HUB_THREATS || null;
   var REF  = window.HUB_OWASP || null;   // referência OWASP LLM (internal/owaspref → data/owasp.js)
   var VULNS = window.HUB_VULNS || null;  // base de vulns de tooling de IA (internal/vulndb → data/vulns.js)
@@ -584,6 +586,9 @@
       authors = first + (/,|et al/.test(m[1]) ? ' et al.' : '');
     }
     var p = summary ? h('p', { class: 'summary', title: t('click_expand') }, summary) : null;
+    // voz PT-BR do card: "por que importa" gerado por IA local; só aparece quando existe frase para o link
+    var whyTxt = (it.link && WHY[it.link]) || '';
+    var whyLine = whyTxt ? h('p', { class: 'why' }, h('span', { class: 'why-k', text: t('why_matters') }), whyTxt) : null;
     var expBtn = null;
     if (p) {
       var expTxt = h('span', { class: 'exp-txt', text: t('read_summary') });
@@ -646,6 +651,7 @@
           (it.tags || []).slice(0, size === 'lead' ? 3 : 1).map(function (t) { return h('span', { class: 'tag', title: t, text: tagLabel(t) }); }),
           teamBadge(it)),
         h(Tag, { class: 'block-title' }, link(it.link, it.title)),
+        whyLine,
         p,
         expBtn,
         size === 'lead' && safeUrl(it.link) ? h('a', { class: 'read-more', href: it.link, target: '_blank', rel: 'noopener noreferrer', text: t('read_more') }) : null,

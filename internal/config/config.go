@@ -108,6 +108,7 @@ type Sources struct {
 	Images       *Images      `json:"images"`
 	Feed         *Feed        `json:"feed"`
 	Rank         *Rank        `json:"rank"`
+	Why          *Rank        `json:"why"` // "por que importa" PT-BR por modelo local (internal/why); mesmo shape do rank
 }
 
 // LoadSources lê e valida o arquivo.

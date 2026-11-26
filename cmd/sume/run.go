@@ -60,6 +60,7 @@ func cmdRun(args []string) error {
 	branch := fs.String("branch", "main", "único branch em que o commit automático roda")
 	skipNews := fs.Bool("skip-news", false, "pula a newsletter")
 	skipRank := fs.Bool("skip-rank", false, "pula a nota de destaque pelo modelo local")
+	skipWhy := fs.Bool("skip-why", false, "pula a frase 'por que importa' PT-BR pelo modelo local")
 	skipThreats := fs.Bool("skip-threats", false, "pula os grupos de ameaça")
 	skipHistory := fs.Bool("skip-history", false, "pula o histórico")
 	logPath := fs.String("log", "", "também grava a saída neste arquivo (sobrescreve) — usado pela tarefa agendada")
@@ -89,6 +90,10 @@ func cmdRun(args []string) error {
 	}
 	// destaque por IA local: sem Ollama a etapa se pula sozinha (sai com 0)
 	if !*skipRank && !r.step("rank", "rank", "-config", filepath.Join(h, "sources.json"), "-state", filepath.Join(h, "state"), "-site", s) {
+		ok = false
+	}
+	// "por que importa" PT-BR por IA local (mesmo modelo/GPU do rank; sem Ollama se pula sozinha)
+	if !*skipWhy && !r.step("why", "why", "-config", filepath.Join(h, "sources.json"), "-state", filepath.Join(h, "state"), "-site", s) {
 		ok = false
 	}
 	if !*skipThreats && !r.step("threats", "threats", "-config", filepath.Join(h, "threats.json"), "-state", filepath.Join(h, "state"), "-site", s) {

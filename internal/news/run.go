@@ -9,6 +9,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"regexp"
 	"sort"
 	"strings"
 	"time"
@@ -76,6 +77,38 @@ func normKey(k string) string { return strings.TrimRight(strings.ToLower(k), "/"
 // ex.: 25/11 06:00 → "2026-11-24" (ainda na janela do dia 24); 25/11 08:00 → "2026-11-25".
 func editionDate(t time.Time, loc *time.Location) string {
 	return t.In(loc).Add(-8 * time.Hour).Format("2006-01-02")
+}
+
+const nvdLinkPrefix = "https://nvd.nist.gov/vuln/detail/"
+
+var cweInMeta = regexp.MustCompile(`CWE-\d+`)
+
+// refreshNVDTitles recompõe a manchete dos itens da NVD a partir do resumo guardado ("meta. descrição"),
+// para a manchete limpa (nvdTitle) valer para itens já coletados. Idempotente e determinística; só mexe
+// nos itens cujo link é da NVD (os de descrição crua) e cuja descrição é recuperável do resumo.
+func refreshNVDTitles(archive []Item) {
+	for i := range archive {
+		if !strings.HasPrefix(archive[i].Link, nvdLinkPrefix) {
+			continue
+		}
+		sum := archive[i].Summary
+		// só itens da NVD (o resumo abre com a meta de severidade); exclui KEV que também linka a NVD
+		if !strings.HasPrefix(sum, "Severidade ") && !strings.HasPrefix(sum, "Ainda sem nota CVSS") {
+			continue
+		}
+		j := strings.Index(sum, ". ") // o resumo da NVD é "<meta sem '. '>. <descrição>"
+		if j < 0 {
+			continue
+		}
+		desc := strings.TrimSpace(sum[j+2:])
+		if desc == "" {
+			continue
+		}
+		id := strings.TrimPrefix(archive[i].Link, nvdLinkPrefix)
+		if nt := nvdTitle(id, desc, cweInMeta.FindAllString(sum[:j], -1)); nt != "" {
+			archive[i].Title = nt
+		}
+	}
 }
 
 // Run executa a coleta completa e grava estado, digest e dados do site.
@@ -169,6 +202,7 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 			archive[i].Edition = editionDate(t, loc)
 		}
 	}
+	refreshNVDTitles(archive) // manchetes limpas valem retroativamente (determinístico, idempotente)
 	minEdition := local.AddDate(0, 0, -o.ArchiveDays).Format("2006-01-02")
 	kept := archive[:0]
 	for _, a := range archive {

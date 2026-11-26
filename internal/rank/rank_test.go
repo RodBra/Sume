@@ -170,7 +170,10 @@ func TestRun(t *testing.T) {
 
 func TestRunSemOllama(t *testing.T) {
 	state, site := setup(t)
-	o := Options{StateDir: state, SiteDir: site, Endpoint: "http://127.0.0.1:1", Model: "m:1", Now: time.Now(),
+	// now fixo na época dos fixtures (edições 16–17/11): com time.Now() a janela de 7 dias os excluiria e o
+	// teste nunca chegaria no caminho de "pular" (todo vazio).
+	now := time.Date(2026, 11, 17, 12, 0, 0, 0, time.UTC)
+	o := Options{StateDir: state, SiteDir: site, Endpoint: "http://127.0.0.1:1", Model: "m:1", Now: now,
 		Client: &http.Client{Timeout: 2 * time.Second}}
 	sum, err := Run(context.Background(), o)
 	if err != nil || sum.Skipped == "" || sum.Scored != 0 {
@@ -194,7 +197,8 @@ func TestRunOllamaOcupado(t *testing.T) {
 	srv := fakeOllama(t, []string{"m:1", "qwen3-coder-30b-agent:latest"}, &calls, "qwen3-coder-30b-agent:latest")
 	defer srv.Close()
 	state, site := setup(t)
-	sum, err := Run(context.Background(), Options{StateDir: state, SiteDir: site, Endpoint: srv.URL, Model: "m:1", Now: time.Now()})
+	now := time.Date(2026, 11, 17, 12, 0, 0, 0, time.UTC) // fixo na época dos fixtures (ver TestRunSemOllama)
+	sum, err := Run(context.Background(), Options{StateDir: state, SiteDir: site, Endpoint: srv.URL, Model: "m:1", Now: now})
 	if err != nil || !strings.Contains(sum.Skipped, "ocupado") || calls != 0 || sum.Pending == 0 {
 		t.Fatalf("outro modelo carregado: não deveria desalojar: %+v %v, chamadas %d", sum, err, calls)
 	}

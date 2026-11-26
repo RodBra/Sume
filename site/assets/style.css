@@ -683,6 +683,49 @@ button.chip[aria-pressed="true"] .n {
   font-size: 1.02rem;
   line-height: 1.64;
 }
+
+/* "Por que importa": a leitura PT-BR da Sumé sobre o item (frase curta de IA local). Fica entre o título e
+   o resumo da fonte (em inglês) — é a voz editorial, então tem um filete de acento do caderno (--gc) e texto
+   mais forte que o resumo. Some sozinha quando não há frase para o link (data/why.js ausente ou pendente). */
+.block p.why {
+  margin: 0;
+  color: var(--ink);
+  font-size: .9rem;
+  line-height: 1.5;
+  padding-left: 11px;
+  border-left: 2px solid color-mix(in srgb, var(--gc) 55%, transparent);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+.block p.why .why-k {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: .62rem;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--gc);
+  margin-right: 7px;
+  white-space: nowrap;
+}
+.b-half p.why,
+.b-wide p.why,
+.b-full p.why {
+  font-size: .94rem;
+}
+.b-lead p.why {
+  font-size: 1.05rem;
+  line-height: 1.5;
+  padding-left: 14px;
+  border-left-width: 3px;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+}
+.b-lead p.why .why-k {
+  font-size: .68rem;
+}
 .read-more {
   display: inline-flex;
   align-items: center;
