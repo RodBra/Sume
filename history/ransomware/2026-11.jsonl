@@ -1237,3 +1237,9 @@
 {"id":"b1f34086b8e2afd4","discovered":"2026-11-27T05:16:35Z","group":"qilin","victim":"","sector":"Educação","country":null,"first_seen":"2026-11-27"}
 {"id":"3b1c26d8767e6ab7","discovered":"2026-11-27T13:21:54Z","group":"iah647","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-27"}
 {"id":"f2914b9a022cd522","discovered":"2026-11-27T14:16:17Z","group":"iah647","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-27"}
+{"id":"0bb74ee86c06f5fc","discovered":"2026-11-27T15:27:27Z","group":"soul","victim":"","sector":"Indústria","country":"Egito","first_seen":"2026-11-27"}
+{"id":"ad092cf3718bf510","discovered":"2026-11-27T15:27:26Z","group":"soul","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-11-27"}
+{"id":"f3c23eeeeb330001","discovered":"2026-11-27T15:27:01Z","group":"iah647","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-27"}
+{"id":"fdfab6f48be250fe","discovered":"2026-11-27T15:27:00Z","group":"iah647","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-27"}
+{"id":"e9b4c1d88caf82df","discovered":"2026-11-27T15:26:59Z","group":"iah647","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-27"}
+{"id":"f2b4adfd75746d82","discovered":"2026-11-27T15:26:56Z","group":"deadlock","victim":"","sector":null,"country":null,"first_seen":"2026-11-27"}
