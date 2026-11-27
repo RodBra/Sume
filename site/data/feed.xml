@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 27 Nov 2026 16:18:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 18:43:48 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>v2026.11</title>
+      <link>https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.11</link>
+      <guid isPermaLink="true">https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.11</guid>
+      <pubDate>Fri, 27 Nov 2026 18:43:48 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM04 Supply Chain</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;Content v2026.11 This version of ATLAS data contains 1 matrix, 16 tactics, 137 techniques, 98 sub-techniques, 44 mitigations, 85 case studies, 50 entities, and 39 software records. Techniques Added new techniques LLM Response Components Manipulation: Links LLM Response Components Manipulation: Action Summaries LLM Response Components Manipulation: Recommended Actions Transform AI Model for Attack Development Poison A…&lt;/p&gt;&lt;p&gt;&lt;b&gt;MITRE ATLAS (releases)&lt;/b&gt; · Fontes primárias · LLM04 Supply Chain · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>v6.2.0</title>
+      <link>https://github.com/mitre-atlas/atlas-data/releases/tag/v6.2.0</link>
+      <guid isPermaLink="true">https://github.com/mitre-atlas/atlas-data/releases/tag/v6.2.0</guid>
+      <pubDate>Fri, 27 Nov 2026 18:00:10 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;GitHub release on 2026-11-27&lt;/p&gt;&lt;p&gt;&lt;b&gt;MITRE ATLAS (releases)&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ToolJet: server-side request forgery (CVE-2026-137971)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137971</link>
@@ -462,25 +480,6 @@
       <category>Fontes primárias</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first on Unit 42 .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Unit 42&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cyber Insurers See New Divide: AI Defense &#39;Haves&#39; &amp; &#39;Have Nots&#39;</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide</guid>
-      <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Inside Agentic Offensive Frameworks: Intent IDs</title>
-      <link>https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn</guid>
-      <pubDate>Wed, 25 Nov 2026 14:27:03 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Intent IDs (iNNNN) from agentic offensive frameworks like ARTEX and Cairn are leaking into victim logs. We break down how these counters work in code, how defenders can use them to pace and deconflict attacker activity, and where the signal breaks down.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
