@@ -58,7 +58,7 @@
     return u ? h('a', { href: u, target: '_blank', rel: 'noopener noreferrer', class: cls, text: text }) : h('span', { class: cls, text: text });
   }
   var SVGNS = 'http://www.w3.org/2000/svg';
-  function s(tag, attrs) { var el = document.createElementNS(SVGNS, tag); for (var k in attrs) el.setAttribute(k, attrs[k]); return el; }
+  function s(tag, attrs) { var el = document.createElementNS(SVGNS, tag); if (attrs) for (var k in attrs) el.setAttribute(k, attrs[k]); for (var i = 2; i < arguments.length; i++) add(el, arguments[i]); return el; }
 
   function copyText(str, onDone) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
