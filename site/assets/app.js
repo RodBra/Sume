@@ -271,6 +271,11 @@
   // ------------------------------------------------------------ NEWSLETTER (primeira página de jornal)
   setupLanguageSwitcher();
   var newsState = { edition: null, tag: null, group: null, team: null, q: '' };
+  // visão rolante "Recentes": janela de 48h por data de publicação, à frente das edições datadas (08:00→08:00).
+  // Resolve o "checo no meio do dia e a edição ainda está magra" sem desfazer as edições por data.
+  var RECENT_ED = 'recentes';
+  var RECENT_HOURS = 48;
+  function edLabel(ed) { return ed === RECENT_ED ? t('recent_short') : fmtShort(ed); }
   // lente por time: classificação feita no coletor (internal/teams, regras em sources.json → teams)
   // "Red/Blue/Purple team" são termos padrão de segurança — não traduzidos. A dica (tooltip) é traduzida em tempo de render.
   var TEAMS = { red: 'Red team', blue: 'Blue team', purple: 'Purple team' };
@@ -307,7 +312,9 @@
   function generateMarkdownDigest(edition, items, groups, filters) {
     var lines = [];
     lines.push('# Sumé Security HUB — Segurança em IA');
-    lines.push('**Edição:** ' + fmtEdition(edition) + ' (' + edition + ')');
+    lines.push(edition === RECENT_ED
+      ? '**Edição:** ' + t('recent_short') + ' (' + t('recent_window') + ')'
+      : '**Edição:** ' + fmtEdition(edition) + ' (' + edition + ')');
     lines.push('**Total de Notícias:** ' + items.length);
     if (filters && filters.length) lines.push('**Filtros aplicados:** ' + filters.join(' · '));
     lines.push('');
@@ -368,9 +375,26 @@
     var byEd = {};
     NEWS.items.forEach(function (it) { (byEd[it.edition] = byEd[it.edition] || []).push(it); });
     var editions = Object.keys(byEd).sort().reverse();
-    if (!newsState.edition || !byEd[newsState.edition]) newsState.edition = editions[0];
 
-    var items = byEd[newsState.edition] || [];
+    // "Recentes": itens publicados nas últimas RECENT_HOURS a partir da coleta mais recente (NEWS.generated).
+    var anchor = NEWS.generated ? Date.parse(NEWS.generated) : NaN;
+    if (isNaN(anchor)) anchor = Date.now();
+    var recentItems = NEWS.items.filter(function (it) {
+      if (!it.published) return false;
+      var p = Date.parse(it.published);
+      if (isNaN(p)) return false;
+      var dh = (anchor - p) / 3600000;
+      return dh <= RECENT_HOURS && dh >= -1; // janela [-1h, 48h] p/ tolerar carimbo adiantado
+    });
+    // ordem de exibição: Recentes primeiro, depois as edições datadas
+    var order = recentItems.length ? [RECENT_ED].concat(editions) : editions.slice();
+    // padrão: abre em Recentes; respeita deep-link para uma edição datada válida
+    if (!newsState.edition) newsState.edition = order[0];
+    if (newsState.edition !== RECENT_ED && !byEd[newsState.edition]) newsState.edition = order[0];
+    if (newsState.edition === RECENT_ED && !recentItems.length) newsState.edition = editions[0];
+
+    var isRecent = newsState.edition === RECENT_ED;
+    var items = isRecent ? recentItems : (byEd[newsState.edition] || []);
     var groups = NEWS.groups || {};
     var tags = {};
     items.forEach(function (it) { (it.tags || []).forEach(function (t) { tags[t] = (tags[t] || 0) + 1; }); });
@@ -391,9 +415,9 @@
 
     var main = h('div', { class: 'paper' });
 
-    var edIdx = editions.indexOf(newsState.edition);
-    var prevEd = (edIdx < editions.length - 1) ? editions[edIdx + 1] : null;
-    var nextEd = (edIdx > 0) ? editions[edIdx - 1] : null;
+    var edIdx = order.indexOf(newsState.edition);
+    var prevEd = (edIdx < order.length - 1) ? order[edIdx + 1] : null; // mais antiga
+    var nextEd = (edIdx > 0) ? order[edIdx - 1] : null; // mais nova
 
     var go = function (ed) {
       newsState.edition = ed;
@@ -410,28 +434,30 @@
       type: 'button',
       class: 'btn-ed-nav' + (!prevEd ? ' is-disabled' : ''),
       disabled: !prevEd,
-      title: prevEd ? 'Ir para a edição anterior (' + fmtShort(prevEd) + ')' : 'Esta é a primeira edição disponível',
+      title: prevEd ? 'Ir para a edição anterior (' + edLabel(prevEd) + ')' : 'Esta é a primeira edição disponível',
       onclick: function () { if (prevEd) go(prevEd); }
-    }, '◄ Anterior' + (prevEd ? ' (' + fmtShort(prevEd) + ')' : ''));
+    }, '◄ Anterior' + (prevEd ? ' (' + edLabel(prevEd) + ')' : ''));
 
     var btnNext = h('button', {
       type: 'button',
       class: 'btn-ed-nav' + (!nextEd ? ' is-disabled' : ''),
       disabled: !nextEd,
-      title: nextEd ? 'Ir para a edição mais recente (' + fmtShort(nextEd) + ')' : 'Esta é a edição mais recente',
+      title: nextEd ? 'Ir para a edição mais recente (' + edLabel(nextEd) + ')' : 'Esta é a edição mais recente',
       onclick: function () { if (nextEd) go(nextEd); }
-    }, (nextEd ? '(' + fmtShort(nextEd) + ') ' : '') + 'Mais recente ►');
+    }, (nextEd ? '(' + edLabel(nextEd) + ') ' : '') + 'Mais recente ►');
 
     var edSelect = h('select', {
       class: 'ed-select-input',
       'aria-label': t('select_edition'),
       onchange: function () { go(edSelect.value); }
-    }, editions.map(function (ed, idx) {
-      return h('option', {
-        value: ed,
-        selected: ed === newsState.edition,
-        text: t('edition_label') + (editions.length - idx) + ' · ' + fmtShort(ed) + ' (' + byEd[ed].length + ' notícias)'
-      });
+    }, order.map(function (ed) {
+      if (ed === RECENT_ED) {
+        return h('option', { value: ed, selected: ed === newsState.edition,
+          text: t('recent_option') + ' (' + recentItems.length + ')' });
+      }
+      var di = editions.indexOf(ed);
+      return h('option', { value: ed, selected: ed === newsState.edition,
+        text: t('edition_label') + (editions.length - di) + ' · ' + fmtShort(ed) + ' (' + byEd[ed].length + ' notícias)' });
     }));
 
     var edPickerWrap = h('label', { class: 'ed-picker-label' },
@@ -485,11 +511,13 @@
 
     main.appendChild(h('header', { class: 'masthead' },
       h('div', { class: 'edline' },
-        h('span', { class: 'ed-no', text: t('no_edition') + (editions.length - edIdx) }),
-        h('span', { text: fmtEdition(newsState.edition) }),
+        isRecent
+          ? h('span', { class: 'ed-no', text: t('recent_short') })
+          : h('span', { class: 'ed-no', text: t('no_edition') + (editions.length - editions.indexOf(newsState.edition)) }),
+        h('span', { text: isRecent ? t('recent_window') : fmtEdition(newsState.edition) }),
         h('span', { text: items.length + (items.length === 1 ? ' notícia' : ' notícias') }),
-        // só na edição mais recente: sinaliza frescor da coleta (horário da última execução)
-        (edIdx === 0 && NEWS && NEWS.generated) ? h('span', { class: 'ed-fresh', title: fmtDate(NEWS.generated, { dateStyle: 'long', timeStyle: 'short' }), text: t('updated_label') + ' ' + ago(NEWS.generated) }) : null),
+        // frescor da coleta: na visão Recentes e na edição datada mais recente
+        ((isRecent || newsState.edition === editions[0]) && NEWS && NEWS.generated) ? h('span', { class: 'ed-fresh', title: fmtDate(NEWS.generated, { dateStyle: 'long', timeStyle: 'short' }), text: t('updated_label') + ' ' + ago(NEWS.generated) }) : null),
       h('h1', { text: 'Sumé Security HUB — ' + t('security_in_ai') }),
       sections.length ? h('nav', { class: 'sections', 'aria-label': t('sections') }, h('span', { class: 'muted', text: t('sections') }), sections) : null));
 
@@ -2264,7 +2292,7 @@
 
     if (v === 'newsletter') {
       if (sub && NEWS && NEWS.items) {
-        var exists = NEWS.items.some(function (it) { return it.edition === sub; });
+        var exists = sub === RECENT_ED || NEWS.items.some(function (it) { return it.edition === sub; });
         if (exists && newsState.edition !== sub) {
           newsState.edition = sub;
           rendered.newsletter = false;

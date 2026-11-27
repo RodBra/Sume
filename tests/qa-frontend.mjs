@@ -135,7 +135,8 @@ try {
 
   const ed = await b.ev(`(() => { const items = (window.HUB_NEWS && window.HUB_NEWS.items) || []; return items.length ? items.map(i => i.edition).sort().pop() : ''; })()`);
   await b.go('#newsletter/' + ed, 'rota edição');
-  await check(b, 'rota #newsletter/<data> abre a edição', `document.querySelectorAll('#view-newsletter .block').length > 5 && !document.getElementById('view-newsletter').hidden`);
+  // edições datadas (08:00→08:00) podem ser magras por design; testa que o deep-link ABRE aquela edição com conteúdo, não um limiar fixo
+  await check(b, 'rota #newsletter/<data> abre a edição', `(() => { const sel = document.querySelector('#view-newsletter .ed-select-input'); const open = !document.getElementById('view-newsletter').hidden; const onEd = sel && sel.value === '${ed}'; const n = document.querySelectorAll('#view-newsletter .block').length + document.querySelectorAll('#view-newsletter .more-news li').length; return (open && onEd && n > 0) || {open, val: sel && sel.value, n}; })()`);
   await b.go('#newsletter/1999-01-01', 'rota edição inexistente');
   await check(b, 'edição inexistente não quebra', `document.querySelectorAll('#view-newsletter .block').length > 0 || document.querySelector('#view-newsletter .empty') !== null`);
 
