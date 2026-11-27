@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 27 Nov 2026 11:06:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 14:17:07 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A Missing Authorization vulnerability in the private console API in Google Cloud Vertex AI (Vertex AI Assistant)… (CVE-2026-85258)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85258</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-85258</guid>
+      <pubDate>Fri, 27 Nov 2026 14:17:07 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-862. A Missing Authorization vulnerability in the private console API in Google Cloud Vertex AI (Vertex AI Assistant) versions prior to 2026-04-13 on Google Cloud Platform allows an unauthenticated remote attacker to list, read, create, and send messages in other users&amp;#39; chat sessions using crafted API requests. This vulnerability was patched on 13 April 2026, and no customer action…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Chinese and North Korean state hackers add ARTEX AI framework to their arsenal</title>
       <link>https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/</link>
@@ -468,15 +478,6 @@
       <pubDate>Wed, 25 Nov 2026 10:43:07 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;A former OpenAI employee accused of concealing a covert recording device at the company&amp;#39;s San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company&amp;#39;s offices with the aim&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Unstable Action Boundaries in Lethal Drone Agents</title>
-      <link>https://arxiv.org/abs/2611.34121v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34121v1</guid>
-      <pubDate>Wed, 25 Nov 2026 10:23:38 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Jacques Dumora, André-Louis Rochet, Simon Roburin] Tool-using large language model (LLM) agents raise safety risks that are not captured by text-only refusal behavior, especially when tools can trigger high-impact actions. This concern is salient in military settings, where autonomous weapons raise the possibility of delegating force decisions to software agents. In this work, we study whether a drone agent&amp;#39;s action…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
