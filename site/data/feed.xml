@@ -5,9 +5,63 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 27 Nov 2026 01:47:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 11:06:57 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Chinese and North Korean state hackers add ARTEX AI framework to their arsenal</title>
+      <link>https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/</guid>
+      <pubDate>Fri, 27 Nov 2026 11:06:57 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;State-sponsored hacking groups tied to Beijing and Pyongyang have started running the ARTEX pentesting tool in attacks, Microsoft Threat Intelligence warned this week. Published on GitHub in July 2026 by a user going by Autumn-27, ARTEX is an LLM-driven open-source penetration testing framework that runs attacks largely on its own, with the operator setting a goal and AI agents planning and carrying out the steps nee…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to Keep Your Security Picture Current When Attackers Move at AI Speed</title>
+      <link>https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html</guid>
+      <pubDate>Fri, 27 Nov 2026 10:32:18 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In 2027, “the agent did it” stops being an excuse</title>
+      <link>https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/</guid>
+      <pubDate>Fri, 27 Nov 2026 06:30:14 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Enterprises will come under growing pressure to establish accountability for autonomous AI agents in 2027, with regulators, corporate boards and insurers demanding evidence of how organizations govern automated decisions, manage access privileges and prevent operational disruption, according to SailPoint’s 2027 Identity Security Predictions. The company’s Horizons of Identity Security 2026–2027 research found that 79…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Product showcase: Norton helps Claude users uncover the telltale signs of fraud</title>
+      <link>https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/</guid>
+      <pubDate>Fri, 27 Nov 2026 06:00:59 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;The Norton connector for Claude brings the company’s Genie AI-powered scam detection capabilities into the chatbot. Users can submit suspicious emails, text messages, screenshots, and links for analysis, as well as ask questions about cybersecurity, privacy, and identity protection. The integration does not require a Norton account or a separate application. Setting up the connector I tested the Norton connector usin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.2 (CVE-2026-137681)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137681</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137681</guid>
+      <pubDate>Fri, 27 Nov 2026 05:19:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-285, CWE-639. A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.2. Impacted is the function _react_agent_stream_impl of the file packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/agentic_data_api.py of the component Agentic Data API React Agent. The manipulation of the argument database_name results in authorization bypass. The attack can be executed remotely. The exploit has…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI raises new questions about what penetration testing proves</title>
+      <link>https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/</guid>
+      <pubDate>Fri, 27 Nov 2026 05:00:32 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;AI is becoming an established part of threat-led penetration testing (TLPT), with 81% of surveyed providers using the technology beyond experimentation, according to research from CREST. The study, AI and the Future of Threat-Led Penetration Testing: Capability, Control and Credible Assurance, draws on responses from 26 providers and insights from two industry roundtables involving cybersecurity professionals and ins…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>CVE-2026-120353: Apache Airflow Standard provider, Apache Airflow CNCF Kubernetes provider, Apache Airflow Common SQL provider, Apache Airflow Common Ai provider: Code execution on the worker via Jinja in Dag run conf or…</title>
       <link>https://seclists.org/oss-sec/2026/q4/902</link>
@@ -303,7 +357,7 @@
       <pubDate>Wed, 25 Nov 2026 19:39:31 +0000</pubDate>
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+      <description>&lt;p&gt;Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>GitLab EE: server-side request forgery (CVE-2026-135221)</title>
@@ -423,61 +477,6 @@
       <category>Pesquisa</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Jacques Dumora, André-Louis Rochet, Simon Roburin] Tool-using large language model (LLM) agents raise safety risks that are not captured by text-only refusal behavior, especially when tools can trigger high-impact actions. This concern is salient in military settings, where autonomous weapons raise the possibility of delegating force decisions to software agents. In this work, we study whether a drone agent&amp;#39;s action…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pydantic AI Harness&#39;s PlaywrightBrowser enforces its egress policy on HTTP requests and page WebSockets, but not on… (CVE-2026-136641)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136641</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136641</guid>
-      <pubDate>Wed, 25 Nov 2026 10:17:14 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-918. Pydantic AI Harness&amp;#39;s PlaywrightBrowser enforces its egress policy on HTTP requests and page WebSockets, but not on WebRTC or WebTransport connections, WebSockets opened with WebSocketStream, or the requests the browser itself sends for FedCM. A page the agent opens can make the browser send WebRTC (STUN and TURN), WebTransport and WebSocketStream traffic, and FedCM requests, to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic wants to catch rogue AI activity without retaining your data</title>
-      <link>https://www.helpnetsecurity.com/2026/11/25/anthropic-enterprise-frontier-safeguards-public-beta/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/25/anthropic-enterprise-frontier-safeguards-public-beta/</guid>
-      <pubDate>Wed, 25 Nov 2026 09:20:14 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Anthropic has launched a public beta of Enterprise Frontier Safeguards (EFS), enabling organizations to detect potentially harmful AI activity across multiple interactions while maintaining zero data retention (ZDR). The capability uses automated safety systems to analyze conversations stored in customer-controlled cloud environments and flag suspicious behavior for security teams to investigate. “With EFS, customers…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Meow Apps AI… (CVE-2026-134484)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134484</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134484</guid>
-      <pubDate>Wed, 25 Nov 2026 09:17:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM10 Improper Output Handling</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in Meow Apps AI Engine ai-engine allows Stored XSS.This issue affects AI Engine: from n/a through 3.9.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cross-Site Request Forgery (CSRF) vulnerability in Soroseo Soro – SEO Autopilot &amp; AI Content Writer soro-seo allows… (CVE-2026-134706)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134706</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134706</guid>
-      <pubDate>Wed, 25 Nov 2026 09:17:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-352. Cross-Site Request Forgery (CSRF) vulnerability in Soroseo Soro – SEO Autopilot &amp;amp; AI Content Writer soro-seo allows Cross Site Request Forgery.This issue affects Soro – SEO Autopilot &amp;amp; AI Content Writer: from n/a through 1.4.3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Drupal Flaw Found by Anthropic Scanner Exploited in Attacks</title>
-      <link>https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/</guid>
-      <pubDate>Wed, 25 Nov 2026 08:01:06 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days. The post Drupal Flaw Found by Anthropic Scanner Exploited in Attacks appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Connecting AI Agents to Live Discrete Element Simulations via the Model Context Protocol</title>
-      <link>https://arxiv.org/abs/2611.33926v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.33926v1</guid>
-      <pubDate>Wed, 25 Nov 2026 07:46:35 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Yusong Han, Ryosuke Uzuoka, Kyohei Ueda] This paper describes a Model Context Protocol (MCP) server through which a general-purpose AI agent operates a discrete element engine, commercial or open-source, while the simulation runs. The agent submits a long simulation to the engine and, while it computes, reads the running model, changes it, or stops it. The human modeler stays at the engine&amp;#39;s console and graphical in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
