@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 27 Nov 2026 00:16:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 01:47:36 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>CVE-2026-120353: Apache Airflow Standard provider, Apache Airflow CNCF Kubernetes provider, Apache Airflow Common SQL provider, Apache Airflow Common Ai provider: Code execution on the worker via Jinja in Dag run conf or…</title>
+      <link>https://seclists.org/oss-sec/2026/q4/902</link>
+      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/902</guid>
+      <pubDate>Fri, 27 Nov 2026 01:47:36 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Posted by Vincent Beck on Nov 26 Severity: important Affected versions: - Apache Airflow Standard provider 0.3.0 before 1.22.0 - Apache Airflow CNCF Kubernetes provider 10.5.0 before 11.0.0 - Apache Airflow Common SQL provider 1.32.0 before 3.0.0 - Apache Airflow Common Ai provider 0.1.0 before 1.2.0 Description: The Apache Airflow TaskFlow decorators @task.bash, @task.sql, @task.analytics, @task.kubernetes_cmd and t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ONNX ONNXMLTools: injection (CVE-2026-137668)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137668</link>
@@ -469,15 +478,6 @@
       <category>Pesquisa</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;[Yusong Han, Ryosuke Uzuoka, Kyohei Ueda] This paper describes a Model Context Protocol (MCP) server through which a general-purpose AI agent operates a discrete element engine, commercial or open-source, while the simulation runs. The agent submits a long simulation to the engine and, while it computes, reads the running model, changes it, or stops it. The human modeler stays at the engine&amp;#39;s console and graphical in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign</title>
-      <link>https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html</guid>
-      <pubDate>Wed, 25 Nov 2026 06:50:19 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13), is assessed to have targeted organizations in the financial services, energy, government,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
