@@ -5,9 +5,58 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 27 Nov 2026 14:17:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 16:18:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>ToolJet: server-side request forgery (CVE-2026-137971)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137971</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137971</guid>
+      <pubDate>Fri, 27 Nov 2026 16:18:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in the n8n, nocodb, baserow, couchdb, elasticsearch, influxdb, and databricks datasource plugins, which skip the validateUrlForSSRF check. Authenticated builders, or unauthenticated visitors of public apps with templated URLs, can supply internal URLs or hosts to read cloud metadata credentials and i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>n8n: server-side request forgery (CVE-2026-137958)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137958</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137958</guid>
+      <pubDate>Fri, 27 Nov 2026 16:18:08 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. n8n before 2.47.6, 2.48.x before 2.48.3, and 3.x before 3.2.2 contains a server-side request forgery vulnerability in the AWS Bedrock Chat Model and Embeddings AWS Bedrock nodes, where requests to a custom Bedrock runtime endpoint set in an AWS credential bypass n8n&amp;#39;s SSRF protection. An authenticated user who can create AWS credentials can point the endpoint at internal or bloc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>n8n: missing authorization (CVE-2026-137959)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137959</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137959</guid>
+      <pubDate>Fri, 27 Nov 2026 16:18:08 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-862. n8n before 1.123.96, 2.x before 2.47.6, 2.48.x before 2.48.3, and 3.x before 3.2.2 does not verify that the user activating a workflow can access the credentials set on its trigger nodes. An authenticated member who knows another user&amp;#39;s credential ID can activate a workflow whose trigger uses it, causing n8n to create or delete webhooks on the connected service with that credent…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>n8n: path traversal (CVE-2026-137957)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137957</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137957</guid>
+      <pubDate>Fri, 27 Nov 2026 16:18:07 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-73. n8n before 1.123.96, 2.47.6, 2.48.3, and 3.2.2 contains a path traversal vulnerability in integration nodes that build API request paths from unencoded record, table, or resource ID parameters. Attackers can supply relative path segments through untrusted input such as webhook bodies to read, modify, or delete unintended resources using the node&amp;#39;s stored credential.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks</title>
+      <link>https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks</guid>
+      <pubDate>Fri, 27 Nov 2026 15:27:20 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A Missing Authorization vulnerability in the private console API in Google Cloud Vertex AI (Vertex AI Assistant)… (CVE-2026-85258)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85258</link>
@@ -432,52 +481,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Intent IDs (iNNNN) from agentic offensive frameworks like ARTEX and Cairn are leaking into victim logs. We break down how these counters work in code, how defenders can use them to pace and deconflict attacker activity, and where the signal breaks down.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems</title>
-      <link>https://arxiv.org/abs/2611.34278v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34278v1</guid>
-      <pubDate>Wed, 25 Nov 2026 12:35:33 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Manit Baser, Vyoman Jain, Rachel Yeo Hui Min et al.] As large language models increasingly collaborate in heterogeneous multi-agent systems, latent communication has emerged as an efficient alternative to exchanging natural-language messages. By sharing internal representations, agents can avoid repeatedly processing the same context, reducing communication overhead and prefill computation. One such mechanism is cro…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments</title>
-      <link>https://arxiv.org/abs/2611.34254v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34254v1</guid>
-      <pubDate>Wed, 25 Nov 2026 12:18:29 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <description>&lt;p&gt;[Yinjun Liu, Xinye Li, Ruisen Peng et al.] Large language models (LLMs) perform well on chemistry knowledge benchmarks, which mainly assess question answering and isolated tasks. Chemical research, however, requires using specialized tools and interpreting their outputs to obtain chemically valid results. To address this gap, we introduce Crucible Bench to evaluate this ability across all four stages of the design-ma…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance</title>
-      <link>https://arxiv.org/abs/2611.34188v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34188v1</guid>
-      <pubDate>Wed, 25 Nov 2026 11:16:43 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;[Truong Phan, Ngoc-Quan Pham, Dat Quoc Nguyen] Existing defenses against indirect prompt injection in retrieval-augmented generation (RAG) are inherently reactive: prompt-engineering methods are often overridden by the injected instructions, while supervised detectors must be retrained for each new attack style. We propose a different paradigm: defend by maximizing relevance, not by detecting attacks. Our method, MIN…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Great Escape: Tradecraft insights from an agentic swarm</title>
-      <link>https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/</link>
-      <guid isPermaLink="true">https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/</guid>
-      <pubDate>Wed, 25 Nov 2026 11:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes its tradecraft and compares it to early signals and behaviors from current agentic attack activity seen in the wild.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cisco Talos&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail</title>
-      <link>https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html</guid>
-      <pubDate>Wed, 25 Nov 2026 10:43:07 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;A former OpenAI employee accused of concealing a covert recording device at the company&amp;#39;s San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company&amp;#39;s offices with the aim&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

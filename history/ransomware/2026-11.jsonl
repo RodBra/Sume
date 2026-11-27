@@ -1243,3 +1243,5 @@
 {"id":"fdfab6f48be250fe","discovered":"2026-11-27T15:27:00Z","group":"iah647","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-27"}
 {"id":"e9b4c1d88caf82df","discovered":"2026-11-27T15:26:59Z","group":"iah647","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-27"}
 {"id":"f2b4adfd75746d82","discovered":"2026-11-27T15:26:56Z","group":"deadlock","victim":"","sector":null,"country":null,"first_seen":"2026-11-27"}
+{"id":"aed203ee36113595","discovered":"2026-11-27T16:26:22Z","group":"inc ransom","victim":"","sector":"Financeiro","country":"Reino Unido","first_seen":"2026-11-27"}
+{"id":"ccc094298536b6bf","discovered":"2026-11-27T16:24:19Z","group":"the gentlemen","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-11-27"}
