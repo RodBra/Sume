@@ -1249,3 +1249,9 @@
 {"id":"68b5c84b9cecf7ab","discovered":"2026-11-27T22:21:36Z","group":"anubis","victim":"","sector":"Indústria","country":null,"first_seen":"2026-11-27"}
 {"id":"0bc0c5a02a23da8c","discovered":"2026-11-27T22:16:58Z","group":"inc ransom","victim":"","sector":null,"country":"EUA","first_seen":"2026-11-27"}
 {"id":"9f17eea2a74417aa","discovered":"2026-11-28T03:17:22Z","group":"qilin","victim":"","sector":"Educação","country":null,"first_seen":"2026-11-28"}
+{"id":"60a9361945293413","discovered":"2026-11-28T13:17:53Z","group":"rhysida","victim":"","sector":null,"country":"Canadá","first_seen":"2026-11-28"}
+{"id":"cedc4c3eaba45adc","discovered":"2026-11-28T13:17:52Z","group":"rhysida","victim":"","sector":"Saúde","country":"Venezuela","first_seen":"2026-11-28"}
+{"id":"e805d8e7dd48ba7a","discovered":"2026-11-28T12:18:34Z","group":"payload","victim":"","sector":"Tecnologia/TI","country":"Itália","first_seen":"2026-11-28"}
+{"id":"082d9f1ec0123d97","discovered":"2026-11-28T09:18:07Z","group":"pear","victim":"","sector":null,"country":"EUA","first_seen":"2026-11-28"}
+{"id":"2e0df91c95e5a378","discovered":"2026-11-28T09:18:06Z","group":"pear","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-28"}
+{"id":"ae880fbc268dc1e7","discovered":"2026-11-28T09:18:06Z","group":"pear","victim":"","sector":null,"country":null,"first_seen":"2026-11-28"}
