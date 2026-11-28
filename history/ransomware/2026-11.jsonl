@@ -1257,3 +1257,11 @@
 {"id":"ae880fbc268dc1e7","discovered":"2026-11-28T09:18:06Z","group":"pear","victim":"","sector":null,"country":null,"first_seen":"2026-11-28"}
 {"id":"4ca131cb67d32376","discovered":"2026-11-28T15:17:42Z","group":"qilin","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-28"}
 {"id":"6b3c9b994db0c514","discovered":"2026-11-28T15:17:19Z","group":"hyflock","victim":"","sector":null,"country":null,"first_seen":"2026-11-28"}
+{"id":"17154a3aa255b10f","discovered":"2026-11-28T17:17:05Z","group":"puppeteer","victim":"","sector":null,"country":null,"first_seen":"2026-11-28"}
+{"id":"51d9629d654d4977","discovered":"2026-11-28T16:21:52Z","group":"rhysida","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-11-28"}
+{"id":"59cddae687599837","discovered":"2026-11-27T23:00:00Z","group":"netrunner","victim":"","sector":null,"country":null,"first_seen":"2026-11-28"}
+{"id":"c338c93f51b2bb81","discovered":"2026-11-27T23:00:00Z","group":"netrunner","victim":"","sector":null,"country":null,"first_seen":"2026-11-28"}
+{"id":"a5ecbe7aebb74b1b","discovered":"2026-11-27T23:00:00Z","group":"netrunner","victim":"","sector":"Construção","country":null,"first_seen":"2026-11-28"}
+{"id":"edbc0eff92bdc586","discovered":"2026-11-27T23:00:00Z","group":"netrunner","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-28"}
+{"id":"a9742a9fed129ae7","discovered":"2026-11-27T23:00:00Z","group":"netrunner","victim":"","sector":"Construção","country":null,"first_seen":"2026-11-28"}
+{"id":"9fcde6adc6b72c22","discovered":"2026-11-27T23:00:00Z","group":"netrunner","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-28"}
