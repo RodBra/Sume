@@ -2,6 +2,7 @@ package owaspref
 
 import (
 	"regexp"
+	"slices"
 	"sort"
 )
 
@@ -35,6 +36,25 @@ var nameToCode = map[string]string{
 }
 
 var codePrefix = regexp.MustCompile(`^LLM\d+\s+`)
+
+// retagEA corrige, na LEITURA, o viés histórico de "Excessive Agency": o history é só-cresce (ids estáveis),
+// então itens antigos ainda carregam a tag que a regra LLM03 antiga dava a QUALQUER CVE que mencionasse "MCP"
+// (nome de ecossistema, não risco de agência) — SSRF/RCE/OAuth num SERVIDOR MCP não é agência excessiva.
+// Espelha o retagExcessiveAgency do coletor: remove toda tag cujo nome seja "Excessive Agency" (em qualquer
+// numeração, 2025 LLM06 ou 2026 LLM03) quando a regra atualizada não casa mais título+resumo. Só REMOVE, nunca
+// adiciona nem toca outras tags → correção retroativa sem perder classificação legítima. Idempotente.
+// Não reescreve o histórico (mesma filosofia do Build, que normaliza a numeração por nome na leitura).
+func retagEA(items []Item, re *regexp.Regexp) {
+	for i := range items {
+		text := items[i].Title + " " + items[i].Summary
+		if re.MatchString(text) {
+			continue // ainda é agência genuína
+		}
+		items[i].Tags = slices.DeleteFunc(items[i].Tags, func(t string) bool {
+			return codePrefix.ReplaceAllString(t, "") == "Excessive Agency"
+		})
+	}
+}
 
 // codesForItem: códigos canônicos (sem repetir) que as tags do item apontam.
 // Tag "LLM06 Excessive Agency" ou "LLM03 Excessive Agency" → LLM03 (normaliza pelo nome).

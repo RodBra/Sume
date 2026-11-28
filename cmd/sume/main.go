@@ -248,9 +248,21 @@ func cmdOwasp(args []string) error {
 	fs := flag.NewFlagSet("owasp", flag.ExitOnError)
 	site := fs.String("site", "site", "pasta do site (grava data/owasp.js)")
 	hist := fs.String("history", "history", "pasta do histórico (lê news/*.jsonl)")
+	cfgPath := fs.String("config", filepath.Join("pilar1-intel", "sources.json"), "sources.json (regra LLM03 p/ corrigir Excessive Agency falso na leitura)")
 	max := fs.Int("max", 25, "itens listados por risco")
 	fs.Parse(args)
-	total, err := owaspref.Run(owaspref.Options{HistoryDir: *hist, SiteDir: *site, MaxPerRisk: *max, Now: time.Now()})
+	// Regra LLM03 atual: o histórico é só-cresce, então itens antigos podem ter "Excessive Agency" falso
+	// (CVE em servidor MCP marcado só por mencionar "MCP"). Passamos a regex p/ retaguear na leitura.
+	var eaRe string
+	if cfg, err := config.LoadSources(*cfgPath); err == nil {
+		for _, kv := range cfg.Tags {
+			if kv.Key == "LLM03 Excessive Agency" {
+				eaRe = kv.Value
+				break
+			}
+		}
+	}
+	total, err := owaspref.Run(owaspref.Options{HistoryDir: *hist, SiteDir: *site, MaxPerRisk: *max, ExcessiveAgencyRe: eaRe, Now: time.Now()})
 	if err != nil {
 		return err
 	}

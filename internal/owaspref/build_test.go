@@ -1,6 +1,48 @@
 package owaspref
 
-import "testing"
+import (
+	"regexp"
+	"testing"
+)
+
+func TestRetagEA(t *testing.T) {
+	// mesma regra LLM03 do sources.json (sem os marcadores de ecossistema MCP)
+	re := regexp.MustCompile(`(?i)excessive agency|tool[- ]calling|function[- ]calling|agentic|autonomous agent|AI agents?`)
+	items := []Item{
+		// SSRF num servidor MCP marcado só por "MCP": EA sai, Infra fica
+		{Title: "AWS Pricing MCP Server: path traversal", Summary: "Improper limitation of a pathname in the MCP server.",
+			Link: "l1", Date: "2026-11-01", Tags: []string{"LLM03 Excessive Agency", "Infra: RCE"}},
+		// numeração antiga (2025) também é corrigida
+		{Title: "MCP TypeScript SDK: 5 avisos", Summary: "OAuth token validation issues.",
+			Link: "l2", Date: "2026-11-02", Tags: []string{"LLM06 Excessive Agency"}},
+		// genuinamente sobre agentes → EA permanece
+		{Title: "When an AI agent goes wrong", Summary: "Autonomous agent takes unbounded actions.",
+			Link: "l3", Date: "2026-11-03", Tags: []string{"LLM03 Excessive Agency"}},
+		// nunca teve EA → intocado
+		{Title: "Some XSS bug", Summary: "cross-site scripting.",
+			Link: "l4", Date: "2026-11-04", Tags: []string{"LLM10 Improper Output Handling"}},
+	}
+	retagEA(items, re)
+
+	risks := Build(items, 25)
+	if c := byCode(risks, "LLM03").Count; c != 1 {
+		t.Errorf("LLM03 após retag = %d, queria 1 (só o agente genuíno)", c)
+	}
+	if got := items[0].Tags; len(got) != 1 || got[0] != "Infra: RCE" {
+		t.Errorf("item MCP: EA devia sair e Infra ficar, veio %v", got)
+	}
+	if len(items[1].Tags) != 0 {
+		t.Errorf("item MCP (numeração 2025): EA devia sair, veio %v", items[1].Tags)
+	}
+	if c := byCode(risks, "LLM10").Count; c != 1 {
+		t.Errorf("item sem EA foi mexido: LLM10 = %d, queria 1", c)
+	}
+	// idempotente
+	retagEA(items, re)
+	if byCode(Build(items, 25), "LLM03").Count != 1 {
+		t.Error("retagEA não é idempotente")
+	}
+}
 
 func byCode(risks []Risk, code string) Risk {
 	for _, r := range risks {

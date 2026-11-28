@@ -8,17 +8,20 @@ import (
 	"bufio"
 	"bytes"
 	"encoding/json"
+	"fmt"
 	"os"
 	"path/filepath"
+	"regexp"
 	"time"
 
 	"github.com/RodBra/Sume/internal/jsonio"
 )
 
 // Item é uma notícia do histórico, só com o que a referência usa.
+// Summary não é publicado; serve só ao retag de "Excessive Agency" na leitura.
 type Item struct {
-	Title, Source, Link, Date, Team string
-	Tags                            []string
+	Title, Source, Link, Date, Team, Summary string
+	Tags                                     []string
 }
 
 // RefItem é um item renderizado na referência (ordem/forma do site).
@@ -40,10 +43,11 @@ type Risk struct {
 
 // Options configura a geração.
 type Options struct {
-	HistoryDir string // "history"
-	SiteDir    string // "site"
-	MaxPerRisk int    // itens listados por risco (0 → 25)
-	Now        time.Time
+	HistoryDir        string // "history"
+	SiteDir           string // "site"
+	MaxPerRisk        int    // itens listados por risco (0 → 25)
+	ExcessiveAgencyRe string // regex LLM03 do sources.json; vazio → não retagueia (o histórico é só-cresce, então itens antigos podem ter "Excessive Agency" falso de CVE em servidor MCP)
+	Now               time.Time
 }
 
 // Run lê history/news/*.jsonl, agrega por risco canônico e grava site/data/owasp.js (HUB_OWASP).
@@ -56,6 +60,13 @@ func Run(o Options) (int, error) {
 	items, err := readNewsHistory(o.HistoryDir)
 	if err != nil {
 		return 0, err
+	}
+	if o.ExcessiveAgencyRe != "" {
+		re, err := regexp.Compile("(?i)" + o.ExcessiveAgencyRe)
+		if err != nil {
+			return 0, fmt.Errorf("regex de Excessive Agency inválida: %w", err)
+		}
+		retagEA(items, re)
 	}
 	risks := Build(items, max)
 	total := 0
@@ -99,6 +110,7 @@ func readNewsHistory(dir string) ([]Item, error) {
 				Published string   `json:"published"`
 				FirstSeen string   `json:"first_seen"`
 				Team      string   `json:"team"`
+				Summary   string   `json:"summary"`
 				Tags      []string `json:"tags"`
 			}
 			if json.Unmarshal(line, &rec) != nil {
@@ -108,7 +120,7 @@ func readNewsHistory(dir string) ([]Item, error) {
 			if len(rec.Published) >= 10 {
 				date = rec.Published[:10]
 			}
-			items = append(items, Item{Title: rec.Title, Source: rec.Source, Link: rec.Link, Date: date, Team: rec.Team, Tags: rec.Tags})
+			items = append(items, Item{Title: rec.Title, Source: rec.Source, Link: rec.Link, Date: date, Team: rec.Team, Summary: rec.Summary, Tags: rec.Tags})
 		}
 		if err := sc.Err(); err != nil {
 			return nil, err
