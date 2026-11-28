@@ -1255,3 +1255,5 @@
 {"id":"082d9f1ec0123d97","discovered":"2026-11-28T09:18:07Z","group":"pear","victim":"","sector":null,"country":"EUA","first_seen":"2026-11-28"}
 {"id":"2e0df91c95e5a378","discovered":"2026-11-28T09:18:06Z","group":"pear","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-11-28"}
 {"id":"ae880fbc268dc1e7","discovered":"2026-11-28T09:18:06Z","group":"pear","victim":"","sector":null,"country":null,"first_seen":"2026-11-28"}
+{"id":"4ca131cb67d32376","discovered":"2026-11-28T15:17:42Z","group":"qilin","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-28"}
+{"id":"6b3c9b994db0c514","discovered":"2026-11-28T15:17:19Z","group":"hyflock","victim":"","sector":null,"country":null,"first_seen":"2026-11-28"}
