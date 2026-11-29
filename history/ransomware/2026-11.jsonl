@@ -1265,3 +1265,4 @@
 {"id":"edbc0eff92bdc586","discovered":"2026-11-27T23:00:00Z","group":"netrunner","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-28"}
 {"id":"a9742a9fed129ae7","discovered":"2026-11-27T23:00:00Z","group":"netrunner","victim":"","sector":"Construção","country":null,"first_seen":"2026-11-28"}
 {"id":"9fcde6adc6b72c22","discovered":"2026-11-27T23:00:00Z","group":"netrunner","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-28"}
+{"id":"668dd4670b51027d","discovered":"2026-11-28T22:22:42Z","group":"rhysida","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-11-29"}
