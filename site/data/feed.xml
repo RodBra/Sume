@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 27 Nov 2026 20:18:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:16:58 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A security vulnerability has been detected in ggml-org llama.cpp up to 0.6.0 (CVE-2026-138094)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138094</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138094</guid>
+      <pubDate>Sun, 29 Nov 2026 00:16:58 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.8) · CWE-189, CWE-197. A security vulnerability has been detected in ggml-org llama.cpp up to 0.6.0. Impacted is the function ggml_acc_impl of the file ggml/src/ggml.c of the component ggml Handler. Such manipulation leads to numeric truncation error. The attack can only be performed from a local environment. Upgrading to version 0.7.0 is recommended to address this issue. The name of the pat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A security flaw has been discovered in ggml-org llama.cpp up to 0.8.0 (CVE-2026-138092)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138092</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138092</guid>
+      <pubDate>Sun, 29 Nov 2026 00:16:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.8) · CWE-189, CWE-190. A security flaw has been discovered in ggml-org llama.cpp up to 0.8.0. This vulnerability affects the function ggml_roll of the file ggml/src/ggml.c of the component Ggml Tensor Library Roll Operation. The manipulation results in integer overflow. The attack needs to be approached locally. Upgrading to version 0.9.0 is able to resolve this issue. The patch is identified…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>mcp-video-analyzer: server-side request forgery (CVE-2026-138033)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138033</link>
@@ -466,26 +484,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-184. DeepSeek-Reasonix before 2.53.0 contains a command execution vulnerability that allows attackers to run commands without user approval because the shellsafe classifier treats git blame and git whatchanged as read-only. Attackers can plant a diff textconv driver in .gitattributes and .git/config so that git blame, triggered via prompt injection or routine use, executes attacker-ch…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llama.cpp: integer underflow (CVE-2026-137057)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137057</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137057</guid>
-      <pubDate>Wed, 25 Nov 2026 20:18:39 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-191. llama.cpp from b7118 before b12604 contains an integer underflow vulnerability in llama_grammar_parser::parse_sequence() that allows unauthenticated remote attackers to cause denial of service by supplying GBNF repetitions with max lower than min. Attackers can send a grammar like {5,2} in the grammar field of a llama-server /completion request, wrapping n_opt to generate endless…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ToolJet: improper signature verification (CVE-2026-137059)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137059</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137059</guid>
-      <pubDate>Wed, 25 Nov 2026 20:18:39 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-347. ToolJet from 3.16.0 before 3.20.256 contains an improper signature verification vulnerability in StripeWebhookGuard that validates webhooks against a self-generated signature instead of the Stripe-Signature header. Unauthenticated attackers can post forged Stripe events to the POST /api/organization/payment/webhooks route to activate subscriptions, generate licenses, change plans…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
