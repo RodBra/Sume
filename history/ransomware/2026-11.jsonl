@@ -1266,3 +1266,11 @@
 {"id":"a9742a9fed129ae7","discovered":"2026-11-27T23:00:00Z","group":"netrunner","victim":"","sector":"Construção","country":null,"first_seen":"2026-11-28"}
 {"id":"9fcde6adc6b72c22","discovered":"2026-11-27T23:00:00Z","group":"netrunner","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-28"}
 {"id":"668dd4670b51027d","discovered":"2026-11-28T22:22:42Z","group":"rhysida","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-11-29"}
+{"id":"2a8e4c64a3be3cf4","discovered":"2026-11-29T10:18:58Z","group":"vexy","victim":"","sector":null,"country":"China","first_seen":"2026-11-29"}
+{"id":"f6d486fad7e6ccd0","discovered":"2026-11-29T10:18:57Z","group":"vexy","victim":"","sector":null,"country":"Bulgária","first_seen":"2026-11-29"}
+{"id":"367a89d5298feec3","discovered":"2026-11-29T10:18:56Z","group":"vexy","victim":"","sector":null,"country":"Alemanha","first_seen":"2026-11-29"}
+{"id":"7890d597d0941656","discovered":"2026-11-29T10:18:55Z","group":"vexy","victim":"","sector":null,"country":"Itália","first_seen":"2026-11-29"}
+{"id":"d7d6de80500473c3","discovered":"2026-11-29T10:18:51Z","group":"qilin","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-11-29"}
+{"id":"fb25449d8df2feda","discovered":"2026-11-29T10:18:50Z","group":"qilin","victim":"","sector":"Construção","country":null,"first_seen":"2026-11-29"}
+{"id":"3ebaf6a2da25657f","discovered":"2026-11-29T10:18:22Z","group":"beast","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-11-29"}
+{"id":"75241c157587255f","discovered":"2026-11-29T09:23:51Z","group":"rhysida","victim":"","sector":"Varejo/Consumo","country":"Espanha","first_seen":"2026-11-29"}
