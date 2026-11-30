@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:01:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:48:50 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>&#39;TrojanPony&#39; Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos</title>
+      <link>https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos</link>
+      <guid isPermaLink="true">https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos</guid>
+      <pubDate>Mon, 30 Nov 2026 15:48:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI agents can cut security corners—and you wouldn’t even notice</title>
       <link>https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/</link>
@@ -464,16 +473,6 @@
       <pubDate>Thu, 26 Nov 2026 21:06:22 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;OpenAI confirmed that it fixed a &amp;#39;bug&amp;#39; that incorrectly discounted GPT-6.2 usage, which means you&amp;#39;ll now hit GPT usage limits 40% faster than before. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security</title>
-      <link>https://arxiv.org/abs/2611.36622v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.36622v1</guid>
-      <pubDate>Thu, 26 Nov 2026 20:25:20 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Mirza Akhi] Prompt injection attacks attempt to override application-provided instructions and redirect Large Language Models (LLMs) towards attacker-specified behaviour, posing an Artificial Intelligence (AI) security threat. Defending against these attacks commonly involves classifiers that distinguish malicious from benign prompts. However, existing classifiers often achieve high accuracy on datasets whose traini…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
