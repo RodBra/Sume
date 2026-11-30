@@ -5,9 +5,41 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:48:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:18:53 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>PriceBuddy: missing authorization (CVE-2026-139883)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139883</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-139883</guid>
+      <pubDate>Mon, 30 Nov 2026 17:18:53 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-862. PriceBuddy before 1.0.59 contains a missing authorization vulnerability that allows unauthenticated users to refresh any product&amp;#39;s prices through the products fetch route. Attackers can iterate sequential product IDs with only a session and CSRF token to trigger scrapes, overwrite price caches, send notifications, and consume AI scraping resources.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The jpmorgan-payments/ai Documentation-Search MCP server before commit cc72482 contains a server-side request forgery… (CVE-2026-139902)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139902</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-139902</guid>
+      <pubDate>Mon, 30 Nov 2026 17:18:53 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-918. The jpmorgan-payments/ai Documentation-Search MCP server before commit cc72482 contains a server-side request forgery vulnerability in the related() tool that skips domain validation of the url argument. Attackers influencing tool arguments through prompt injection can force GET requests to loopback services, internal hosts, and cloud metadata endpoints for internal reachability…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview</title>
+      <link>https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</guid>
+      <pubDate>Mon, 30 Nov 2026 17:08:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Map workstation-to-cloud blast radius, catch rogue coding agents drifting from user intent, and stop malicious packages before they lead to cloud breaches.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>&#39;TrojanPony&#39; Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos</title>
       <link>https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos</link>
@@ -447,32 +479,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Posted by Vincent Beck on Nov 26 Severity: important Affected versions: - Apache Airflow Standard provider 0.3.0 before 1.22.0 - Apache Airflow CNCF Kubernetes provider 10.5.0 before 11.0.0 - Apache Airflow Common SQL provider 1.32.0 before 3.0.0 - Apache Airflow Common Ai provider 0.1.0 before 1.2.0 Description: The Apache Airflow TaskFlow decorators @task.bash, @task.sql, @task.analytics, @task.kubernetes_cmd and t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ONNX ONNXMLTools: injection (CVE-2026-137668)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137668</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137668</guid>
-      <pubDate>Fri, 27 Nov 2026 00:16:45 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-74, CWE-80. A flaw has been found in ONNX ONNXMLTools up to 1.16.0. This impacts the function visualize_model of the file onnxmltools/utils/visualize.py. This manipulation of the argument producer_name causes basic cross site scripting. The attack is possible to be carried out remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptan…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was detected in ONNX ONNXMLTools up to 1.16.0 (CVE-2026-137667)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137667</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137667</guid>
-      <pubDate>Fri, 27 Nov 2026 00:16:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-79, CWE-94. A vulnerability was detected in ONNX ONNXMLTools up to 1.16.0. This affects the function get_set_node of the file onnxmltools/utils/visualize.py of the component Model Visualization. The manipulation results in cross site scripting. The attack can be executed remotely. The exploit is now public and may be used. The pull request to fix this issue awaits acceptance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug</title>
-      <link>https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/</guid>
-      <pubDate>Thu, 26 Nov 2026 21:06:22 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;OpenAI confirmed that it fixed a &amp;#39;bug&amp;#39; that incorrectly discounted GPT-6.2 usage, which means you&amp;#39;ll now hit GPT usage limits 40% faster than before. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
