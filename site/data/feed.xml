@@ -5,9 +5,90 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:32:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:28:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>ARTEX may be dangerous, but it&#39;s also dumb enough to hack itself</title>
+      <link>https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498</guid>
+      <pubDate>Mon, 30 Nov 2026 21:28:18 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;AI-powered pentesting tool can&amp;#39;t tell its 127.0.0.1 from a hole in the ground&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_match_calculation is… (CVE-2026-92440)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-92440</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-92440</guid>
+      <pubDate>Mon, 30 Nov 2026 21:17:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-863. Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_match_calculation is original (the default) with the traditional_compatible or expressions router, can select an unintended Route so that route-scoped authentication and authorization plugins do not run. Setting route_match_calculation to strict resolves the issue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-proxy endpoint in Google Cloud… (CVE-2026-93329)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-93329</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-93329</guid>
+      <pubDate>Mon, 30 Nov 2026 21:17:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-441, CWE-918. A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-proxy endpoint in Google Cloud Gemini Enterprise Agent Platform — Agent Studio App Builder versions prior to 2026-09-02 on Cloud Run allows an attacker with access to a deployed application to read private Cloud Storage objects in the hosting project using a maliciously crafted proxy reque…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The ldap-auth and ldap-auth-advanced plugins in Kong Gateway Enterprise and Kong AI Gateway key their credential cache… (CVE-2026-128967)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128967</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128967</guid>
+      <pubDate>Mon, 30 Nov 2026 21:17:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-295. The ldap-auth and ldap-auth-advanced plugins in Kong Gateway Enterprise and Kong AI Gateway key their credential cache without the TLS settings, allowing a man-in-the-middle attacker to have credentials validated against a spoofed LDAP server despite certificate verification being enabled.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Incorrect authorization in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a workspace-scoped… (CVE-2026-125088)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125088</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125088</guid>
+      <pubDate>Mon, 30 Nov 2026 21:17:17 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-863. Incorrect authorization in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a workspace-scoped administrator to modify administrator accounts outside its workspace via wildcard scoping, obtaining access to configuration in every workspace.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The graphql-proxy-cache-advanced plugin in Kong Gateway Enterprise and Kong AI Gateway can serve a cached response to a… (CVE-2026-125089)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125089</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125089</guid>
+      <pubDate>Mon, 30 Nov 2026 21:17:17 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-524. The graphql-proxy-cache-advanced plugin in Kong Gateway Enterprise and Kong AI Gateway can serve a cached response to a GraphQL mutation without forwarding it to the upstream, so the write is not executed and the caller may receive a response generated for a different request.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Kong Gateway Enterprise and Kong AI Gateway match Routes using the raw request target including a URI fragment… (CVE-2026-125092)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125092</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125092</guid>
+      <pubDate>Mon, 30 Nov 2026 21:17:17 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-436. Kong Gateway Enterprise and Kong AI Gateway match Routes using the raw request target including a URI fragment, allowing a crafted request to be matched to a Route whose plugins allow it while the upstream serves a different, protected path.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improper privilege management in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a delegated… (CVE-2026-125019)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125019</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125019</guid>
+      <pubDate>Mon, 30 Nov 2026 21:17:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-269. Improper privilege management in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a delegated, non-super-admin administrator with write access to the /admins endpoints to obtain full Admin API access when RBAC is enforced.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The vault-auth plugin in Kong Gateway Enterprise and Kong AI Gateway does not escape the access token in the HashiCorp… (CVE-2026-125083)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125083</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125083</guid>
+      <pubDate>Mon, 30 Nov 2026 21:17:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-116. The vault-auth plugin in Kong Gateway Enterprise and Kong AI Gateway does not escape the access token in the HashiCorp Vault KV request URL, allowing a Consumer to read older secret versions and authenticate with rotated, revoked or reassigned credentials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Malware devs weaponize tool that hinders AI-assisted reverse engineering</title>
       <link>https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478</link>
@@ -388,91 +469,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-306. bigcommerce-api-mcp before 1.0.1 contains a missing authentication vulnerability that allows remote unauthenticated attackers to invoke MCP tools because the /sse and /messages routes skip the authenticateRequest middleware. Attackers can open /sse to obtain a session id and POST JSON-RPC tool calls to /messages to retrieve store product, order and customer records using the oper…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bagel (bagel-mcp) before 2.5.5 exposes unsandboxed DuckDB SQL execution through the read-only annotated query_messages… (CVE-2026-138027)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138027</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138027</guid>
-      <pubDate>Fri, 27 Nov 2026 20:18:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-749. Bagel (bagel-mcp) before 2.5.5 exposes unsandboxed DuckDB SQL execution through the read-only annotated query_messages MCP tool, allowing file access and network requests. Attackers who prompt-inject the driving LLM via recorded logs or topics can invoke read_csv_auto, COPY TO, or httpfs to read and write files and perform server-side request forgery.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bagel (bagel-mcp) before 2.5.5 contains an argument injection vulnerability in RsyncFilesToLocalDirectory that allows… (CVE-2026-138028)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138028</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138028</guid>
-      <pubDate>Fri, 27 Nov 2026 20:18:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-88. Bagel (bagel-mcp) before 2.5.5 contains an argument injection vulnerability in RsyncFilesToLocalDirectory that allows attackers to inject rsync options because only --quiet and --log-format values are rejected. Attackers who influence the LLM through prompt-injected content can trigger run_pipeline with -e/--rsh or --rsync-path options to execute commands as the Bagel server proce…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Wazuh-MCP-Server: server-side request forgery (CVE-2026-138029)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138029</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138029</guid>
-      <pubDate>Fri, 27 Nov 2026 20:18:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. Wazuh-MCP-Server before commit 2bbfe12 contains a server-side request forgery vulnerability in the blueteam_check_webshell tool because WebshellCheckInput.validate_url accepts DNS hostnames without resolving them. Attackers can supply URLs whose hostnames resolve or redirect to loopback, private, or link-local addresses, making curl reach internal services and cloud metadata end…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>WhoDB: incorrect authorization (CVE-2026-138032)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138032</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138032</guid>
-      <pubDate>Fri, 27 Nov 2026 20:18:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-863. WhoDB from 0.88.0 before 0.132.0 contains an access control bypass in the MCP whodb_query tool, letting callers run file-writing statements without approval because the sqlguard keyword classifier omits INTO, OUTFILE and DUMPFILE. MCP clients or prompt-injected models can execute PostgreSQL lo_export or MySQL SELECT INTO OUTFILE to create files on the database host and create ta…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Crypto APIs MCP server packages (@cryptoapis-io/mcp-*) before 0.4.0, mcp-blockchain-events, mcp-blockchain-fees… (CVE-2026-138026)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138026</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138026</guid>
-      <pubDate>Fri, 27 Nov 2026 20:18:17 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. Crypto APIs MCP server packages (@cryptoapis-io/mcp-*) before 0.4.0, mcp-blockchain-events, mcp-blockchain-fees, mcp-broadcast and mcp-prepare-transactions before 0.5.0, and mcp-aml before 0.2.0 contain a missing authentication vulnerability that allows unauthenticated network attackers to invoke tools using the operator&amp;#39;s API key. When started with Streamable HTTP transport and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks</title>
-      <link>https://arxiv.org/abs/2611.37917v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.37917v1</guid>
-      <pubDate>Fri, 27 Nov 2026 18:52:43 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;[Samuel Simko, Punya Syon Pandey, Zhijing Jin et al.] Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usefulness. In this…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>v2026.11</title>
-      <link>https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.11</link>
-      <guid isPermaLink="true">https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.11</guid>
-      <pubDate>Fri, 27 Nov 2026 18:43:48 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM04 Supply Chain</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Content v2026.11 This version of ATLAS data contains 1 matrix, 16 tactics, 137 techniques, 98 sub-techniques, 44 mitigations, 85 case studies, 50 entities, and 39 software records. Techniques Added new techniques LLM Response Components Manipulation: Links LLM Response Components Manipulation: Action Summaries LLM Response Components Manipulation: Recommended Actions Transform AI Model for Attack Development Poison A…&lt;/p&gt;&lt;p&gt;&lt;b&gt;MITRE ATLAS (releases)&lt;/b&gt; · Fontes primárias · LLM04 Supply Chain · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Monitoring Activations for Real-Time Detection of Cyber Misuse</title>
-      <link>https://arxiv.org/abs/2611.37857v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.37857v1</guid>
-      <pubDate>Fri, 27 Nov 2026 18:12:13 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Carlo Alfano, Adam Stein, Neil Gollapudi et al.] A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant infere…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>v6.2.0</title>
-      <link>https://github.com/mitre-atlas/atlas-data/releases/tag/v6.2.0</link>
-      <guid isPermaLink="true">https://github.com/mitre-atlas/atlas-data/releases/tag/v6.2.0</guid>
-      <pubDate>Fri, 27 Nov 2026 18:00:10 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;GitHub release on 2026-11-27&lt;/p&gt;&lt;p&gt;&lt;b&gt;MITRE ATLAS (releases)&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

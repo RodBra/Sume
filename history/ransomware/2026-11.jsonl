@@ -1316,3 +1316,5 @@
 {"id":"23bfa8a97d4365f5","discovered":"2026-11-30T19:17:18Z","group":"black x","victim":"","sector":null,"country":null,"first_seen":"2026-11-30"}
 {"id":"14db8f978205d4ae","discovered":"2026-11-30T20:17:52Z","group":"interlock","victim":"","sector":"Construção","country":null,"first_seen":"2026-11-30"}
 {"id":"dd528be217998b96","discovered":"2026-11-30T20:17:51Z","group":"interlock","victim":"","sector":"Terceiro setor","country":"EUA","first_seen":"2026-11-30"}
+{"id":"474006e76bc7e789","discovered":"2026-11-30T21:32:04Z","group":"takahashi","victim":"","sector":null,"country":null,"first_seen":"2026-11-30"}
+{"id":"25ba852dc480fff6","discovered":"2026-11-30T21:17:25Z","group":"qilin","victim":"","sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-11-30"}
