@@ -1312,3 +1312,5 @@
 {"id":"42f1516d820ebc61","discovered":"2026-11-30T18:23:08Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-30"}
 {"id":"c3a17fa436e3a310","discovered":"2026-11-30T18:22:58Z","group":"aoqin leaks","victim":"","sector":"Financeiro","country":"EUA","first_seen":"2026-11-30"}
 {"id":"2e99e491f5bec55b","discovered":"2026-11-30T18:22:56Z","group":"aoqin leaks","victim":"","sector":"Serviços empresariais","country":"EUA","first_seen":"2026-11-30"}
+{"id":"6de51f9322efc47a","discovered":"2026-11-30T19:17:45Z","group":"panzer","victim":"","sector":"Energia/Utilities","country":"Singapura","first_seen":"2026-11-30"}
+{"id":"23bfa8a97d4365f5","discovered":"2026-11-30T19:17:18Z","group":"black x","victim":"","sector":null,"country":null,"first_seen":"2026-11-30"}
