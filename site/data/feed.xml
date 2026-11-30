@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:04:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:39:54 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI-powered React2Keys campaign steals secrets from 400 organizations</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:39:54 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;An automated AI-powered credential theft campaign dubbed &amp;#34;React2Keys&amp;#34; has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks</title>
       <link>https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html</link>
@@ -463,15 +472,6 @@
       <pubDate>Thu, 26 Nov 2026 19:54:21 +0000</pubDate>
       <category>Pesquisa</category>
       <description>&lt;p&gt;[Md Nazrul Huda Shanto, Paritosh Ramanan] Zero-knowledge proofs enable verifying computation without revealing the underlying datasets. Recent studies have demonstrated the practicality of such frameworks for critical application domains such as healthcare. However, analyzing large scale chained proof artifacts introduces challenges in interpretability and usability barriers for non-expert stakeholders which can pote…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Apache Airflow TaskFlow decorators @task.bash, @task.sql, @task.analytics, @task.kubernetes_cmd and the common.ai… (CVE-2026-120353)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120353</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-120353</guid>
-      <pubDate>Thu, 26 Nov 2026 19:17:09 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-1336. The Apache Airflow TaskFlow decorators @task.bash, @task.sql, @task.analytics, @task.kubernetes_cmd and the common.ai decorators (@task.llm, @task.agent, @task.llm_sql, @task.llm_branch, @task.llm_file_analysis, @task.llm_schema_compare) rendered Jinja templates a second time after the task runner had already rendered them, so any value copied into env, op_args, op_kwargs or the return…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
