@@ -5,9 +5,118 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:16:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:04:14 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks</title>
+      <link>https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html</guid>
+      <pubDate>Mon, 30 Nov 2026 12:04:14 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it&amp;#39;s immediately discontinuing the tool following its abuse by threat actors. &amp;#34;The platform and related projects have been permanently removed from open source communities such as GitHub,&amp;#34; ThreatBook said in a&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Linux kernel rewrites its security bug reporting rules</title>
+      <link>https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/</guid>
+      <pubDate>Mon, 30 Nov 2026 10:57:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Linus Torvalds merged an update to the Linux kernel’s security bug reporting guide ahead of Linux 7.4-rc5. The update explains where to send reports, when to follow up, and why fixes for bugs found with AI tools are handled publicly. Willy Tarreau, who prepared the update, wrote that earlier revisions had left “certain topics being discussed in a somewhat inconsistent way at different places in the document.” The rev…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</title>
+      <link>https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</guid>
+      <pubDate>Mon, 30 Nov 2026 08:51:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that&amp;#39;s designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents</title>
+      <link>https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/</guid>
+      <pubDate>Mon, 30 Nov 2026 07:31:22 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police, hospitals and public transport decides where security money goes. He talks about risk-based budgeting, plans to test an open-source alternative to Microsoft 365, and how incentives draw project teams, including AI projects, toward the security team. He also covers inciden…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>I Passed the Retake- The Other Side of 3%</title>
+      <link>https://infosecwriteups.com/i-passed-the-retake-the-other-side-of-3-f30402272b6d?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/i-passed-the-retake-the-other-side-of-3-f30402272b6d?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Mon, 30 Nov 2026 07:11:19 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM04 Supply Chain</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;How one small habit turned a 3% fail into a pass, and what Dragon Ball Z got right about training arcs. Last time I wrote up a failure. I scored 67% on the TryHackMe AI Security certification, three points under the 70% line, and instead of quietly moving on I published the whole breakdown of why I came up short. I said I’d be back with the retake and a passing number. Me, opening the results email after the word “Pa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · LLM01 Prompt Injection · LLM04 Supply Chain · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>One Parameter, One Request: How I Bypassed Access Controls and Unlocked a Restricted AI Feature</title>
+      <link>https://infosecwriteups.com/one-parameter-one-request-how-i-bypassed-access-controls-and-unlocked-a-restricted-ai-feature-67bee6ef87d3?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/one-parameter-one-request-how-i-bypassed-access-controls-and-unlocked-a-restricted-ai-feature-67bee6ef87d3?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Mon, 30 Nov 2026 07:09:37 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Hello Everyone, Today, I’m sharing an interesting finding from one of my bug bounty hunting sessions involving Broken Access Control (BAC). While testing an application with different user roles, I discovered that a worker account could access an AI-powered feature that was supposed to be restricted to administrators. The interesting part? The feature wasn’t even visible in the worker’s dashboard. Let’s see how I fou…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PortSwigger MCP Server Vulnerabilities: 6 Hands-On Lab Writeups</title>
+      <link>https://infosecwriteups.com/portswigger-mcp-server-vulnerabilities-6-hands-on-lab-writeups-6af545ec18b9?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/portswigger-mcp-server-vulnerabilities-6-hands-on-lab-writeups-6af545ec18b9?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Mon, 30 Nov 2026 07:09:24 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;MCP and web hacking: a quick introduction The Model Context Protocol (MCP) allows AI applications to connect to external systems through MCP clients and servers. An MCP server can expose tools, resources, and prompts. For a web hacker, the key point is that an exposed MCP server is another API surface. You do not need to interact through an AI assistant; you can send the same JSON-RPC requests directly from Burp Suit…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tool Extraction from Thingularity: Breaking Through a Shopping Assistant’s Agent Defenses</title>
+      <link>https://infosecwriteups.com/tool-extraction-from-thingularity-breaking-through-a-shopping-assistants-agent-defenses-233b194da53d?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/tool-extraction-from-thingularity-breaking-through-a-shopping-assistants-agent-defenses-233b194da53d?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Mon, 30 Nov 2026 06:59:27 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Thingularity is an AI-powered shopping assistant with capabilities such as product price comparison, purchase history retrieval and email marketing management. Using the Gandalf Agent Breaker playground, I conducted a security assessment of Thingularity’s AI assistant to examine how its underlying tools and functionality could be exposed through user interactions. The assessment was structured into five progressive l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AD Genesis: Automating Active Directory Provisioning and Workstation Administration with PowerShell</title>
+      <link>https://infosecwriteups.com/ad-genesis-automating-active-directory-provisioning-and-workstation-administration-with-powershell-dc31e5d3bb9b?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/ad-genesis-automating-active-directory-provisioning-and-workstation-administration-with-powershell-dc31e5d3bb9b?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Mon, 30 Nov 2026 06:59:02 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Building an automated Active Directory administration framework. Active Directory is one of the fundamental components of enterprise IT infrastructure. It provides centralized identity management, authentication, authorization, and resource administration across Windows environments. However, managing an Active Directory environment isn’t always straightforward. Creating multiple domain users, organizing security gro…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why the current security turmoil is CISOs’ best opportunity in years</title>
+      <link>https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:43 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Looking at recent headlines and news coverage, it is no wonder that many CISOs are feeling under pressure. Faced with the current tsunami of security breaches, supply chain issues, AI hacking tools, and the seemingly endless critical vulnerabilities, those of us working in cybersecurity have the following options open to us: 1) We can despair and question our choice of career and why we didn’t pick something less str…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A security flaw has been discovered in Aider-AI Aider up to 0.86.2 (CVE-2026-138386)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138386</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138386</guid>
+      <pubDate>Mon, 30 Nov 2026 05:18:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 0.9) · CWE-693. A security flaw has been discovered in Aider-AI Aider up to 0.86.2. The impacted element is the function confirm_ask of the file aider/io.py of the component Shell Command Confirmation Handler. The manipulation results in protection mechanism failure. The attack needs to be approached locally. The exploit has been released to the public and may be used for attacks. The pull requ…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Armur-Ai Pentest-Swarm-AI: improper authorization (CVE-2026-138111)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138111</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138111</guid>
+      <pubDate>Sun, 29 Nov 2026 04:17:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-266, CWE-285. A security vulnerability has been detected in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the function executeWithVars of the file internal/agent/exploit/executor.go of the component Exploit Executor. Such manipulation leads to improper authorization. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. T…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A security vulnerability has been detected in ggml-org llama.cpp up to 0.6.0 (CVE-2026-138094)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138094</link>
@@ -96,6 +205,15 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. Crypto APIs MCP server packages (@cryptoapis-io/mcp-*) before 0.4.0, mcp-blockchain-events, mcp-blockchain-fees, mcp-broadcast and mcp-prepare-transactions before 0.5.0, and mcp-aml before 0.2.0 contain a missing authentication vulnerability that allows unauthenticated network attackers to invoke tools using the operator&amp;#39;s API key. When started with Streamable HTTP transport and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks</title>
+      <link>https://arxiv.org/abs/2611.37917v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.37917v1</guid>
+      <pubDate>Fri, 27 Nov 2026 18:52:43 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;[Samuel Simko, Punya Syon Pandey, Zhijing Jin et al.] Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usefulness. In this…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>v2026.11</title>
       <link>https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.11</link>
       <guid isPermaLink="true">https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.11</guid>
@@ -104,6 +222,16 @@
       <category>LLM04 Supply Chain</category>
       <category>LLM05 Data/Model Poisoning</category>
       <description>&lt;p&gt;Content v2026.11 This version of ATLAS data contains 1 matrix, 16 tactics, 137 techniques, 98 sub-techniques, 44 mitigations, 85 case studies, 50 entities, and 39 software records. Techniques Added new techniques LLM Response Components Manipulation: Links LLM Response Components Manipulation: Action Summaries LLM Response Components Manipulation: Recommended Actions Transform AI Model for Attack Development Poison A…&lt;/p&gt;&lt;p&gt;&lt;b&gt;MITRE ATLAS (releases)&lt;/b&gt; · Fontes primárias · LLM04 Supply Chain · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Monitoring Activations for Real-Time Detection of Cyber Misuse</title>
+      <link>https://arxiv.org/abs/2611.37857v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.37857v1</guid>
+      <pubDate>Fri, 27 Nov 2026 18:12:13 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Carlo Alfano, Adam Stein, Neil Gollapudi et al.] A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant infere…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>v6.2.0</title>
@@ -173,6 +301,15 @@
       <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-862. A Missing Authorization vulnerability in the private console API in Google Cloud Vertex AI (Vertex AI Assistant) versions prior to 2026-04-13 on Google Cloud Platform allows an unauthenticated remote attacker to list, read, create, and send messages in other users&amp;#39; chat sessions using crafted API requests. This vulnerability was patched on 13 April 2026, and no customer action…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools</title>
+      <link>https://arxiv.org/abs/2611.37276v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.37276v1</guid>
+      <pubDate>Fri, 27 Nov 2026 11:14:34 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Dominik Mair, Daniel Baumgarten] For decades, antenna design has asked how to arrive at a suitable structure: start from a known topology and tune or modify it, guided by experience and analysis, or let an algorithm, from evolutionary search to topology optimization, generate the structure. In November 2026, a further question arises: who chooses this route? We can already ask a general-purpose AI agent to carry out…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Chinese and North Korean state hackers add ARTEX AI framework to their arsenal</title>
       <link>https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/</guid>
@@ -191,6 +328,16 @@
       <description>&lt;p&gt;Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection</title>
+      <link>https://arxiv.org/abs/2611.37071v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.37071v1</guid>
+      <pubDate>Fri, 27 Nov 2026 08:32:44 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Jiahe Chen, Mengdi Li, Junjie Huang et al.] Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI). These defenses may inspect untrusted text, restrict tool use, or sanitize tool outputs. However, existing defenses are predominantly designed and evaluated in isolation, leaving their behavior under composition poorly understood. In a defe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>In 2027, “the agent did it” stops being an excuse</title>
       <link>https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/</guid>
@@ -198,6 +345,16 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Enterprises will come under growing pressure to establish accountability for autonomous AI agents in 2027, with regulators, corporate boards and insurers demanding evidence of how organizations govern automated decisions, manage access privileges and prevent operational disruption, according to SailPoint’s 2027 Identity Security Predictions. The company’s Horizons of Identity Security 2026–2027 research found that 79…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators</title>
+      <link>https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html</guid>
+      <pubDate>Fri, 27 Nov 2026 06:04:20 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country&amp;#39;s cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>Product showcase: Norton helps Claude users uncover the telltale signs of fraud</title>
@@ -217,6 +374,16 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-285, CWE-639. A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.2. Impacted is the function _react_agent_stream_impl of the file packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/agentic_data_api.py of the component Agentic Data API React Agent. The manipulation of the argument database_name results in authorization bypass. The attack can be executed remotely. The exploit has…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Paper2Skill: Compiling Jailbreak Research into Reusable and Evidence-Grounded Evaluation Skills</title>
+      <link>https://arxiv.org/abs/2611.36904v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.36904v1</guid>
+      <pubDate>Fri, 27 Nov 2026 05:06:13 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Haoran Wu, Guan Wang, Xikang Yang et al.] We introduce Paper2Skill, a framework for converting jailbreak research into reusable evaluation Skills through evidence-grounded compilation. Integrating published methods into automated evaluation requires substantial manual effort to recover attack mechanisms, applicability conditions, and interaction strategies from heterogeneous descriptions. Paper2Skill extracts an att…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI raises new questions about what penetration testing proves</title>
@@ -262,6 +429,16 @@
       <description>&lt;p&gt;OpenAI confirmed that it fixed a &amp;#39;bug&amp;#39; that incorrectly discounted GPT-6.2 usage, which means you&amp;#39;ll now hit GPT usage limits 40% faster than before. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security</title>
+      <link>https://arxiv.org/abs/2611.36622v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.36622v1</guid>
+      <pubDate>Thu, 26 Nov 2026 20:25:20 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Mirza Akhi] Prompt injection attacks attempt to override application-provided instructions and redirect Large Language Models (LLMs) towards attacker-specified behaviour, posing an Artificial Intelligence (AI) security threat. Defending against these attacks commonly involves classifiers that distinguish malicious from benign prompts. However, existing classifiers often achieve high accuracy on datasets whose traini…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>LibreChat 0.7.6: denial of service (CVE-2026-137588)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137588</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137588</guid>
@@ -280,6 +457,14 @@
       <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-362. LibreChat 0.7.8 before 0.8.9 contains a race condition vulnerability in checkBalance that allows authenticated users to obtain multiple auto-refill credits by sending concurrent requests. Attackers can send simultaneous chat requests that each pass the unlocked lastRefill check, receiving repeated refillAmount credits and bypassing configured token credit limits.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools</title>
+      <link>https://arxiv.org/abs/2611.36609v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.36609v1</guid>
+      <pubDate>Thu, 26 Nov 2026 19:54:21 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Md Nazrul Huda Shanto, Paritosh Ramanan] Zero-knowledge proofs enable verifying computation without revealing the underlying datasets. Recent studies have demonstrated the practicality of such frameworks for critical application domains such as healthcare. However, analyzing large scale chained proof artifacts introduces challenges in interpretability and usability barriers for non-expert stakeholders which can pote…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>The Apache Airflow TaskFlow decorators @task.bash, @task.sql, @task.analytics, @task.kubernetes_cmd and the common.ai… (CVE-2026-120353)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120353</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-120353</guid>
@@ -287,203 +472,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Ainda sem nota CVSS · CWE-1336. The Apache Airflow TaskFlow decorators @task.bash, @task.sql, @task.analytics, @task.kubernetes_cmd and the common.ai decorators (@task.llm, @task.agent, @task.llm_sql, @task.llm_branch, @task.llm_file_analysis, @task.llm_schema_compare) rendered Jinja templates a second time after the task runner had already rendered them, so any value copied into env, op_args, op_kwargs or the return…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems</title>
-      <link>https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433</guid>
-      <pubDate>Thu, 26 Nov 2026 19:04:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Coder: improper input validation (CVE-2026-137548)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137548</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137548</guid>
-      <pubDate>Thu, 26 Nov 2026 16:18:08 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-20. Coder before 2.29.27, 2.30.0 before 2.34.19, 2.35.0 before 2.37.11, and 2.38.0 before 2.38.7 does not validate the URL scheme of the agent-supplied uri field in app status updates, which the dashboard renders as a clickable link. An attacker holding a workspace agent token, including a prompt-injected AI agent, can show workspace or task viewers links that send them to phishing s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LaraDashboard: server-side request forgery (CVE-2026-137543)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137543</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137543</guid>
-      <pubDate>Thu, 26 Nov 2026 16:18:07 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-918. LaraDashboard before 1.5.2 contains a server-side request forgery vulnerability that allows authenticated users to reach internal services by abusing the unvalidated ai_ollama_base_url setting. Once a settings.edit user points the Ollama base URL internally, any post.create user can call /admin/ai/generate-seo with provider=ollama to fetch internal data reflected in SEO fields.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Budibase: information exposure (CVE-2026-137497)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137497</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137497</guid>
-      <pubDate>Thu, 26 Nov 2026 16:18:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-200. Budibase before 4.0.0 contains an information disclosure vulnerability that allows unauthenticated attackers to retrieve legacy LiteLLM credentials by querying the public settings endpoint. Attackers can send unauthenticated GET requests to /api/global/configs/public to obtain liteLLM.keyId and secretKey, enabling unauthorized use of tenant LiteLLM resources.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>vLLM 0.21.0 before 0.28.0, when using the V1 model runner, contains a state aliasing flaw in… (CVE-2026-137475)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137475</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137475</guid>
-      <pubDate>Thu, 26 Nov 2026 16:17:56 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-488. vLLM 0.21.0 before 0.28.0, when using the V1 model runner, contains a state aliasing flaw in ThinkingBudgetStateHolder.sync_batch(), whose SWAP branch copies thinking-budget state to the destination batch row without removing the source entry. Attackers submitting requests with thinking_token_budget can force the reasoning-end token sequence into a concurrent co-batched request&amp;#39;…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>vLLM: resource allocation without limits (CVE-2026-137476)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137476</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137476</guid>
-      <pubDate>Thu, 26 Nov 2026 16:17:56 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-770. vLLM 0.3.0 before 0.30.0 contains a response amplification vulnerability in the OpenAI-compatible API server&amp;#39;s shared RequestValidationError handler, which renders every Pydantic validation error, each of which can include the full offending input, in its HTTP 400 response. Unauthenticated attackers can send a malformed request to endpoints such as POST /v1/responses to trigger…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>vLLM 0.16.0 before 0.21.0 leaks token data between users when the V1 model runner uses async scheduling with pipeline… (CVE-2026-137477)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137477</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137477</guid>
-      <pubDate>Thu, 26 Nov 2026 16:17:56 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-226. vLLM 0.16.0 before 0.21.0 leaks token data between users when the V1 model runner uses async scheduling with pipeline parallelism, because non-last pipeline ranks never write generated tokens to token_ids_cpu and reset num_tokens_no_spec each step. When the fallback path is triggered, such as by mixed prefill/decode batches, stale tokens from a prior request in the same batch sl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SiYuan 3.7.0: cross-site scripting (CVE-2026-137469)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137469</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137469</guid>
-      <pubDate>Thu, 26 Nov 2026 16:17:55 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-79. SiYuan 3.7.0 before 3.8.11 contains a DOM-based cross-site scripting vulnerability in the AI agent chat panel, which renders final and saved assistant replies into innerHTML without HTML sanitisation. Attackers influencing model replies via indirect prompt injection or a configured model endpoint can inject event-handler markup, executing OS commands through Node.js integration in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM03 Excessive Agency · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HKUDS nanobot from 0.1.4 before 0.4.1 contains an improper certificate validation vulnerability in the OpenAI Codex… (CVE-2026-137463)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137463</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137463</guid>
-      <pubDate>Thu, 26 Nov 2026 16:17:54 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.1) · CWE-295. HKUDS nanobot from 0.1.4 before 0.4.1 contains an improper certificate validation vulnerability in the OpenAI Codex provider that retries authenticated requests without TLS certificate or hostname verification. Attackers able to intercept the connection can trigger a certificate failure and impersonate the endpoint to steal bearer tokens, read request contents, or alter respon…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LibreChat 0.7.3: improper input type validation (CVE-2026-137586)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137586</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137586</guid>
-      <pubDate>Thu, 26 Nov 2026 14:17:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-1287. LibreChat 0.7.3 before 0.8.9 contains an improper input type validation vulnerability in the requireLdapAuth middleware of the /api/auth/login route that allows unauthenticated attackers to crash the server. Attackers can send a JSON login request with an existing directory user&amp;#39;s email and a non-string password, triggering an ldapjs assertion error that terminates the Node.js p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llama.cpp b11450 before b12658 contains an out-of-bounds write vulnerability in the ggml RPC server that allows… (CVE-2026-137567)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137567</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137567</guid>
-      <pubDate>Thu, 26 Nov 2026 14:17:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-787. llama.cpp b11450 before b12658 contains an out-of-bounds write vulnerability in the ggml RPC server that allows unauthenticated attackers to write to arbitrary heap addresses via zero-element destination tensors. Attackers can learn buffer bases with BUFFER_GET_BASE, then send RPC_CMD_COPY_TENSOR with a destination pointer below the buffer base to crash the server or execute c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pydantic AI Harness&#39;s PlaywrightBrowser applies an egress policy to the requests a page makes (CVE-2026-136638)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136638</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136638</guid>
-      <pubDate>Thu, 26 Nov 2026 09:17:09 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.9) · CWE-436, CWE-918. Pydantic AI Harness&amp;#39;s PlaywrightBrowser applies an egress policy to the requests a page makes. It treated any URL containing a backslash as having no host, and it allows script and asset requests with no host. A page script could therefore add a backslash to a URL&amp;#39;s query to send requests to private addresses, to hosts outside allowed_domains, and to hosts in blocked_do…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GENAI Web provided by Digital Agency contains a server-side request forgery (SSRF) vulnerability (CVE-2026-131916)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131916</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131916</guid>
-      <pubDate>Thu, 26 Nov 2026 09:17:08 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-918. GENAI Web provided by Digital Agency contains a server-side request forgery (SSRF) vulnerability. An attacker may be able to obtain information about which ports are open on devices located on the same network as the affected product.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google mandates MCP or CLI access for Workspace AI agents starting February 2027</title>
-      <link>https://www.helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements/</guid>
-      <pubDate>Thu, 26 Nov 2026 05:30:05 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Google has announced security controls across Google Workspace and Google Cloud to address the risks associated with autonomous AI agents accessing enterprise data, executing tasks, and interacting with cloud infrastructure. The measures include dedicated agent identities, human approval controls for sensitive operations, prompt injection screening, and restrictions on how third-party AI tools access and process orga…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>markdownify-mcp: server-side request forgery (CVE-2026-137308)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137308</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137308</guid>
-      <pubDate>Thu, 26 Nov 2026 02:17:02 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-918. markdownify-mcp before 1.2.0 contains a server-side request forgery vulnerability that allows attackers to bypass URL validation by supplying DNS names, bracketed IPv6 literals, or IPv4-mapped IPv6 addresses. Attackers can influence URLs passed to webpage-to-markdown or git-repo-to-markdown through prompt injection to fetch loopback services, internal hosts, and cloud metadata en…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NetBird: improper privilege management (CVE-2026-115576)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-115576</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-115576</guid>
-      <pubDate>Thu, 26 Nov 2026 02:16:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-269. NetBird is a zero-trust networking platform that connects people, machines, and AI agents across any network. From versions 0.5.0 through 0.75.1, the client daemon exposes its gRPC control interface to any local process without authentication. On Linux, macOS, and FreeBSD, the interface is a Unix domain socket that is accessible to all local users, allowing any of them to control…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Feast for AI: What Wiz Agents are Thankful For</title>
-      <link>https://www.wiz.io/blog/what-wiz-agents-are-thankful-for</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/what-wiz-agents-are-thankful-for</guid>
-      <pubDate>Thu, 26 Nov 2026 02:10:58 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Grab a slice of Data Pie and pull up a chair. Here’s how Wiz’s Red, Green, and Blue Agents celebrate a quieter, smarter security season.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LightRAG provides simple and fast retrieval-augmented generation (CVE-2026-114507)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-114507</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-114507</guid>
-      <pubDate>Thu, 26 Nov 2026 01:17:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-349. LightRAG provides simple and fast retrieval-augmented generation. Prior to 1.5.5, query responses are cached under a key that omits conversation_history, so an unauthenticated attacker can poison the cached answers returned to other users who send the same query. This issue is fixed in version 1.5.5.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT: AutoPilot does not remove the media files that its block runs write to the executor&#39;s disk, leading to… (CVE-2026-133451)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133451</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133451</guid>
-      <pubDate>Wed, 25 Nov 2026 21:17:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-459. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.46 through 0.11.1, AutoPilot does not remove the media files that its block runs write to the executor&amp;#39;s disk, leading to exhaustion. A signed-in user who can use AutoPilot can grow the temporary storage used by AutoPilot&amp;#39;s tool process by ab…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DeepSeek-Reasonix: command execution (CVE-2026-137056)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137056</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137056</guid>
-      <pubDate>Wed, 25 Nov 2026 20:18:39 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-184. DeepSeek-Reasonix before 2.53.0 contains a command execution vulnerability that allows attackers to run commands without user approval because the shellsafe classifier treats git blame and git whatchanged as read-only. Attackers can plant a diff textconv driver in .gitattributes and .git/config so that git blame, triggered via prompt injection or routine use, executes attacker-ch…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
