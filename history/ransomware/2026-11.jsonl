@@ -1297,3 +1297,6 @@
 {"id":"c6e049bf63f37238","discovered":"2026-11-29T12:19:10Z","group":"whitearmor","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-11-30"}
 {"id":"e631e325352b19b7","discovered":"2026-11-30T13:22:09Z","group":"lockbit5","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-30"}
 {"id":"cc20598c02cbb6ed","discovered":"2026-11-30T13:22:08Z","group":"lockbit5","victim":"","sector":"Energia/Utilities","country":null,"first_seen":"2026-11-30"}
+{"id":"66176069fbf0436e","discovered":"2026-11-30T14:22:12Z","group":"akira","victim":"","sector":"Saúde","country":null,"first_seen":"2026-11-30"}
+{"id":"abb7cec5e9ae03eb","discovered":"2026-11-30T14:22:11Z","group":"akira","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-11-30"}
+{"id":"41dfd0d36465ace7","discovered":"2026-11-30T14:22:10Z","group":"akira","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-11-30"}
