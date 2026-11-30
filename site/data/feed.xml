@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:39:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:01:02 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands</title>
+      <link>https://www.wiz.io/blog/wiz-at-reinvent-2026</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/wiz-at-reinvent-2026</guid>
+      <pubDate>Mon, 30 Nov 2026 13:01:02 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Announcing new capabilities to help teams stay ahead of AI-powered attackers and agentic innovation, with deeper coverage and AI understanding from code to runtime&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI-powered React2Keys campaign steals secrets from 400 organizations</title>
       <link>https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/</link>
@@ -464,14 +474,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-362. LibreChat 0.7.8 before 0.8.9 contains a race condition vulnerability in checkBalance that allows authenticated users to obtain multiple auto-refill credits by sending concurrent requests. Attackers can send simultaneous chat requests that each pass the unlocked lastRefill check, receiving repeated refillAmount credits and bypassing configured token credit limits.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools</title>
-      <link>https://arxiv.org/abs/2611.36609v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.36609v1</guid>
-      <pubDate>Thu, 26 Nov 2026 19:54:21 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Md Nazrul Huda Shanto, Paritosh Ramanan] Zero-knowledge proofs enable verifying computation without revealing the underlying datasets. Recent studies have demonstrated the practicality of such frameworks for critical application domains such as healthcare. However, analyzing large scale chained proof artifacts introduces challenges in interpretability and usability barriers for non-expert stakeholders which can pote…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
