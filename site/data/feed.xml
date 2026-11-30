@@ -5,9 +5,37 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:18:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:18:37 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Breeze: OS command injection (CVE-2026-137180)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137180</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137180</guid>
+      <pubDate>Mon, 30 Nov 2026 18:18:37 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.9) · CWE-78. Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operator. Prior to 0.115.0, the Breeze agent replaced {{param}} placeholders with raw parameter strings before executing saved scripts through bash, pwsh -File, python3, or cmd /C. A principal with scripts:execute but without scripts:write could p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The SSE transport of mcp-server-kubernetes does not validate the Host header of incoming requests, which makes it… (CVE-2026-102735)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102735</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-102735</guid>
+      <pubDate>Mon, 30 Nov 2026 18:18:29 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-346. mcp-server-kubernetes is a Model Context Protocol server for Kubernetes cluster management. Prior to version 4.0.8, the SSE transport of mcp-server-kubernetes does not validate the Host header of incoming requests, which makes it vulnerable to DNS rebinding. This issue has been patched in version 4.0.8.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware</title>
+      <link>https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html</guid>
+      <pubDate>Mon, 30 Nov 2026 17:53:41 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
     <item>
       <title>PriceBuddy: missing authorization (CVE-2026-139883)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139883</link>
@@ -452,33 +480,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-285, CWE-639. A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.2. Impacted is the function _react_agent_stream_impl of the file packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/agentic_data_api.py of the component Agentic Data API React Agent. The manipulation of the argument database_name results in authorization bypass. The attack can be executed remotely. The exploit has…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Paper2Skill: Compiling Jailbreak Research into Reusable and Evidence-Grounded Evaluation Skills</title>
-      <link>https://arxiv.org/abs/2611.36904v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.36904v1</guid>
-      <pubDate>Fri, 27 Nov 2026 05:06:13 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Haoran Wu, Guan Wang, Xikang Yang et al.] We introduce Paper2Skill, a framework for converting jailbreak research into reusable evaluation Skills through evidence-grounded compilation. Integrating published methods into automated evaluation requires substantial manual effort to recover attack mechanisms, applicability conditions, and interaction strategies from heterogeneous descriptions. Paper2Skill extracts an att…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI raises new questions about what penetration testing proves</title>
-      <link>https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/</guid>
-      <pubDate>Fri, 27 Nov 2026 05:00:32 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;AI is becoming an established part of threat-led penetration testing (TLPT), with 81% of surveyed providers using the technology beyond experimentation, according to research from CREST. The study, AI and the Future of Threat-Led Penetration Testing: Capability, Control and Credible Assurance, draws on responses from 26 providers and insights from two industry roundtables involving cybersecurity professionals and ins…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-120353: Apache Airflow Standard provider, Apache Airflow CNCF Kubernetes provider, Apache Airflow Common SQL provider, Apache Airflow Common Ai provider: Code execution on the worker via Jinja in Dag run conf or…</title>
-      <link>https://seclists.org/oss-sec/2026/q4/902</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/902</guid>
-      <pubDate>Fri, 27 Nov 2026 01:47:36 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Vincent Beck on Nov 26 Severity: important Affected versions: - Apache Airflow Standard provider 0.3.0 before 1.22.0 - Apache Airflow CNCF Kubernetes provider 10.5.0 before 11.0.0 - Apache Airflow Common SQL provider 1.32.0 before 3.0.0 - Apache Airflow Common Ai provider 0.1.0 before 1.2.0 Description: The Apache Airflow TaskFlow decorators @task.bash, @task.sql, @task.analytics, @task.kubernetes_cmd and t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
