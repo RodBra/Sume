@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:01:11 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI agents can cut security corners—and you wouldn’t even notice</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/</guid>
+      <pubDate>Mon, 30 Nov 2026 15:01:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs</title>
       <link>https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/</link>
@@ -465,15 +474,6 @@
       <category>Purple team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Mirza Akhi] Prompt injection attacks attempt to override application-provided instructions and redirect Large Language Models (LLMs) towards attacker-specified behaviour, posing an Artificial Intelligence (AI) security threat. Defending against these attacks commonly involves classifiers that distinguish malicious from benign prompts. However, existing classifiers often achieve high accuracy on datasets whose traini…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LibreChat 0.7.6: denial of service (CVE-2026-137588)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137588</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137588</guid>
-      <pubDate>Thu, 26 Nov 2026 20:17:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-407. LibreChat 0.7.6 before 0.8.8 contains a denial of service vulnerability that allows authenticated users to block the server event loop by uploading a crafted conversation import file to POST /api/convos/import. Attackers can submit many messages with unresolvable parentMessageId values, triggering quadratic processing in cloneMessagesWithTimestamps or adjustTimestampsForOrdering…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
