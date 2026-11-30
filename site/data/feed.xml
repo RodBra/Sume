@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:17:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:32:07 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Malware devs weaponize tool that hinders AI-assisted reverse engineering</title>
+      <link>https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478</guid>
+      <pubDate>Mon, 30 Nov 2026 20:32:07 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Suspected banking malware masquerades as a security product, too&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Languagemodels 1.0.0: template injection (CVE-2026-139989)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139989</link>
@@ -231,7 +239,7 @@
       <pubDate>Mon, 30 Nov 2026 12:39:54 +0000</pubDate>
       <category>Comunidade</category>
       <category>Red team</category>
-      <description>&lt;p&gt;An automated AI-powered credential theft campaign dubbed &amp;#34;React2Keys&amp;#34; has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+      <description>&lt;p&gt;An automated AI-powered credential theft campaign dubbed &amp;#34;React2Keys&amp;#34; has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
     </item>
     <item>
       <title>ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks</title>
@@ -465,17 +473,6 @@
       <pubDate>Fri, 27 Nov 2026 18:00:10 +0000</pubDate>
       <category>Fontes primárias</category>
       <description>&lt;p&gt;GitHub release on 2026-11-27&lt;/p&gt;&lt;p&gt;&lt;b&gt;MITRE ATLAS (releases)&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ToolJet: server-side request forgery (CVE-2026-137971)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137971</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137971</guid>
-      <pubDate>Fri, 27 Nov 2026 16:18:10 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in the n8n, nocodb, baserow, couchdb, elasticsearch, influxdb, and databricks datasource plugins, which skip the validateUrlForSSRF check. Authenticated builders, or unauthenticated visitors of public apps with templated URLs, can supply internal URLs or hosts to read cloud metadata credentials and i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
