@@ -5,9 +5,66 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:18:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:31:45 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot</title>
+      <link>https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html</guid>
+      <pubDate>Tue, 01 Dec 2026 16:31:45 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <description>&lt;p&gt;AI models at Google and Anthropic independently found a critical flaw in EDK II&amp;#39;s network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Purple team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>HoloViz Lumen: deserialization of untrusted data (CVE-2026-141342)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141342</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141342</guid>
+      <pubDate>Tue, 01 Dec 2026 16:18:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-502. HoloViz Lumen through 1.4.0 contains a remote code execution vulnerability that allows dashboard viewers or Lumen AI chat users to run Python code by submitting YAML parsed with yaml.Loader in lumen.config.load_yaml. Attackers can submit python/object/apply tags through the YAML editor on config.editable dashboards, view spec edits, or prompt-injected LLM output to execute code a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DLOmix 0.2.8: deserialization of untrusted data (CVE-2026-141343)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141343</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141343</guid>
+      <pubDate>Tue, 01 Dec 2026 16:18:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-502. DLOmix 0.2.8 before 0.4.1 contains an unsafe deserialization vulnerability that allows attackers to execute code by supplying malicious PyTorch model files to InferencePipeline.load. Attackers can publish a crafted model.pt in a Hugging Face Hub repository loaded via from_pretrained, triggering torch.load with weights_only=False to run code with the user&amp;#39;s privileges.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>markdownify-mcp: path traversal (CVE-2026-140424)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140424</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140424</guid>
+      <pubDate>Tue, 01 Dec 2026 16:18:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-22. markdownify-mcp before 1.2.0 contains a path traversal vulnerability in isWithinDirectory() that allows attackers to bypass MD_ALLOWED_PATHS and MD_SHARE_DIR restrictions. Attackers invoking local-file conversion tools directly or via prompt injection can target sibling directories sharing an allowed prefix to read files outside the allowlist.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Zereight gitlab-mcp 2.1.26 before 3.0.0 contains an authorization bypass vulnerability that allows restricted MCP… (CVE-2026-140426)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140426</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140426</guid>
+      <pubDate>Tue, 01 Dec 2026 16:18:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-862. Zereight gitlab-mcp 2.1.26 before 3.0.0 contains an authorization bypass vulnerability that allows restricted MCP clients to escape project allowlists via the get_ci_catalog_resource and list_ci_catalog_resources tools. Attackers can issue GraphQL queries with the server&amp;#39;s GitLab token to enumerate instance-wide CI/CD catalog resources and read other projects&amp;#39; metadata, componen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers&#39; API Keys</title>
+      <link>https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html</guid>
+      <pubDate>Tue, 01 Dec 2026 15:40:23 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent&amp;#39;s reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>When publishing a post or its comments, Postiz sent the message to the channel id stored in the post&#39;s settings and… (CVE-2026-141287)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141287</link>
@@ -265,7 +322,7 @@
       <guid isPermaLink="true">https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html</guid>
       <pubDate>Tue, 01 Dec 2026 05:27:31 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Google on Monday said it&amp;#39;s introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. &amp;#34;With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+      <description>&lt;p&gt;Google on Monday said it&amp;#39;s introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. &amp;#34;With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
     </item>
     <item>
       <title>Phew! AI hasn’t broken encryption and thrown the world into chaos</title>
@@ -400,60 +457,6 @@
       <pubDate>Mon, 30 Nov 2026 20:32:07 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Suspected banking malware masquerades as a security product, too&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Languagemodels 1.0.0: template injection (CVE-2026-139989)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139989</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-139989</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:58 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-1336. Languagemodels 1.0.0 contains a template injection vulnerability in Config.use_hf_model that allows remote attackers to execute code by supplying a malicious Hugging Face model chat_template. Attackers who control a model repository can craft a chat_template in tokenizer_config.json that reaches the os module through the unsandboxed jinja2 environment, running commands with the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DeepSeek-AI DeepGEMM 2.8.1/2.8.2. The: out-of-bounds write (CVE-2026-139817)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139817</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-139817</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:57 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-119, CWE-787. A security flaw has been discovered in DeepSeek-AI DeepGEMM 2.8.1/2.8.2. The affected element is the function fp8_fp4_mqa_logits of the file csrc/apis/attention.hpp. The manipulation of the argument max_seqlen_k results in out-of-bounds write. It is possible to launch the attack remotely. The project was informed of the problem early through an issue report but has not…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A weakness has been identified in vllm-project vLLM up to 0.34.0 (CVE-2026-139818)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139818</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-139818</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:57 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-345. A weakness has been identified in vllm-project vLLM up to 0.34.0. The impacted element is the function ProcessorInputs.get_mm_hashes of the file vllm/multimodal/processing/inputs.py of the component Multimodal Processing. This manipulation of the argument uuid causes insufficient verification of data authenticity. The attack can be initiated remotely. Upgrading to version 0.34.1…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AssertProjectAllowlist for gitlab_api_request in tools/gitlab-api-request.ts returns without enforcing the configured… (CVE-2026-137187)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137187</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137187</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:56 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-862. @zereight/mcp-gitlab is a Model Context Protocol server for GitLab. From 2.2.5 until 2.3.7, assertProjectAllowlist for gitlab_api_request in tools/gitlab-api-request.ts returns without enforcing the configured allowedProjectIds check when readProjectIdFromApiRelativePath cannot extract a project ID from the requested /api/v4 path. Group, user, instance, and other unrecognized pa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PinePaper MCP server enables AI tools to create animated graphics with PinePaper Studio (CVE-2026-137188)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137188</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137188</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:56 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.1) · CWE-918. PinePaper MCP server enables AI tools to create animated graphics with PinePaper Studio. From 1.6.13 until 1.6.22, pinepaper_import_svg, pinepaper_import_asset and pinepaper_import_image can fetch attacker-influenced URLs from the MCP server without validating the destination; pinepaper_media and pinepaper_audio_beats are affected from 1.6.14, and pinepaper_brand_kit from_url an…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Jupyter MCP Server: origin validation error (CVE-2026-137189)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137189</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137189</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:56 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-346. Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 2.1.3, ManagementRouteSecurityMiddleware in jupyter_mcp_server/server.py checks request.url.hostname rather than the actual TCP peer before permitting access to /api/connect, /api/stop, and /api/healthz. Starlette derives that hostname from the client-supplied Host header, so a remote caller can supply…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
