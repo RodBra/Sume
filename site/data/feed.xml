@@ -5,9 +5,78 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:17:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:17:32 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Joomla Extension - joomdonation.com - Exposure of AI service API key in public log file in EDocman &lt; 4.3 - The AI… (CVE-2026-136346)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136346</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136346</guid>
+      <pubDate>Tue, 01 Dec 2026 12:17:32 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-532. Joomla Extension - joomdonation.com - Exposure of AI service API key in public log file in EDocman &amp;lt; 4.3 - The AI summarizer sent the API key in the request URL and logged the full URL to a log file inside the web root, exposing the API key to unauthenticated users.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Boomi Autopilot gives AI agents a live map of enterprise data flows</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:15:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Boomi has announced Boomi Autopilot, which uses AI agents to build, test, deploy, monitor, and secure integrations and automations. The agents work with the expanded Boomi Data Control Plane, which governs what data automated actions can use and supports human oversight. Boomi Autopilot automatically discovers vulnerabilities such as stale credentials and forgotten connections before they become incidents, freeing te…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GitHub Copilot brings multiple AI reviewers to the same code change</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:03:12 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;GitHub Copilot now gives the same code change to several AI reviewers, then combines their findings into one review. Each reviewer works independently, so one might catch a bug another misses. The company has updated its Lite and Balanced code review tiers and added a more thorough tier called Max. Separate runs of the same model can spot different bugs, and models from different providers can pick up issues their pe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The times, they are a-changing: A look at evolving third-party testing in the agentic AI era</title>
+      <link>https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/</link>
+      <guid isPermaLink="true">https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cisco Talos&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>UK ministers blame AI-assisted hackers for benefits system meltdown</title>
+      <link>https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605</link>
+      <guid isPermaLink="true">https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605</guid>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Government orders three security reviews but offers no timeline for restoring online services&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CISA warns of hackers using AI tools to target federal agencies</title>
+      <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:47:28 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies&amp;#39; networks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
+      <link>https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html</guid>
+      <pubDate>Tue, 01 Dec 2026 10:23:27 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability was identified in SGLang up to 0.5.23 (CVE-2026-140260)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140260</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140260</guid>
+      <pubDate>Tue, 01 Dec 2026 09:17:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-203, CWE-205. A vulnerability was identified in SGLang up to 0.5.23. Affected is the function NGRAMWorker of the file python/sglang/srt/speculative/ngram_worker.py of the component NGRAM Speculative Decoding. Such manipulation leads to observable behavioral discrepancy. The attack can be launched remotely. The exploit is publicly available and might be used. The pull request to fix t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>claw-code versions 0.1.11 through 0.1.16 load stdio MCP server definitions from project-controlled configuration files… (CVE-2026-128115)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128115</link>
@@ -42,7 +111,7 @@
       <pubDate>Tue, 01 Dec 2026 06:26:48 +0000</pubDate>
       <category>Comunidade</category>
       <category>Red team</category>
-      <description>&lt;p&gt;A breach of Canada&amp;#39;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country&amp;#39;s foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+      <description>&lt;p&gt;A breach of Canada&amp;#39;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country&amp;#39;s foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>Raspberry Pi OS images get daily patches in a race against AI-assisted attackers</title>
@@ -392,86 +461,6 @@
       <category>LLM03 Excessive Agency</category>
       <category>LLM05 Data/Model Poisoning</category>
       <description>&lt;p&gt;[Hisham Ali, Vasileios Mavroeidis, Nikolaos Pitropakis et al.] Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer. We present a layered architecture in which the agent only proposes actions and an external control plane decides, verifying identity, evaluating policy and contextual risk, and checking attest…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PriceBuddy: missing authorization (CVE-2026-139883)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139883</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-139883</guid>
-      <pubDate>Mon, 30 Nov 2026 17:18:53 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-862. PriceBuddy before 1.0.59 contains a missing authorization vulnerability that allows unauthenticated users to refresh any product&amp;#39;s prices through the products fetch route. Attackers can iterate sequential product IDs with only a session and CSRF token to trigger scrapes, overwrite price caches, send notifications, and consume AI scraping resources.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The jpmorgan-payments/ai Documentation-Search MCP server before commit cc72482 contains a server-side request forgery… (CVE-2026-139902)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139902</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-139902</guid>
-      <pubDate>Mon, 30 Nov 2026 17:18:53 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-918. The jpmorgan-payments/ai Documentation-Search MCP server before commit cc72482 contains a server-side request forgery vulnerability in the related() tool that skips domain validation of the url argument. Attackers influencing tool arguments through prompt injection can force GET requests to loopback services, internal hosts, and cloud metadata endpoints for internal reachability…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview</title>
-      <link>https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</guid>
-      <pubDate>Mon, 30 Nov 2026 17:08:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Map workstation-to-cloud blast radius, catch rogue coding agents drifting from user intent, and stop malicious packages before they lead to cloud breaches.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>&#39;TrojanPony&#39; Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos</title>
-      <link>https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos</link>
-      <guid isPermaLink="true">https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos</guid>
-      <pubDate>Mon, 30 Nov 2026 15:48:50 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI agents can cut security corners—and you wouldn’t even notice</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/</guid>
-      <pubDate>Mon, 30 Nov 2026 15:01:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows</title>
-      <link>https://arxiv.org/abs/2611.41281v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.41281v1</guid>
-      <pubDate>Mon, 30 Nov 2026 14:29:57 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Zhichao Liu, Haining Yu, Wenbo Pan et al.] Large language models are increasingly embedded in enterprise service systems and agentic workflows, where they participate in planning, execution, review, and improvement tasks rather than only chat interactions. Existing safety benchmarks mainly evaluate single-turn or dialogue-centric jailbreak prompts and therefore do not capture how unsafe intent can propagate across w…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs</title>
-      <link>https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/</guid>
-      <pubDate>Mon, 30 Nov 2026 14:03:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Asking an AI agent with limited safeguards to stop accessing restricted information does little good, since the agent will often treat the warning as a clue and keep looking for another way to retrieve the data, new tests by AI security lab Irregular show. In its write-up, the company argues that for an AI agent able to read logs and reason about its environment, “a control is a source of information.” Irregular buil…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands</title>
-      <link>https://www.wiz.io/blog/wiz-at-reinvent-2026</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/wiz-at-reinvent-2026</guid>
-      <pubDate>Mon, 30 Nov 2026 13:01:02 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Announcing new capabilities to help teams stay ahead of AI-powered attackers and agentic innovation, with deeper coverage and AI understanding from code to runtime&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
