@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:31:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:50:15 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Anthropic cryptography disclosure draws backlash after RSA panic</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:50:15 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Exposure of sensitive information to an unauthorized actor in the apoc.vectordb (CVE-2026-135129)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135129</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135129</guid>
+      <pubDate>Tue, 01 Dec 2026 17:17:30 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-200, CWE-862, CWE-918. Exposure of sensitive information to an unauthorized actor in the apoc.vectordb. .* procedures in Neo4j APOC Extended 5.20.0 before 5.26.5 and 2026.01.0 before 2026.10.0 allows an authenticated user who is permitted to execute these procedures to cause the server to send stored vector database credentials to a host under the user&amp;#39;s control via a caller-supplied…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot</title>
       <link>https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html</link>
@@ -222,14 +241,6 @@
       <description>&lt;p&gt;Boomi has announced Boomi Autopilot, which uses AI agents to build, test, deploy, monitor, and secure integrations and automations. The agents work with the expanded Boomi Data Control Plane, which governs what data automated actions can use and supports human oversight. Boomi Autopilot automatically discovers vulnerabilities such as stale credentials and forgotten connections before they become incidents, freeing te…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
-      <title>GitHub Copilot brings multiple AI reviewers to the same code change</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/</guid>
-      <pubDate>Tue, 01 Dec 2026 11:03:12 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;GitHub Copilot now gives the same code change to several AI reviewers, then combines their findings into one review. Each reviewer works independently, so one might catch a bug another misses. The company has updated its Lite and Balanced code review tiers and added a more thorough tier called Max. Separate runs of the same model can spot different bugs, and models from different providers can pick up issues their pe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>The times, they are a-changing: A look at evolving third-party testing in the agentic AI era</title>
       <link>https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/</link>
       <guid isPermaLink="true">https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/</guid>
@@ -253,6 +264,15 @@
       <pubDate>Tue, 01 Dec 2026 10:47:28 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies&amp;#39; networks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Canada warns public websites could go offline after detecting AI-enabled cyberattack</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:29:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Unauthorized activity has been detected inside Government of Canada networks over the past several weeks, and officials believe threat actors using AI-enabled tools are behind it. The Office of the Chief Information Officer (OCIO) disclosed the activity on Monday and warned that some public-facing government websites and services may be temporarily taken offline as a precaution while security patches are applied. On…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
@@ -305,7 +325,7 @@
       <pubDate>Tue, 01 Dec 2026 06:26:48 +0000</pubDate>
       <category>Comunidade</category>
       <category>Red team</category>
-      <description>&lt;p&gt;A breach of Canada&amp;#39;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country&amp;#39;s foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;A breach of Canada&amp;#39;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country&amp;#39;s foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
     </item>
     <item>
       <title>Raspberry Pi OS images get daily patches in a race against AI-assisted attackers</title>
@@ -440,23 +460,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-269. Improper privilege management in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a delegated, non-super-admin administrator with write access to the /admins endpoints to obtain full Admin API access when RBAC is enforced.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The vault-auth plugin in Kong Gateway Enterprise and Kong AI Gateway does not escape the access token in the HashiCorp… (CVE-2026-125083)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125083</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125083</guid>
-      <pubDate>Mon, 30 Nov 2026 21:17:16 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-116. The vault-auth plugin in Kong Gateway Enterprise and Kong AI Gateway does not escape the access token in the HashiCorp Vault KV request URL, allowing a Consumer to read older secret versions and authenticate with rotated, revoked or reassigned credentials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Malware devs weaponize tool that hinders AI-assisted reverse engineering</title>
-      <link>https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478</guid>
-      <pubDate>Mon, 30 Nov 2026 20:32:07 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Suspected banking malware masquerades as a security product, too&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
