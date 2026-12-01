@@ -24,3 +24,5 @@
 {"id":"421b30e8e8eddd90","discovered":"2026-12-01T13:19:18Z","group":"inc ransom","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-01"}
 {"id":"d035b7ca712effdc","discovered":"2026-12-01T13:19:10Z","group":"akira","victim":"","sector":"Construção","country":null,"first_seen":"2026-12-01"}
 {"id":"d1e56447fa47da77","discovered":"2026-12-01T14:36:37Z","group":"the gentlemen","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-12-01"}
+{"id":"19280728205d4788","discovered":"2026-12-01T15:18:48Z","group":"interlock","victim":"","sector":"Construção","country":null,"first_seen":"2026-12-01"}
+{"id":"bfa317c1db31b774","discovered":"2026-12-01T15:18:47Z","group":"interlock","victim":"","sector":"Terceiro setor","country":null,"first_seen":"2026-12-01"}

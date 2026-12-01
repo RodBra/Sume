@@ -5,9 +5,64 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:32:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:18:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>When publishing a post or its comments, Postiz sent the message to the channel id stored in the post&#39;s settings and… (CVE-2026-141287)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141287</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141287</guid>
+      <pubDate>Tue, 01 Dec 2026 15:18:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.0) · CWE-639. A Discord channel in Postiz is a Discord server that the organization added the instance&amp;#39;s bot to. When publishing a post or its comments, Postiz sent the message to the channel id stored in the post&amp;#39;s settings and signed the request with the one bot token the instance uses for every organization. It did not check that the channel belongs to the server the organization connected…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Postiz checked an organization&#39;s remaining AI image credits separately from recording their use (CVE-2026-141297)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141297</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141297</guid>
+      <pubDate>Tue, 01 Dec 2026 15:18:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 3.1) · CWE-367. Postiz checked an organization&amp;#39;s remaining AI image credits separately from recording their use. Overlapping image generation requests could be approved against the same remaining balance, allowing generation beyond the monthly allowance. The issue affects usage within the caller&amp;#39;s own organization. In the reported test, 38 image generations succeeded on a plan with a monthly al…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ARTEX 0.4.0: missing authentication (CVE-2026-140422)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140422</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140422</guid>
+      <pubDate>Tue, 01 Dec 2026 15:18:09 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-306. ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the first-run /api/auth/init endpoint without a setup token. Attackers can set the admin password on uninitialized instances exposed on port 8787 to control tasks, findings, uploaded files, stored LLM API keys, and task cre…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When publishing to WordPress, Postiz sends the post to the site&#39;s REST API with the user name and application password… (CVE-2026-141281)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141281</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141281</guid>
+      <pubDate>Tue, 01 Dec 2026 15:18:09 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-74, CWE-441. When publishing to WordPress, Postiz sends the post to the site&amp;#39;s REST API with the user name and application password stored for the channel, at a path built from the post type chosen in the editor. The server took that value from the post&amp;#39;s settings without encoding it or checking it against the site&amp;#39;s post types, so the caller controlled the route, further path segment…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ARTEX 0.4.0: improper restriction of authentication attempts (CVE-2026-140365)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140365</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140365</guid>
+      <pubDate>Tue, 01 Dec 2026 15:17:59 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-307. ARTEX 0.4.0 before 0.5.1 lacks rate limiting, lockout, or backoff on POST /api/auth/login and accepts 8-character admin passwords. Remote unauthenticated attackers can make unlimited password guesses against the network-exposed admin account to take over tasks, files, stored LLM API keys, and credentials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why the Service Desk Must Rethink Identity Verification</title>
+      <link>https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:01:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Huntress Managed ESPM discovers remote access tools across Windows endpoints</title>
       <link>https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/</link>
@@ -399,61 +454,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-346. Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 2.1.3, ManagementRouteSecurityMiddleware in jupyter_mcp_server/server.py checks request.url.hostname rather than the actual TCP peer before permitting access to /api/connect, /api/stop, and /api/healthz. Starlette derives that hostname from the client-supplied Host header, so a remote caller can supply…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PowerShell MCP: The winrm_exec tool places a script containing the caller-supplied WinRM username and plaintext… (CVE-2026-137184)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137184</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137184</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:55 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-214. PowerShell MCP is a Model Context Protocol server for headless Windows operations. Prior to 0.5.3, the winrm_exec tool places a script containing the caller-supplied WinRM username and plaintext password in the PowerShell child process&amp;#39;s -Command argument when explicit credentials are used. Local users or monitoring systems with access to process command lines or retained telemet…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Code Graph RAG: OS command injection (CVE-2026-137185)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137185</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137185</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:55 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-78, CWE-863. Code Graph RAG is an AI-powered knowledge graph and retrieval system for querying, understanding, and editing multi-language codebases. In 0.0.844 and earlier, execute_shell_command in codebase_rag/tools/shell_command.py validates only the base command, not the program launched by allowlisted xargs. Its dangerous-pattern filter misses Python interpreter code using modules…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>An authenticated user adding a STDIO MCP server can supply crafted args that PackageManager.transformCommand() extracts… (CVE-2026-137186)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137186</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137186</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:55 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-78. pluggedin-app is a self-hostable web interface for managing Model Context Protocol servers. Prior to 4.0.0, an authenticated user adding a STDIO MCP server can supply crafted args that PackageManager.transformCommand() extracts as a package name. validateCommandArgs does not reject shell metacharacters in those arguments, and PnpmHandler.install() and UvHandler.install() interpola…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper Neutralization of Escape, Meta, or Control Sequences vulnerability in leandrocp mdex allows Slack mention and… (CVE-2026-136130)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136130</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136130</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:51 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-150. Improper Neutralization of Escape, Meta, or Control Sequences vulnerability in leandrocp mdex allows Slack mention and broadcast injection via link, image, and wikilink destinations. MDEx.to_slack/2 renders these nodes as Slack links and writes the destination between the angle brackets without rejecting Slack control prefixes. A destination such as !channel, !here, @U012AB3CD o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Inefficient Regular Expression Complexity vulnerability in leandrocp mdex allows an attacker to exhaust CPU via crafted… (CVE-2026-135699)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135699</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135699</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:50 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-1333. Inefficient Regular Expression Complexity vulnerability in leandrocp mdex allows an attacker to exhaust CPU via crafted unterminated link or image labels. When an application completes partial Markdown with the non-default auto_close: [links: :text] or auto_close: [images: :text] policy, MDEx.FragmentParser.text_label/1 in lib/mdex/fragment_parser.ex escapes the pending label w…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Inefficient Algorithmic Complexity vulnerability in MDEx.FragmentParser in leandrocp mdex allows an attacker who… (CVE-2026-129522)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129522</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129522</guid>
-      <pubDate>Mon, 30 Nov 2026 19:17:43 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-407. Inefficient Algorithmic Complexity vulnerability in MDEx.FragmentParser in leandrocp mdex allows an attacker who controls streamed or auto-closed Markdown to cause a denial of service through CPU exhaustion. Any application that renders untrusted Markdown with MDEx.stream/2 or the auto_close option is affected, for example live previews or streamed LLM output. While auto-closing…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
