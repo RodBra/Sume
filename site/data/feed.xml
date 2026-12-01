@@ -5,9 +5,73 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:17:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:51:20 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>ARTEX, Cairn and friends: How to defend against agentic offensive frameworks</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/</guid>
+      <pubDate>Tue, 01 Dec 2026 13:51:20 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;The US Cybersecurity and Infrastructure Security Agency (CISA) has joined other national cybersecurity agencies in advising organizations on how to defend themselves against attackers using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. “As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Exec…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Traefik Labs adds policy-aware failover and audit trails to AI inference grids</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/</guid>
+      <pubDate>Tue, 01 Dec 2026 13:43:57 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Traefik Labs introduced Distributed Intelligent Inference (DII), a reference architecture that governs the AI grid: the growing fleet of inference sites that agencies and enterprises build wherever they can secure power. DII gives every person and AI agent one endpoint and applies one policy to every request at every site. Traefik Labs developed it with Spectro Cloud, and it uses NVIDIA NeMo Switchyard to recommend t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Salesforce lets agencies train AI models within their own security boundaries</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/</guid>
+      <pubDate>Tue, 01 Dec 2026 13:36:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Salesforce has launched Missionforce Foundry, a new sovereign platform from Missionforce that enables government, national security, and regulated organizations to build mission-ready applications and autonomous agents and to train and customize their own specialized models, including secure open weight models, using their own data and under their own control. Missionforce’s approach to sovereignty means agencies and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cobalt pairs AI scanning with expert validation between scheduled pentests</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/</guid>
+      <pubDate>Tue, 01 Dec 2026 13:29:12 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Cobalt has launched Cobalt Continuous Pentest, available now in early access, with general availability planned for Q1 2027. The new offering delivers continuous offensive security testing for an organization’s most critical and frequently updated applications, with ongoing coverage between scheduled tests. It combines AI-driven scanning, validation and curation with human-led pentests, all triggered as the attack su…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI deployments</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/</guid>
+      <pubDate>Tue, 01 Dec 2026 13:20:03 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Spectro Cloud has announced PaletteAI Agent Launchpad for running and governing AI agents, including disconnected, air-gapped and sovereign environments. Agent Launchpad is available now in early preview. Agents are reaching production faster than the controls to govern them. An agent that calls tools, spends tokens and reaches into systems of record is both an identity and a budget line, and most organizations are r…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Wiz Green Agent is now generally available: Remediate risks at AI speed</title>
+      <link>https://www.wiz.io/blog/wiz-green-agent-generally-available</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/wiz-green-agent-generally-available</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:05 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;As agentic attacks compress the time to exploit, Wiz helps teams go from investigation to verified fix in minutes at their chosen level of autonomy&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures</title>
+      <link>https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</guid>
+      <pubDate>Tue, 01 Dec 2026 12:36:27 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform&amp;#39;s hosted app pages, linked to 1,559&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Joomla Extension - joomdonation.com - Exposure of AI service API key in public log file in EDocman &lt; 4.3 - The AI… (CVE-2026-136346)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136346</link>
@@ -392,75 +456,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Chenchen Jing, Hongli Guo, Huarong Jia et al.] Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions</title>
-      <link>https://arxiv.org/abs/2611.41880v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.41880v1</guid>
-      <pubDate>Mon, 30 Nov 2026 18:51:09 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Ziyuan Wang, Genliang Zhu, Xiaobo Chen et al.] We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000 eligible Official MCP Registry entries on 2026-10-24 and 2026-11-24 with one modern server/discover request and one legacy initialize request, without cre…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer</title>
-      <link>https://arxiv.org/abs/2611.41870v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.41870v1</guid>
-      <pubDate>Mon, 30 Nov 2026 18:48:34 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Engin Deniz Alpman, Hüseyin Oktay Altun] Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 directed pairs), probes mapped via a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Flowsh: An Information Flow-Controlled Shell for AI Agents</title>
-      <link>https://arxiv.org/abs/2611.41839v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.41839v1</guid>
-      <pubDate>Mon, 30 Nov 2026 18:35:55 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Juhee Kim, Leon Trampert, Boris Köpf et al.] The shell empowers AI agents with filesystem, network, and code execution capabilities. However, these capabilities also create significant risks of file corruption or data leakage, for example, through prompt injection attacks or goal pressure. To mitigate these risks, agents typically request approvals by humans or AI models, both of which are prone to mistakes. The alt…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Breeze: OS command injection (CVE-2026-137180)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137180</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137180</guid>
-      <pubDate>Mon, 30 Nov 2026 18:18:37 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.9) · CWE-78. Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operator. Prior to 0.115.0, the Breeze agent replaced {{param}} placeholders with raw parameter strings before executing saved scripts through bash, pwsh -File, python3, or cmd /C. A principal with scripts:execute but without scripts:write could p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The SSE transport of mcp-server-kubernetes does not validate the Host header of incoming requests, which makes it… (CVE-2026-102735)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102735</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-102735</guid>
-      <pubDate>Mon, 30 Nov 2026 18:18:29 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-346. mcp-server-kubernetes is a Model Context Protocol server for Kubernetes cluster management. Prior to version 4.0.8, the SSE transport of mcp-server-kubernetes does not validate the Host header of incoming requests, which makes it vulnerable to DNS rebinding. This issue has been patched in version 4.0.8.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware</title>
-      <link>https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html</guid>
-      <pubDate>Mon, 30 Nov 2026 17:53:41 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation</title>
-      <link>https://arxiv.org/abs/2611.41714v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.41714v1</guid>
-      <pubDate>Mon, 30 Nov 2026 17:40:50 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;[Hisham Ali, Vasileios Mavroeidis, Nikolaos Pitropakis et al.] Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer. We present a layered architecture in which the agent only proposes actions and an external control plane decides, verifying identity, evaluating policy and contextual risk, and checking attest…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

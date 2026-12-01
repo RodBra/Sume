@@ -16,3 +16,10 @@
 {"id":"32548fb12a70a9ef","discovered":"2026-12-01T12:18:59Z","group":"akira","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-01"}
 {"id":"3503d5d170dc3b72","discovered":"2026-12-01T12:18:58Z","group":"akira","victim":"","sector":"Indústria","country":null,"first_seen":"2026-12-01"}
 {"id":"6ae6270d388979dc","discovered":"2026-12-01T12:12:32Z","group":"the gentlemen","victim":"","sector":"Tecnologia/TI","country":"Espanha","first_seen":"2026-12-01"}
+{"id":"f730f6afc0d143a1","discovered":"2026-12-01T13:36:30Z","group":"the gentlemen","victim":"","sector":"Governo","country":null,"first_seen":"2026-12-01"}
+{"id":"ad1b0269bcac2fe1","discovered":"2026-12-01T13:19:43Z","group":"qilin","victim":"","sector":"Logística","country":null,"first_seen":"2026-12-01"}
+{"id":"e9dc80d383e3f224","discovered":"2026-12-01T13:19:42Z","group":"qilin","victim":"","sector":"Construção","country":null,"first_seen":"2026-12-01"}
+{"id":"9bbe8a6a3dd716da","discovered":"2026-12-01T13:19:41Z","group":"play","victim":"","sector":null,"country":null,"first_seen":"2026-12-01"}
+{"id":"2b2a55e9df0ae310","discovered":"2026-12-01T13:19:40Z","group":"play","victim":"","sector":null,"country":null,"first_seen":"2026-12-01"}
+{"id":"421b30e8e8eddd90","discovered":"2026-12-01T13:19:18Z","group":"inc ransom","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-01"}
+{"id":"d035b7ca712effdc","discovered":"2026-12-01T13:19:10Z","group":"akira","victim":"","sector":"Construção","country":null,"first_seen":"2026-12-01"}
