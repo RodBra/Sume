@@ -5,9 +5,72 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:45:59 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Black October and This Moment in Cybersecurity</title>
+      <link>https://unit42.paloaltonetworks.com/black-october/</link>
+      <guid isPermaLink="true">https://unit42.paloaltonetworks.com/black-october/</guid>
+      <pubDate>Tue, 01 Dec 2026 21:45:59 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Black October and This Moment in Cybersecurity appeared first on Unit 42 .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Unit 42&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Standing Orders</title>
+      <link>https://cloudsecurityalliance.org/articles/standing-orders</link>
+      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/standing-orders</guid>
+      <pubDate>Tue, 01 Dec 2026 21:36:53 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;When a patient in front of me is going into anaphylaxis, I give them epinephrine without calling a doctor first. A physician medical director made that decision long before I showed up on scene and wrote it into a signed standing order, so nobody spends ten minutes on the radio or phone while the patient&amp;#39;s airway closes. EMS worked this out a long time ago. Security mostly hasn&amp;#39;t, at least where our AI tools are conc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action… (CVE-2026-85259)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85259</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-85259</guid>
+      <pubDate>Tue, 01 Dec 2026 21:17:22 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 10.0) · CWE-78. A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files using crafted GitHub issue inputs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability was identified in the Machine Learning feature of Kibana (CVE-2026-139896)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139896</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-139896</guid>
+      <pubDate>Tue, 01 Dec 2026 21:17:07 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-770. A vulnerability was identified in the Machine Learning feature of Kibana. An authenticated attacker with the required Machine Learning privileges could submit a specially crafted payload that leads to uncontrolled resource consumption. This can cause the Kibana process to crash, resulting in a denial of service. On the 8.19 line from 8.19.21, the 9.4 line from 9.4.6, and the 9.5…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An issue was discovered in Kibana where a specially crafted request to an API endpoint can lead to the unbounded… (CVE-2026-119257)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-119257</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-119257</guid>
+      <pubDate>Tue, 01 Dec 2026 21:16:54 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-770. An issue was discovered in Kibana where a specially crafted request to an API endpoint can lead to the unbounded allocation of resources. An authenticated user with machine learning privileges can send a request containing a large number of items that cause the system to generate excessive internal objects. This exhausts available memory and can crash the Kibana process, resulti…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An issue was discovered in Elasticsearch where a specially crafted machine learning model could read files accessible… (CVE-2025-15710)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-15710</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2025-15710</guid>
+      <pubDate>Tue, 01 Dec 2026 21:16:51 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.9) · CWE-862. An issue was discovered in Elasticsearch where a specially crafted machine learning model could read files accessible to the machine learning native inference process. An authenticated attacker with the manage_ml privilege could upload and deploy a malicious trained model and invoke inference to read files outside their authorized model access, potentially exposing sensitive inf…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ArtexPot Looks to Turn Tables on AI Pen Testing Tool</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool</guid>
+      <pubDate>Tue, 01 Dec 2026 21:09:18 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Kilo server runs repo-supplied plugin/MCP code on project load; CWE-829, CVSS 7.8</title>
       <link>https://seclists.org/fulldisclosure/2026/Dec/0</link>
@@ -144,7 +207,7 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent&amp;#39;s reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+      <description>&lt;p&gt;A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent&amp;#39;s reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
     </item>
     <item>
       <title>When publishing a post or its comments, Postiz sent the message to the channel id stored in the post&#39;s settings and… (CVE-2026-141287)</title>
@@ -328,15 +391,6 @@
       <description>&lt;p&gt;The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies&amp;#39; networks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Canada warns public websites could go offline after detecting AI-enabled cyberattack</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/</guid>
-      <pubDate>Tue, 01 Dec 2026 10:29:55 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Unauthorized activity has been detected inside Government of Canada networks over the past several weeks, and officials believe threat actors using AI-enabled tools are behind it. The Office of the Chief Information Officer (OCIO) disclosed the activity on Monday and warned that some public-facing government websites and services may be temporarily taken offline as a precaution while security patches are applied. On…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
       <link>https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html</guid>
@@ -387,7 +441,7 @@
       <pubDate>Tue, 01 Dec 2026 06:26:48 +0000</pubDate>
       <category>Comunidade</category>
       <category>Red team</category>
-      <description>&lt;p&gt;A breach of Canada&amp;#39;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country&amp;#39;s foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer, The Register (segurança)&lt;/p&gt;</description>
+      <description>&lt;p&gt;A breach of Canada&amp;#39;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country&amp;#39;s foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, BleepingComputer, The Register (segurança), Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>Raspberry Pi OS images get daily patches in a race against AI-assisted attackers</title>
@@ -405,59 +459,6 @@
       <pubDate>Tue, 01 Dec 2026 05:27:31 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Google on Monday said it&amp;#39;s introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. &amp;#34;With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Phew! AI hasn’t broken encryption and thrown the world into chaos</title>
-      <link>https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561</guid>
-      <pubDate>Tue, 01 Dec 2026 04:19:46 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical</title>
-      <link>https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html</guid>
-      <pubDate>Tue, 01 Dec 2026 02:29:47 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;A quantum algorithm found by Anthropic&amp;#39;s unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was found in davila7 claude-code-templates up to 1.29.6 (CVE-2026-139894)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139894</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-139894</guid>
-      <pubDate>Tue, 01 Dec 2026 02:18:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-287, CWE-306. A vulnerability was found in davila7 claude-code-templates up to 1.29.6. The affected element is an unknown function of the file cli-tool/src/claude-api-proxy.js of the component Claude API proxy. Performing a manipulation results in missing authentication. It is possible to initiate the attack remotely. Upgrading to version 1.29.7 and 1.31.0 is sufficient to fix this i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was identified in Moonshot AI Kimi Code up to 2.5.2 (CVE-2026-139889)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139889</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-139889</guid>
-      <pubDate>Tue, 01 Dec 2026 00:17:14 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 1.9) · CWE-266, CWE-285. A vulnerability was identified in Moonshot AI Kimi Code up to 2.5.2. Affected is the function AgentToolPolicyService of the file packages/agent-core-v2/src/agent/toolPolicy/toolPolicyService.ts of the component Tool Policy. Such manipulation leads to improper authorization. Local access is required to approach this attack. The exploit is publicly available and might be…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Proofpoint&#39;s Varonis Bet Hinges on Taming AI Agents</title>
-      <link>https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents</guid>
-      <pubDate>Mon, 30 Nov 2026 23:02:20 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the &amp;#34;intent-based&amp;#34; approach faces a tough test.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ARTEX may be dangerous, but it&#39;s also dumb enough to hack itself</title>
-      <link>https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498</guid>
-      <pubDate>Mon, 30 Nov 2026 21:28:18 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;AI-powered pentesting tool can&amp;#39;t tell its 127.0.0.1 from a hole in the ground&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
