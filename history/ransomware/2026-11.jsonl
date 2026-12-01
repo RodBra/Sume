@@ -1321,3 +1321,4 @@
 {"id":"31d79606f6c99f34","discovered":"2026-11-30T22:22:37Z","group":"termite","victim":"","sector":"Financeiro","country":"Alemanha","first_seen":"2026-11-30"}
 {"id":"d4eee7fdeb8d3fec","discovered":"2026-11-30T22:22:36Z","group":"termite","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-11-30"}
 {"id":"2317788dea36ed86","discovered":"2026-11-30T22:22:14Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-11-30"}
+{"id":"08d836932512a280","discovered":"2026-11-30T23:23:58Z","group":"leakeddata","victim":"","sector":"Jurídico","country":"EUA","first_seen":"2026-12-01"}
