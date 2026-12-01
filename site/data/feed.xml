@@ -5,9 +5,46 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:59:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:58:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Kilo server runs repo-supplied plugin/MCP code on project load; CWE-829, CVSS 7.8</title>
+      <link>https://seclists.org/fulldisclosure/2026/Dec/0</link>
+      <guid isPermaLink="true">https://seclists.org/fulldisclosure/2026/Dec/0</guid>
+      <pubDate>Tue, 01 Dec 2026 20:58:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Posted by Agent Spooky&amp;#39;s Fun Parade via Fulldisclosure on Dec 01 Agent Spooky&amp;#39;s Fun Parade hereby reports, with the mild horror of a player piano that performs any roll slipped onto the spindle the instant you name the tune, code execution from a cloned repository in the Kilo server, wired through InstanceBootstrap.run at packages/opencode/src/project/bootstrap.ts:44 and the plugin loader at packages/opencode/src/con…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Full Disclosure&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fake 2FA and AI apps on Microsoft Store hide backdoors</title>
+      <link>https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</guid>
+      <pubDate>Tue, 01 Dec 2026 20:35:25 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Incomplete comparison in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.78.0 might allow an… (CVE-2026-137931)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137931</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137931</guid>
+      <pubDate>Tue, 01 Dec 2026 20:18:54 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-1023. Incomplete comparison in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.78.0 might allow an actor to execute arbitrary code on a developer&amp;#39;s workstation without a new consent prompt via a modified workspace MCP configuration, due to an incomplete fix for CVE-2026-12957. To remediate this issue, users should upgrade to Language Servers for AWS 1.78.0 or…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Use of an incorrect operator in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.71.0 might… (CVE-2026-137932)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137932</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137932</guid>
+      <pubDate>Tue, 01 Dec 2026 20:18:54 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-480, CWE-863. Use of an incorrect operator in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.71.0 might allow an actor to execute arbitrary code on a developer&amp;#39;s workstation without a new consent prompt via a modified or copied workspace MCP configuration, due to an incomplete fix for CVE-2026-12957. This issue was fixed in Language Servers for AWS 1.71.0 (np…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>UK probes suspected AI-powered cyberattack on pensions department</title>
       <link>https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</link>
@@ -421,43 +458,6 @@
       <pubDate>Mon, 30 Nov 2026 21:28:18 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;AI-powered pentesting tool can&amp;#39;t tell its 127.0.0.1 from a hole in the ground&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_match_calculation is… (CVE-2026-92440)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-92440</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-92440</guid>
-      <pubDate>Mon, 30 Nov 2026 21:17:33 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-863. Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_match_calculation is original (the default) with the traditional_compatible or expressions router, can select an unintended Route so that route-scoped authentication and authorization plugins do not run. Setting route_match_calculation to strict resolves the issue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-proxy endpoint in Google Cloud… (CVE-2026-93329)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-93329</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-93329</guid>
-      <pubDate>Mon, 30 Nov 2026 21:17:33 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-441, CWE-918. A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-proxy endpoint in Google Cloud Gemini Enterprise Agent Platform — Agent Studio App Builder versions prior to 2026-09-02 on Cloud Run allows an attacker with access to a deployed application to read private Cloud Storage objects in the hosting project using a maliciously crafted proxy reque…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The ldap-auth and ldap-auth-advanced plugins in Kong Gateway Enterprise and Kong AI Gateway key their credential cache… (CVE-2026-128967)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128967</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128967</guid>
-      <pubDate>Mon, 30 Nov 2026 21:17:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-295. The ldap-auth and ldap-auth-advanced plugins in Kong Gateway Enterprise and Kong AI Gateway key their credential cache without the TLS settings, allowing a man-in-the-middle attacker to have credentials validated against a spoofed LDAP server despite certificate verification being enabled.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Incorrect authorization in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a workspace-scoped… (CVE-2026-125088)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125088</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125088</guid>
-      <pubDate>Mon, 30 Nov 2026 21:17:17 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-863. Incorrect authorization in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a workspace-scoped administrator to modify administrator accounts outside its workspace via wildcard scoping, obtaining access to configuration in every workspace.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
