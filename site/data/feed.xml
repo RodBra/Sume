@@ -5,9 +5,34 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:50:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:59:41 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>UK probes suspected AI-powered cyberattack on pensions department</title>
+      <link>https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</guid>
+      <pubDate>Tue, 01 Dec 2026 19:59:41 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX</title>
+      <link>https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/</guid>
+      <pubDate>Tue, 01 Dec 2026 19:58:05 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVIDIA Technical Blog&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Answering your questions about Anthropic&#39;s lattice cryptography results</title>
+      <link>https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/</link>
+      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/</guid>
+      <pubDate>Tue, 01 Dec 2026 18:30:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. We recommend no immediate action for those deploying ML-KEM, ML-DSA, or FN-DSA. This FAQ explains our reasoning. Understanding the results Wh…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Anthropic cryptography disclosure draws backlash after RSA panic</title>
       <link>https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</link>
@@ -263,7 +288,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</guid>
       <pubDate>Tue, 01 Dec 2026 10:47:28 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies&amp;#39; networks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+      <description>&lt;p&gt;The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies&amp;#39; networks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
     </item>
     <item>
       <title>Canada warns public websites could go offline after detecting AI-enabled cyberattack</title>
@@ -433,33 +458,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-863. Incorrect authorization in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a workspace-scoped administrator to modify administrator accounts outside its workspace via wildcard scoping, obtaining access to configuration in every workspace.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The graphql-proxy-cache-advanced plugin in Kong Gateway Enterprise and Kong AI Gateway can serve a cached response to a… (CVE-2026-125089)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125089</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125089</guid>
-      <pubDate>Mon, 30 Nov 2026 21:17:17 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-524. The graphql-proxy-cache-advanced plugin in Kong Gateway Enterprise and Kong AI Gateway can serve a cached response to a GraphQL mutation without forwarding it to the upstream, so the write is not executed and the caller may receive a response generated for a different request.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kong Gateway Enterprise and Kong AI Gateway match Routes using the raw request target including a URI fragment… (CVE-2026-125092)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125092</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125092</guid>
-      <pubDate>Mon, 30 Nov 2026 21:17:17 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-436. Kong Gateway Enterprise and Kong AI Gateway match Routes using the raw request target including a URI fragment, allowing a crafted request to be matched to a Route whose plugins allow it while the upstream serves a different, protected path.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper privilege management in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a delegated… (CVE-2026-125019)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125019</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125019</guid>
-      <pubDate>Mon, 30 Nov 2026 21:17:16 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-269. Improper privilege management in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a delegated, non-super-admin administrator with write access to the /admins endpoints to obtain full Admin API access when RBAC is enforced.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

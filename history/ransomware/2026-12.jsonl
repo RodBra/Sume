@@ -34,3 +34,4 @@
 {"id":"e768e6b10c73b601","discovered":"2026-12-01T17:17:14Z","group":"wallstreet","victim":"","sector":"Varejo/Consumo","country":"Chile","first_seen":"2026-12-01"}
 {"id":"46d122ad8e6d97e3","discovered":"2026-12-01T17:17:13Z","group":"wallstreet","victim":"","sector":"Logística","country":null,"first_seen":"2026-12-01"}
 {"id":"ef3238a63b95d647","discovered":"2026-12-01T18:17:36Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-12-01"}
+{"id":"379bf8d77027f5e8","discovered":"2026-12-01T19:18:10Z","group":"qilin","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-01"}
