@@ -23,3 +23,4 @@
 {"id":"2b2a55e9df0ae310","discovered":"2026-12-01T13:19:40Z","group":"play","victim":"","sector":null,"country":null,"first_seen":"2026-12-01"}
 {"id":"421b30e8e8eddd90","discovered":"2026-12-01T13:19:18Z","group":"inc ransom","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-01"}
 {"id":"d035b7ca712effdc","discovered":"2026-12-01T13:19:10Z","group":"akira","victim":"","sector":"Construção","country":null,"first_seen":"2026-12-01"}
+{"id":"d1e56447fa47da77","discovered":"2026-12-01T14:36:37Z","group":"the gentlemen","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-12-01"}

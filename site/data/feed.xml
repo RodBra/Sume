@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:51:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:32:49 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Huntress Managed ESPM discovers remote access tools across Windows endpoints</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/</guid>
+      <pubDate>Tue, 01 Dec 2026 14:32:49 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Huntress has announced the availability of Managed Endpoint Security Posture Management (ESPM), expanding its Agentic Security Platform with end-to-end protection for endpoints. Built from the ground up, Managed ESPM empowers customers to proactively stop attacks like remote monitoring and management (RMM) abuse and ClickFix while also providing visibility into potential vulnerabilities. Huntress brings Managed ESPM…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to turn legacy remediation playbooks into AI agents and share them with everyone</title>
+      <link>https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange</guid>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Most remediation knowledge remains locked in dusty playbooks. At Tenable, we believe in democratizing exposure fixes by transforming them into agentic AI skills, MCPs, and AI playbooks, and sharing them publicly via the CyberAgents Exchange. Learn how you can contribute to, and benefit from, this effort. Key takeaways Agentic AI is ideally suited for streamlining, scaling, and accelerating remediation, especially for…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ARTEX, Cairn and friends: How to defend against agentic offensive frameworks</title>
       <link>https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/</link>
@@ -436,26 +454,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-407. Inefficient Algorithmic Complexity vulnerability in MDEx.FragmentParser in leandrocp mdex allows an attacker who controls streamed or auto-closed Markdown to cause a denial of service through CPU exhaustion. Any application that renders untrusted Markdown with MDEx.stream/2 or the auto_close option is affected, for example live previews or streamed LLM output. While auto-closing…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights</title>
-      <link>https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026</guid>
-      <pubDate>Mon, 30 Nov 2026 19:15:23 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection</title>
-      <link>https://arxiv.org/abs/2611.41910v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.41910v1</guid>
-      <pubDate>Mon, 30 Nov 2026 18:59:51 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Chenchen Jing, Hongli Guo, Huarong Jia et al.] Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
