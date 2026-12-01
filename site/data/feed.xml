@@ -131,7 +131,7 @@
       <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/</guid>
       <pubDate>Tue, 01 Dec 2026 18:30:00 +0000</pubDate>
       <category>Fontes primárias</category>
-      <description>&lt;p&gt;Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. We recommend no immediate action for those deploying ML-KEM, ML-DSA, or FN-DSA. This FAQ explains our reasoning. Understanding the results Wh…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+      <description>&lt;p&gt;Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. We recommend no immediate action for those deploying ML-KEM, ML-DSA, or FN-DSA. This FAQ explains our reasoning. Understanding the results Wh…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias&lt;/p&gt;&lt;p&gt;Também em: Tenable Research&lt;/p&gt;</description>
     </item>
     <item>
       <title>Anthropic cryptography disclosure draws backlash after RSA panic</title>
@@ -444,6 +444,16 @@
       <description>&lt;p&gt;A breach of Canada&amp;#39;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country&amp;#39;s foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, BleepingComputer, The Register (segurança), Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
+      <title>ZDI-26-1166: Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1166/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1166/</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.3. The following CVEs are assigned: CVE-2026-114849.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Raspberry Pi OS images get daily patches in a race against AI-assisted attackers</title>
       <link>https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/</guid>
@@ -451,14 +461,6 @@
       <category>Comunidade</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Raspberry Pi rebuilds its Raspberry Pi OS download images every day, and it has taken the Chromium and Firefox web browsers out of them. Simon Long of Raspberry Pi said that an older image left un-updated could expose new users to well-known security holes. “The majority of vulnerabilities are being found in web browsers like Chromium and Firefox,” he added. Until now, Raspberry Pi refreshed its images whenever it ma…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google to Let Users Stop AI Training on Their Data Without Losing Search History</title>
-      <link>https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html</guid>
-      <pubDate>Tue, 01 Dec 2026 05:27:31 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Google on Monday said it&amp;#39;s introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. &amp;#34;With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
