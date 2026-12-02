@@ -5,9 +5,45 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:23:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:59:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>NSA pushes post-quantum cryptography, but quantum computers not the cause</title>
+      <link>https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095</guid>
+      <pubDate>Wed, 02 Dec 2026 21:59:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;AI-assisted cryptanalysis adds another reason to worry&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server… (CVE-2026-142134)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142134</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142134</guid>
+      <pubDate>Wed, 02 Dec 2026 21:18:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-427. Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server (aws-healthomics-mcp-server) before 0.1.10 might allow an actor who supplies a crafted workflow bundle to run arbitrary code. To remediate this issue, users should upgrade to version 0.1.10 or later.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Autonomous AI attack targeted Perplexity to steal cloud credentials</title>
+      <link>https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:06:22 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP</title>
+      <link>https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp</link>
+      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp</guid>
+      <pubDate>Wed, 02 Dec 2026 20:53:15 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms</title>
       <link>https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012</link>
@@ -438,45 +474,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Novee has launched Infrastructure Pentesting in early access, extending its proven offensive AI capabilities to internal networks and Active Directory. Starting from an assumed breach, it proves how far attackers could get, what privileges they could gain, and which critical systems they could reach. The weaknesses the agent hunts often carry no CVE, the public identifier assigned to a known software flaw. A password…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph</title>
-      <link>https://www.wiz.io/blog/introducing-wiz-for-saas-security</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-for-saas-security</guid>
-      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;SaaS platforms now hold your most sensitive data and run AI agents that can reach your crown jewels and production environments. Wiz brings them into the Security Graph alongside your cloud, so teams can find the toxic combinations that cross between SaaS and cloud.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments</title>
-      <link>https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/</guid>
-      <pubDate>Wed, 02 Dec 2026 12:31:17 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday. Both GPT-6.2 Astra and GPT-6 Astra – two general-purpose large language models – solved the range in every completed run, while the older GPT-5.6 Sol failed every time. What the models did AISI’s Zero Energy cyber range simulates the netw…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Oscilar Agentic Intelligence brings AI agent detection to real-time risk decisions</title>
-      <link>https://www.helpnetsecurity.com/2026/12/02/oscilar-agentic-intelligence/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/oscilar-agentic-intelligence/</guid>
-      <pubDate>Wed, 02 Dec 2026 12:27:54 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Oscilar has announced Agentic Intelligence, a new product family designed to support Know Your Agent (KYA), an emerging practice in financial risk management. Its first capability, available now, detects AI agents in supported web sessions, including those that do not identify themselves, and brings those signals into real-time risk decisions. Institutions determine how to respond to agent activity under their own ri…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anaconda Vulnerability Remediation tests Python security fixes in customer environments</title>
-      <link>https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/</guid>
-      <pubDate>Wed, 02 Dec 2026 12:17:37 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Anaconda has announced Anaconda Vulnerability Remediation, an on-demand, expert-backed service that helps enterprises patch and fix bespoke vulnerabilities in the Python package versions they use, including dependencies and non-Python code they contain. Combining expert human review with AI-powered automation, Anaconda delivers fixes tested against the customer’s own environment and compatibility requirements, so tea…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
