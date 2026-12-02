@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:45:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:38:28 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>OpenAI&#39;s latest models compromised a network simulation without human help or a built-in flaw</title>
+      <link>https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838</guid>
+      <pubDate>Tue, 01 Dec 2026 23:38:28 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Security safeguards were disabled for the test, but the models are evolving fast&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Black October and This Moment in Cybersecurity</title>
       <link>https://unit42.paloaltonetworks.com/black-october/</link>
@@ -452,15 +460,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.3. The following CVEs are assigned: CVE-2026-114849.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Raspberry Pi OS images get daily patches in a race against AI-assisted attackers</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/</guid>
-      <pubDate>Tue, 01 Dec 2026 05:58:43 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Raspberry Pi rebuilds its Raspberry Pi OS download images every day, and it has taken the Chromium and Firefox web browsers out of them. Simon Long of Raspberry Pi said that an older image left un-updated could expose new users to well-known security holes. “The majority of vulnerabilities are being found in web browsers like Chromium and Firefox,” he added. Until now, Raspberry Pi refreshed its images whenever it ma…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

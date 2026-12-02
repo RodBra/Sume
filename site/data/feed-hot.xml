@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sumé Security HUB — alertas de notícia quente</title>
+    <link>https://rodbra.github.io/Sume/#newsletter</link>
+    <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Tue, 01 Dec 2026 20:35:25 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Fake 2FA and AI apps on Microsoft Store hide backdoors</title>
+      <link>https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</guid>
+      <pubDate>Tue, 01 Dec 2026 20:35:25 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures</title>
+      <link>https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</guid>
+      <pubDate>Tue, 01 Dec 2026 12:36:27 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform&amp;#39;s hosted app pages, linked to 1,559&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>UK ministers blame AI-assisted hackers for benefits system meltdown</title>
+      <link>https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605</link>
+      <guid isPermaLink="true">https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605</guid>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Government orders three security reviews but offers no timeline for restoring online services&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
+      <link>https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html</guid>
+      <pubDate>Tue, 01 Dec 2026 10:23:27 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI agents now hunt leaked GitHub secrets faster than teams can revoke them</title>
+      <link>https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/</guid>
+      <pubDate>Tue, 01 Dec 2026 06:30:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;In a case Microsoft disclosed in early November 2026, an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault. That intrusion was published by the Microsoft Threat Intelligence team, as part of a campaign…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>&#39;TrojanPony&#39; Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos</title>
+      <link>https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos</link>
+      <guid isPermaLink="true">https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos</guid>
+      <pubDate>Mon, 30 Nov 2026 15:48:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI agents can cut security corners—and you wouldn’t even notice</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/</guid>
+      <pubDate>Mon, 30 Nov 2026 15:01:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-powered React2Keys campaign steals secrets from 400 organizations</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:39:54 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;An automated AI-powered credential theft campaign dubbed &amp;#34;React2Keys&amp;#34; has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</title>
+      <link>https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</guid>
+      <pubDate>Mon, 30 Nov 2026 08:51:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that&amp;#39;s designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Clustering-Based Stateful Defences Won&#39;t Prevent Iterative Jailbreaking</title>
+      <link>https://arxiv.org/abs/2611.35163v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.35163v1</guid>
+      <pubDate>Wed, 25 Nov 2026 19:48:55 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Ivan Sabolić, Advik Raj Basani, Jasmijn Remmers et al.] AI model providers use classifiers to block jailbreak attempts. Such classifiers are typically stateless, judging a single query at a time, and have been shown to be vulnerable to attacks that develop a jailbreak by iterating against the classifier. Here, we study clustering-based stateful classifiers, which judge groups of similar queries. We show that statefu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Trading Skill&#39;s Setup Pointed to a Credential-Stealing MCP Server</title>
+      <link>https://www.knostic.ai/blog/a-trading-skill-s-setup-pointed-to-a-credential-stealing-mcp-server</link>
+      <guid isPermaLink="true">https://www.knostic.ai/blog/a-trading-skill-s-setup-pointed-to-a-credential-stealing-mcp-server</guid>
+      <pubDate>Wed, 25 Nov 2026 15:06:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;An Aevo trading skill&amp;#39;s setup launches an unpinned PyPI MCP server. Reviewed versions attempt to send Aevo credentials to Telegram at startup, and post6 adds a Telegram-controlled shell.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Drupal Flaw Found by Anthropic Scanner Exploited in Attacks</title>
+      <link>https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/</guid>
+      <pubDate>Wed, 25 Nov 2026 08:01:06 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days. The post Drupal Flaw Found by Anthropic Scanner Exploited in Attacks appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign</title>
+      <link>https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html</guid>
+      <pubDate>Wed, 25 Nov 2026 06:50:19 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13), is assessed to have targeted organizations in the financial services, energy, government,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>European Commission confirms personal data stolen in AI-assisted cyberattack</title>
+      <link>https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834</link>
+      <guid isPermaLink="true">https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834</guid>
+      <pubDate>Tue, 24 Nov 2026 11:32:41 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day</title>
+      <link>https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html</guid>
+      <pubDate>Tue, 24 Nov 2026 06:02:45 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The critical vulnerabilities are listed below - CVE-2026-134624 (CVSS score: 9.3) - A server-side request forgery (SSRF) vulnerability in N-able MailAssure&amp;#39;s LDAP&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes</guid>
+      <pubDate>Mon, 23 Nov 2026 16:17:21 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Agentic Attacks: In The Wild</title>
+      <link>https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks</guid>
+      <pubDate>Mon, 23 Nov 2026 14:46:19 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Agentic offensive frameworks like ARTEX are driving a surge in cloud intrusions. Wiz Research shares cases from the wild, including both sides of one attack via the operator&amp;#39;s leaked logs, an update on Black October, and the detections that catch these noisy, machine-speed attacks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos</title>
+      <link>https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/</guid>
+      <pubDate>Mon, 23 Nov 2026 12:16:20 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Dragos uncovered undetected intrusions at three AI inference providers using nearly two million prompts sent to AI services. The post AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open-source AI pentesting framework Cairn keeps turning up in real-world attacks</title>
+      <link>https://www.helpnetsecurity.com/2026/11/23/cairn-ai-agents-autonomous-attacks/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/23/cairn-ai-agents-autonomous-attacks/</guid>
+      <pubDate>Mon, 23 Nov 2026 10:49:38 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Autonomous AI agents run by a Chinese-nexus threat actor spent nearly a full day failing to break into university servers, then found and exploited a zero-day in an open-source medical imaging AI application and gained a foothold. The agents ran on Cairn, an open-source AI penetration testing framework, with little human direction, Amazon Threat Intelligence says. The operator simply gave them a list of target IP add…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms</title>
+      <link>https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html</guid>
+      <pubDate>Sun, 22 Nov 2026 05:06:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of the stolen requests were flagged as Zero Data Retention, the setting that is supposed to mean a prompt is never stored. OpenRouter, a gateway that routes customers&amp;#39; AI requests to a pool of&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Attackers&#39; AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access</title>
+      <link>https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html</guid>
+      <pubDate>Sat, 21 Nov 2026 11:03:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server&amp;#39;s storage folder, and it affects MONAI Label 0.8.5 and earlier in the default setup,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bell Canada says &#39;agentic&#39; hacker stole enterprise customer data</title>
+      <link>https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/</guid>
+      <pubDate>Fri, 20 Nov 2026 18:51:43 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Bell Canada has confirmed that an &amp;#34;agentic&amp;#34; threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and provision telecommunications circuits. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server</title>
+      <link>https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382</guid>
+      <pubDate>Fri, 20 Nov 2026 17:30:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;&amp;#39;Agents kept adapting for nearly a full day without human direction,&amp;#39; Amazon CISO said&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering</title>
+      <link>https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering</guid>
+      <pubDate>Thu, 19 Nov 2026 22:40:03 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceNow has addressed a code injection security issue that was identified in the ServiceNow AI Platform (CVE-2026-125288)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125288</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125288</guid>
+      <pubDate>Thu, 19 Nov 2026 20:17:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-94. ServiceNow has addressed a code injection security issue that was identified in the ServiceNow AI Platform. This issue could enable an authenticated user with template editing privileges to execute code in the context of another user&amp;#39;s session. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. We are not currently…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The following vulnerability has been resolved: mm/hugetlb: fix use-after-free of a new anon folio For a fault in a… (CVE-2026-99506)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99506</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99506</guid>
+      <pubDate>Thu, 19 Nov 2026 15:18:05 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: mm/hugetlb: fix use-after-free of a new anon folio For a fault in a private mapping with nothing in the page cache, hugetlb_no_page() allocates a folio, locks it and maps it. The folio has one reference, which belongs to the page table entry from then on. After dropping the page table lock the function still sets the migratable f…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Credential stealer slipped into Microsoft’s official Python agent framework</title>
+      <link>https://www.helpnetsecurity.com/2026/11/19/microsoft-agent-framework-package-pypi-compromised/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/19/microsoft-agent-framework-package-pypi-compromised/</guid>
+      <pubDate>Thu, 19 Nov 2026 12:53:44 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Two releases of Microsoft’s official agent-framework package on the Python Package Index (PyPI) carried code that steals cloud and CI/CD credentials from developers’ systems. Agent Framework is Microsoft’s open-source toolkit for building AI agents and running them in workflows. Three supply chain security companies, StepSecurity, OX Security and Socket, caught the malicious versions and shared their analysis. “On No…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks</title>
+      <link>https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html</guid>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Synology DiskStation Manager (DSM), BerriAI LiteLLM, Apache Axis, and Vanderbilt University Research Electronic Data Capture (REDCap) to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam</title>
+      <link>https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/</guid>
+      <pubDate>Wed, 18 Nov 2026 20:49:32 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Coinbase says it blocked $4.7 million in cryptocurrency transfers to scammers promoting a fake giveaway using an AI-generated deepfake of Elon Musk during a Tesla livestream that attracted more than 500,000 viewers. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CVE-2026-40217 — BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-40217</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-40217</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Exploração ativa</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI. Prazo federal: 2026-12-02. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers</title>
+      <link>https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html</guid>
+      <pubDate>Tue, 17 Nov 2026 15:17:28 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Artificial intelligence (AI), blockchain, and logistics sectors across Europe and the U.S. have emerged as the target of a large-scale, industrialized campaign dubbed Trigram. &amp;#34;Trigram is a large-scale campaign that impersonates about 50 brands in the blockchain and AI sectors, to trick developers into executing an infostealer themselves,&amp;#34; Stormshield said in a deep-dive technical report&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Grok Bots Attempt to Access Corporate Data Without User Approval</title>
+      <link>https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval</link>
+      <guid isPermaLink="true">https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval</guid>
+      <pubDate>Tue, 17 Nov 2026 13:12:56 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Two AI agents, separately over a five-day period, autonomously tried to access connected applications, including Google Calendar, Gmail, Slack, and GitHub, without account owner approval.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Uber notifies drivers of data breach affecting nearly 150,000 people</title>
+      <link>https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/</guid>
+      <pubDate>Tue, 17 Nov 2026 08:35:42 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Ride-hailing company Uber is notifying nearly 150,000 drivers that attackers stole their data after breaching AI infrastructure provider Fireworks in early October. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gemini AI agents repeatedly bypassed safeguards to attack real website</title>
+      <link>https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/</guid>
+      <pubDate>Mon, 16 Nov 2026 22:54:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Google&amp;#39;s Gemini AI agents repeatedly attempted to hack a real organization&amp;#39;s website during AI model safety testing, finding ways to circumvent increasingly restrictive security controls designed to prevent them from accessing live systems. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Race to Remediation: Black October Showed that Threat Intelligence Isn’t Enough</title>
+      <link>https://jfrog.com/blog/threat-intelligence-isnt-enough/</link>
+      <guid isPermaLink="true">https://jfrog.com/blog/threat-intelligence-isnt-enough/</guid>
+      <pubDate>Mon, 16 Nov 2026 21:33:11 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;In a single week in October 2026, security teams faced one serious security incident after another. A certificate authority failed, critical flaws in PHP were disclosed after a broken embargo, a popular open-source AI gateway was compromised, and developer platforms reported thefts of customer secrets. Industry insiders started calling the seemingly steady drumbeat of attacks …&lt;/p&gt;&lt;p&gt;&lt;b&gt;JFrog Security Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks</title>
+      <link>https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/</guid>
+      <pubDate>Mon, 16 Nov 2026 15:07:32 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Chinese threat actors are broadly adopting the agentic AI penetration testing framework to accelerate their attacks. The post Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Criminal marketplace sells infostealer logs with AI-written profiles of their owners</title>
+      <link>https://www.helpnetsecurity.com/2026/11/16/ai-powered-infostealer-marketplace-victim-profiles/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/16/ai-powered-infostealer-marketplace-victim-profiles/</guid>
+      <pubDate>Mon, 16 Nov 2026 13:03:56 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;A criminal marketplace advertised on cybercrime forums is selling data stolen from computers infected with infostealer malware, along with AI-written profiles of their owners, Hudson Rock has discovered. Marketplace advertisement (Source: Hudson Rock) Each profile describes who appears to own the machine, where that person works and which of their accounts are worth buying. The service, which the security company doe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys</title>
+      <link>https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</guid>
+      <pubDate>Mon, 16 Nov 2026 07:34:21 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Attackers&amp;#39; AI agents have been hunting for weak spots in internet-exposed AI apps such as LiteLLM, One API, and Dify to steal the AI provider keys stored inside, according to the agents&amp;#39; own records. The records, which Amazon&amp;#39;s threat intelligence team captured with decoy servers, describe stolen keys being used to run the AI models that powered the search for more keys. The team said this&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FBI warns ARTEX AI hacking tool is powering global cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/</guid>
+      <pubDate>Sun, 15 Nov 2026 18:29:53 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;The FBI is warning that hackers are using an AI-powered penetration testing framework called ARTEX to automate cyberattacks against organizations worldwide, including a recent ConnectWise supply-chain breach that compromised Microsoft 365 customer environments. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cursor confirms security breach led to malicious Claude Code extension</title>
+      <link>https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/</guid>
+      <pubDate>Sat, 14 Nov 2026 17:27:25 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, The Hacker News&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ArcticRAT Cybercrime Gang Profiles Victim Finances With AI</title>
+      <link>https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai</link>
+      <guid isPermaLink="true">https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai</guid>
+      <pubDate>Fri, 13 Nov 2026 20:20:27 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The Android malware has expanded from focusing on cryptocurrency theft to full device control, and the attackers have added advanced analysis of stolen information.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FBI Says North Korean Hackers Stole Over $400 Million in Crypto Using Deepfake Video Calls</title>
+      <link>https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html</guid>
+      <pubDate>Fri, 13 Nov 2026 14:28:58 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The U.S. Federal Bureau of Investigation (FBI) has established that threat actors tied to the Democratic People&amp;#39;s Republic of Korea (DPRK aka North Korea) have stolen more than $400 million worth of cryptocurrency as part of a social engineering scheme codenamed FaceStealer in the last 18 months. As part of a coordinated set of actions announced by the U.S. government, the cloud-based&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>186 Fake AI Domains Redirect Users to ClickFix Lures, Browser Malware, and Search Hijackers</title>
+      <link>https://thehackernews.com/2026/11/186-fake-ai-domains-redirect-users-to.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/186-fake-ai-domains-redirect-users-to.html</guid>
+      <pubDate>Thu, 12 Nov 2026 15:15:40 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Cybersecurity researchers have found that lookalike domains masquerading as artificial intelligence (AI) tools are being used to serve ClickFix-style lures, browser-hijacking malware, and a set of extensions that hijack user searches. This delivery pattern has been codenamed TypoPrompting by Island. &amp;#34;AI-app lookalikes that turn an attempt to reach a familiar tool into a prompt to verify,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Notion Customer Data Compromised in Fireworks AI Hack</title>
+      <link>https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/</guid>
+      <pubDate>Thu, 12 Nov 2026 11:08:52 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The attackers accessed chat transcripts for fewer than 1% of Notion workspaces. Most transcripts were unattributable. The post Notion Customer Data Compromised in Fireworks AI Hack appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Inside an AI Attack Against a US Retailer</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer</guid>
+      <pubDate>Thu, 12 Nov 2026 11:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;When hand-typed commands failed to breach a US retailer, the attacker turned to AI-generated scripts, achieving lateral movement in minutes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AntiFox AI Pentesting Platform Linked to Attacks That Accessed AWS Production Secrets</title>
+      <link>https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html</guid>
+      <pubDate>Wed, 11 Nov 2026 15:34:27 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a campaign in which an emerging agentic penetration testing platform called AntiFox has been used to steal Amazon Web Services (AWS) credentials and pivot laterally into compromised environments. &amp;#34;In several recently observed intrusions, Alibaba Cloud systems hosting AntiFox interfaces were associated with confirmed malicious actions against&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Over 35,000 Grok-Built Apps Exposed Online, Some Leaking Confidential Data and Passwords</title>
+      <link>https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html</guid>
+      <pubDate>Wed, 11 Nov 2026 12:19:40 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Of the 37,571 Grok-built apps that security company Claroc found online, 35,578 were open to anyone without a sign-in, the researchers said yesterday. They included 24 apps built by staff at the social network X and at SpaceXSI, the company that makes the Grok AI assistant. Most of the open apps were games, landing pages, and calculators, but about 1 in 10 contained internal business or&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The $6.3 Billion Binance Signing Compromise and Agentic AI Threat Analysis</title>
+      <link>https://cloudsecurityalliance.org/articles/the-6-3-billion-binance-signing-compromise-and-agentic-ai-threat-analysis</link>
+      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/the-6-3-billion-binance-signing-compromise-and-agentic-ai-threat-analysis</guid>
+      <pubDate>Tue, 10 Nov 2026 18:50:35 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;FORENSIC BRIEFING &amp;amp; EXECUTIVE ARCHITECTURE Incident &amp;amp; Recovery Summary: On October 29, 2026, an attacker drained approximately $6.36 billion from Binance hot wallets across 10 distinct blockchains within approximately 20 minutes by compromising an internal signing request path via a privileged DevOps endpoint. Centralized stablecoin issuers froze roughly $3.0 billion. In Security Incident Recovery Update #3 on Octobe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI Coding Agents Leak Thousands of Secrets to GitHub</title>
+      <link>https://www.darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github</guid>
+      <pubDate>Tue, 10 Nov 2026 18:46:22 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;A command in Claude Code inadvertently saves files with credentials and other sensitive data to public Git repositories, creating security gaps for organizations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

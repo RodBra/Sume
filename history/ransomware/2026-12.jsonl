@@ -35,3 +35,10 @@
 {"id":"46d122ad8e6d97e3","discovered":"2026-12-01T17:17:13Z","group":"wallstreet","victim":"","sector":"Logística","country":null,"first_seen":"2026-12-01"}
 {"id":"ef3238a63b95d647","discovered":"2026-12-01T18:17:36Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-12-01"}
 {"id":"379bf8d77027f5e8","discovered":"2026-12-01T19:18:10Z","group":"qilin","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-01"}
+{"id":"aa383099f20591c3","discovered":"2026-12-01T23:22:30Z","group":"vortex","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
+{"id":"fa9511a1a08a535a","discovered":"2026-12-01T23:22:29Z","group":"vortex","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
+{"id":"e720c1e6d8830780","discovered":"2026-12-01T23:22:28Z","group":"vortex","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
+{"id":"5bfc0e7755c04b8a","discovered":"2026-12-01T23:22:27Z","group":"vortex","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
+{"id":"724a1ca5589baa08","discovered":"2026-12-01T23:22:26Z","group":"vortex","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
+{"id":"0df2968d14cb8092","discovered":"2026-12-01T23:22:25Z","group":"vortex","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
+{"id":"6c2fd983f16c9441","discovered":"2026-12-01T23:22:03Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
