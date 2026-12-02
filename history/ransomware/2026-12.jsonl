@@ -77,3 +77,6 @@
 {"id":"a3efd77d7adcec3d","discovered":"2026-12-02T01:17:35Z","group":"vortex","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
 {"id":"0a6f2fea158a5d8c","discovered":"2026-12-02T01:17:08Z","group":"falcon","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
 {"id":"0918df7e01010f7b","discovered":"2026-12-02T01:17:03Z","group":"byod","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-02"}
+{"id":"8fc167d8c26eb46b","discovered":"2026-12-02T02:17:09Z","group":"vortex","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-02"}
+{"id":"a0831874af0d2060","discovered":"2026-12-02T02:16:46Z","group":"lamashtu","victim":"","sector":"Construção","country":"Tchéquia","first_seen":"2026-12-02"}
+{"id":"52f5b6a0b5aa1ec3","discovered":"2026-12-02T02:16:36Z","group":"black x","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-02"}

@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:38:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:17:43 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>CyberPanel 2.4.2: OS command injection (CVE-2026-141600)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141600</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141600</guid>
+      <pubDate>Wed, 02 Dec 2026 02:17:43 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-78. CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI Scanner worker file API in aiScanner/api.py that allows holders of a scan file-access token or scanner API key to execute shell commands. Attackers can supply a path containing double quotes and command substitution to the list, content, or file handlers, bypassing secure_path_check and running…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
     <item>
       <title>OpenAI&#39;s latest models compromised a network simulation without human help or a built-in flaw</title>
       <link>https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838</link>
@@ -449,15 +459,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;In a case Microsoft disclosed in early November 2026, an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault. That intrusion was published by the Microsoft Threat Intelligence team, as part of a campaign…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Breach Canada&#39;s Military Export Permit System in Suspected AI-Assisted Attack</title>
-      <link>https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html</guid>
-      <pubDate>Tue, 01 Dec 2026 06:26:48 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;A breach of Canada&amp;#39;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country&amp;#39;s foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, BleepingComputer, The Register (segurança), Help Net Security&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
