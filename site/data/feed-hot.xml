@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:23:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:06:22 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Autonomous AI attack targeted Perplexity to steal cloud credentials</title>
+      <link>https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:06:22 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP</title>
+      <link>https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp</link>
+      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp</guid>
+      <pubDate>Wed, 02 Dec 2026 20:53:15 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms</title>
       <link>https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012</link>
@@ -35,7 +54,7 @@
       <pubDate>Tue, 01 Dec 2026 12:36:27 +0000</pubDate>
       <category>Comunidade</category>
       <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform&amp;#39;s hosted app pages, linked to 1,559&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
+      <description>&lt;p&gt;Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform&amp;#39;s hosted app pages, linked to 1,559&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
     </item>
     <item>
       <title>UK ministers blame AI-assisted hackers for benefits system meltdown</title>
@@ -442,26 +461,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Of the 37,571 Grok-built apps that security company Claroc found online, 35,578 were open to anyone without a sign-in, the researchers said yesterday. They included 24 apps built by staff at the social network X and at SpaceXSI, the company that makes the Grok AI assistant. Most of the open apps were games, landing pages, and calculators, but about 1 in 10 contained internal business or&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The $6.3 Billion Binance Signing Compromise and Agentic AI Threat Analysis</title>
-      <link>https://cloudsecurityalliance.org/articles/the-6-3-billion-binance-signing-compromise-and-agentic-ai-threat-analysis</link>
-      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/the-6-3-billion-binance-signing-compromise-and-agentic-ai-threat-analysis</guid>
-      <pubDate>Tue, 10 Nov 2026 18:50:35 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;FORENSIC BRIEFING &amp;amp; EXECUTIVE ARCHITECTURE Incident &amp;amp; Recovery Summary: On October 29, 2026, an attacker drained approximately $6.36 billion from Binance hot wallets across 10 distinct blockchains within approximately 20 minutes by compromising an internal signing request path via a privileged DevOps endpoint. Centralized stablecoin issuers froze roughly $3.0 billion. In Security Incident Recovery Update #3 on Octobe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI Coding Agents Leak Thousands of Secrets to GitHub</title>
-      <link>https://www.darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github</guid>
-      <pubDate>Tue, 10 Nov 2026 18:46:22 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;A command in Claude Code inadvertently saves files with credentials and other sensitive data to public Git repositories, creating security gaps for organizations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:18:31 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Sonatype Nexus Repository 3 HuggingFace proxy repositories with XET support enabled do not verify that a download token… (CVE-2026-136957)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136957</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136957</guid>
+      <pubDate>Wed, 02 Dec 2026 22:18:31 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-354. Sonatype Nexus Repository 3 HuggingFace proxy repositories with XET support enabled do not verify that a download token matches the content it was issued for. A remote attacker with no credentials can cause content to be cached under an incorrect content address, so other clients may receive incorrect content. XET support is disabled by default.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NSA pushes post-quantum cryptography, but quantum computers not the cause</title>
       <link>https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095</link>
@@ -465,15 +474,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-200. An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20. The admin changelist allows staff users with view permission on a registered model to enumerate model values via repeated lookup searches using crafted query strings that reference reverse relations. Exploitation requires knowledge of related model names or `ForeignKey.related_query_nam…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Novee infrastructure pentesting maps whether an attacker can reach your crown jewels</title>
-      <link>https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/</guid>
-      <pubDate>Wed, 02 Dec 2026 13:00:23 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Novee has launched Infrastructure Pentesting in early access, extending its proven offensive AI capabilities to internal networks and Active Directory. Starting from an assumed breach, it proves how far attackers could get, what privileges they could gain, and which critical systems they could reach. The weaknesses the agent hunts often carry no CVE, the public identifier assigned to a known software flaw. A password…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
