@@ -174,3 +174,6 @@
 {"id":"b2613d8b8fb335ab","discovered":"2026-12-02T12:18:05Z","group":"n0n","victim":"","sector":"Energia/Utilities","country":"Noruega","first_seen":"2026-12-02"}
 {"id":"f563812e303906bd","discovered":"2026-12-02T12:18:04Z","group":"n0n","victim":"","sector":null,"country":"EUA","first_seen":"2026-12-02"}
 {"id":"277f981d12b99363","discovered":"2026-12-02T12:18:03Z","group":"n0n","victim":"","sector":"Energia/Utilities","country":"EUA","first_seen":"2026-12-02"}
+{"id":"f2eaf92b43eff303","discovered":"2026-12-02T13:16:19Z","group":"ransomhouse","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
+{"id":"b6354dddd4b9c0a3","discovered":"2026-12-02T13:16:17Z","group":"qilin","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-12-02"}
+{"id":"abde08baf6995d09","discovered":"2026-12-02T13:12:20Z","group":"the gentlemen","victim":"","sector":"Construção","country":"EUA","first_seen":"2026-12-02"}

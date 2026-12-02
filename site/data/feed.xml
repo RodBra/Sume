@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:31:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:00:23 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Novee infrastructure pentesting maps whether an attacker can reach your crown jewels</title>
+      <link>https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:23 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Novee has launched Infrastructure Pentesting in early access, extending its proven offensive AI capabilities to internal networks and Active Directory. Starting from an assumed breach, it proves how far attackers could get, what privileges they could gain, and which critical systems they could reach. The weaknesses the agent hunts often carry no CVE, the public identifier assigned to a known software flaw. A password…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph</title>
+      <link>https://www.wiz.io/blog/introducing-wiz-for-saas-security</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-for-saas-security</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;SaaS platforms now hold your most sensitive data and run AI agents that can reach your crown jewels and production environments. Wiz brings them into the Security Graph alongside your cloud, so teams can find the toxic combinations that cross between SaaS and cloud.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments</title>
       <link>https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/</link>
@@ -445,25 +465,6 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Huntress has announced the availability of Managed Endpoint Security Posture Management (ESPM), expanding its Agentic Security Platform with end-to-end protection for endpoints. Built from the ground up, Managed ESPM empowers customers to proactively stop attacks like remote monitoring and management (RMM) abuse and ClickFix while also providing visibility into potential vulnerabilities. Huntress brings Managed ESPM…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How to turn legacy remediation playbooks into AI agents and share them with everyone</title>
-      <link>https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Most remediation knowledge remains locked in dusty playbooks. At Tenable, we believe in democratizing exposure fixes by transforming them into agentic AI skills, MCPs, and AI playbooks, and sharing them publicly via the CyberAgents Exchange. Learn how you can contribute to, and benefit from, this effort. Key takeaways Agentic AI is ideally suited for streamlining, scaling, and accelerating remediation, especially for…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ARTEX, Cairn and friends: How to defend against agentic offensive frameworks</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/</guid>
-      <pubDate>Tue, 01 Dec 2026 13:51:20 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;The US Cybersecurity and Infrastructure Security Agency (CISA) has joined other national cybersecurity agencies in advising organizations on how to defend themselves against attackers using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. “As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Exec…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
