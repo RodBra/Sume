@@ -5,9 +5,153 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:17:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:18:56 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI Agents Are Turning the Open Web Into a Checkpoint Web</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:18:56 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the &amp;#34;checkpoint web&amp;#34; and why AI agents need distinct identities, permissions, and accountability. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tianji: authentication bypass (CVE-2026-142323)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142323</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142323</guid>
+      <pubDate>Wed, 02 Dec 2026 17:18:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-347. Tianji through 2.1.0 contains an authentication bypass vulnerability in the LemonSqueezy billing webhook that allows unauthenticated attackers to forge events because LEMON_SQUEEZY_SIGNATURE_SECRET defaults to an empty HMAC key. Attackers can sign forged subscription_updated events to change workspace tiers, pausing analytics ingestion, upgrading to paid tiers, or adding AI cred…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Filestash: open redirect (CVE-2026-142275)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142275</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142275</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:55 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-601. Filestash before commit a634722 contains an open redirect vulnerability in the MCP OAuth flow that allows remote attackers to steal session tokens via an unvalidated redirect_uri. Attackers can lure logged-in users to a crafted /mcp/authorize link, capture the authorization code, and exchange it at /mcp/token for the victim&amp;#39;s session token.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MLflow: server-side request forgery (CVE-2026-142248)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142248</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142248</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:49 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-918. MLflow through 3.18.0 contains a server-side request forgery vulnerability in the AI Gateway LiteLLM provider that allows gateway users to redirect upstream requests by supplying unchecked host parameters. Attackers can set aws_bedrock_runtime_endpoint in request payloads to loopback or private network addresses, making the MLflow server send provider requests to internal hosts.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LobeHub: server-side request forgery (CVE-2026-142235)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142235</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142235</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:47 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. LobeHub before 2.3.6 contains a server-side request forgery vulnerability in the ComfyUI image service processImageFetch function that allows authenticated users with file:upload permission to send server requests by supplying a crafted imageUrl. Attackers can call the comfyui.createImage tRPC procedure to make GET requests to loopback, private network, and cloud metadata addres…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>@browserbasehq/eve 0.2.0 before 0.2.3 contains an arbitrary file write vulnerability that allows attackers to overwrite… (CVE-2026-142233)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142233</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142233</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:46 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.1) · CWE-73. @browserbasehq/eve 0.2.0 before 0.2.3 contains an arbitrary file write vulnerability that allows attackers to overwrite files in the host working directory by replacing the run tool&amp;#39;s artifacts list. Attackers controlling browsed web content can use prompt injection to make the model write attacker-chosen bytes to package.json, node_modules, or .git/hooks, achieving code executio…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DBHub 1.1.0 before 1.6.1 contains a validation bypass in the explain_sql tool that allows MCP clients to execute… (CVE-2026-142224)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142224</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142224</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:45 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-184. DBHub 1.1.0 before 1.6.1 contains a validation bypass in the explain_sql tool that allows MCP clients to execute statements instead of only planning them. Attackers can submit ANALYSE SELECT or (ANALYSE) SELECT input to run arbitrary read-only queries and functions like pg_sleep against PostgreSQL sources.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bytebase DBHub: regex denial of service (ReDoS) (CVE-2026-142225)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142225</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142225</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:45 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-1333. Bytebase DBHub through 2.1.0 contains a regular expression denial of service vulnerability that allows MCP clients to block the server by supplying crafted LIKE patterns to search_objects. Attackers can submit short patterns with many % wildcards that likePatternToRegex converts to unbounded .* expressions, causing polynomial backtracking that blocks the Node.js event loop for a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>HKUDS DeepTutor: incorrect authorization (CVE-2026-142227)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142227</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142227</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:45 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-863. HKUDS DeepTutor through 1.7.4 contains an authorization bypass vulnerability that allows non-admin users to keep revoked MCP tool access through a stored partner whitelist. Because authorize_mcp_tools() checks only the partner&amp;#39;s whitelist saved by clamp_to_caller_reach(), the owner and anyone chatting with that partner can still invoke revoked tools.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>gemini-mcp-tool: argument injection (CVE-2026-142216)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142216</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142216</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:44 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-88. gemini-mcp-tool through 1.1.8 contains an argument injection vulnerability in executeGeminiCLI() that allows attackers controlling MCP tool arguments to inject Gemini CLI options via the model parameter. Attackers can prompt-inject the calling LLM agent to pass values like --yolo to ask-gemini or brainstorm, enabling auto-approve mode for host command execution and file modificati…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mcp-documentation-server: cross-site request forgery (CVE-2026-142221)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142221</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142221</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:44 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-352. mcp-documentation-server through 1.15.3 contains a cross-site request forgery vulnerability that allows remote attackers to modify the local documentation store by abusing an unauthenticated Web UI REST API. Malicious web pages can submit form-encoded POSTs to /api/documents or use DNS rebinding to inject attacker-controlled documents served to the user&amp;#39;s AI assistant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PocketSphinx: out-of-bounds write (CVE-2026-142205)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142205</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142205</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:42 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-787. PocketSphinx through 5.1.1 contains heap buffer overflow vulnerabilities in its acoustic model, language model and feature transform loaders because file-supplied counts and indices go unvalidated. Attackers can supply crafted model files that trigger out-of-bounds reads and writes in bin_mdef_read, read_mixw, gauden_param_read, feat_read_lda and ngrams_raw_read_dmp, causing cras…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>llama-index-tools-requests: URL parser differential (CVE-2026-142197)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142197</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142197</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:41 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-436. llama-index-tools-requests through 0.8.0 contains a URL parser differential vulnerability in RequestsToolSpec that allows attackers to redirect per-domain secret headers by embedding a backslash in URLs. Attackers can use prompt injection or user-supplied URLs so urlparse() matches a trusted hostname while requests connects to an attacker host, leaking Authorization or API key h…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PyTorch Lightning: deserialization of untrusted data (CVE-2026-142196)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142196</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142196</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:40 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-502. PyTorch Lightning through 2.6.6 contains an insecure deserialization vulnerability in FSDPStrategy.load_checkpoint that ignores weights_only=True when loading local single-file checkpoints. Attackers who supply a crafted checkpoint can embed a pickle payload that _LazyLoadingUnpickler resolves through unrestricted find_class, executing code as the training user.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>crewAIInc crewai-files through 1.15.47 contains a server-side request forgery vulnerability in the FileUrl file source… (CVE-2026-142180)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142180</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142180</guid>
+      <pubDate>Wed, 02 Dec 2026 17:17:38 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-918. crewAIInc crewai-files through 1.15.47 contains a server-side request forgery vulnerability in the FileUrl file source that allows remote attackers to make server-side requests by supplying URLs without host or IP validation. Attackers can submit URLs targeting loopback, private network, or cloud metadata addresses, directly or via redirects, to have the fetched response content…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
     <item>
       <title>MCP Gateway: missing authorization (CVE-2026-76099)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76099</link>
@@ -328,141 +472,6 @@
       <pubDate>Tue, 01 Dec 2026 22:34:57 +0000</pubDate>
       <category>Fontes primárias</category>
       <description>&lt;p&gt;Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Black October and This Moment in Cybersecurity</title>
-      <link>https://unit42.paloaltonetworks.com/black-october/</link>
-      <guid isPermaLink="true">https://unit42.paloaltonetworks.com/black-october/</guid>
-      <pubDate>Tue, 01 Dec 2026 21:45:59 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Black October and This Moment in Cybersecurity appeared first on Unit 42 .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Unit 42&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Standing Orders</title>
-      <link>https://cloudsecurityalliance.org/articles/standing-orders</link>
-      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/standing-orders</guid>
-      <pubDate>Tue, 01 Dec 2026 21:36:53 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;When a patient in front of me is going into anaphylaxis, I give them epinephrine without calling a doctor first. A physician medical director made that decision long before I showed up on scene and wrote it into a signed standing order, so nobody spends ten minutes on the radio or phone while the patient&amp;#39;s airway closes. EMS worked this out a long time ago. Security mostly hasn&amp;#39;t, at least where our AI tools are conc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action… (CVE-2026-85259)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85259</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-85259</guid>
-      <pubDate>Tue, 01 Dec 2026 21:17:22 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 10.0) · CWE-78. A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files using crafted GitHub issue inputs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was identified in the Machine Learning feature of Kibana (CVE-2026-139896)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139896</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-139896</guid>
-      <pubDate>Tue, 01 Dec 2026 21:17:07 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-770. A vulnerability was identified in the Machine Learning feature of Kibana. An authenticated attacker with the required Machine Learning privileges could submit a specially crafted payload that leads to uncontrolled resource consumption. This can cause the Kibana process to crash, resulting in a denial of service. On the 8.19 line from 8.19.21, the 9.4 line from 9.4.6, and the 9.5…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>An issue was discovered in Kibana where a specially crafted request to an API endpoint can lead to the unbounded… (CVE-2026-119257)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-119257</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-119257</guid>
-      <pubDate>Tue, 01 Dec 2026 21:16:54 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-770. An issue was discovered in Kibana where a specially crafted request to an API endpoint can lead to the unbounded allocation of resources. An authenticated user with machine learning privileges can send a request containing a large number of items that cause the system to generate excessive internal objects. This exhausts available memory and can crash the Kibana process, resulti…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>An issue was discovered in Elasticsearch where a specially crafted machine learning model could read files accessible… (CVE-2025-15710)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-15710</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2025-15710</guid>
-      <pubDate>Tue, 01 Dec 2026 21:16:51 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.9) · CWE-862. An issue was discovered in Elasticsearch where a specially crafted machine learning model could read files accessible to the machine learning native inference process. An authenticated attacker with the manage_ml privilege could upload and deploy a malicious trained model and invoke inference to read files outside their authorized model access, potentially exposing sensitive inf…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ArtexPot Looks to Turn Tables on AI Pen Testing Tool</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool</guid>
-      <pubDate>Tue, 01 Dec 2026 21:09:18 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kilo server runs repo-supplied plugin/MCP code on project load; CWE-829, CVSS 7.8</title>
-      <link>https://seclists.org/fulldisclosure/2026/Dec/0</link>
-      <guid isPermaLink="true">https://seclists.org/fulldisclosure/2026/Dec/0</guid>
-      <pubDate>Tue, 01 Dec 2026 20:58:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Agent Spooky&amp;#39;s Fun Parade via Fulldisclosure on Dec 01 Agent Spooky&amp;#39;s Fun Parade hereby reports, with the mild horror of a player piano that performs any roll slipped onto the spindle the instant you name the tune, code execution from a cloned repository in the Kilo server, wired through InstanceBootstrap.run at packages/opencode/src/project/bootstrap.ts:44 and the plugin loader at packages/opencode/src/con…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Full Disclosure&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fake 2FA and AI apps on Microsoft Store hide backdoors</title>
-      <link>https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:35:25 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Incomplete comparison in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.78.0 might allow an… (CVE-2026-137931)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137931</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137931</guid>
-      <pubDate>Tue, 01 Dec 2026 20:18:54 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-1023. Incomplete comparison in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.78.0 might allow an actor to execute arbitrary code on a developer&amp;#39;s workstation without a new consent prompt via a modified workspace MCP configuration, due to an incomplete fix for CVE-2026-12957. To remediate this issue, users should upgrade to Language Servers for AWS 1.78.0 or…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Use of an incorrect operator in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.71.0 might… (CVE-2026-137932)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137932</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137932</guid>
-      <pubDate>Tue, 01 Dec 2026 20:18:54 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-480, CWE-863. Use of an incorrect operator in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.71.0 might allow an actor to execute arbitrary code on a developer&amp;#39;s workstation without a new consent prompt via a modified or copied workspace MCP configuration, due to an incomplete fix for CVE-2026-12957. This issue was fixed in Language Servers for AWS 1.71.0 (np…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>UK probes suspected AI-powered cyberattack on pensions department</title>
-      <link>https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:59:41 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX</title>
-      <link>https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/</link>
-      <guid isPermaLink="true">https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:58:05 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVIDIA Technical Blog&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Answering your questions about Anthropic&#39;s lattice cryptography results</title>
-      <link>https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/</guid>
-      <pubDate>Tue, 01 Dec 2026 18:30:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. We recommend no immediate action for those deploying ML-KEM, ML-DSA, or FN-DSA. This FAQ explains our reasoning. Understanding the results Wh…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias&lt;/p&gt;&lt;p&gt;Também em: Tenable Research&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection</title>
-      <link>https://arxiv.org/abs/2612.02318v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.02318v1</guid>
-      <pubDate>Tue, 01 Dec 2026 17:52:02 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Leonardo Bruscagini de Lima, Jorge Valverde-Rebaza, Alexandre de Barros Barreto et al.] Pre-inference defenses provide a lightweight and model-agnostic approach to mitigating prompt injection attacks in Large Language Model (LLM) applications. However, their practical reliability depends not only on detecting adversarial inputs, but also on preserving legitimate requests across heterogeneous data distributions. This…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
