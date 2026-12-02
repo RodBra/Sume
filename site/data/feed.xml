@@ -5,9 +5,37 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:00:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:40:38 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</title>
+      <link>https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:40:38 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mint Security Emerges From Stealth With $35 Million in Funding</title>
+      <link>https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:24:38 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20 (CVE-2026-127929)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127929</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-127929</guid>
+      <pubDate>Wed, 02 Dec 2026 14:17:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-200. An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20. The admin changelist allows staff users with view permission on a registered model to enumerate model values via repeated lookup searches using crafted query strings that reference reverse relations. Exploitation requires knowledge of related model names or `ForeignKey.related_query_nam…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Novee infrastructure pentesting maps whether an attacker can reach your crown jewels</title>
       <link>https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/</link>
@@ -327,6 +355,16 @@
       <description>&lt;p&gt;Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. We recommend no immediate action for those deploying ML-KEM, ML-DSA, or FN-DSA. This FAQ explains our reasoning. Understanding the results Wh…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias&lt;/p&gt;&lt;p&gt;Também em: Tenable Research&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection</title>
+      <link>https://arxiv.org/abs/2612.02318v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02318v1</guid>
+      <pubDate>Tue, 01 Dec 2026 17:52:02 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Leonardo Bruscagini de Lima, Jorge Valverde-Rebaza, Alexandre de Barros Barreto et al.] Pre-inference defenses provide a lightweight and model-agnostic approach to mitigating prompt injection attacks in Large Language Model (LLM) applications. However, their practical reliability depends not only on detecting adversarial inputs, but also on preserving legitimate requests across heterogeneous data distributions. This…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Anthropic cryptography disclosure draws backlash after RSA panic</title>
       <link>https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</guid>
@@ -429,42 +467,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-306. ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the first-run /api/auth/init endpoint without a setup token. Attackers can set the admin password on uninitialized instances exposed on port 8787 to control tasks, findings, uploaded files, stored LLM API keys, and task cre…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>When publishing to WordPress, Postiz sends the post to the site&#39;s REST API with the user name and application password… (CVE-2026-141281)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141281</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141281</guid>
-      <pubDate>Tue, 01 Dec 2026 15:18:09 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-74, CWE-441. When publishing to WordPress, Postiz sends the post to the site&amp;#39;s REST API with the user name and application password stored for the channel, at a path built from the post type chosen in the editor. The server took that value from the post&amp;#39;s settings without encoding it or checking it against the site&amp;#39;s post types, so the caller controlled the route, further path segment…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ARTEX 0.4.0: improper restriction of authentication attempts (CVE-2026-140365)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140365</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140365</guid>
-      <pubDate>Tue, 01 Dec 2026 15:17:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-307. ARTEX 0.4.0 before 0.5.1 lacks rate limiting, lockout, or backoff on POST /api/auth/login and accepts 8-character admin passwords. Remote unauthenticated attackers can make unlimited password guesses against the network-exposed admin account to take over tasks, files, stored LLM API keys, and credentials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Why the Service Desk Must Rethink Identity Verification</title>
-      <link>https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</guid>
-      <pubDate>Tue, 01 Dec 2026 15:01:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Huntress Managed ESPM discovers remote access tools across Windows endpoints</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/</guid>
-      <pubDate>Tue, 01 Dec 2026 14:32:49 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Huntress has announced the availability of Managed Endpoint Security Posture Management (ESPM), expanding its Agentic Security Platform with end-to-end protection for endpoints. Built from the ground up, Managed ESPM empowers customers to proactively stop attacks like remote monitoring and management (RMM) abuse and ClickFix while also providing visibility into potential vulnerabilities. Huntress brings Managed ESPM…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
