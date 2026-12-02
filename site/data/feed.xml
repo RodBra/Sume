@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:17:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:16:47 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>IBM ContextForge MCP Gateway: server-side request forgery (CVE-2026-136657)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136657</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136657</guid>
+      <pubDate>Wed, 02 Dec 2026 03:16:47 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.9) · CWE-918. IBM ContextForge MCP Gateway could allow an authenticated user to conduct server-side request forgery (SSRF) attacks, caused by improper pinning of resolved addresses for user-supplied MCP server URLs. An attacker could exploit this vulnerability to list and invoke tools on internal MCP servers reachable from the gateway.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
     <item>
       <title>CyberPanel 2.4.2: OS command injection (CVE-2026-141600)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141600</link>
@@ -449,16 +459,6 @@
       <pubDate>Tue, 01 Dec 2026 06:56:20 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI agents now hunt leaked GitHub secrets faster than teams can revoke them</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/</guid>
-      <pubDate>Tue, 01 Dec 2026 06:30:17 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;In a case Microsoft disclosed in early November 2026, an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault. That intrusion was published by the Microsoft Threat Intelligence team, as part of a campaign…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
