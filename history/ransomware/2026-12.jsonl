@@ -80,3 +80,27 @@
 {"id":"8fc167d8c26eb46b","discovered":"2026-12-02T02:17:09Z","group":"vortex","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-02"}
 {"id":"a0831874af0d2060","discovered":"2026-12-02T02:16:46Z","group":"lamashtu","victim":"","sector":"Construção","country":"Tchéquia","first_seen":"2026-12-02"}
 {"id":"52f5b6a0b5aa1ec3","discovered":"2026-12-02T02:16:36Z","group":"black x","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-02"}
+{"id":"1ab839d9ff5adb6d","discovered":"2026-12-02T03:17:12Z","group":"n0n","victim":"","sector":"Construção","country":"EUA","first_seen":"2026-12-02"}
+{"id":"c66cfecd4e4707d9","discovered":"2026-12-02T03:17:12Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"7b81d9ab20bdcbac","discovered":"2026-12-02T03:17:11Z","group":"n0n","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-12-02"}
+{"id":"bb0e15dacfe0e6e4","discovered":"2026-12-02T03:17:09Z","group":"n0n","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-12-02"}
+{"id":"02cd1428cb31ceb4","discovered":"2026-12-02T03:17:08Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-02"}
+{"id":"67900fc6dc141152","discovered":"2026-12-02T03:17:07Z","group":"n0n","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-12-02"}
+{"id":"5f5f4dbd8d010a2c","discovered":"2026-12-02T03:17:06Z","group":"n0n","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-12-02"}
+{"id":"59f66e2c0f8c7fce","discovered":"2026-12-02T03:17:05Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"ec2d4a86efb280c6","discovered":"2026-12-02T03:17:04Z","group":"n0n","victim":"","sector":"Mídia","country":"Israel","first_seen":"2026-12-02"}
+{"id":"e582b2e594b62f34","discovered":"2026-12-02T03:17:03Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"2e741f75aa882d70","discovered":"2026-12-02T03:17:02Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Emirados Árabes","first_seen":"2026-12-02"}
+{"id":"4f42a714e4d4b8c7","discovered":"2026-12-02T03:17:01Z","group":"n0n","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-12-02"}
+{"id":"91e66a451a05c6cf","discovered":"2026-12-02T03:17:00Z","group":"n0n","victim":"","sector":null,"country":"EUA","first_seen":"2026-12-02"}
+{"id":"4ef2b15464eee106","discovered":"2026-12-02T03:16:59Z","group":"n0n","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-12-02"}
+{"id":"0e2782b086f222f5","discovered":"2026-12-02T03:16:58Z","group":"n0n","victim":"","sector":"Mídia","country":"França","first_seen":"2026-12-02"}
+{"id":"9b1692558f7013ff","discovered":"2026-12-02T03:16:58Z","group":"n0n","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-12-02"}
+{"id":"0b88e6e66facab72","discovered":"2026-12-02T03:16:57Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-02"}
+{"id":"62550d2fb1af162c","discovered":"2026-12-02T03:16:56Z","group":"n0n","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-02"}
+{"id":"aa00762e57af1178","discovered":"2026-12-02T03:16:55Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Dinamarca","first_seen":"2026-12-02"}
+{"id":"cc5bbbd2e1a35040","discovered":"2026-12-02T03:16:54Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Alemanha","first_seen":"2026-12-02"}
+{"id":"1dbca3bb449c9e74","discovered":"2026-12-02T03:16:53Z","group":"n0n","victim":"","sector":"Tecnologia/TI","country":"Reino Unido","first_seen":"2026-12-02"}
+{"id":"269e32b76a5f340f","discovered":"2026-12-02T03:16:52Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"350f80cc54d723f6","discovered":"2026-12-02T03:16:34Z","group":"lamashtu","victim":"","sector":"Indústria","country":null,"first_seen":"2026-12-02"}
+{"id":"0420f21a32b88dbe","discovered":"2026-12-02T03:16:34Z","group":"lamashtu","victim":"","sector":"Indústria","country":"Tailândia","first_seen":"2026-12-02"}
