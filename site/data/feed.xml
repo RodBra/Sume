@@ -5,9 +5,73 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:25:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:17:58 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>MCP Gateway: missing authorization (CVE-2026-76099)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76099</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76099</guid>
+      <pubDate>Wed, 02 Dec 2026 16:17:58 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.0) · CWE-862. MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.9.3 to before version 0.43.1, the dynamic management tools mcp-add and mcp-config-set are exposed with no authorization gate, and config supplied to them is validated only against the catalog server&amp;#39;s JSON schema — not against the values. At run time the catalog Spec.Volumes templates are…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MCP Gateway: missing authentication (CVE-2026-76092)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76092</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76092</guid>
+      <pubDate>Wed, 02 Dec 2026 16:17:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-306. MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.25.0 to before version 0.43.1, when the gateway runs in container mode, the bearer-token authentication middleware is never installed, so the HTTP MCP endpoints are served with no authentication. This issue has been patched in version 0.43.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MCP Gateway: server-side request forgery (CVE-2026-76093)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76093</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76093</guid>
+      <pubDate>Wed, 02 Dec 2026 16:17:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-918. MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.13.0 to before version 0.43.1, a server definition&amp;#39;s remote URL is dialed by the gateway with no host/range allowlist, allowing server-side requests to internal addresses. This issue has been patched in version 0.43.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MCP Gateway allows easy and secure running and deployment of MCP servers (CVE-2026-76094)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76094</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76094</guid>
+      <pubDate>Wed, 02 Dec 2026 16:17:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-347. MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.4.1 to before version 0.43.1, MCP server image signature verification is disabled by default, and even when enabled it only applies to images whose reference begins with mcp/ — any other image is pulled and executed unverified. This issue has been patched in version 0.43.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MCP Gateway: path traversal (CVE-2026-76095)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76095</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76095</guid>
+      <pubDate>Wed, 02 Dec 2026 16:17:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-22. MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.35.0 to before version 0.43.1, a server reference beginning with file:// is read from an arbitrary absolute host path with no confinement to a project/working directory. This issue has been patched in version 0.43.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MCP Gateway: missing authorization (CVE-2026-76097)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76097</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76097</guid>
+      <pubDate>Wed, 02 Dec 2026 16:17:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.7) · CWE-862. MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.25.0 to before version 0.43.1, when aggregating multiple backend servers, tool names share a flat namespace with no per-server scoping or collision check, so one server can shadow another&amp;#39;s tool name (last-writer-wins. This issue has been patched in version 0.43.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The read_pdf tool accepted URL sources with no SSRF or scheme validation (CVE-2026-75519)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-75519</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-75519</guid>
+      <pubDate>Wed, 02 Dec 2026 16:17:56 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-918. anymd is a Model Context Protocol server for reading PDF documents. Prior to version 2.4.1, the read_pdf tool accepted URL sources with no SSRF or scheme validation. The URL branch passed source.url directly to PDF.js, which could fetch internal HTTP endpoints (SSRF), follow redirects to private hosts, and read arbitrary local PDFs via file:// URLs — bypassing the path confinemen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Talking a Calendar Bot Into Leaking Sales Data — TryHackMe LLMborghini Walkthrough</title>
       <link>https://infosecwriteups.com/talking-a-calendar-bot-into-leaking-sales-data-tryhackme-llmborghini-walkthrough-ef35a564851b?source=rss----7b722bfd1b8d---4</link>
@@ -399,72 +463,6 @@
       <category>Purple team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Leonardo Bruscagini de Lima, Jorge Valverde-Rebaza, Alexandre de Barros Barreto et al.] Pre-inference defenses provide a lightweight and model-agnostic approach to mitigating prompt injection attacks in Large Language Model (LLM) applications. However, their practical reliability depends not only on detecting adversarial inputs, but also on preserving legitimate requests across heterogeneous data distributions. This…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic cryptography disclosure draws backlash after RSA panic</title>
-      <link>https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</guid>
-      <pubDate>Tue, 01 Dec 2026 17:50:15 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Exposure of sensitive information to an unauthorized actor in the apoc.vectordb (CVE-2026-135129)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135129</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135129</guid>
-      <pubDate>Tue, 01 Dec 2026 17:17:30 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-200, CWE-862, CWE-918. Exposure of sensitive information to an unauthorized actor in the apoc.vectordb. .* procedures in Neo4j APOC Extended 5.20.0 before 5.26.5 and 2026.01.0 before 2026.10.0 allows an authenticated user who is permitted to execute these procedures to cause the server to send stored vector database credentials to a host under the user&amp;#39;s control via a caller-supplied…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot</title>
-      <link>https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html</guid>
-      <pubDate>Tue, 01 Dec 2026 16:31:45 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Purple team</category>
-      <description>&lt;p&gt;AI models at Google and Anthropic independently found a critical flaw in EDK II&amp;#39;s network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Purple team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HoloViz Lumen: deserialization of untrusted data (CVE-2026-141342)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141342</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141342</guid>
-      <pubDate>Tue, 01 Dec 2026 16:18:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-502. HoloViz Lumen through 1.4.0 contains a remote code execution vulnerability that allows dashboard viewers or Lumen AI chat users to run Python code by submitting YAML parsed with yaml.Loader in lumen.config.load_yaml. Attackers can submit python/object/apply tags through the YAML editor on config.editable dashboards, view spec edits, or prompt-injected LLM output to execute code a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DLOmix 0.2.8: deserialization of untrusted data (CVE-2026-141343)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141343</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141343</guid>
-      <pubDate>Tue, 01 Dec 2026 16:18:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-502. DLOmix 0.2.8 before 0.4.1 contains an unsafe deserialization vulnerability that allows attackers to execute code by supplying malicious PyTorch model files to InferencePipeline.load. Attackers can publish a crafted model.pt in a Hugging Face Hub repository loaded via from_pretrained, triggering torch.load with weights_only=False to run code with the user&amp;#39;s privileges.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>markdownify-mcp: path traversal (CVE-2026-140424)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140424</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140424</guid>
-      <pubDate>Tue, 01 Dec 2026 16:18:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-22. markdownify-mcp before 1.2.0 contains a path traversal vulnerability in isWithinDirectory() that allows attackers to bypass MD_ALLOWED_PATHS and MD_SHARE_DIR restrictions. Attackers invoking local-file conversion tools directly or via prompt injection can target sibling directories sharing an allowed prefix to read files outside the allowlist.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Zereight gitlab-mcp 2.1.26 before 3.0.0 contains an authorization bypass vulnerability that allows restricted MCP… (CVE-2026-140426)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140426</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140426</guid>
-      <pubDate>Tue, 01 Dec 2026 16:18:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-862. Zereight gitlab-mcp 2.1.26 before 3.0.0 contains an authorization bypass vulnerability that allows restricted MCP clients to escape project allowlists via the get_ci_catalog_resource and list_ci_catalog_resources tools. Attackers can issue GraphQL queries with the server&amp;#39;s GitLab token to enumerate instance-wide CI/CD catalog resources and read other projects&amp;#39; metadata, componen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

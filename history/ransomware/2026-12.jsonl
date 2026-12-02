@@ -185,3 +185,4 @@
 {"id":"99790e70b1f9084b","discovered":"2026-12-02T14:20:48Z","group":"akira","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-02"}
 {"id":"27e5d0b76e721b60","discovered":"2026-12-02T14:20:47Z","group":"akira","victim":"","sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-02"}
 {"id":"7f397043c4aa70d7","discovered":"2026-12-02T15:18:30Z","group":"ransomhouse","victim":"","sector":"Saúde","country":"China","first_seen":"2026-12-02"}
+{"id":"36d7cc03574cd8a7","discovered":"2026-12-02T16:24:04Z","group":"whitearmor","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
