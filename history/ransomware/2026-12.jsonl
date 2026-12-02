@@ -104,3 +104,26 @@
 {"id":"269e32b76a5f340f","discovered":"2026-12-02T03:16:52Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
 {"id":"350f80cc54d723f6","discovered":"2026-12-02T03:16:34Z","group":"lamashtu","victim":"","sector":"Indústria","country":null,"first_seen":"2026-12-02"}
 {"id":"0420f21a32b88dbe","discovered":"2026-12-02T03:16:34Z","group":"lamashtu","victim":"","sector":"Indústria","country":"Tailândia","first_seen":"2026-12-02"}
+{"id":"061817d4bd07fbe0","discovered":"2026-12-02T06:48:22Z","group":"the gentlemen","victim":"","sector":"Indústria","country":"Polônia","first_seen":"2026-12-02"}
+{"id":"cf694c93f43cd640","discovered":"2026-12-02T06:36:24Z","group":"the gentlemen","victim":"","sector":"Educação","country":"EUA","first_seen":"2026-12-02"}
+{"id":"f919b8276037c78e","discovered":"2026-12-02T06:36:23Z","group":"the gentlemen","victim":"","sector":"Governo","country":"Brasil","first_seen":"2026-12-02"}
+{"id":"8cd053246f06a1f2","discovered":"2026-12-02T06:36:22Z","group":"the gentlemen","victim":"","sector":"Indústria","country":"Brasil","first_seen":"2026-12-02"}
+{"id":"c58e8eca7790e038","discovered":"2026-12-02T06:24:26Z","group":"the gentlemen","victim":"","sector":"Governo","country":"Argentina","first_seen":"2026-12-02"}
+{"id":"ee2283ed2e33245e","discovered":"2026-12-02T06:24:25Z","group":"the gentlemen","victim":"","sector":"Varejo/Consumo","country":"Espanha","first_seen":"2026-12-02"}
+{"id":"459a2cc54eab2163","discovered":"2026-12-02T06:24:24Z","group":"the gentlemen","victim":"","sector":"Hotelaria/Turismo","country":"México","first_seen":"2026-12-02"}
+{"id":"77eea1b9d1b6554f","discovered":"2026-12-02T06:24:23Z","group":"the gentlemen","victim":"","sector":"Saúde","country":"Alemanha","first_seen":"2026-12-02"}
+{"id":"2e330167e10b077a","discovered":"2026-12-02T06:24:22Z","group":"the gentlemen","victim":"","sector":"Serviços empresariais","country":"Itália","first_seen":"2026-12-02"}
+{"id":"a1e5cd6f83efe7ab","discovered":"2026-12-02T06:24:21Z","group":"the gentlemen","victim":"","sector":"Saúde","country":"Emirados Árabes","first_seen":"2026-12-02"}
+{"id":"43098c83803a7743","discovered":"2026-12-02T06:24:20Z","group":"the gentlemen","victim":"","sector":"Serviços empresariais","country":"Croácia","first_seen":"2026-12-02"}
+{"id":"b8f98da32693f383","discovered":"2026-12-02T06:24:19Z","group":"the gentlemen","victim":"","sector":"Indústria","country":"Suíça","first_seen":"2026-12-02"}
+{"id":"acf93e6265b52e5d","discovered":"2026-12-02T06:16:53Z","group":"dark project","victim":"","sector":"Governo","country":null,"first_seen":"2026-12-02"}
+{"id":"3bc00eb3cd6ecd4d","discovered":"2026-12-02T05:36:40Z","group":"the gentlemen","victim":"","sector":"Tecnologia/TI","country":"Tailândia","first_seen":"2026-12-02"}
+{"id":"5fcd0dbd13f1e85e","discovered":"2026-12-02T05:36:39Z","group":"the gentlemen","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-12-02"}
+{"id":"63e98df53b1d8335","discovered":"2026-12-02T05:36:38Z","group":"the gentlemen","victim":"","sector":"Financeiro","country":"Suíça","first_seen":"2026-12-02"}
+{"id":"9d8da086c8e7da9c","discovered":"2026-12-02T05:36:37Z","group":"the gentlemen","victim":"","sector":"Financeiro","country":"México","first_seen":"2026-12-02"}
+{"id":"33a9343954492244","discovered":"2026-12-02T05:36:36Z","group":"the gentlemen","victim":"","sector":"Varejo/Consumo","country":"Itália","first_seen":"2026-12-02"}
+{"id":"3e4a96fbedb08064","discovered":"2026-12-02T05:36:35Z","group":"the gentlemen","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-12-02"}
+{"id":"95855dc9c3152ce8","discovered":"2026-12-02T05:36:34Z","group":"the gentlemen","victim":"","sector":"Varejo/Consumo","country":"Brasil","first_seen":"2026-12-02"}
+{"id":"ff4295d02ae2c002","discovered":"2026-12-02T05:36:33Z","group":"the gentlemen","victim":"","sector":"Jurídico","country":"Grécia","first_seen":"2026-12-02"}
+{"id":"ae4a88b585a81f89","discovered":"2026-12-02T05:36:32Z","group":"the gentlemen","victim":"","sector":"Varejo/Consumo","country":"Espanha","first_seen":"2026-12-02"}
+{"id":"3a446ea1ae321551","discovered":"2026-12-02T05:17:16Z","group":"n0n","victim":"","sector":null,"country":"EUA","first_seen":"2026-12-02"}

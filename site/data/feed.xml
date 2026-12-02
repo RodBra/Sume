@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 03:16:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:30:11 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>If you can’t patch a medical device, change everything around it</title>
+      <link>https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:30:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;In this Help Net Security interview, Davy Preuveneers, Innovation Manager at KU Leuven, compares how banks and hospitals handle security. Banks add friction to protect customers from AI-written phishing, while hospitals relax controls so clinicians are never locked out of patient records. He looks back at his 2008 paper on mobile phones and diabetes care and explains why he would stop treating the phone as a trusted…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes</title>
+      <link>https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html</guid>
+      <pubDate>Wed, 02 Dec 2026 06:22:12 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Microsoft has disclosed details of a &amp;#34;rapid, adaptive intrusion&amp;#34; at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. &amp;#34;The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>IBM ContextForge MCP Gateway: server-side request forgery (CVE-2026-136657)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136657</link>
@@ -442,23 +460,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-203, CWE-205. A vulnerability was identified in SGLang up to 0.5.23. Affected is the function NGRAMWorker of the file python/sglang/srt/speculative/ngram_worker.py of the component NGRAM Speculative Decoding. Such manipulation leads to observable behavioral discrepancy. The attack can be launched remotely. The exploit is publicly available and might be used. The pull request to fix t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>claw-code versions 0.1.11 through 0.1.16 load stdio MCP server definitions from project-controlled configuration files… (CVE-2026-128115)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128115</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128115</guid>
-      <pubDate>Tue, 01 Dec 2026 07:17:15 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-829. claw-code versions 0.1.11 through 0.1.16 load stdio MCP server definitions from project-controlled configuration files and start their configured commands during startup tool discovery. A repository can therefore cause a program to execute with the privileges of a user who runs claw-code from that repository, without a workspace-trust decision.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns</title>
-      <link>https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/</guid>
-      <pubDate>Tue, 01 Dec 2026 06:56:20 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
