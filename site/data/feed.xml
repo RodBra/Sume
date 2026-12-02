@@ -5,9 +5,128 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:30:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:31:17 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments</title>
+      <link>https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:31:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday. Both GPT-6.2 Astra and GPT-6 Astra – two general-purpose large language models – solved the range in every completed run, while the older GPT-5.6 Sol failed every time. What the models did AISI’s Zero Energy cyber range simulates the netw…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Oscilar Agentic Intelligence brings AI agent detection to real-time risk decisions</title>
+      <link>https://www.helpnetsecurity.com/2026/12/02/oscilar-agentic-intelligence/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/oscilar-agentic-intelligence/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:27:54 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Oscilar has announced Agentic Intelligence, a new product family designed to support Know Your Agent (KYA), an emerging practice in financial risk management. Its first capability, available now, detects AI agents in supported web sessions, including those that do not identify themselves, and brings those signals into real-time risk decisions. Institutions determine how to respond to agent activity under their own ri…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anaconda Vulnerability Remediation tests Python security fixes in customer environments</title>
+      <link>https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/anaconda-vulnerability-remediation/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:17:37 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Anaconda has announced Anaconda Vulnerability Remediation, an on-demand, expert-backed service that helps enterprises patch and fix bespoke vulnerabilities in the Python package versions they use, including dependencies and non-Python code they contain. Combining expert human review with AI-powered automation, Anaconda delivers fixes tested against the customer’s own environment and compatibility requirements, so tea…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AWS Greenlight uses math to stop AI agents from breaking company rules</title>
+      <link>https://www.helpnetsecurity.com/2026/12/02/aws-greenlight-automated-reasoning-service/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/aws-greenlight-automated-reasoning-service/</guid>
+      <pubDate>Wed, 02 Dec 2026 11:40:30 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AWS Greenlight, an automated reasoning service available in preview, lets organizations set rules for what their AI agents can do. The service checks each tool call against approved policies and blocks calls that violate them. AWS says these controls will help companies delegate more complex work to agents. How AWS Greenlight enforces agent policies Automated reasoning uses mathematical logic to determine whether a s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Foundational Doesn&#39;t Mean Easy: The Security Questions Business Leaders Should Ask About AI</title>
+      <link>https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html</guid>
+      <pubDate>Wed, 02 Dec 2026 11:30:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Almost every time I talk with people about AI, it&amp;#39;s being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round</title>
+      <link>https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:47:13 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI agents in penetration tests keep stumbling at the same spot</title>
+      <link>https://www.helpnetsecurity.com/2026/12/02/ai-agents-penetration-testing-review/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/ai-agents-penetration-testing-review/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:46:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents that run penetration tests on their own often lose track of assets, identities, credentials, sessions, routes and authorization once an attack has to move from one stage to the next, according to a systematic review of 111 studies. The review comes from five researchers at California State University, San Bernardino, who worked through experimental studies from 2025 and 2026 drawn from IEEE Xplore, the ACM…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Top agent skill security resources — December 2026</title>
+      <link>https://adversa.ai/blog/top-agent-skill-security-resources-december-2026/</link>
+      <guid isPermaLink="true">https://adversa.ai/blog/top-agent-skill-security-resources-december-2026/</guid>
+      <pubDate>Wed, 02 Dec 2026 09:30:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;12 agent skill security resources for December 2026: TrojanPony malware in 487 repos, scanners that miss bad skills, and 1 in 40 skill runs malicious.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RedisVectorStore is vulnerable to RediSearch query injection when metadata filter expressions are built from untrusted… (CVE-2026-59361)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-59361</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-59361</guid>
+      <pubDate>Wed, 02 Dec 2026 08:17:40 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5). RedisVectorStore is vulnerable to RediSearch query injection when metadata filter expressions are built from untrusted values. RedisFilterExpressionConverter translates Spring AI filter expressions into RediSearch query clauses, but escapes only a subset of the characters that RediSearch treats as query syntax. A value that reaches a filter expression from an untrusted source can therefore…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>TikaDocumentReader in Spring AI uses Apache Tika to extract text from documents (CVE-2026-59338)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-59338</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-59338</guid>
+      <pubDate>Wed, 02 Dec 2026 08:17:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5). TikaDocumentReader in Spring AI uses Apache Tika to extract text from documents. Its default configuration disables Tika&amp;#39;s built-in content-size limit, so the extracted text of a parsed document is buffered in memory with no absolute bound. Apache Tika still aborts a parse when the extracted text is disproportionate to the size of the input, which rejects highly compressed inputs such as a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FilterExpressionTextParser, the vector store filter expression parser, is vulnerable to a denial of service when… (CVE-2026-59339)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-59339</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-59339</guid>
+      <pubDate>Wed, 02 Dec 2026 08:17:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5). FilterExpressionTextParser, the vector store filter expression parser, is vulnerable to a denial of service when parsing untrusted filter expressions. The parser is a recursive-descent ANTLR4 parser with no limit on nesting depth, and parse() only catches ParseCancellationException . A filter expression containing deeply nested parentheses drives the parser into unbounded recursion, exhaus…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CoherenceVectorStore is vulnerable to a metadata filter bypass when evaluating filter expressions against an Oracle… (CVE-2026-59344)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-59344</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-59344</guid>
+      <pubDate>Wed, 02 Dec 2026 08:17:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5). CoherenceVectorStore is vulnerable to a metadata filter bypass when evaluating filter expressions against an Oracle Coherence backend. CoherenceFilterExpressionConverter builds its underlying Coherence extractor directly from a quoted key in the Spring AI filter DSL, without validating that the key text represents a literal metadata field name. Certain key strings are interpreted by Cohere…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ExtractedTextFormatter is vulnerable to a denial of service when processing untrusted text extracted from documents (CVE-2026-59345)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-59345</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-59345</guid>
+      <pubDate>Wed, 02 Dec 2026 08:17:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5). ExtractedTextFormatter is vulnerable to a denial of service when processing untrusted text extracted from documents. trimAdjacentBlankLines() and alignToLeft() collapse runs of blank lines using regular expressions with a quantified group, and Java&amp;#39;s backtracking regex engine recurses one stack frame per repetition of that group. A specially crafted document can exploit this to exhaust the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
     <item>
       <title>If you can’t patch a medical device, change everything around it</title>
       <link>https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/</link>
@@ -345,121 +464,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;The US Cybersecurity and Infrastructure Security Agency (CISA) has joined other national cybersecurity agencies in advising organizations on how to defend themselves against attackers using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. “As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Exec…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Traefik Labs adds policy-aware failover and audit trails to AI inference grids</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/</guid>
-      <pubDate>Tue, 01 Dec 2026 13:43:57 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Traefik Labs introduced Distributed Intelligent Inference (DII), a reference architecture that governs the AI grid: the growing fleet of inference sites that agencies and enterprises build wherever they can secure power. DII gives every person and AI agent one endpoint and applies one policy to every request at every site. Traefik Labs developed it with Spectro Cloud, and it uses NVIDIA NeMo Switchyard to recommend t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Salesforce lets agencies train AI models within their own security boundaries</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/</guid>
-      <pubDate>Tue, 01 Dec 2026 13:36:50 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Salesforce has launched Missionforce Foundry, a new sovereign platform from Missionforce that enables government, national security, and regulated organizations to build mission-ready applications and autonomous agents and to train and customize their own specialized models, including secure open weight models, using their own data and under their own control. Missionforce’s approach to sovereignty means agencies and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cobalt pairs AI scanning with expert validation between scheduled pentests</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/</guid>
-      <pubDate>Tue, 01 Dec 2026 13:29:12 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Cobalt has launched Cobalt Continuous Pentest, available now in early access, with general availability planned for Q1 2027. The new offering delivers continuous offensive security testing for an organization’s most critical and frequently updated applications, with ongoing coverage between scheduled tests. It combines AI-driven scanning, validation and curation with human-led pentests, all triggered as the attack su…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI deployments</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/</guid>
-      <pubDate>Tue, 01 Dec 2026 13:20:03 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Spectro Cloud has announced PaletteAI Agent Launchpad for running and governing AI agents, including disconnected, air-gapped and sovereign environments. Agent Launchpad is available now in early preview. Agents are reaching production faster than the controls to govern them. An agent that calls tools, spends tokens and reaches into systems of record is both an identity and a budget line, and most organizations are r…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Wiz Green Agent is now generally available: Remediate risks at AI speed</title>
-      <link>https://www.wiz.io/blog/wiz-green-agent-generally-available</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/wiz-green-agent-generally-available</guid>
-      <pubDate>Tue, 01 Dec 2026 13:00:05 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;As agentic attacks compress the time to exploit, Wiz helps teams go from investigation to verified fix in minutes at their chosen level of autonomy&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures</title>
-      <link>https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</guid>
-      <pubDate>Tue, 01 Dec 2026 12:36:27 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform&amp;#39;s hosted app pages, linked to 1,559&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Joomla Extension - joomdonation.com - Exposure of AI service API key in public log file in EDocman &lt; 4.3 - The AI… (CVE-2026-136346)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136346</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136346</guid>
-      <pubDate>Tue, 01 Dec 2026 12:17:32 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-532. Joomla Extension - joomdonation.com - Exposure of AI service API key in public log file in EDocman &amp;lt; 4.3 - The AI summarizer sent the API key in the request URL and logged the full URL to a log file inside the web root, exposing the API key to unauthenticated users.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Boomi Autopilot gives AI agents a live map of enterprise data flows</title>
-      <link>https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/</guid>
-      <pubDate>Tue, 01 Dec 2026 11:15:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Boomi has announced Boomi Autopilot, which uses AI agents to build, test, deploy, monitor, and secure integrations and automations. The agents work with the expanded Boomi Data Control Plane, which governs what data automated actions can use and supports human oversight. Boomi Autopilot automatically discovers vulnerabilities such as stale credentials and forgotten connections before they become incidents, freeing te…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The times, they are a-changing: A look at evolving third-party testing in the agentic AI era</title>
-      <link>https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/</link>
-      <guid isPermaLink="true">https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/</guid>
-      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cisco Talos&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>UK ministers blame AI-assisted hackers for benefits system meltdown</title>
-      <link>https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605</link>
-      <guid isPermaLink="true">https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605</guid>
-      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Government orders three security reviews but offers no timeline for restoring online services&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CISA warns of hackers using AI tools to target federal agencies</title>
-      <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</guid>
-      <pubDate>Tue, 01 Dec 2026 10:47:28 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies&amp;#39; networks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
-      <link>https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html</guid>
-      <pubDate>Tue, 01 Dec 2026 10:23:27 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was identified in SGLang up to 0.5.23 (CVE-2026-140260)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140260</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140260</guid>
-      <pubDate>Tue, 01 Dec 2026 09:17:39 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-203, CWE-205. A vulnerability was identified in SGLang up to 0.5.23. Affected is the function NGRAMWorker of the file python/sglang/srt/speculative/ngram_worker.py of the component NGRAM Speculative Decoding. Such manipulation leads to observable behavioral discrepancy. The attack can be launched remotely. The exploit is publicly available and might be used. The pull request to fix t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
