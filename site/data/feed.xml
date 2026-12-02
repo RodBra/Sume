@@ -5,9 +5,45 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:40:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:25:16 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Talking a Calendar Bot Into Leaking Sales Data — TryHackMe LLMborghini Walkthrough</title>
+      <link>https://infosecwriteups.com/talking-a-calendar-bot-into-leaking-sales-data-tryhackme-llmborghini-walkthrough-ef35a564851b?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/talking-a-calendar-bot-into-leaking-sales-data-tryhackme-llmborghini-walkthrough-ef35a564851b?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Wed, 02 Dec 2026 15:25:16 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;How one sentence of social engineering got an AI calendar assistant to leak confidential sales data Continue reading on InfoSec Write-ups »&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tally Ira’s :- Hardcoded Production Secrets</title>
+      <link>https://infosecwriteups.com/tally-iras-hardcoded-production-secrets-a64721f81c81?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/tally-iras-hardcoded-production-secrets-a64721f81c81?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Wed, 02 Dec 2026 15:20:26 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;How I pulled every production API key out of com.tally.heytally (TallyIra.apk) in seconds — and why this single finding cascades into every other vulnerability in this series. Disclaimer This is a responsible, coordinated disclosure write-up. All credentials are reproduced verbatim exactly as extracted from the shipped APK. Verification was limited to liveness checks and test/simulated payloads — no customer data was…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems</title>
+      <link>https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/</link>
+      <guid isPermaLink="true">https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:42 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Unit 42&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Artex Flaw Turns Websites into Platforms for Attacker Commands</title>
+      <link>https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands</link>
+      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands</guid>
+      <pubDate>Wed, 02 Dec 2026 14:46:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</title>
       <link>https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/</link>
@@ -429,44 +465,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-862. Zereight gitlab-mcp 2.1.26 before 3.0.0 contains an authorization bypass vulnerability that allows restricted MCP clients to escape project allowlists via the get_ci_catalog_resource and list_ci_catalog_resources tools. Attackers can issue GraphQL queries with the server&amp;#39;s GitLab token to enumerate instance-wide CI/CD catalog resources and read other projects&amp;#39; metadata, componen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers&#39; API Keys</title>
-      <link>https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html</guid>
-      <pubDate>Tue, 01 Dec 2026 15:40:23 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent&amp;#39;s reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>When publishing a post or its comments, Postiz sent the message to the channel id stored in the post&#39;s settings and… (CVE-2026-141287)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141287</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141287</guid>
-      <pubDate>Tue, 01 Dec 2026 15:18:10 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.0) · CWE-639. A Discord channel in Postiz is a Discord server that the organization added the instance&amp;#39;s bot to. When publishing a post or its comments, Postiz sent the message to the channel id stored in the post&amp;#39;s settings and signed the request with the one bot token the instance uses for every organization. It did not check that the channel belongs to the server the organization connected…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Postiz checked an organization&#39;s remaining AI image credits separately from recording their use (CVE-2026-141297)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141297</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141297</guid>
-      <pubDate>Tue, 01 Dec 2026 15:18:10 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 3.1) · CWE-367. Postiz checked an organization&amp;#39;s remaining AI image credits separately from recording their use. Overlapping image generation requests could be approved against the same remaining balance, allowing generation beyond the monthly allowance. The issue affects usage within the caller&amp;#39;s own organization. In the reported test, 38 image generations succeeded on a plan with a monthly al…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ARTEX 0.4.0: missing authentication (CVE-2026-140422)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140422</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140422</guid>
-      <pubDate>Tue, 01 Dec 2026 15:18:09 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-306. ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the first-run /api/auth/init endpoint without a setup token. Attackers can set the admin password on uninitialized instances exposed on port 8787 to control tasks, findings, uploaded files, stored LLM API keys, and task cre…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
