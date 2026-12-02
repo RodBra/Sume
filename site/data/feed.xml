@@ -17,6 +17,14 @@
       <description>&lt;p&gt;Security safeguards were disabled for the test, but the models are evolving fast&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Threat actors use AI-assisted framework to target Linux systems</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/</guid>
+      <pubDate>Tue, 01 Dec 2026 22:34:57 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Black October and This Moment in Cybersecurity</title>
       <link>https://unit42.paloaltonetworks.com/black-october/</link>
       <guid isPermaLink="true">https://unit42.paloaltonetworks.com/black-october/</guid>
@@ -450,16 +458,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;A breach of Canada&amp;#39;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country&amp;#39;s foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, BleepingComputer, The Register (segurança), Help Net Security&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ZDI-26-1166: Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability</title>
-      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1166/</link>
-      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1166/</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.3. The following CVEs are assigned: CVE-2026-114849.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

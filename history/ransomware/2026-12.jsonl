@@ -42,3 +42,29 @@
 {"id":"724a1ca5589baa08","discovered":"2026-12-01T23:22:26Z","group":"vortex","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
 {"id":"0df2968d14cb8092","discovered":"2026-12-01T23:22:25Z","group":"vortex","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
 {"id":"6c2fd983f16c9441","discovered":"2026-12-01T23:22:03Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
+{"id":"71ba6e6a2da22c1d","discovered":"2026-12-02T00:17:49Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"c4fbc9b5cdec0455","discovered":"2026-12-02T00:17:48Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"3fd7a2e60d54a8c9","discovered":"2026-12-02T00:17:47Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"fc0086b3d80af0ef","discovered":"2026-12-02T00:17:46Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"0a479aa206001eb1","discovered":"2026-12-02T00:17:45Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"206085771547c711","discovered":"2026-12-02T00:17:44Z","group":"n0n","victim":"","sector":"Mídia","country":"Reino Unido","first_seen":"2026-12-02"}
+{"id":"c8a7c5956cf544ca","discovered":"2026-12-02T00:17:43Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Holanda","first_seen":"2026-12-02"}
+{"id":"2fb1531e5b189e87","discovered":"2026-12-02T00:17:42Z","group":"n0n","victim":"","sector":"Indústria","country":"Austrália","first_seen":"2026-12-02"}
+{"id":"ddd194b8adddc78a","discovered":"2026-12-02T00:17:42Z","group":"n0n","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-12-02"}
+{"id":"3b8b61b4e4f2e84e","discovered":"2026-12-02T00:17:41Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"5ac74c427b0f2c6b","discovered":"2026-12-02T00:17:40Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"f338aecb1e3854c2","discovered":"2026-12-02T00:17:39Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Bélgica","first_seen":"2026-12-02"}
+{"id":"41c19a22e00ecd18","discovered":"2026-12-02T00:17:38Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"1695580c9fdcc962","discovered":"2026-12-02T00:17:37Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"24d203d1a55a9aa0","discovered":"2026-12-02T00:17:36Z","group":"n0n","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-12-02"}
+{"id":"00624e8727bd75db","discovered":"2026-12-02T00:17:35Z","group":"n0n","victim":"","sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-02"}
+{"id":"a46966b4aa5e2c78","discovered":"2026-12-02T00:17:34Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"7e1754668594ab49","discovered":"2026-12-02T00:17:33Z","group":"n0n","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-12-02"}
+{"id":"81497286c768cdbc","discovered":"2026-12-02T00:17:32Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-02"}
+{"id":"6630a685aa4994f5","discovered":"2026-12-02T00:17:31Z","group":"n0n","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"81c2a35b71c41c24","discovered":"2026-12-02T00:17:30Z","group":"n0n","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-12-02"}
+{"id":"6525429d391fb98f","discovered":"2026-12-02T00:17:30Z","group":"n0n","victim":"","sector":"Hotelaria/Turismo","country":"EUA","first_seen":"2026-12-02"}
+{"id":"5ac1fbb30a01d251","discovered":"2026-12-02T00:17:29Z","group":"n0n","victim":"","sector":"Serviços empresariais","country":"Canadá","first_seen":"2026-12-02"}
+{"id":"fb76772a9a10bf32","discovered":"2026-12-02T00:17:28Z","group":"n0n","victim":"","sector":null,"country":"EUA","first_seen":"2026-12-02"}
+{"id":"426853d22531a835","discovered":"2026-12-02T00:17:27Z","group":"n0n","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-12-02"}
+{"id":"df3e667a8ba453af","discovered":"2026-12-02T00:17:05Z","group":"inc ransom","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-12-02"}
