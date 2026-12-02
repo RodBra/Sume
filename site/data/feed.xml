@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:18:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:23:33 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms</title>
+      <link>https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012</guid>
+      <pubDate>Wed, 02 Dec 2026 20:23:33 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>KiCad MCP Pro: path traversal (CVE-2026-141546)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141546</link>
@@ -467,15 +477,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Anaconda has announced Anaconda Vulnerability Remediation, an on-demand, expert-backed service that helps enterprises patch and fix bespoke vulnerabilities in the Python package versions they use, including dependencies and non-Python code they contain. Combining expert human review with AI-powered automation, Anaconda delivers fixes tested against the customer’s own environment and compatibility requirements, so tea…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AWS Greenlight uses math to stop AI agents from breaking company rules</title>
-      <link>https://www.helpnetsecurity.com/2026/12/02/aws-greenlight-automated-reasoning-service/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/02/aws-greenlight-automated-reasoning-service/</guid>
-      <pubDate>Wed, 02 Dec 2026 11:40:30 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AWS Greenlight, an automated reasoning service available in preview, lets organizations set rules for what their AI agents can do. The service checks each tool call against approved policies and blocks calls that violate them. AWS says these controls will help companies delegate more complex work to agents. How AWS Greenlight enforces agent policies Automated reasoning uses mathematical logic to determine whether a s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
