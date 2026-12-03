@@ -5,9 +5,26 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:18:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:17:58 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A vulnerability was detected in mage-ai Mage AI up to 0.9.81 (CVE-2026-142690)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142690</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142690</guid>
+      <pubDate>Thu, 03 Dec 2026 06:17:58 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-22. A vulnerability was detected in mage-ai Mage AI up to 0.9.81. The impacted element is the function create of the file mage_ai/api/resources/ProjectResource.py of the component Project Creation API. The manipulation of the argument repo_path results in path traversal. The attack may be launched remotely. The exploit is now public and may be used. The vendor was contacted early abo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>30 years of change. One credential still leads</title>
+      <link>https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:32 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;CISSP was created in 1994. Since then, the industry has lived through Y2K, the dot-com crash, the rise of cloud computing, ransomware and now AI. Through all of it, CISSP has endured, and so have the professionals who hold it. CISSP (Certified Information Systems Security Professional) from ISC2 is widely regarded as the gold standard in cybersecurity. It is far more than a few letters to add after your name on a res…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>QuantumCloud AI ChatBot - WPBot 9.2 before 9.4 contains a stored cross-site scripting vulnerability in… (CVE-2026-142784)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142784</link>
@@ -460,26 +477,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-306. CyberPanel 2.4.2 before 3.0.12 contains a missing authentication vulnerability in the AI Scanner live-progress endpoint that allows unauthenticated attackers to read scan status data. Attackers can request /api/ai-scanner/scan/ /live-progress with a known or guessed scan identifier to read scan phase, progress, scanned file paths, threat counts, and confirm scan existence.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>eole: code injection (CVE-2026-142491)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142491</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142491</guid>
-      <pubDate>Wed, 02 Dec 2026 18:19:01 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-95. eole through 0.6.8 contains an eval injection vulnerability in pydantic configuration validators that allows attackers to execute Python code by supplying a crafted model directory. Attackers can distribute a model or Hugging Face repository whose config.json contains malicious strings in fields like model.embeddings, executing code as the user loading the model.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Joinly 0.3.2: unsafe reflection (CVE-2026-142487)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142487</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142487</guid>
-      <pubDate>Wed, 02 Dec 2026 18:19:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-470. Joinly 0.3.2 before 0.5.4 contains an unsafe reflection vulnerability in the MCP server that allows unauthenticated network clients to execute code via the joinly-settings HTTP header. Attackers can supply dotted module.class paths such as subprocess.Popen with chosen *_args, which _resolve() imports and instantiates to run commands on the host.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

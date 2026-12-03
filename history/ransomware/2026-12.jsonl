@@ -200,3 +200,5 @@
 {"id":"e97ec2182e29d439","discovered":"2026-12-02T23:17:17Z","group":"inception","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-03"}
 {"id":"27c8ba8f1a5cdc83","discovered":"2026-12-02T23:17:16Z","group":"inception","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-03"}
 {"id":"72ac869b6592ba92","discovered":"2026-12-03T02:59:00Z","group":"emperador","victim":"","sector":"Logística","country":null,"first_seen":"2026-12-03"}
+{"id":"1721ed0bd6688527","discovered":"2026-12-03T06:17:23Z","group":"inc ransom","victim":"","sector":"Mídia","country":null,"first_seen":"2026-12-03"}
+{"id":"6ec8d825a7704143","discovered":"2026-12-03T06:17:15Z","group":"aoqin leaks","victim":"","sector":"Financeiro","country":"Canadá","first_seen":"2026-12-03"}
