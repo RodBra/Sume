@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:17:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:29:53 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Cycode pairs AI pentesting with automated fixes for app and API flaws</title>
+      <link>https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:29:53 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Cycode has announced its Offensive Security module, headlined by Cycode Red, its new agentic pentesting capability. Built within the Cycode Complete Platform that provides enterprises a path towards a zero-defect model through find, prioritize, prove, and fix, Cycode’s Offensive Security adds an emphasis on its Prove pillar with agentic and deterministic capabilities. Cycode Offensive Security proves what attackers c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A vulnerability was detected in mage-ai Mage AI up to 0.9.81 (CVE-2026-142690)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142690</link>
@@ -327,7 +336,7 @@
       <guid isPermaLink="true">https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095</guid>
       <pubDate>Wed, 02 Dec 2026 21:59:00 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;AI-assisted cryptanalysis adds another reason to worry&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+      <description>&lt;p&gt;AI-assisted cryptanalysis adds another reason to worry&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server… (CVE-2026-142134)</title>
@@ -467,16 +476,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.1) · CWE-306, CWE-350, CWE-352, CWE-1327. CKAN MCP Server is a tool for querying CKAN open data portals. Prior to version 0.4.109, the Express-based HTTP transport exposes an MCP endpoint that does not validate the Origin or Host header of incoming requests. This violates the single mandatory security requirement the MCP specification places on HTTP transports (Basic/Transports, &amp;#34;Security War…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CyberPanel 2.4.2: missing authentication (CVE-2026-142507)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142507</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142507</guid>
-      <pubDate>Wed, 02 Dec 2026 18:19:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-306. CyberPanel 2.4.2 before 3.0.12 contains a missing authentication vulnerability in the AI Scanner live-progress endpoint that allows unauthenticated attackers to read scan status data. Attackers can request /api/ai-scanner/scan/ /live-progress with a known or guessed scan identifier to read scan phase, progress, scanned file paths, threat counts, and confirm scan existence.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
