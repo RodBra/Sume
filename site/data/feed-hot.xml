@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:06:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:03:16 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>GitHub scans the code your pull request never touched</title>
+      <link>https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/</guid>
+      <pubDate>Thu, 03 Dec 2026 11:03:16 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;GitHub outlined how developers can check code for vulnerabilities as they write it, review pull requests before merging, and scan existing code. The company said it detected more than 200 million vulnerabilities from January through October 2026, citing internal data. In an ArmorCode survey of 200 senior security and technology leaders, 40% chose the volume of AI-generated code awaiting human review as their top soft…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Autonomous AI attack targeted Perplexity to steal cloud credentials</title>
       <link>https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</link>
@@ -452,15 +460,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a campaign in which an emerging agentic penetration testing platform called AntiFox has been used to steal Amazon Web Services (AWS) credentials and pivot laterally into compromised environments. &amp;#34;In several recently observed intrusions, Alibaba Cloud systems hosting AntiFox interfaces were associated with confirmed malicious actions against&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Over 35,000 Grok-Built Apps Exposed Online, Some Leaking Confidential Data and Passwords</title>
-      <link>https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html</guid>
-      <pubDate>Wed, 11 Nov 2026 12:19:40 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Of the 37,571 Grok-built apps that security company Claroc found online, 35,578 were open to anyone without a sign-in, the researchers said yesterday. They included 24 apps built by staff at the social network X and at SpaceXSI, the company that makes the Grok AI assistant. Most of the open apps were games, landing pages, and calculators, but about 1 in 10 contained internal business or&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
