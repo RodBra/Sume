@@ -242,3 +242,6 @@
 {"id":"96485fdf6237dc03","discovered":"2026-12-03T21:17:09Z","group":"qilin","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-12-03"}
 {"id":"1dafeb4f23affe23","discovered":"2026-12-03T21:16:49Z","group":"lamashtu","victim":"","sector":"Logística","country":"Alemanha","first_seen":"2026-12-03"}
 {"id":"9f3dca9fdbf20207","discovered":"2026-12-03T21:16:48Z","group":"lamashtu","victim":"","sector":"Varejo/Consumo","country":"Tailândia","first_seen":"2026-12-03"}
+{"id":"15f846e0a67dc63f","discovered":"2026-12-03T20:50:00Z","group":"emperador","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-12-03"}
+{"id":"7bab90254f66fe54","discovered":"2026-12-03T19:55:00Z","group":"emperador","victim":"","sector":"Logística","country":null,"first_seen":"2026-12-03"}
+{"id":"c5da23dd29afd45b","discovered":"2026-12-03T19:16:00Z","group":"emperador","victim":"","sector":"Logística","country":null,"first_seen":"2026-12-03"}
