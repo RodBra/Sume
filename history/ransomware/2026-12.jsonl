@@ -238,3 +238,4 @@
 {"id":"fe87ad086146d1bd","discovered":"2026-12-03T18:16:35Z","group":"payoutsking","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
 {"id":"571d944bd33fbb5c","discovered":"2026-12-03T19:21:10Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
 {"id":"0da4a52146941761","discovered":"2026-12-03T19:21:08Z","group":"interlock","victim":"","sector":"Indústria","country":null,"first_seen":"2026-12-03"}
+{"id":"0b68f8612511a0de","discovered":"2026-12-03T20:21:57Z","group":"lamashtu","victim":"","sector":"Tecnologia/TI","country":"Tailândia","first_seen":"2026-12-03"}
