@@ -199,3 +199,4 @@
 {"id":"a02277e4ff9d2dba","discovered":"2026-12-02T23:17:18Z","group":"inception","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-12-03"}
 {"id":"e97ec2182e29d439","discovered":"2026-12-02T23:17:17Z","group":"inception","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-03"}
 {"id":"27c8ba8f1a5cdc83","discovered":"2026-12-02T23:17:16Z","group":"inception","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-03"}
+{"id":"72ac869b6592ba92","discovered":"2026-12-03T02:59:00Z","group":"emperador","victim":"","sector":"Logística","country":null,"first_seen":"2026-12-03"}
