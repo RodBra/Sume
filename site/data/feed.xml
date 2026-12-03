@@ -5,9 +5,40 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:19:14 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Wise Chat with AI before 3.4.5 contains an unauthenticated stored cross-site scripting vulnerability that allows… (CVE-2026-143967)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143967</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-143967</guid>
+      <pubDate>Thu, 03 Dec 2026 14:19:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-79. Wise Chat with AI before 3.4.5 contains an unauthenticated stored cross-site scripting vulnerability that allows anonymous visitors to inject scripts via unvalidated attachment shortcode src values. Attackers can post messages through the wise_chat_message_endpoint AJAX action with javascript: URIs, executing JavaScript in the site&amp;#39;s origin when participants, including administra…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nik Voice Ticketing AI: unrestricted file upload (CVE-2026-143966)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143966</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-143966</guid>
+      <pubDate>Thu, 03 Dec 2026 14:19:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-434. Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability that allows unauthenticated attackers to upload PHP files via the /nikvotia/v1/submit REST route. Attackers can send a PHP file as the &amp;#39;audio&amp;#39; parameter with an audio Content-Type, bypassing disabled type checks, then request it from wp-content/uploads to execute code as the web server user.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A costly disconnect between marketed vulnerability disclosures and practical reality</title>
+      <link>https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>Infra: RCE</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions. Key takeaways Headline attention isn’t a measure of exploitability. The recent 2Shell disclosures (PHP, Brotli, nginx, Ruby) were marketed as the next Log…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
       <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
@@ -446,32 +477,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-862, CWE-863. A vulnerability was detected in n8n-io n8n up to 2.50.5. This issue affects the function handleAction of the file packages/cli/src/modules/agents/integrations/agent-chat-hitl-resume-handler.ts of the component Agent Handler. Performing a manipulation results in missing authorization. The attack may be initiated remotely. The exploit is now public and may be used. The ve…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A flaw has been found in n8n-io n8n up to 2.50.5 (CVE-2026-142025)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142025</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142025</guid>
-      <pubDate>Wed, 02 Dec 2026 19:18:01 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-362, CWE-367. A flaw has been found in n8n-io n8n up to 2.50.5. Impacted is the function publish of the file packages/cli/src/workflows/publication/workflow-publication-applier.ts of the component Webhook. Executing a manipulation can lead to time-of-check time-of-use. The attack may be launched remotely. The exploit has been published and may be used. The vendor was contacted early…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How do you build securely when AI is writing more of the code?</title>
-      <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
-      <guid isPermaLink="true">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</guid>
-      <pubDate>Wed, 02 Dec 2026 18:30:34 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Security Lab&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CKAN MCP Server: server-side request forgery (CVE-2026-92146)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-92146</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-92146</guid>
-      <pubDate>Wed, 02 Dec 2026 18:19:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-918. CKAN MCP Server is a tool for querying CKAN open data portals. Prior to version 0.4.119, there is one missing normalization-and-classification pass in isBlockedIp. The affected ranges (64:ff9b::/96, 64:ff9b:1::/48, 2002::/16, ::/96) are not independently fixable — they are the same gap seen from different prefixes, and any patch that classifies a parsed address correctly closes…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

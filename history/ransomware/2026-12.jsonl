@@ -223,3 +223,4 @@
 {"id":"f370c5d8a1f120ba","discovered":"2026-12-03T13:16:35Z","group":"akira","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-03"}
 {"id":"2f5b4cfbcb1e754a","discovered":"2026-12-03T13:16:34Z","group":"akira","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-03"}
 {"id":"df9884943272044b","discovered":"2026-12-03T13:16:33Z","group":"akira","victim":"","sector":"Indústria","country":"Canadá","first_seen":"2026-12-03"}
+{"id":"86583f5c6c82b004","discovered":"2026-12-03T14:17:15Z","group":"soul","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-12-03"}

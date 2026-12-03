@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:03:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:30:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
+      <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</guid>
+      <pubDate>Thu, 03 Dec 2026 13:30:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
     <item>
       <title>GitHub scans the code your pull request never touched</title>
       <link>https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/</link>
@@ -450,16 +460,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;When hand-typed commands failed to breach a US retailer, the attacker turned to AI-generated scripts, achieving lateral movement in minutes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AntiFox AI Pentesting Platform Linked to Attacks That Accessed AWS Production Secrets</title>
-      <link>https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html</guid>
-      <pubDate>Wed, 11 Nov 2026 15:34:27 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a campaign in which an emerging agentic penetration testing platform called AntiFox has been used to steal Amazon Web Services (AWS) credentials and pivot laterally into compromised environments. &amp;#34;In several recently observed intrusions, Alibaba Cloud systems hosting AntiFox interfaces were associated with confirmed malicious actions against&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
