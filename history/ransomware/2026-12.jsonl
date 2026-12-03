@@ -194,3 +194,8 @@
 {"id":"285a7b435f6b0f28","discovered":"2026-12-02T19:21:29Z","group":"qilin","victim":"","sector":"Jurídico","country":null,"first_seen":"2026-12-02"}
 {"id":"8a5f34c9eb7903bc","discovered":"2026-12-02T20:17:15Z","group":"payoutsking","victim":"","sector":null,"country":null,"first_seen":"2026-12-02"}
 {"id":"303204882bc9f666","discovered":"2026-12-02T21:22:17Z","group":"qilin","victim":"","sector":"Construção","country":null,"first_seen":"2026-12-02"}
+{"id":"87fad4e9b266807d","discovered":"2026-12-02T23:17:20Z","group":"inception","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-03"}
+{"id":"dce3606d3f2dedb3","discovered":"2026-12-02T23:17:19Z","group":"inception","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-12-03"}
+{"id":"a02277e4ff9d2dba","discovered":"2026-12-02T23:17:18Z","group":"inception","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-12-03"}
+{"id":"e97ec2182e29d439","discovered":"2026-12-02T23:17:17Z","group":"inception","victim":"","sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-03"}
+{"id":"27c8ba8f1a5cdc83","discovered":"2026-12-02T23:17:16Z","group":"inception","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-03"}
