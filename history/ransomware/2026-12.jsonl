@@ -227,3 +227,7 @@
 {"id":"607ca7df571e71a5","discovered":"2026-12-03T15:17:11Z","group":"qilin","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-12-03"}
 {"id":"eae0d74ac1aed526","discovered":"2026-12-03T15:16:42Z","group":"byod","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-03"}
 {"id":"687fdd43c772e831","discovered":"2026-12-03T15:16:41Z","group":"bravox","victim":"","sector":"Educação","country":null,"first_seen":"2026-12-03"}
+{"id":"94581d538eac8dfd","discovered":"2026-12-03T16:21:52Z","group":"inc ransom","victim":"","sector":"Energia/Utilities","country":null,"first_seen":"2026-12-03"}
+{"id":"426ef55b80189886","discovered":"2026-12-03T16:21:50Z","group":"everest","victim":"","sector":null,"country":"Colômbia","first_seen":"2026-12-03"}
+{"id":"74cc6bf679003143","discovered":"2026-12-03T16:21:49Z","group":"everest","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
+{"id":"ecf56b7aed1d67a4","discovered":"2026-12-03T16:21:48Z","group":"everest","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
