@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:39:06 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>American Bar Association battles AI-powered cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/</guid>
+      <pubDate>Thu, 03 Dec 2026 21:39:06 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Good Chocolate</title>
       <link>https://blog.talosintelligence.com/the-good-chocolate/</link>
@@ -465,15 +473,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-427. Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server (aws-healthomics-mcp-server) before 0.1.10 might allow an actor who supplies a crafted workflow bundle to run arbitrary code. To remediate this issue, users should upgrade to version 0.1.10 or later.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Autonomous AI attack targeted Perplexity to steal cloud credentials</title>
-      <link>https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</guid>
-      <pubDate>Wed, 02 Dec 2026 21:06:22 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security, The Hacker News&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

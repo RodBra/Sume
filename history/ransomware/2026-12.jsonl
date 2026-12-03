@@ -239,3 +239,6 @@
 {"id":"571d944bd33fbb5c","discovered":"2026-12-03T19:21:10Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
 {"id":"0da4a52146941761","discovered":"2026-12-03T19:21:08Z","group":"interlock","victim":"","sector":"Indústria","country":null,"first_seen":"2026-12-03"}
 {"id":"0b68f8612511a0de","discovered":"2026-12-03T20:21:57Z","group":"lamashtu","victim":"","sector":"Tecnologia/TI","country":"Tailândia","first_seen":"2026-12-03"}
+{"id":"96485fdf6237dc03","discovered":"2026-12-03T21:17:09Z","group":"qilin","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-12-03"}
+{"id":"1dafeb4f23affe23","discovered":"2026-12-03T21:16:49Z","group":"lamashtu","victim":"","sector":"Logística","country":"Alemanha","first_seen":"2026-12-03"}
+{"id":"9f3dca9fdbf20207","discovered":"2026-12-03T21:16:48Z","group":"lamashtu","victim":"","sector":"Varejo/Consumo","country":"Tailândia","first_seen":"2026-12-03"}
