@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:04:49 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
+      <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</guid>
+      <pubDate>Thu, 03 Dec 2026 17:04:49 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes</title>
       <link>https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115</link>
@@ -466,16 +475,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms</title>
-      <link>https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012</guid>
-      <pubDate>Wed, 02 Dec 2026 20:23:33 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:30:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes</title>
+      <link>https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115</guid>
+      <pubDate>Thu, 03 Dec 2026 16:30:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
       <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
@@ -451,15 +460,6 @@
       <pubDate>Thu, 12 Nov 2026 11:08:52 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;The attackers accessed chat transcripts for fewer than 1% of Notion workspaces. Most transcripts were unattributable. The post Notion Customer Data Compromised in Fireworks AI Hack appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Inside an AI Attack Against a US Retailer</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer</guid>
-      <pubDate>Thu, 12 Nov 2026 11:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;When hand-typed commands failed to breach a US retailer, the attacker turned to AI-generated scripts, achieving lateral movement in minutes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
