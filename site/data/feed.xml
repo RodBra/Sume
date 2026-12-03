@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:04:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The Good Chocolate</title>
+      <link>https://blog.talosintelligence.com/the-good-chocolate/</link>
+      <guid isPermaLink="true">https://blog.talosintelligence.com/the-good-chocolate/</guid>
+      <pubDate>Thu, 03 Dec 2026 19:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Who can resist skipping straight to the &amp;#34;Good Chocolate&amp;#34; in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cisco Talos&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
       <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
@@ -465,16 +474,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security, The Hacker News&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP</title>
-      <link>https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp</link>
-      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp</guid>
-      <pubDate>Wed, 02 Dec 2026 20:53:15 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

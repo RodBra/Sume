@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:04:49 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
+      <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</guid>
+      <pubDate>Thu, 03 Dec 2026 17:04:49 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes</title>
       <link>https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115</link>
@@ -452,14 +461,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Cybersecurity researchers have found that lookalike domains masquerading as artificial intelligence (AI) tools are being used to serve ClickFix-style lures, browser-hijacking malware, and a set of extensions that hijack user searches. This delivery pattern has been codenamed TypoPrompting by Island. &amp;#34;AI-app lookalikes that turn an attempt to reach a familiar tool into a prompt to verify,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Notion Customer Data Compromised in Fireworks AI Hack</title>
-      <link>https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/</guid>
-      <pubDate>Thu, 12 Nov 2026 11:08:52 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The attackers accessed chat transcripts for fewer than 1% of Notion workspaces. Most transcripts were unattributable. The post Notion Customer Data Compromised in Fireworks AI Hack appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

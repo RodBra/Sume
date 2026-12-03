@@ -231,3 +231,8 @@
 {"id":"426ef55b80189886","discovered":"2026-12-03T16:21:50Z","group":"everest","victim":"","sector":null,"country":"Colômbia","first_seen":"2026-12-03"}
 {"id":"74cc6bf679003143","discovered":"2026-12-03T16:21:49Z","group":"everest","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
 {"id":"ecf56b7aed1d67a4","discovered":"2026-12-03T16:21:48Z","group":"everest","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
+{"id":"f8ecebfd17669fdf","discovered":"2026-12-03T18:16:42Z","group":"vexy","victim":"","sector":"Tecnologia/TI","country":"Índia","first_seen":"2026-12-03"}
+{"id":"93da18cbf26157c6","discovered":"2026-12-03T18:16:41Z","group":"vexy","victim":"","sector":"Saúde","country":"Brasil","first_seen":"2026-12-03"}
+{"id":"628eb15533b4fe22","discovered":"2026-12-03T18:16:40Z","group":"takahashi","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
+{"id":"63928247e2f5b3d8","discovered":"2026-12-03T18:16:36Z","group":"qilin","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-03"}
+{"id":"fe87ad086146d1bd","discovered":"2026-12-03T18:16:35Z","group":"payoutsking","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
