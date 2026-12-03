@@ -5,9 +5,26 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:17:33 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A flaw was found in MLflow where credential-redaction regular expressions used when handling skill registration errors… (CVE-2026-143823)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143823</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-143823</guid>
+      <pubDate>Thu, 03 Dec 2026 11:17:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-1333. A flaw was found in MLflow where credential-redaction regular expressions used when handling skill registration errors could exhibit catastrophic backtracking (CWE-1333). A user with permission to register skills could submit crafted input via skill registration, bulk registration, or archive upload such that redaction of error text consumes excessive CPU on the MLflow tracking…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GitHub scans the code your pull request never touched</title>
+      <link>https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/</guid>
+      <pubDate>Thu, 03 Dec 2026 11:03:16 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;GitHub outlined how developers can check code for vulnerabilities as they write it, review pull requests before merging, and scan existing code. The company said it detected more than 200 million vulnerabilities from January through October 2026, citing internal data. In an ArmorCode survey of 200 senior security and technology leaders, 40% chose the volume of AI-generated code awaiting human review as their top soft…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain</title>
       <link>https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/</link>
@@ -455,25 +472,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-350, CWE-441, CWE-918. CKAN MCP Server is a tool for querying CKAN open data portals. Prior to version 0.4.110, the sparql_query tool does not use the proper request path. querySparqlEndpoint uses the global fetch() and guards it with a single up-front check, assertHostnameResolvesSafe(url.hostname). As a result, a caller-supplied endpoint_url can be used to reach internal-only servic…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CKAN MCP Server: information exposure (CVE-2026-76812)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76812</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76812</guid>
-      <pubDate>Wed, 02 Dec 2026 18:19:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-200, CWE-306, CWE-918. CKAN MCP Server is a tool for querying CKAN open data portals. Prior to version 0.4.110, on the project&amp;#39;s shipped HTTP deployment, an unauthenticated remote attacker can make the server issue requests to internal-only addresses and read the responses. Pointing the sparql_query tool at an attacker-controlled endpoint that redirects to the cloud instance-metada…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CKAN MCP Server: uncontrolled resource consumption (CVE-2026-76813)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76813</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-76813</guid>
-      <pubDate>Wed, 02 Dec 2026 18:19:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-400, CWE-409, CWE-770. CKAN MCP Server is a tool for querying CKAN open data portals. Prior to version 0.4.111, makeCkanRequest fetches upstream responses into memory with no size limit and then decompresses them synchronously with no output-size limit. A server_url/endpoint_url (caller-controlled, or reached via a redirect from any portal) that returns an oversized or highly-compress…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

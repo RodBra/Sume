@@ -206,3 +206,6 @@
 {"id":"ab5eccec4aa6fb51","discovered":"2026-12-03T08:24:23Z","group":"the gentlemen","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
 {"id":"3e6adf71e2762860","discovered":"2026-12-03T10:17:48Z","group":"pear","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
 {"id":"68e81490b501c993","discovered":"2026-12-03T10:17:47Z","group":"pear","victim":"","sector":"Saúde","country":"EUA","first_seen":"2026-12-03"}
+{"id":"c60241d26fc0f29c","discovered":"2026-12-03T11:22:42Z","group":"qilin","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-12-03"}
+{"id":"e91dfa181ecdc8bf","discovered":"2026-12-03T11:22:41Z","group":"qilin","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-03"}
+{"id":"72aba7cfa7d0119a","discovered":"2026-12-03T11:22:17Z","group":"eclipse","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-12-03"}
