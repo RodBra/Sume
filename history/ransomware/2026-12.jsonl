@@ -209,3 +209,17 @@
 {"id":"c60241d26fc0f29c","discovered":"2026-12-03T11:22:42Z","group":"qilin","victim":"","sector":"Serviços empresariais","country":null,"first_seen":"2026-12-03"}
 {"id":"e91dfa181ecdc8bf","discovered":"2026-12-03T11:22:41Z","group":"qilin","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-03"}
 {"id":"72aba7cfa7d0119a","discovered":"2026-12-03T11:22:17Z","group":"eclipse","victim":"","sector":"Indústria","country":"EUA","first_seen":"2026-12-03"}
+{"id":"f3818619ec6da32d","discovered":"2026-12-03T13:17:14Z","group":"qilin","victim":"","sector":"Energia/Utilities","country":null,"first_seen":"2026-12-03"}
+{"id":"dd062fbac68cbd22","discovered":"2026-12-03T13:17:14Z","group":"qilin","victim":"","sector":"Construção","country":null,"first_seen":"2026-12-03"}
+{"id":"0fa28e8c6184e0a5","discovered":"2026-12-03T13:16:45Z","group":"booba team","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-03"}
+{"id":"186c5e819f673404","discovered":"2026-12-03T13:16:44Z","group":"booba team","victim":"","sector":"Educação","country":null,"first_seen":"2026-12-03"}
+{"id":"f03a100b8afcc7b3","discovered":"2026-12-03T13:16:43Z","group":"booba team","victim":"","sector":"Governo","country":null,"first_seen":"2026-12-03"}
+{"id":"62cd6e8e8d699d94","discovered":"2026-12-03T13:16:42Z","group":"booba team","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-03"}
+{"id":"be58c428ca39e459","discovered":"2026-12-03T13:16:41Z","group":"booba team","victim":"","sector":"Governo","country":"EUA","first_seen":"2026-12-03"}
+{"id":"acaf211cecb32c3b","discovered":"2026-12-03T13:16:40Z","group":"booba team","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-03"}
+{"id":"29938f83248f845a","discovered":"2026-12-03T13:16:39Z","group":"booba team","victim":"","sector":"Construção","country":null,"first_seen":"2026-12-03"}
+{"id":"486d059629c0627f","discovered":"2026-12-03T13:16:38Z","group":"booba team","victim":"","sector":"Governo","country":null,"first_seen":"2026-12-03"}
+{"id":"10a0112e0dbf8aab","discovered":"2026-12-03T13:16:35Z","group":"akira","victim":"","sector":"Construção","country":"EUA","first_seen":"2026-12-03"}
+{"id":"f370c5d8a1f120ba","discovered":"2026-12-03T13:16:35Z","group":"akira","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-03"}
+{"id":"2f5b4cfbcb1e754a","discovered":"2026-12-03T13:16:34Z","group":"akira","victim":"","sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-03"}
+{"id":"df9884943272044b","discovered":"2026-12-03T13:16:33Z","group":"akira","victim":"","sector":"Indústria","country":"Canadá","first_seen":"2026-12-03"}
