@@ -236,3 +236,5 @@
 {"id":"628eb15533b4fe22","discovered":"2026-12-03T18:16:40Z","group":"takahashi","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
 {"id":"63928247e2f5b3d8","discovered":"2026-12-03T18:16:36Z","group":"qilin","victim":"","sector":"Saúde","country":null,"first_seen":"2026-12-03"}
 {"id":"fe87ad086146d1bd","discovered":"2026-12-03T18:16:35Z","group":"payoutsking","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
+{"id":"571d944bd33fbb5c","discovered":"2026-12-03T19:21:10Z","group":"leakeddata","victim":"","sector":null,"country":null,"first_seen":"2026-12-03"}
+{"id":"0da4a52146941761","discovered":"2026-12-03T19:21:08Z","group":"interlock","victim":"","sector":"Indústria","country":null,"first_seen":"2026-12-03"}
