@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:36:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:18:36 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</title>
+      <link>https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:18:36 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
       <link>https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</link>
@@ -195,6 +203,16 @@
       <description>&lt;p&gt;Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>RECOON - Research Environment for Cyber Offensive Operations on Networks</title>
+      <link>https://arxiv.org/abs/2612.05992v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05992v1</guid>
+      <pubDate>Thu, 03 Dec 2026 16:08:45 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;[Rui Fernandes, Nuno Lopes, Joaquim Gonçalves et al.] Cyber Ranges, usually known as digital twins for Cybersecurity used to learn and practice, are currently in their automation and integration era. The use of safe environments for Pentesting playgrounds is the optimal approach when referring to the Ethical Hacking learning process to avoid damage or interruption of real services. Currently, platforms that allow the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743</link>
       <guid isPermaLink="true">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743</guid>
@@ -245,6 +263,25 @@
       <description>&lt;p&gt;AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions. Key takeaways Headline attention isn’t a measure of exploitability. The recent 2Shell disclosures (PHP, Brotli, nginx, Ruby) were marketed as the next Log…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems</title>
+      <link>https://arxiv.org/abs/2612.05686v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05686v1</guid>
+      <pubDate>Thu, 03 Dec 2026 13:37:15 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;[Boyang Ma, Jinku Li, Ming Li et al.] The Model Context Protocol (MCP) enables large language model (LLM) agents to interact with Internet of Things (IoT) devices through standardized tools. However, authorizing tool invocations does not necessarily authorize their resulting device effects. Discrepancies in execution paths, operation semantics, and authorization states may produce unauthorized effects, a problem we t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks</title>
+      <link>https://arxiv.org/abs/2612.05682v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05682v1</guid>
+      <pubDate>Thu, 03 Dec 2026 13:35:07 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Sarthak Senapati, Parijat Chatterjee, Sutanshu Saksena Raj et al.] Multilingual jailbreak results are scored by LLM judges and safety guards that are validated, if at all, on original-script text. We test whether those judges survive a simple re-encoding: writing an Indian-language request in another Indian alphabet. We script-swap 400 harmful jailbreaks in eight Indian languages, collect answers from five related 3…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
       <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</guid>
@@ -253,6 +290,26 @@
       <category>Red team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness</title>
+      <link>https://arxiv.org/abs/2612.05583v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05583v1</guid>
+      <pubDate>Thu, 03 Dec 2026 12:33:39 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Yuanwei Wu, Kanye Ye Wang, Yicheng Li et al.] Jailbreak attacks use crafted prompts or interactions to make large language models (LLMs) generate responses that violate their safety policies. Reliable evaluation is essential for comparing attack effectiveness and assessing defenses, yet existing methods differ in their criteria, judgment procedures, and definitions of success. These differences make it difficult to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance</title>
+      <link>https://arxiv.org/abs/2612.05556v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05556v1</guid>
+      <pubDate>Thu, 03 Dec 2026 12:09:39 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Nils Lukas, Tameem Bakr] Prompt injection can turn AI agents against their users through instructions hidden in untrusted data. Methods for secure-by-design agentic control therefore adopt a pattern where a planner agent is isolated from untrusted data and writes code that an interpreter runs, at the cost of substantially reduced utility. Recent methods recover utility by giving the planner agent limited hints about…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>A flaw was found in MLflow where credential-redaction regular expressions used when handling skill registration errors… (CVE-2026-143823)</title>
@@ -297,6 +354,16 @@
       <description>&lt;p&gt;Akeyless has announced the general availability of Akeyless Identity &amp;amp; Secrets Intelligence. Enterprises can now uncover unmanaged identities, exposed credentials, and risky access across their environments. Contextual intelligence reveals how these exposures threaten critical systems and data, while AI-powered guidance accelerates remediation. With this latest offering, the Akeyless platform brings together identity…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>From Binary to Source Code: Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries</title>
+      <link>https://arxiv.org/abs/2612.05213v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05213v1</guid>
+      <pubDate>Thu, 03 Dec 2026 08:18:11 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;[David Schmidt, Patrick Felbauer, Gabriel Gegenhuber et al.] Software obfuscation protects intellectual property in Man-at-the-End (MATE) settings. Recent advances in Large Language Models (LLMs) challenge the protection that obfuscation provides by making automated reverse engineering increasingly effective. However, the extent to which obfuscation of native binaries withstands deobfuscation by frontier LLMs is uncl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Cycode pairs AI pentesting with automated fixes for app and API flaws</title>
       <link>https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/</guid>
@@ -304,6 +371,27 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Cycode has announced its Offensive Security module, headlined by Cycode Red, its new agentic pentesting capability. Built within the Cycode Complete Platform that provides enterprises a path towards a zero-defect model through find, prioritize, prove, and fix, Cycode’s Offensive Security adds an emphasis on its Prove pillar with agentic and deterministic capabilities. Cycode Offensive Security proves what attackers c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Typographic Response Jailbreak: A Safety Blind Spot in Image Editing Models</title>
+      <link>https://arxiv.org/abs/2612.05114v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05114v1</guid>
+      <pubDate>Thu, 03 Dec 2026 07:02:30 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Wenzhuo Xu, Zonghao Ying, Deyue Zhang et al.] Modern image editing models can understand visual inputs, perform reasoning and question answering, and render coherent text directly inside edited images. These capabilities introduce a specific safety blind spot: an image editing model may interpret a harmful request, synthesize a textual answer, and render that answer inside the output image. This problem is distinct…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>System Prompt Extraction against Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2612.05070v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05070v1</guid>
+      <pubDate>Thu, 03 Dec 2026 06:18:07 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM08 Hidden Context Exposure</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;[Khanh Nguyen, Raouf Kerkouche, Mario Fritz et al.] System prompts are a foundational component of deployed vision-language large models (VLLMs), enabling service providers to shape model behavior, enforce usage policies, and embed proprietary business logic through confidential instructions prepended to user inputs at inference time. As these instructions frequently encode competitive advantages and sensitive operat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM02 Sensitive Info Disclosure · LLM08 Hidden Context Exposure · LLM09 Vector/Embedding&lt;/p&gt;</description>
     </item>
     <item>
       <title>A vulnerability was detected in mage-ai Mage AI up to 0.9.81 (CVE-2026-142690)</title>
@@ -380,92 +468,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-918. IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server&amp;#39;s own API, and this client is intended to contact only the server itself. The destination address was derived from the Host header supplied by the requester, and no list of trusted host names was enforced. An authenticated attacker could set this header to a host unde…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: server-side request forgery (CVE-2026-128878)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128878</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128878</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:43 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.4) · CWE-918. IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery vulnerability.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: sensitive data in logs (CVE-2026-128879)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128879</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128879</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:43 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-532. IBM Langflow OSS 1.0.0 through 1.13.0 logging component is intended to mask credential values before application and request events are written to logs. The masking logic only inspected named fields and did not inspect credentials included in text values such as request URLs and query strings. When a client sent an API key in the query string of a request, the key was written to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: path traversal (CVE-2026-120087)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120087</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-120087</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:42 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-22. IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated attacker to traverse directories on the system. An attacker could send a specially crafted URL request to view arbitrary files on the system.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: error-message information exposure (CVE-2026-120598)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120598</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-120598</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:42 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-209. IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information due to information exposure through an error message. An attacker with Knowledge Base creation privileges could specify arbitrary environment variable names and obtain sensitive server-side values, including API keys and other configuration secrets.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: OS command injection (CVE-2026-120601)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120601</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-120601</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:42 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-78. IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information and… (CVE-2026-120628)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120628</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-120628</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:42 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-266. IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information and delete administrator-owned flows due to improper privilege assignment in MCP tool request handling.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: code injection (CVE-2026-122088)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-122088</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-122088</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:42 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-95. IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an expression evaluation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: authorization bypass (CVE-2026-127061)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127061</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-127061</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:42 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-639. IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information due to a broken object level authorization vulnerability.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: code injection (CVE-2026-127065)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127065</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-127065</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:42 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

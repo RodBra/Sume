@@ -331,3 +331,7 @@
 {"id":"1e1ebd54257db157","discovered":"2026-12-04T02:16:25Z","group":"m3rx","victim":null,"sector":"Varejo/Consumo","country":"Brasil","first_seen":"2026-12-04"}
 {"id":"ab6e88519125d135","discovered":"2026-12-04T02:16:24Z","group":"m3rx","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-04"}
 {"id":"faf450a80089ca0f","discovered":"2026-12-04T02:16:23Z","group":"m3rx","victim":null,"sector":null,"country":"Itália","first_seen":"2026-12-04"}
+{"id":"f82cc37482c95061","discovered":"2026-12-04T13:16:16Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-04"}
+{"id":"4193fc44c085f136","discovered":"2026-12-04T13:16:15Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-04"}
+{"id":"e3ce9a39fbac7057","discovered":"2026-12-04T13:15:51Z","group":"everest","victim":null,"sector":null,"country":null,"first_seen":"2026-12-04"}
+{"id":"80b60d78106b0571","discovered":"2026-12-04T13:15:50Z","group":"everest","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-04"}
