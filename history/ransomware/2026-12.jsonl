@@ -256,3 +256,7 @@
 {"id":"52edf2acffd8d17a","discovered":"2026-12-04T00:16:27Z","group":"leakeddata","victim":null,"sector":null,"country":null,"first_seen":"2026-12-04"}
 {"id":"778c8d1b253e02a1","discovered":"2026-12-04T00:16:26Z","group":"leakeddata","victim":null,"sector":null,"country":null,"first_seen":"2026-12-04"}
 {"id":"20ad11414333a4a5","discovered":"2026-12-04T00:16:25Z","group":"leakeddata","victim":null,"sector":null,"country":null,"first_seen":"2026-12-04"}
+{"id":"3bd8da3a917c5061","discovered":"2026-12-04T01:16:52Z","group":"inception","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-04"}
+{"id":"ca1a2c69c15d02a9","discovered":"2026-12-04T01:16:51Z","group":"inception","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-04"}
+{"id":"c145e01639193b8c","discovered":"2026-12-04T01:16:50Z","group":"inception","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-04"}
+{"id":"96656afc87bc87c7","discovered":"2026-12-04T01:16:49Z","group":"inception","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-04"}
