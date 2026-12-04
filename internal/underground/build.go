@@ -1,6 +1,7 @@
 package underground
 
 import (
+	"regexp"
 	"sort"
 	"strings"
 
@@ -265,6 +266,43 @@ func Counts(sigs []Signal) map[string]int {
 		m[s.Confidence]++
 	}
 	return m
+}
+
+var (
+	cveMarker    = regexp.MustCompile(`(?i)\bCVE-\d{4}-\d{3,}\b`)
+	victimMarker = regexp.MustCompile(`(?i)\bv[ií]ctim`) // "victim", "victims", "vítima"
+	groupTag     = regexp.MustCompile(`^\s*\[([^\]]{1,40})\]`)
+)
+
+// RedactVictims remove nomes de vítimas dos sinais publicados — usado quando showVictimNames=false.
+// Allowlist por segurança: só passa INTACTO o que é comprovadamente um alerta de vulnerabilidade
+// (traz um identificador CVE, NÃO traz marcador de "victim/vítima" e NÃO começa com prefixo de
+// grupo "[GRUPO]", típico das reivindicações de leak site). Qualquer outro sinal — inclusive um
+// nome de vítima em texto livre, sem marcador — tem o título trocado por um rótulo genérico e o
+// texto cru removido; corroborações não-mainstream (de outros canais/trackers) também são ocultadas.
+// Assim nenhum nome de vítima escapa, mesmo em formato não estruturado.
+func RedactVictims(signals []Signal) []Signal {
+	for i := range signals {
+		s := &signals[i]
+		blob := s.Title + " " + s.Text
+		gm := groupTag.FindStringSubmatch(s.Title)
+		if gm == nil && cveMarker.MatchString(blob) && !victimMarker.MatchString(blob) {
+			continue // alerta de vulnerabilidade: sem vítima por natureza, mantém
+		}
+		if gm != nil {
+			s.Title = "[" + strings.ToUpper(strings.TrimSpace(gm[1])) + "] reivindicação de ransomware (vítima omitida)"
+		} else {
+			s.Title = "sinal underground (detalhe omitido)"
+		}
+		s.Text = ""
+		for j := range s.Corroboration {
+			if s.Corroboration[j].Kind != "mainstream" { // mainstream = jornalismo público; o resto pode nomear a vítima
+				s.Corroboration[j].Title = "corroboração underground (detalhe omitido)"
+				s.Corroboration[j].Link = ""
+			}
+		}
+	}
+	return signals
 }
 
 // firstSentence devolve uma manchete curta a partir do corpo do post (até max runas).

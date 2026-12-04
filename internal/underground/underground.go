@@ -20,10 +20,11 @@ var handleRe = regexp.MustCompile(`^[A-Za-z0-9_]{3,64}$`)
 
 // Options configura a geração.
 type Options struct {
-	HistoryDir string                   // "history"
-	SiteDir    string                   // "site"
-	Now        time.Time                //
-	Logf       func(string, ...any)     // opcional (nil = silencioso)
+	HistoryDir  string               // "history"
+	SiteDir     string               // "site"
+	Now         time.Time            //
+	HideVictims bool                 // showVictimNames=false → redige nomes de vítimas dos sinais publicados
+	Logf        func(string, ...any) // opcional (nil = silencioso)
 }
 
 const (
@@ -96,6 +97,9 @@ func Run(o Options) (int, error) {
 	signals = Build(signals, corpus, actorTexts, Params{})
 	if len(signals) > maxSignals {
 		signals = signals[:maxSignals]
+	}
+	if o.HideVictims { // showVictimNames=false: tira nomes de vítimas dos sinais antes de publicar
+		signals = RedactVictims(signals)
 	}
 
 	out := jsonio.Ordered{

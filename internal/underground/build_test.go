@@ -1,6 +1,9 @@
 package underground
 
-import "testing"
+import (
+	"strings"
+	"testing"
+)
 
 func sig(source, link, text string) Signal {
 	return Signal{Title: text, Text: text, Source: source, Link: link, Date: "2026-11-20", kind: KindAggregator}
@@ -78,6 +81,64 @@ func TestBuildRejectsGenericMatch(t *testing.T) {
 	out := Build(signals, corpus, nil, Params{})
 	if out[0].Confidence != ConfUnconf {
 		t.Fatalf("match genérico não devia confirmar: confidence = %q", out[0].Confidence)
+	}
+}
+
+func TestRedactVictims(t *testing.T) {
+	signals := []Signal{
+		// 1. reivindicação estruturada com prefixo de grupo → redige, preserva o grupo
+		{Title: "[SPACEBEARS] - Ransomware Victim: Fictícia Distribuidora LTDA - https://leak",
+			Text:       "[SPACEBEARS] - Ransomware Victim: Fictícia Distribuidora LTDA - https://leak/full",
+			Source:     "falconfeedsio", Link: "https://t.me/falconfeedsio/1", Date: "2026-12-01", Confidence: ConfCorrob,
+			Corroboration: []Ref{
+				{Title: "Fictícia Distribuidora LTDA space bears", Link: "https://t.me/x/2", Source: "redpacketsecurity", Kind: "underground"},
+				{Title: "SpaceBears claims a Brazilian distributor", Link: "https://news/1", Source: "BleepingComputer", Kind: "mainstream"},
+			}},
+		// 2. nome de vítima em texto livre, sem marcador → rótulo genérico
+		{Title: "Acme Health Clinic space bears", Text: "Acme Health Clinic space bears",
+			Source: "cyberknow20", Link: "https://t.me/cyberknow20/3", Date: "2026-12-01", Confidence: ConfUnconf},
+		// 3. alerta de CVE (sem vítima) → mantém intacto
+		{Title: "CVE Alert: CVE-2026-139989 - jncraton - languagemodels",
+			Text:   "CVE Alert: CVE-2026-139989 - jncraton - languagemodels - https://nvd",
+			Source: "falconfeedsio", Link: "https://t.me/falconfeedsio/4", Date: "2026-12-01", Confidence: ConfUnconf},
+		// 4. reivindicação que TAMBÉM cita um CVE → ainda redige (bracket/marcador vence)
+		{Title: "[LOCKBIT] - Ransomware Victim: SecretCorp exploited via CVE-2026-1234",
+			Text:   "[LOCKBIT] - Ransomware Victim: SecretCorp exploited via CVE-2026-1234",
+			Source: "falconfeedsio", Link: "https://t.me/falconfeedsio/5", Date: "2026-12-01", Confidence: ConfUnconf},
+	}
+	out := RedactVictims(signals)
+
+	// nenhum nome de vítima pode sobrar em título, texto ou refs não-mainstream
+	for _, name := range []string{"Fictícia", "Acme Health Clinic", "SecretCorp"} {
+		for _, s := range out {
+			blob := s.Title + " " + s.Text
+			for _, r := range s.Corroboration {
+				if r.Kind != "mainstream" {
+					blob += " " + r.Title + " " + r.Link
+				}
+			}
+			if strings.Contains(blob, name) {
+				t.Errorf("vazou nome de vítima %q em %q", name, s.Title)
+			}
+		}
+	}
+	if !strings.HasPrefix(out[0].Title, "[SPACEBEARS]") || out[0].Text != "" {
+		t.Errorf("1: deveria preservar o grupo e limpar o texto: title=%q text=%q", out[0].Title, out[0].Text)
+	}
+	var sawMain, sawUnderRedacted bool
+	for _, r := range out[0].Corroboration {
+		if r.Kind == "mainstream" && r.Link == "https://news/1" {
+			sawMain = true // jornalismo público mantido
+		}
+		if r.Kind == "underground" && r.Link == "" {
+			sawUnderRedacted = true // corroboração underground ocultada
+		}
+	}
+	if !sawMain || !sawUnderRedacted {
+		t.Errorf("refs: mainstream deve ficar e underground deve ser redigida (main=%v under=%v)", sawMain, sawUnderRedacted)
+	}
+	if out[2].Title != "CVE Alert: CVE-2026-139989 - jncraton - languagemodels" {
+		t.Errorf("3: alerta de CVE não deveria mudar: %q", out[2].Title)
 	}
 }
 

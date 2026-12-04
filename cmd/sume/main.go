@@ -312,9 +312,17 @@ func cmdUnderground(args []string) error {
 	fs := flag.NewFlagSet("underground", flag.ExitOnError)
 	site := fs.String("site", "site", "pasta do site (grava data/underground.js)")
 	hist := fs.String("history", "history", "pasta do histórico (lê news/*.jsonl p/ cruzamento)")
+	tcfg := fs.String("threats-config", filepath.Join("pilar1-intel", "threats.json"), "threats.json (showVictimNames)")
 	fs.Parse(args)
+	show := true // ausente/ilegível → mantém o comportamento atual (mostra)
+	var tc struct {
+		ShowVictimNames *bool `json:"showVictimNames"`
+	}
+	if jsonio.ReadJSON(*tcfg, &tc) == nil && tc.ShowVictimNames != nil {
+		show = *tc.ShowVictimNames
+	}
 	n, err := underground.Run(underground.Options{
-		HistoryDir: *hist, SiteDir: *site, Now: time.Now(),
+		HistoryDir: *hist, SiteDir: *site, Now: time.Now(), HideVictims: !show,
 		Logf: func(f string, a ...any) { fmt.Printf(f+"\n", a...) },
 	})
 	if err != nil {

@@ -108,7 +108,7 @@ func cmdRun(args []string) error {
 		r.step("owasp", "owasp", "-site", s, "-history", filepath.Join(r.root, "history"))
 		r.step("vulns", "vulns", "-site", s, "-history", filepath.Join(r.root, "history"))
 		r.step("tools", "tools", "-site", s, "-history", filepath.Join(r.root, "history"))
-		r.step("underground", "underground", "-site", s, "-history", filepath.Join(r.root, "history"))
+		r.step("underground", "underground", "-site", s, "-history", filepath.Join(r.root, "history"), "-threats-config", filepath.Join(h, "threats.json"))
 	}
 	if *commit && !r.dataCommit(*branch) {
 		ok = false
