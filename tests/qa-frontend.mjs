@@ -53,10 +53,12 @@ async function openBrowser() {
   const prof = mkdtempSync(join(tmpdir(), 'sume-qa-'));
   const ciArgs = process.env.CI ? ['--no-sandbox', '--disable-dev-shm-usage'] : [];   // runner Linux roda como root / /dev/shm pequeno
   const proc = spawn(BROWSER, ['--headless=new', '--disable-gpu', '--no-first-run', `--remote-debugging-port=${port}`,
-    `--user-data-dir=${prof}`, '--window-size=1440,1000', ...ciArgs, 'about:blank'], { stdio: 'ignore' });
+    `--user-data-dir=${prof}`, '--window-size=1440,1000', ...ciArgs, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+  let err = '';
+  if (proc.stderr) proc.stderr.on('data', function (d) { err += d; });
   let page;
-  for (let i = 0; i < 75 && !page; i++) { try { page = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find(t => t.type === 'page'); } catch {} if (!page) await sleep(200); }
-  if (!page) throw new Error('navegador não respondeu ao DevTools');
+  for (let i = 0; i < 150 && !page; i++) { try { page = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find(t => t.type === 'page'); } catch {} if (!page) await sleep(200); }
+  if (!page) throw new Error('navegador não respondeu ao DevTools (' + BROWSER + '): ' + err.slice(-400));
   const ws = new WebSocket(page.webSocketDebuggerUrl);
   await new Promise(r => ws.addEventListener('open', r));
   let id = 0; const pending = new Map(); const b = { issues: ALL_ISSUES, ctx: '' };

@@ -35,9 +35,16 @@ jobs:
         if: github.event_name == 'push'
         with:
           node-version: "22"            # WebSocket/fetch nativos que o tests/qa-frontend.mjs exige
+      - uses: browser-actions/setup-chrome@v1
+        if: github.event_name == 'push'
+        id: setup-chrome                # Chrome confiável no runner (o pré-instalado não subia o DevTools)
       - name: QA do frontend (gate do deploy)
         if: github.event_name == 'push'
-        run: node tests/qa-frontend.mjs
+        run: |
+          export BROWSER="$(which chrome || which google-chrome || echo '${{ steps.setup-chrome.outputs.chrome-path }}')"
+          echo "QA usando BROWSER=$BROWSER"
+          "$BROWSER" --version || true
+          node tests/qa-frontend.mjs
 
       - uses: actions/setup-go@v5
         if: github.event_name != 'push'
