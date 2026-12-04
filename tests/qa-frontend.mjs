@@ -161,6 +161,10 @@ try {
   await b.send('Page.reload'); await sleep(2500);
   record(`link direto #ameacas/${slug} abre o grupo`, (await b.ev(OPEN_GROUPS)).join() === want || await b.ev(OPEN_GROUPS));
 
+  await b.go('#tendencias', 'tendencias');
+  await check(b, 'tendências: seções, gráfico e grupos', `(document.querySelectorAll('#view-tendencias .trends-sec').length >= 3 && document.querySelector('#view-tendencias .big-spark') !== null && document.querySelectorAll('#view-tendencias .trend-rows li').length > 0) || {sec: document.querySelectorAll('#view-tendencias .trends-sec').length, spark: !!document.querySelector('#view-tendencias .big-spark'), rows: document.querySelectorAll('#view-tendencias .trend-rows li').length}`);
+  await check(b, 'tendências: minibars (setores/países/OWASP)', `document.querySelectorAll('#view-tendencias .minibars').length >= 3 || document.querySelectorAll('#view-tendencias .minibars').length`);
+
   await b.go('#fontes', 'fontes');
   await check(b, 'fontes: grades da coleta', `(document.querySelectorAll('#view-fontes .src-grid').length >= 2 && document.querySelectorAll('#view-fontes .src-item').length > 20) || {grids: document.querySelectorAll('#view-fontes .src-grid').length, items: document.querySelectorAll('#view-fontes .src-item').length}`);
   await b.go('#xyz-inexistente', 'rota inexistente');
@@ -168,7 +172,7 @@ try {
 
   for (const [w, label] of [[390, 'celular 390'], [820, 'tablet 820']]) {
     await b.send('Emulation.setDeviceMetricsOverride', { width: w, height: 900, deviceScaleFactor: 1, mobile: w < 600 });
-    for (const h of ['#newsletter', '#ameacas', '#fontes']) { await b.go(h, `${label} ${h}`); await check(b, `sem overflow horizontal (${label}) ${h}`, OVERFLOW); }
+    for (const h of ['#newsletter', '#ameacas', '#tendencias', '#fontes']) { await b.go(h, `${label} ${h}`); await check(b, `sem overflow horizontal (${label}) ${h}`, OVERFLOW); }
   }
 } catch (e) {
   results.push({ name: 'execução do teste', ok: false, info: String(e && e.stack || e) });
