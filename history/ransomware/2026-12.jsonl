@@ -245,3 +245,14 @@
 {"id":"15f846e0a67dc63f","discovered":"2026-12-03T20:50:00Z","group":"emperador","victim":"","sector":"Financeiro","country":null,"first_seen":"2026-12-03"}
 {"id":"7bab90254f66fe54","discovered":"2026-12-03T19:55:00Z","group":"emperador","victim":"","sector":"Logística","country":null,"first_seen":"2026-12-03"}
 {"id":"c5da23dd29afd45b","discovered":"2026-12-03T19:16:00Z","group":"emperador","victim":"","sector":"Logística","country":null,"first_seen":"2026-12-03"}
+{"id":"fc9aaf2cf9b15d8d","discovered":"2026-12-04T00:55:58Z","group":"redwire","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-04"}
+{"id":"97519b73b15843e9","discovered":"2026-12-04T00:55:21Z","group":"redwire","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-04"}
+{"id":"033f0ea425ea74be","discovered":"2026-12-04T00:54:49Z","group":"redwire","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-04"}
+{"id":"90ac514044116b1e","discovered":"2026-12-04T00:54:17Z","group":"redwire","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-04"}
+{"id":"ab0337e123560d6a","discovered":"2026-12-04T00:47:25Z","group":"kotik","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-04"}
+{"id":"37f79ad3c5caaba7","discovered":"2026-12-04T00:46:33Z","group":"kotik","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-04"}
+{"id":"76df78bfabcb16f0","discovered":"2026-12-04T00:45:56Z","group":"kotik","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-04"}
+{"id":"81b83cd0a716ce6a","discovered":"2026-12-04T00:44:22Z","group":"kotik","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-04"}
+{"id":"52edf2acffd8d17a","discovered":"2026-12-04T00:16:27Z","group":"leakeddata","victim":null,"sector":null,"country":null,"first_seen":"2026-12-04"}
+{"id":"778c8d1b253e02a1","discovered":"2026-12-04T00:16:26Z","group":"leakeddata","victim":null,"sector":null,"country":null,"first_seen":"2026-12-04"}
+{"id":"20ad11414333a4a5","discovered":"2026-12-04T00:16:25Z","group":"leakeddata","victim":null,"sector":null,"country":null,"first_seen":"2026-12-04"}
