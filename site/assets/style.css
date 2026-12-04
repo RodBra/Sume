@@ -670,6 +670,13 @@ button.chip[aria-pressed="true"] .n {
 .block p.summary:hover {
   color: var(--ink);
 }
+/* resumo que cabe inteiro no clamp não é clicável (issue #1): sem cursor nem hover de affordance */
+.block p.summary.full {
+  cursor: default;
+}
+.block p.summary.full:hover {
+  color: var(--ink-2);
+}
 .b-half p.summary,
 .b-wide p.summary,
 .b-full p.summary {

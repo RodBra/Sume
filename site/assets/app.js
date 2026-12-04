@@ -579,6 +579,25 @@
     var listHost = h('div');
     main.appendChild(listHost);
 
+    // o botão "Ler resumo" só faz sentido quando o resumo está cortado pelo clamp; o truncamento
+    // só é mensurável após o layout (com as fontes prontas), então poda-se pós-render: onde o resumo
+    // cabe inteiro, esconde o botão e tira a affordance — senão "clico e nada aparece" (issue #1).
+    function tidyExpanders() {
+      var run = function () {
+        if (!listHost.isConnected) return;
+        [].forEach.call(listHost.querySelectorAll('.block'), function (block) {
+          var p = block.querySelector('p.summary'), btn = block.querySelector('.expand-btn');
+          if (!p || !btn) return;
+          var truncated = p.scrollHeight > p.clientHeight + 2;   // blocos recém-criados nascem fechados
+          btn.hidden = !truncated;
+          p.classList.toggle('full', !truncated);
+          if (!truncated) p.removeAttribute('title');
+        });
+      };
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { requestAnimationFrame(run); });
+      else requestAnimationFrame(run);
+    }
+
     function renderList() {
       var list = applyFilters(items).sort(function (a, b) { return newsScore(b) - newsScore(a); });
       // mesma história em vários veículos → um bloco só (o de maior pontuação) com "Também em: …"
@@ -611,6 +630,7 @@
           return h('li', null, h('span', { class: 'kick g-' + it.group }, groupShort(it.group, groups[it.group]), teamBadge(it)), link(it.link, it.title, 'more-title'),
             h('span', { class: 'muted small', text: ' — ' + it.source + (it._also.length ? ' +' + it._also.length + (it._also.length === 1 ? ' veículo' : ' veículos') : '') }));
         }))));
+      tidyExpanders();
     }
     renderList();
 
@@ -662,6 +682,7 @@
       }, expTxt, expIcon);
 
       function toggleSummary() {
+        if (p.classList.contains('full')) return;   // resumo cabe inteiro no clamp: nada a expandir (issue #1)
         var open = p.classList.toggle('open');
         expBtn.setAttribute('aria-expanded', String(open));
         expTxt.textContent = open ? 'Recolher resumo' : 'Ler resumo';
