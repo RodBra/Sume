@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:51:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:27:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Assess your post-quantum readiness with Tenable One</title>
+      <link>https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one</guid>
+      <pubDate>Thu, 03 Dec 2026 23:27:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory your cryptography footprint across your IT and cloud environments, see which system services already offer post-quantum protection, prioritize what to fix first, and continuously track towards comprehensive post-quantum s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Upgrading encryption is Y2K without a deadline – but even more painful</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456</link>
@@ -50,6 +58,16 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743</link>
+      <guid isPermaLink="true">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft MSRC (Update Guide)&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
     <item>
       <title>Read Before You Expand Your AppSec Harness</title>
@@ -455,23 +473,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.9) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sonatype Nexus Repository 3 HuggingFace proxy repositories with XET support enabled do not verify that a download token… (CVE-2026-136957)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136957</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136957</guid>
-      <pubDate>Wed, 02 Dec 2026 22:18:31 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-354. Sonatype Nexus Repository 3 HuggingFace proxy repositories with XET support enabled do not verify that a download token matches the content it was issued for. A remote attacker with no credentials can cause content to be cached under an incorrect content address, so other clients may receive incorrect content. XET support is disabled by default.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NSA pushes post-quantum cryptography, but quantum computers not the cause</title>
-      <link>https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095</guid>
-      <pubDate>Wed, 02 Dec 2026 21:59:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;AI-assisted cryptanalysis adds another reason to worry&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
