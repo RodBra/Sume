@@ -28,6 +28,7 @@ import (
 	"github.com/RodBra/Sume/internal/text"
 	"github.com/RodBra/Sume/internal/threats"
 	"github.com/RodBra/Sume/internal/toolsdb"
+	"github.com/RodBra/Sume/internal/trends"
 	"github.com/RodBra/Sume/internal/underground"
 	"github.com/RodBra/Sume/internal/vulndb"
 	"github.com/RodBra/Sume/internal/why"
@@ -78,6 +79,11 @@ func main() {
 			fmt.Fprintln(os.Stderr, "erro:", err)
 			os.Exit(1)
 		}
+	case "trends":
+		if err := cmdTrends(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "erro:", err)
+			os.Exit(1)
+		}
 	case "run":
 		if err := cmdRun(os.Args[2:]); err != nil {
 			fmt.Fprintln(os.Stderr, "erro:", err)
@@ -103,6 +109,7 @@ func usage() {
 	fmt.Fprintln(os.Stderr, "     sume vulns [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume tools [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume underground [-site dir] [-history dir]")
+	fmt.Fprintln(os.Stderr, "     sume trends [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume run [-root dir] [-commit] [-branch main] [-skip-news] [-skip-threats] [-skip-history] [-log arquivo]")
 	os.Exit(2)
 }
@@ -292,6 +299,19 @@ func cmdVulns(args []string) error {
 		return err
 	}
 	fmt.Printf("Base de vulnerabilidades: site/data/vulns.js (%d vulns de tooling de IA catalogadas)\n", n)
+	return nil
+}
+
+func cmdTrends(args []string) error {
+	fs := flag.NewFlagSet("trends", flag.ExitOnError)
+	site := fs.String("site", "site", "pasta do site (grava data/trends.js)")
+	hist := fs.String("history", "history", "pasta do histórico (lê ransomware/*.jsonl e news/*.jsonl)")
+	fs.Parse(args)
+	n, err := trends.Run(trends.Options{HistoryDir: *hist, SiteDir: *site, Now: time.Now()})
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Tendências: site/data/trends.js (%d posts de ransomware agregados)\n", n)
 	return nil
 }
 

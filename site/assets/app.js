@@ -14,6 +14,7 @@
   var VULNS = window.HUB_VULNS || null;  // base de vulns de tooling de IA (internal/vulndb → data/vulns.js)
   var TOOLS = window.HUB_TOOLS || null;  // avanços de IA p/ segurança + catálogo (internal/toolsdb → data/tools.js)
   var UND = window.HUB_UNDERGROUND || null; // sinais underground c/ confiança (internal/underground → data/underground.js)
+  var TRENDS = window.HUB_TRENDS || null; // séries temporais da aba Tendências (internal/trends → data/trends.js)
 
   // Inscrição por e-mail (RSS→e-mail via Buttondown). ÚNICO ponto de configuração: cole aqui o endereço da
   // página de inscrição hospedada do Buttondown (ex.: 'https://buttondown.com/sume') quando a conta existir.
@@ -2343,7 +2344,100 @@
     apply();
   }
 
-  var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources, referencia: renderReference, vulnerabilidades: renderVulns, ferramentas: renderTools, sobre: renderSobre };
+  // ------------------------------------------------------------ TENDÊNCIAS (séries do history/)
+  function fmtWk(iso) { return (iso || '').slice(8, 10) + '/' + (iso || '').slice(5, 7); } // segunda-feira → dd/mm
+  function sumLast(arr, n) { return arr.slice(Math.max(0, arr.length - n)).reduce(function (a, b) { return a + b; }, 0); }
+
+  // seta + % de variação de uma janela vs a anterior
+  function trendDelta(count, prev) {
+    if (prev === 0) return count > 0 ? { cls: 'up', text: t('trends_new') } : { cls: 'flat', text: '–' };
+    var pct = Math.round((count - prev) / prev * 100);
+    if (pct > 0) return { cls: 'up', text: '▲ +' + pct + '%' };
+    if (pct < 0) return { cls: 'down', text: '▼ ' + pct + '%' };
+    return { cls: 'flat', text: '→ 0%' };
+  }
+
+  function trendRows(rows) {
+    if (!rows || !rows.length) return h('p', { class: 'muted small', text: t('no_data') });
+    return h('ul', { class: 'trend-rows' }, rows.map(function (r) {
+      var d = trendDelta(r.count, r.prev);
+      return h('li', null,
+        h('span', { class: 'tr-name', text: r.name }),
+        h('span', { class: 'tr-spark' }, r.spark && r.spark.length ? sparkline(r.spark) : document.createTextNode('')),
+        h('span', { class: 'tr-count', text: nf(r.count) }),
+        h('span', { class: 'tr-delta ' + d.cls, text: d.text }));
+    }));
+  }
+
+  function trendsSection(title, sub, nodes) {
+    var kids = [h('h2', { class: 'trends-h2', text: title })];
+    if (sub) kids.push(h('p', { class: 'trends-sub muted small', text: sub }));
+    return h('section', { class: 'trends-sec' }, kids.concat(nodes.filter(Boolean)));
+  }
+
+  function renderTrends() {
+    var view = document.getElementById('view-tendencias');
+    view.textContent = '';
+    if (!TRENDS) { view.appendChild(h('div', { class: 'card empty', text: t('no_data') })); return; }
+    var R = TRENDS.ransomware || {}, N = TRENDS.news || {};
+    var main = h('div', { class: 'trends' });
+
+    main.appendChild(h('header', { class: 'trends-head' },
+      h('h1', { class: 'trends-title', text: t('nav_trends') }),
+      h('p', { class: 'trends-lead', text: t('trends_lead') })));
+
+    // ---- Ransomware (série longa)
+    var wk = R.weekly || [], vol = wk.map(function (w) { return w.count; }), lab = wk.map(function (w) { return fmtWk(w.week); });
+    var a = sumLast(vol, 4), b = sumLast(vol.slice(0, vol.length - 4), 4);
+    var sign = a >= b ? '+' : '', vp = b ? Math.round((a - b) / b * 100) : 0;
+    var volInsight = t('trends_vol_insight').replace('{a}', nf(a)).replace('{sign}', sign).replace('{pct}', vp).replace('{b}', nf(b));
+
+    main.appendChild(trendsSection(
+      t('trends_rw_title'),
+      t('trends_rw_sub').replace('{n}', nf(R.totalPosts || 0)).replace('{since}', R.since || '—'),
+      [ vol.length ? bigSpark(vol, lab, t('trends_posts_unit')) : null,
+        vol.length > 4 ? h('p', { class: 'trends-insight', text: volInsight }) : null ]));
+
+    // grupos em movimento
+    var groups = R.groups || [], gInsight = groupsInsight(groups);
+    main.appendChild(trendsSection(
+      t('trends_groups_title'),
+      t('trends_window_note').replace(/\{d\}/g, R.windowDays || 30),
+      [ gInsight ? h('p', { class: 'trends-insight', text: gInsight }) : null, trendRows(groups) ]));
+
+    // setores + países
+    main.appendChild(h('div', { class: 'trends-cols' },
+      h('section', { class: 'trends-sec' }, h('h2', { class: 'trends-h2', text: t('trends_sectors_title') }), miniBars(R.sectors, null, t('trends_posts_unit'))),
+      h('section', { class: 'trends-sec' }, h('h2', { class: 'trends-h2', text: t('trends_countries_title') }), miniBars(R.countries, null, t('trends_posts_unit')))));
+
+    // ---- Notícias (série jovem)
+    var nwk = N.weekly || [], nvol = nwk.map(function (w) { return w.total; }), nlab = nwk.map(function (w) { return fmtWk(w.week); });
+    var red = 0, blue = 0, purple = 0;
+    nwk.forEach(function (w) { red += w.red; blue += w.blue; purple += w.purple; });
+    main.appendChild(trendsSection(
+      t('trends_news_title'),
+      t('trends_news_sub').replace('{since}', N.since || '—'),
+      [ nvol.length ? bigSpark(nvol, nlab, t('trends_items_unit')) : null,
+        (red + blue + purple) ? h('p', { class: 'trends-insight', text: t('trends_news_insight').replace('{blue}', nf(blue)).replace('{red}', nf(red)).replace('{purple}', nf(purple)) }) : null ]));
+    main.appendChild(trendsSection(t('trends_owasp_title'), null, [miniBars(N.owasp, null, t('trends_items_unit'))]));
+
+    view.appendChild(main);
+  }
+
+  // frase sobre o grupo que mais acelerou (ou que surgiu novo na janela)
+  function groupsInsight(groups) {
+    if (!groups || !groups.length) return '';
+    var bestUp = null, bestNew = null;
+    groups.forEach(function (g) {
+      if (g.prev > 0) { var p = (g.count - g.prev) / g.prev; if (!bestUp || p > bestUp.p) bestUp = { name: g.name, p: p }; }
+      else if (g.count > 0) { if (!bestNew || g.count > bestNew.count) bestNew = g; }
+    });
+    if (bestUp && bestUp.p > 0) return t('trends_groups_insight_up').replace('{name}', bestUp.name).replace('{pct}', Math.round(bestUp.p * 100));
+    if (bestNew) return t('trends_groups_insight_new').replace('{name}', bestNew.name);
+    return '';
+  }
+
+  var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources, referencia: renderReference, vulnerabilidades: renderVulns, ferramentas: renderTools, tendencias: renderTrends, sobre: renderSobre };
   var rendered = {};
   var lastRoutedHash = null;
 

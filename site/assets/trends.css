@@ -1,0 +1,95 @@
+/* trends.css — aba "Tendências" (#view-tendencias): séries temporais do history/.
+   Reusa os gráficos globais (.big-spark, .spark, .minibars); aqui só o layout e a
+   "voz" (frases de análise). Disciplina de dataviz do projeto: barras neutras,
+   acento só como cor de dado; a direção da variação vem da seta, não de verde/vermelho. */
+
+#view-tendencias .trends-head {
+  margin-bottom: 10px;
+}
+#view-tendencias .trends-title {
+  font-family: var(--display);
+  font-size: 2rem;
+  letter-spacing: -.02em;
+  margin: 0;
+}
+#view-tendencias .trends-lead {
+  color: var(--ink-2);
+  max-width: 60ch;
+  margin: 6px 0 0;
+}
+
+#view-tendencias .trends-sec {
+  margin-top: 34px;
+}
+#view-tendencias .trends-h2 {
+  font-family: var(--display);
+  font-size: 1.12rem;
+  letter-spacing: -.01em;
+  margin: 0 0 4px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+}
+#view-tendencias .trends-sub {
+  margin: 0 0 12px;
+}
+
+/* frase de análise ("voz"): fillet de acento, como o "por que importa" dos cards */
+#view-tendencias .trends-insight {
+  border-left: 3px solid var(--accent);
+  padding: 2px 0 2px 12px;
+  margin: 12px 0;
+  color: var(--ink);
+  font-size: .98rem;
+  line-height: 1.5;
+}
+
+/* grupos em movimento: nome · sparkline · contagem · variação */
+#view-tendencias .trend-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+#view-tendencias .trend-rows li {
+  display: grid;
+  grid-template-columns: 1fr 110px 56px 78px;
+  gap: 12px;
+  align-items: center;
+  font-size: .9rem;
+}
+#view-tendencias .tr-name {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#view-tendencias .tr-spark { display: flex; }
+#view-tendencias .tr-count {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-2);
+}
+#view-tendencias .tr-delta {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-size: .82rem;
+  color: var(--ink-2);
+}
+#view-tendencias .tr-delta.up { color: var(--ink); font-weight: 600; } /* acelerando/novo: só peso, sem semântica de cor */
+#view-tendencias .tr-delta.down,
+#view-tendencias .tr-delta.flat { color: var(--muted); }
+
+/* setores + países lado a lado */
+#view-tendencias .trends-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 34px;
+}
+
+@media (max-width: 680px) {
+  #view-tendencias .trends-cols { grid-template-columns: 1fr; gap: 10px; }
+  #view-tendencias .trend-rows li { grid-template-columns: 1fr 56px 68px; }
+  #view-tendencias .tr-spark { display: none; }
+}
