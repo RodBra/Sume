@@ -29,6 +29,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Mudança de interface (push): QA do frontend ANTES de publicar — site quebrado não vai ao ar.
+      # O Chrome já vem no runner ubuntu; o QA sobe o próprio servidor e usa --no-sandbox via CI.
+      - uses: actions/setup-node@v4
+        if: github.event_name == 'push'
+        with:
+          node-version: "22"            # WebSocket/fetch nativos que o tests/qa-frontend.mjs exige
+      - name: QA do frontend (gate do deploy)
+        if: github.event_name == 'push'
+        run: node tests/qa-frontend.mjs
+
       - uses: actions/setup-go@v5
         if: github.event_name != 'push'
         with:
