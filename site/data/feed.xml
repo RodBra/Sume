@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:18:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:00:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Vibe hacking: AI lowers the bar for tinkerers and attackers</title>
+      <link>https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI-assisted &amp;#34;vibe hacking&amp;#34; is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Who&#39;s Responsible for the AI Agents Running in Your Network?</title>
+      <link>https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network</link>
+      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it&amp;#39;s not ready to deploy.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</title>
       <link>https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/</link>
@@ -449,25 +468,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was applied. An authenticate…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper access control (CVE-2026-128876)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128876</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128876</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:43 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interface instantiated stored components before verifying administrator permissions. An authenticated attacker…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: server-side request forgery (CVE-2026-128877)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128877</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128877</guid>
-      <pubDate>Thu, 03 Dec 2026 03:18:43 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-918. IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server&amp;#39;s own API, and this client is intended to contact only the server itself. The destination address was derived from the Host header supplied by the requester, and no list of trusted host names was enforced. An authenticated attacker could set this header to a host unde…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
