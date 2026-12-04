@@ -5,9 +5,83 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:17:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:19:46 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>LangChain4j: SQL injection (CVE-2026-145153)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145153</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145153</guid>
+      <pubDate>Fri, 04 Dec 2026 17:19:46 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-89, CWE-943. LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedding store metadata filters that writes non-String values into queries via toString() without escaping. Attackers who control loosely typed filter values, such as nested Lists or Maps from request JSON or LLM tool output, can inject SQL or query…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>WWBN AVideo: authorization bypass (CVE-2026-145094)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145094</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145094</guid>
+      <pubDate>Fri, 04 Dec 2026 17:19:43 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-639. WWBN AVideo from 14.3 before 29.9.0 contains an insecure direct object reference vulnerability in the AI plugin tabs/shorts.ajax.php that allows authenticated users to view other users&amp;#39; AI data due to a missing authorization check. Attackers with the AI Suggestions permission can request AI Shorts data for videos they cannot edit to read stored transcript excerpts and Shorts sug…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LaraDashboard: server-side request forgery (CVE-2026-145073)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145073</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145073</guid>
+      <pubDate>Fri, 04 Dec 2026 17:19:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-115. LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to bypass the cloud-metadata blocklist using hex-group IPv4-mapped IPv6 addresses. Attackers can save an Ollama Base URL like [::ffff:a9fe:a9fe] so AiContentGeneratorService sends requests to metadata services, exposing cloud instance credentials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot… (CVE-2026-145055)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145055</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145055</guid>
+      <pubDate>Fri, 04 Dec 2026 17:19:35 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-22. PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot, praisonai-browser, praisonai-code, praisonai-deploy, praisonai-mcp and praisonai-sandbox before 0.2.0 have insecure defaults: built-in servers may bind all interfaces or accept requests without a token, file and fetch helpers lack confinement and private-address checks, and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>vLLM from 0.32.0rc0 before 0.34.0 contains a protection mechanism bypass that allows remote callers to supply untrusted… (CVE-2026-145037)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145037</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145037</guid>
+      <pubDate>Fri, 04 Dec 2026 17:19:28 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-693. vLLM from 0.32.0rc0 before 0.34.0 contains a protection mechanism bypass that allows remote callers to supply untrusted chat templates through the /v1/systemone endpoint&amp;#39;s chat_template_kwargs, skipping validate_chat_template(). Attackers can replace operator-pinned system blocks and inject special tokens or turn boundaries into serialized prompts under default configuration.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A security vulnerability has been detected in vllm-project vLLM up to 0.31.0 (CVE-2026-144769)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144769</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-144769</guid>
+      <pubDate>Fri, 04 Dec 2026 17:19:20 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-200, CWE-284. A security vulnerability has been detected in vllm-project vLLM up to 0.31.0. This issue affects the function validate_transfer_block_ids of the file vllm/distributed/kv_transfer/kv_connector/v1/moriio/moriio_layout.py of the component MoRIIO Connector. Such manipulation leads to information disclosure. The attack may be performed from remote. The exploit has been discl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability was detected in vLLM Project vLLM up to 0.34.0 (CVE-2026-144770)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144770</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-144770</guid>
+      <pubDate>Fri, 04 Dec 2026 17:19:20 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-200, CWE-668. A vulnerability was detected in vLLM Project vLLM up to 0.34.0. Impacted is the function SuffixSpeculator of the file vllm/v1/worker/gpu/spec_decode/suffix/speculator.py of the component V2 GPU Suffix Speculative Decoding. Performing a manipulation results in exposure of resource. It is possible to initiate the attack remotely. The exploit is now public and may be used.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SGLang: use-after-free (CVE-2026-144771)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144771</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-144771</guid>
+      <pubDate>Fri, 04 Dec 2026 17:19:20 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-119, CWE-416. A flaw has been found in SGLang up to 0.5.23. The affected element is the function try_match_prefix of the file session/streaming_session.py of the component Unified Radix Cache. Executing a manipulation can lead to use after free. It is possible to launch the attack remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acce…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>n8n-mcp: prototype pollution (CVE-2026-144960)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144960</link>
@@ -390,79 +464,6 @@
       <category>Fontes primárias</category>
       <category>Red team</category>
       <description>&lt;p&gt;Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cisco Talos&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cyberattacks on Ghanaian Banks Spark Fears of &#39;AI Swarms&#39;</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Akeyless traces exposed credentials to the systems they put at risk</title>
-      <link>https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/</guid>
-      <pubDate>Thu, 03 Dec 2026 08:35:28 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Akeyless has announced the general availability of Akeyless Identity &amp;amp; Secrets Intelligence. Enterprises can now uncover unmanaged identities, exposed credentials, and risky access across their environments. Contextual intelligence reveals how these exposures threaten critical systems and data, while AI-powered guidance accelerates remediation. With this latest offering, the Akeyless platform brings together identity…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>From Binary to Source Code: Measuring LLMs Reverse Engineering Capabilities on Obfuscated Binaries</title>
-      <link>https://arxiv.org/abs/2612.05213v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.05213v1</guid>
-      <pubDate>Thu, 03 Dec 2026 08:18:11 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;[David Schmidt, Patrick Felbauer, Gabriel Gegenhuber et al.] Software obfuscation protects intellectual property in Man-at-the-End (MATE) settings. Recent advances in Large Language Models (LLMs) challenge the protection that obfuscation provides by making automated reverse engineering increasingly effective. However, the extent to which obfuscation of native binaries withstands deobfuscation by frontier LLMs is uncl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cycode pairs AI pentesting with automated fixes for app and API flaws</title>
-      <link>https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/</guid>
-      <pubDate>Thu, 03 Dec 2026 07:29:53 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Cycode has announced its Offensive Security module, headlined by Cycode Red, its new agentic pentesting capability. Built within the Cycode Complete Platform that provides enterprises a path towards a zero-defect model through find, prioritize, prove, and fix, Cycode’s Offensive Security adds an emphasis on its Prove pillar with agentic and deterministic capabilities. Cycode Offensive Security proves what attackers c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Typographic Response Jailbreak: A Safety Blind Spot in Image Editing Models</title>
-      <link>https://arxiv.org/abs/2612.05114v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.05114v1</guid>
-      <pubDate>Thu, 03 Dec 2026 07:02:30 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Wenzhuo Xu, Zonghao Ying, Deyue Zhang et al.] Modern image editing models can understand visual inputs, perform reasoning and question answering, and render coherent text directly inside edited images. These capabilities introduce a specific safety blind spot: an image editing model may interpret a harmful request, synthesize a textual answer, and render that answer inside the output image. This problem is distinct…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>System Prompt Extraction against Vision-Language Models</title>
-      <link>https://arxiv.org/abs/2612.05070v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.05070v1</guid>
-      <pubDate>Thu, 03 Dec 2026 06:18:07 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM08 Hidden Context Exposure</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;[Khanh Nguyen, Raouf Kerkouche, Mario Fritz et al.] System prompts are a foundational component of deployed vision-language large models (VLLMs), enabling service providers to shape model behavior, enforce usage policies, and embed proprietary business logic through confidential instructions prepended to user inputs at inference time. As these instructions frequently encode competitive advantages and sensitive operat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM02 Sensitive Info Disclosure · LLM08 Hidden Context Exposure · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was detected in mage-ai Mage AI up to 0.9.81 (CVE-2026-142690)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142690</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142690</guid>
-      <pubDate>Thu, 03 Dec 2026 06:17:58 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-22. A vulnerability was detected in mage-ai Mage AI up to 0.9.81. The impacted element is the function create of the file mage_ai/api/resources/ProjectResource.py of the component Project Creation API. The manipulation of the argument repo_path results in path traversal. The attack may be launched remotely. The exploit is now public and may be used. The vendor was contacted early abo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>30 years of change. One credential still leads</title>
-      <link>https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/</guid>
-      <pubDate>Thu, 03 Dec 2026 06:00:32 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;CISSP was created in 1994. Since then, the industry has lived through Y2K, the dot-com crash, the rise of cloud computing, ransomware and now AI. Through all of it, CISSP has endured, and so have the professionals who hold it. CISSP (Certified Information Systems Security Professional) from ISC2 is widely regarded as the gold standard in cybersecurity. It is far more than a few letters to add after your name on a res…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
