@@ -27,15 +27,15 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # Mudança de interface (push): QA do frontend ANTES de publicar — site quebrado não vai ao ar.
       # O Chrome já vem no runner ubuntu; o QA sobe o próprio servidor e usa --no-sandbox via CI.
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: github.event_name == 'push'
         with:
           node-version: "22"            # WebSocket/fetch nativos que o tests/qa-frontend.mjs exige
-      - uses: browser-actions/setup-chrome@v1
+      - uses: browser-actions/setup-chrome@v2
         if: github.event_name == 'push'
         id: setup-chrome                # Chrome confiável no runner (o pré-instalado não subia o DevTools)
       - name: QA do frontend (gate do deploy)
@@ -46,7 +46,7 @@ jobs:
           "$BROWSER" --version || true
           node tests/qa-frontend.mjs
 
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@v7
         if: github.event_name != 'push'
         with:
           go-version-file: go.mod
@@ -77,9 +77,9 @@ jobs:
             git push
           fi
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
