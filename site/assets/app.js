@@ -727,14 +727,34 @@
   // 'side' (os dois de apoio ao lado da manchete) também ganha, senão sobra vazio ao lado da foto da manchete.
   var MEDIA_SIZES = { lead: true, side: true, half: true, wide: true, full: true };
 
-  // Imagem real: só arquivo baixado pelo coletor (data/img/<hash>.<ext>) e só se a chave thirdParty estiver ligada.
-  function newsImage(it) {
-    if (!NEWS || NEWS.thirdPartyImages === false) return null;
+  // Imagem real da notícia: a cópia self-hosted (data/img/<hash>.<ext>) OU a URL original do veículo (https).
+  // Só conta se a chave thirdParty estiver ligada. Usada como gate (foto vs. capa gerada) e por photo().
+  function imgLocal(it) {
     return (typeof it.image === 'string' && /^data\/img\/[a-f0-9]{8,40}\.(jpg|png|webp)$/.test(it.image)) ? it.image : null;
   }
+  function imgRemote(it) {
+    // controle compensatório: só https público (a CSP libera img-src https:, nada mais afrouxa)
+    return (typeof it.imageSrc === 'string' && /^https:\/\/[^\s"'<>]+$/.test(it.imageSrc)) ? it.imageSrc : null;
+  }
+  function newsImage(it) {
+    if (!NEWS || NEWS.thirdPartyImages === false) return null;
+    return imgLocal(it) || imgRemote(it) || null;
+  }
   function photo(it) {
+    var local = imgLocal(it), remote = imgRemote(it);
+    var img = h('img', { alt: '', loading: 'lazy', decoding: 'async' });
+    img.setAttribute('referrerpolicy', 'no-referrer'); // compensatório: não vaza ao host da imagem qual página o visitante vê
+    if (local && remote) {
+      // Prefere a cópia self-hosted; só busca o veículo (https) se o arquivo local faltar
+      // (ex.: GitHub Pages, onde site/data/img não é versionado). Fetch a terceiro vira fallback, não padrão.
+      var fell = false;
+      img.addEventListener('error', function () { if (!fell) { fell = true; img.src = remote; } });
+      img.src = local;
+    } else {
+      img.src = local || remote || '';
+    }
     return h('figure', { class: 'media' },
-      h('img', { src: it.image, alt: '', loading: 'lazy', decoding: 'async' }),
+      img,
       h('figcaption', { text: t('image_label') + (it.imageCredit || it.source) }));
   }
 
