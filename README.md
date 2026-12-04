@@ -50,8 +50,9 @@ Os coletores originais em PowerShell foram aposentados; a última versão deles 
 
 O workflow [`.github/workflows/hub.yml`](.github/workflows/hub.yml) compila e testa o `sume`, roda a coleta,
 commita os dados novos (`site/data`, `pilar1-intel/digests`, `pilar1-intel/state`, `history`) e publica `site/` no
-GitHub Pages. **No momento ele só roda manualmente**; para execução de hora em hora,
-descomente o bloco `schedule` no arquivo.
+GitHub Pages. Ele já roda **de hora em hora** (`schedule` ativo) e também pelo botão **Run workflow**; um `push`
+que mude só a interface (`site/index.html`, `site/assets/**`) republica o site sem recoletar, passando antes pelo
+QA do frontend. Para desligar a coleta automática, comente o bloco `schedule`.
 
 1. Faça um fork (ou crie o repositório e dê push).
 2. **Settings → Pages → Source: GitHub Actions.**
@@ -59,6 +60,28 @@ descomente o bloco `schedule` no arquivo.
 
 Se você também roda localmente, use só um dos dois agendadores (ou dê `git pull` antes de rodar),
 para não divergir o estado de deduplicação.
+
+### No seu próprio site / domínio
+
+Depois do fork no ar pelo Pages, o site fica em `https://<usuário>.github.io/<repo>/`. Para servir no seu
+domínio:
+
+1. **Settings → Pages → Custom domain** com o seu endereço (ex.: `seguranca.seudominio.com`) — o GitHub cria o
+   arquivo `CNAME` e cuida do HTTPS; aponte um registro CNAME do seu DNS para `<usuário>.github.io`.
+2. Ajuste `pilar1-intel/sources.json` → `feed.siteUrl` para o mesmo endereço (é o que entra nos links do
+   RSS em `site/data/feed.xml`).
+
+Como o site é estático, também dá para hospedar fora do GitHub (Cloudflare Pages, Netlify, Vercel ou qualquer
+servidor): a coleta roda num GitHub Actions (ou localmente, agendada) e você publica a pasta `site/` já com os
+`site/data/*.js` gerados. O que mantém os dados vivos é o coletor rodando — sem ele, o site congela na última
+coleta.
+
+### Reaproveitando o projeto (fork)
+
+O código é **MIT** — use, modifique e publique à vontade, inclusive em projeto fechado; só **mantenha o
+arquivo [`LICENSE`](LICENSE)**. Ao republicar os dados, você herda as obrigações das fontes: preserve os
+créditos da tabela **[Fontes de dados e licenças](#fontes-de-dados-e-licenças)** (RansomLook em CC BY 4.0, MITRE,
+o aviso da NVD, GHSA) e mantenha `"showVictimNames": false` em `threats.json` para não expor nomes de vítimas.
 
 ## Testes
 
