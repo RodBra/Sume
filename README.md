@@ -76,12 +76,29 @@ servidor): a coleta roda num GitHub Actions (ou localmente, agendada) e você pu
 `site/data/*.js` gerados. O que mantém os dados vivos é o coletor rodando — sem ele, o site congela na última
 coleta.
 
+### Consumir os dados direto (sem fork)
+
+Se você só quer **mostrar as notícias no seu site** sem rodar o coletor, pode consumir os dados do HUB público
+direto — eles são servidos com `Access-Control-Allow-Origin: *`, então funcionam cross-origin:
+
+- **RSS** (jeito mais simples): assine `https://rodbra.github.io/Sume/data/feed.xml` no seu leitor ou renderize
+  no seu site. Há também `feed-hot.xml` só com os alertas quentes (KEV ou nota alta).
+- **JSON/JS** (para montar sua própria interface): um `<script>` de
+  `https://rodbra.github.io/Sume/data/news.js` carrega `window.HUB_NEWS`; idem `threats.js` →
+  `window.HUB_THREATS`. Ou um `fetch()` do mesmo endereço.
+
+Trade-off: assim você depende do HUB estar no ar e da licença atual (que pode mudar), e fica preso ao
+schema/cadência dele. Um **fork** (acima) te dá dados próprios, domínio próprio e independência. Em qualquer
+dos dois casos, mantenha os **créditos das fontes** (abaixo).
+
 ### Reaproveitando o projeto (fork)
 
 O código é **MIT** — use, modifique e publique à vontade, inclusive em projeto fechado; só **mantenha o
-arquivo [`LICENSE`](LICENSE)**. Ao republicar os dados, você herda as obrigações das fontes: preserve os
-créditos da tabela **[Fontes de dados e licenças](#fontes-de-dados-e-licenças)** (RansomLook em CC BY 4.0, MITRE,
-o aviso da NVD, GHSA) e mantenha `"showVictimNames": false` em `threats.json` para não expor nomes de vítimas.
+arquivo [`LICENSE`](LICENSE)**. Dar crédito ao autor não é obrigatório pela licença, mas é **bem-vindo**: um
+link do tipo "Powered by [Sumé Security HUB](https://github.com/RodBra/Sume)" ajuda o projeto. Ao republicar os
+dados, você herda as obrigações das fontes: preserve os créditos da tabela
+**[Fontes de dados e licenças](#fontes-de-dados-e-licenças)** (RansomLook em CC BY 4.0, MITRE, o aviso da NVD,
+GHSA) e mantenha `"showVictimNames": false` em `threats.json` para não expor nomes de vítimas.
 
 ## Testes
 
