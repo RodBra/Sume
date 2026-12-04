@@ -44,7 +44,7 @@ No Windows há dois atalhos em PowerShell:
                                       # bin\sume-task.exe (sem console) se faltar, ou com -Build
 ```
 
-Os coletores originais em PowerShell foram aposentados; a última versão está na tag `ps-final`.
+Os coletores originais em PowerShell foram aposentados; a última versão deles permanece no histórico do repositório.
 
 ## Rodando no GitHub (Actions + Pages)
 
