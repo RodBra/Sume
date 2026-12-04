@@ -1,6 +1,6 @@
 {
   "windowDays": 30,
-  "showVictimNames": true,
+  "showVictimNames": false,
 
   "ransomlook": {
     "postsUrl": "https://www.ransomlook.io/api/last/{days}",
