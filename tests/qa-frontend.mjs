@@ -187,7 +187,10 @@ try {
 //  - antivírus que inspeciona HTTP (ex.: Kaspersky) reescreve a CSP de páginas http:// para injetar o próprio script,
 //    gerando avisos de "'none' alongside"/"child-src" — não vem do site (some via file:// e em https sem inspeção)
 //  - intervenção de lazy-load de imagens (informativa)
-const KNOWN = [/Content-Security-Policy directive '(connect-src|form-action)'/, /Images loaded lazily/];
+//  - 404 de data/img/*: as fotos de veículos são gitignoradas (ausentes no CI e no Pages), então
+//    a <img> tenta a local, toma 404 e cai no fallback remoto https — é o mecanismo do design,
+//    não defeito (o check funcional "imagens carregaram ou têm fallback https" ainda guarda a fiação).
+const KNOWN = [/Content-Security-Policy directive '(connect-src|form-action)'/, /Images loaded lazily/, /HTTP \d+: \S*\/data\/img\//];
 const issues = [...new Set(ALL_ISSUES)].filter(i => !i.startsWith('[teste-csp]') && !KNOWN.some(k => k.test(i)));
 const fails = results.filter(r => !r.ok);
 for (const r of results) console.log(`${r.ok ? 'OK   ' : 'FALHA'} ${r.name}${r.ok ? '' : ' → ' + r.info}`);
