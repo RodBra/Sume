@@ -36,9 +36,101 @@
       LLM08: 'Vazamento do prompt de sistema, instruções ou contexto oculto que deveriam permanecer protegidos (antes "System Prompt Leakage").',
       LLM09: 'Falhas em RAG e embeddings: envenenamento da base vetorial, vazamento entre tenants, inversão de embedding.',
       LLM10: 'A saída do LLM é repassada a jusante sem validação, abrindo XSS, injeção, SSRF ou RCE.'
+    },
+    'en': {
+      LLM01: 'Manipulated inputs — direct, or indirect from content the model reads — that subvert the LLM\'s instructions.',
+      LLM02: 'The LLM exposes sensitive data in its output: PII, secrets, training data or other users\' data.',
+      LLM03: 'The AI agent has more permissions, tools or autonomy than needed, and an improper action turns into real harm.',
+      LLM04: 'Compromise via supply-chain components: malicious or vulnerable models, packages, datasets or plugins.',
+      LLM05: 'Manipulation of training data, fine-tuning or embeddings to plant a backdoor, bias or malicious behavior.',
+      LLM06: 'Unbounded usage leading to resource exhaustion, denial of service, "denial of wallet" (cost) or model extraction.',
+      LLM07: 'Incorrect or hallucinated outputs treated as trustworthy, leading to wrong decisions.',
+      LLM08: 'Leakage of the system prompt, instructions or hidden context that should stay protected (formerly "System Prompt Leakage").',
+      LLM09: 'Flaws in RAG and embeddings: vector-store poisoning, cross-tenant leakage, embedding inversion.',
+      LLM10: 'The LLM output is passed downstream without validation, opening XSS, injection, SSRF or RCE.'
+    },
+    'es': {
+      LLM01: 'Entradas manipuladas —directas, o indirectas desde contenido que el modelo lee— que subvierten las instrucciones del LLM.',
+      LLM02: 'El LLM expone datos sensibles en su salida: PII, secretos, datos de entrenamiento o de otros usuarios.',
+      LLM03: 'El agente de IA tiene más permisos, herramientas o autonomía de lo necesario, y una acción indebida se convierte en daño real.',
+      LLM04: 'Compromiso por componentes de la cadena de suministro: modelos, paquetes, datasets o plugins maliciosos o vulnerables.',
+      LLM05: 'Manipulación de datos de entrenamiento, fine-tuning o embeddings para insertar backdoor, sesgo o comportamiento malicioso.',
+      LLM06: 'Uso sin límites que lleva a agotamiento de recursos, denegación de servicio, "denegación de billetera" (costo) o extracción del modelo.',
+      LLM07: 'Salidas incorrectas o alucinadas tratadas como confiables, llevando a decisiones erróneas.',
+      LLM08: 'Filtración del prompt de sistema, instrucciones o contexto oculto que deberían permanecer protegidos (antes "System Prompt Leakage").',
+      LLM09: 'Fallas en RAG y embeddings: envenenamiento del almacén vectorial, filtración entre tenants, inversión de embedding.',
+      LLM10: 'La salida del LLM se pasa aguas abajo sin validación, abriendo XSS, inyección, SSRF o RCE.'
     }
   };
   function owaspDef(code) { var m = OWASP_DEFS[currentLanguage] || OWASP_DEFS['pt-BR']; return m[code] || OWASP_DEFS['pt-BR'][code] || ''; }
+  // copy editorial do catálogo de Ferramentas e dos marcos (EN/ES; PT vem do Go em tools.js, é o fallback).
+  // tools por id; marcos por rótulo de data PT (chave estável). Ver internal/toolsdb/catalog.go.
+  var TOOLS_COPY = {
+    'en': {
+      tools: {
+        xbow: 'Autonomous pentester: chains reconnaissance, discovery and exploitation against web targets and validates each finding. It was the first AI to top HackerOne\'s US leaderboard (Jun 2025), above human researchers.',
+        pentestgpt: 'Assistant that uses an LLM to guide the tester through the pentest phases — suggests next steps, interprets tool output and keeps the attack\'s reasoning. One of the early milestones of offensive AI.',
+        cai: 'Open agent framework for offensive security: builds attack workflows with real tools, designed to be auditable and reproducible rather than a black box.',
+        nebula: 'AI pentest assistant that turns intent into commands, runs recon/exploitation tools and summarizes results — designed to run even with local models.',
+        caldera: 'Adversary-emulation platform that autonomously runs attack chains mapped to ATT&CK. A mature base on which AI plugins are automating operation planning.',
+        garak: 'LLM vulnerability scanner: fires hundreds of probes for prompt injection, jailbreak, data leakage and hallucination against a model and reports where it fails. It\'s the "nmap" of AI red teaming.',
+        pyrit: 'Python Risk Identification Toolkit: automates generative-AI red teaming with orchestrated, multi-turn attacks, used by Microsoft\'s own AI red team.',
+        promptfoo: 'Evaluation and red teaming of LLM apps: generates adversarial attacks and measures the app against the OWASP LLM Top 10 risks, right in the CI pipeline.',
+        giskard: 'Quality and security scanning for ML/LLM models: automatically detects prompt injection, leaks, bias and harmful responses.',
+        art: 'Reference library for adversarial ML: implements attacks (evasion, poisoning, extraction) and their matching defenses — both the offensive and defensive sides of model security.',
+        counterfit: 'A pioneer in automating security assessments of ML systems. Now archived, but a historical milestone that paved the way for today\'s AI red teaming.',
+        bigsleep: 'Agent that hunts memory vulnerabilities in real code. It found the first real AI-discovered vuln (SQLite), blocked a 0-day before exploitation and is already credited with flaws in FFmpeg, ImageMagick and Safari\'s WebKit.',
+        vulnhuntr: 'Uses an LLM to trace data flow from input to the vulnerable sink in Python projects and find exploitable, end-to-end 0-days — without relying on signatures.',
+        ossfuzz: 'Google\'s continuous-fuzzing infrastructure began using LLMs to automatically generate test harnesses, widening coverage and uncovering flaws that were previously out of reach.',
+        seccopilot: 'SOC copilot: summarizes incidents, correlates signals and guides response in natural language. It evolved into autonomous agents that triage alerts and phishing.',
+        charlotte: 'Generative security analyst built into the EDR: answers questions about the telemetry, prioritizes threats and speeds up investigation — from the junior analyst to the threat hunter.',
+        secgemini: 'Gemini applied to threat intelligence (and the experimental Sec-Gemini model) summarizes campaigns, enriches indicators and speeds up malware analysis on top of the Mandiant/VirusTotal base.',
+        morpheus: 'GPU-accelerated framework that applies AI to large volumes of telemetry to detect phishing, data leakage and anomalous behavior in near real time.'
+      },
+      milestones: {
+        '2023': { date: '2023', title: 'PentestGPT: an LLM guiding the pentest', body: 'Academic research shows a language model driving the stages of a penetration test — the first sign that AI would move from occasional assistance to orchestrating attacks end to end.' },
+        'out/2024': { date: 'Oct 2024', title: 'From Naptime to Big Sleep: the first real vulnerability found by an AI', body: 'Google\'s agent (Project Zero + DeepMind) finds an exploitable buffer overflow in SQLite — the first real memory vulnerability discovered by an AI agent in widely used software.' },
+        'jun/2025': { date: 'Jun 2025', title: 'XBOW reaches #1 on HackerOne (US)', body: 'The autonomous pentester XBOW tops HackerOne\'s US leaderboard — the first AI to surpass all human researchers, with over a thousand reports in a few months (human review before submission, per platform policy).' },
+        'jul/2025': { date: 'Jul 2025', title: 'Big Sleep stops an exploitation before the attackers', body: 'Google\'s agent finds CVE-2025-6965 in SQLite, a flaw the company says was known only to threat actors. Google calls it the first time an AI directly thwarts a real-world exploitation attempt.' },
+        'ago/2025': { date: 'Aug 2025', title: '20 open-source flaws, found without human intervention', body: 'Big Sleep reports 20 vulnerabilities in widely used projects (FFmpeg, ImageMagick), each discovered and reproduced by the agent — with a human expert only checking before the report.' },
+        'set/2025': { date: 'Sep 2025', title: 'The other side: offensive AI tooling within anyone\'s reach', body: 'Offensive AI frameworks become a dual-use concern: Villager (Cyberspike) passes 11k downloads on PyPI, and HexStrike AI — an MCP server exposing 150+ tools to any agent — is cited in discussions exploiting the Citrix NetScaler flaws within hours of disclosure. The risk stops being hypothetical.' },
+        'nov/2025': { date: 'Nov 2025', title: 'Big Sleep credited with up to 5 WebKit (Safari) flaws', body: 'Apple credits Google\'s agent with discovering up to five vulnerabilities in WebKit, Safari\'s engine — a sign that AI bug hunting already pays off against large targets, not just libraries.' }
+      }
+    },
+    'es': {
+      tools: {
+        xbow: 'Pentester autónomo: encadena reconocimiento, descubrimiento y explotación en objetivos web y valida cada hallazgo. Fue la primera IA en liderar el ranking de EE. UU. de HackerOne (jun 2025), por encima de los investigadores humanos.',
+        pentestgpt: 'Asistente que usa un LLM para guiar al tester por las fases del pentest — sugiere próximos pasos, interpreta salidas de herramientas y mantiene el razonamiento del ataque. Uno de los primeros hitos de la IA ofensiva.',
+        cai: 'Framework abierto de agentes para seguridad ofensiva: arma flujos de ataque con herramientas reales, pensado para ser auditable y reproducible en vez de una caja negra.',
+        nebula: 'Asistente de pentest con IA que traduce la intención en comandos, ejecuta herramientas de recon/explotación y resume resultados — pensado para funcionar incluso con modelos locales.',
+        caldera: 'Plataforma de emulación de adversario que ejecuta de forma autónoma cadenas de ataque mapeadas en ATT&CK. Base madura sobre la cual plugins de IA automatizan la planificación de las operaciones.',
+        garak: 'Escáner de vulnerabilidades de LLM: lanza cientos de sondas de prompt injection, jailbreak, filtración de datos y alucinación contra un modelo y reporta dónde falla. Es el "nmap" del red team de IA.',
+        pyrit: 'Python Risk Identification Toolkit: automatiza el red teaming de IA generativa con ataques orquestados y multironda, usado por el propio equipo de red team de IA de Microsoft.',
+        promptfoo: 'Evaluación y red teaming de aplicaciones LLM: genera ataques adversariales y mide la app contra los riesgos del OWASP LLM Top 10, directo en el pipeline de CI.',
+        giskard: 'Escaneo de calidad y seguridad de modelos de ML/LLM: detecta inyección de prompt, filtraciones, sesgo y respuestas dañinas de forma automatizada.',
+        art: 'Biblioteca de referencia en ML adversarial: implementa ataques (evasión, envenenamiento, extracción) y las defensas correspondientes — el lado ofensivo y el defensivo de la seguridad de modelos.',
+        counterfit: 'Pionero en la automatización de evaluaciones de seguridad de sistemas de ML. Hoy archivado, pero un hito histórico que abrió el camino al red teaming de IA actual.',
+        bigsleep: 'Agente que caza vulnerabilidades de memoria en código real. Encontró la 1ª vuln real descubierta por IA (SQLite), frenó un 0-day antes de su explotación y ya tiene crédito por fallas en FFmpeg, ImageMagick y el WebKit de Safari.',
+        vulnhuntr: 'Usa un LLM para rastrear el flujo de datos desde la entrada hasta el punto vulnerable en proyectos Python y encontrar 0-days explotables de extremo a extremo — sin depender de firmas.',
+        ossfuzz: 'La infraestructura de fuzzing continuo de Google empezó a usar LLMs para generar automáticamente los harnesses de prueba, ampliando la cobertura y descubriendo fallas antes inalcanzables.',
+        seccopilot: 'Copiloto de SOC: resume incidentes, correlaciona señales y orienta la respuesta en lenguaje natural. Evolucionó hacia agentes autónomos que clasifican alertas y phishing.',
+        charlotte: 'Analista de seguridad generativo integrado al EDR: responde preguntas sobre la telemetría, prioriza amenazas y acelera la investigación — del analista júnior al cazador de amenazas.',
+        secgemini: 'Gemini aplicado a la inteligencia de amenazas (y el modelo experimental Sec-Gemini) resume campañas, enriquece indicadores y acelera el análisis de malware sobre la base de Mandiant/VirusTotal.',
+        morpheus: 'Framework acelerado por GPU que aplica IA a grandes volúmenes de telemetría para detectar phishing, filtración de datos y comportamiento anómalo en tiempo casi real.'
+      },
+      milestones: {
+        '2023': { date: '2023', title: 'PentestGPT: un LLM guiando el pentest', body: 'Una investigación académica muestra un modelo de lenguaje conduciendo las etapas de una prueba de intrusión — la primera señal de que la IA pasaría del apoyo puntual a orquestar ataques de extremo a extremo.' },
+        'out/2024': { date: 'oct 2024', title: 'De Naptime a Big Sleep: la 1ª vulnerabilidad real encontrada por una IA', body: 'El agente de Google (Project Zero + DeepMind) encuentra un buffer overflow explotable en SQLite — la primera vulnerabilidad real de memoria descubierta por un agente de IA en software ampliamente usado.' },
+        'jun/2025': { date: 'jun 2025', title: 'XBOW llega al nº 1 de HackerOne (EE. UU.)', body: 'El pentester autónomo XBOW lidera el ranking estadounidense de HackerOne — la primera IA en superar a todos los investigadores humanos, con más de mil reportes en pocos meses (revisión humana antes del envío, por política de la plataforma).' },
+        'jul/2025': { date: 'jul 2025', title: 'Big Sleep frena una explotación antes que los atacantes', body: 'El agente de Google encuentra el CVE-2025-6965 en SQLite, una falla que, según la empresa, solo era conocida por actores de amenaza. Google dice que es la primera vez que una IA frustra directamente un intento de explotación en el mundo real.' },
+        'ago/2025': { date: 'ago 2025', title: '20 fallas en open source, encontradas sin intervención humana', body: 'Big Sleep reporta 20 vulnerabilidades en proyectos ampliamente usados (FFmpeg, ImageMagick), cada una descubierta y reproducida por el agente — con un experto humano solo verificando antes del reporte.' },
+        'set/2025': { date: 'sep 2025', title: 'El otro lado: tooling ofensivo de IA al alcance de cualquiera', body: 'Los frameworks ofensivos de IA se vuelven una preocupación dual-use: Villager (Cyberspike) supera los 11 mil descargas en PyPI, y HexStrike AI — servidor MCP que expone 150+ herramientas a cualquier agente — es citado en discusiones de explotación de las fallas de Citrix NetScaler pocas horas tras el aviso. El riesgo deja de ser hipótesis.' },
+        'nov/2025': { date: 'nov 2025', title: 'Big Sleep acreditado por hasta 5 fallas en WebKit (Safari)', body: 'Apple acredita al agente de Google por el descubrimiento de hasta cinco vulnerabilidades en WebKit, el motor de Safari — señal de que la caza de bugs por IA ya rinde en objetivos de gran porte, no solo en bibliotecas.' }
+      }
+    }
+  };
+  function toolDesc(tool) { var m = TOOLS_COPY[currentLanguage]; return (m && m.tools[tool.id]) || tool.desc; }
+  function milestoneCopy(m) { var c = TOOLS_COPY[currentLanguage]; return (c && c.milestones[m.date]) || m; }
 
   // ------------------------------------------------------------ utils
   function h(tag, attrs) {
@@ -1728,11 +1820,12 @@
     if (TOOLS && TOOLS.milestones && TOOLS.milestones.length) {
       var tl = h('ol', { class: 'tl-list' });
       TOOLS.milestones.forEach(function (m) {
+        var mc = milestoneCopy(m); // date/title/body no idioma atual (fallback PT do Go)
         tl.appendChild(h('li', { class: 'tl-item tl-' + m.kind },
-          h('span', { class: 'tl-date', text: m.date }),
+          h('span', { class: 'tl-date', text: mc.date }),
           h('div', { class: 'tl-body' },
-            h('h3', { class: 'tl-title' }, m.link ? link(m.link, m.title, 'tl-link') : m.title),
-            h('p', { class: 'tl-text', text: m.body })
+            h('h3', { class: 'tl-title' }, m.link ? link(m.link, mc.title, 'tl-link') : mc.title),
+            h('p', { class: 'tl-text', text: mc.body })
           )
         ));
       });
@@ -2293,7 +2386,7 @@
         tl2.maker,
         h('span', { class: 'tool-lic lic-' + tl2.license, text: licLabel(tl2.license) })
       );
-      var desc = h('p', { class: 'tool-desc', text: tl2.desc });
+      var desc = h('p', { class: 'tool-desc', text: toolDesc(tl2) });
       var tags = h('div', { class: 'tool-tags' },
         h('span', { class: 'tool-teamtag team-' + tl2.team, text: teamLabel(tl2.team) }),
         (tl2.tags || []).map(function (x) { return h('span', { class: 'tool-tag', text: x }); })
