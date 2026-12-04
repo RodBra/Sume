@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "🔒 Vulnerabilidade de segurança"
+    url: https://github.com/RodBra/Sume/security/advisories/new
+    about: "Não abra issue pública. Relate em privado pelo canal de segurança do GitHub."

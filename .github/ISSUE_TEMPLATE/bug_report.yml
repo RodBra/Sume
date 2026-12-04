@@ -1,0 +1,51 @@
+name: "🐞 Relato de bug"
+description: "Algo no site ou nos dados não está funcionando como deveria."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por relatar! Para **vulnerabilidades de segurança, não use este formulário** —
+        veja o [SECURITY.md](https://github.com/RodBra/Sume/security) (relato privado).
+  - type: textarea
+    id: o-que-aconteceu
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o problema e o que você esperava que acontecesse.
+      placeholder: "Ao clicar em 'Ler resumo' na manchete, nada acontece. Eu esperava o resumo expandir."
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      description: O que fazer, na ordem, para o bug aparecer.
+      placeholder: |
+        1. Abrir https://rodbra.github.io/Sume/
+        2. Clicar em '...'
+        3. Ver que '...'
+    validations:
+      required: false
+  - type: input
+    id: pagina
+    attributes:
+      label: Página / endereço
+      description: Em qual aba ou URL (ex.: Newsletter, #ameacas, link direto de uma edição)?
+      placeholder: "https://rodbra.github.io/Sume/#newsletter"
+    validations:
+      required: false
+  - type: input
+    id: ambiente
+    attributes:
+      label: Navegador e sistema
+      description: Ajuda a reproduzir.
+      placeholder: "Chrome 141 no Windows 11 / Safari no iPhone"
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Captura de tela ou console (opcional)
+      description: "Arraste uma imagem aqui, ou cole erros do console do navegador (F12 → Console)."
+    validations:
+      required: false
