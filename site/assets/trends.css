@@ -18,6 +18,33 @@
   margin: 6px 0 0;
 }
 
+/* "Leitura do Sumé": card da síntese editorial (voz própria), no topo da aba.
+   Superfície suave + filete de acento no topo p/ ler como destaque, não como seção. */
+#view-tendencias .trends-pano {
+  margin-top: 18px;
+  padding: 18px 20px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 8px;
+}
+#view-tendencias .trends-pano-title {
+  font-family: var(--display);
+  font-size: 1.05rem;
+  letter-spacing: -.01em;
+  margin: 0 0 8px;
+}
+#view-tendencias .trends-pano-body {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 68ch;
+}
+#view-tendencias .trends-pano-sub {
+  margin: 10px 0 0;
+}
+
 #view-tendencias .trends-sec {
   margin-top: 34px;
 }

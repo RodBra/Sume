@@ -2479,6 +2479,10 @@
       h('h1', { class: 'trends-title', text: t('nav_trends') }),
       h('p', { class: 'trends-lead', text: t('trends_lead') })));
 
+    // ---- "Leitura do Sumé": síntese editorial que cruza as séries (voz própria)
+    var pano = trendsPanorama(R, N);
+    if (pano) main.appendChild(pano);
+
     // ---- Ransomware (série longa)
     var wk = R.weekly || [], vol = wk.map(function (w) { return w.count; }), lab = wk.map(function (w) { return fmtWk(w.week); });
     var a = sumLast(vol, 4), b = sumLast(vol.slice(0, vol.length - 4), 4);
@@ -2528,6 +2532,53 @@
     if (bestUp && bestUp.p > 0) return t('trends_groups_insight_up').replace('{name}', bestUp.name).replace('{pct}', Math.round(bestUp.p * 100));
     if (bestNew) return t('trends_groups_insight_new').replace('{name}', bestNew.name);
     return '';
+  }
+
+  // "Leitura do Sumé": síntese editorial determinística montada dos mesmos números
+  // das seções abaixo (nada de prosa de LLM — ver memória why-local-llm-quality).
+  // Cruza ransomware (ritmo + grupo + alvos) com a cobertura de IA (risco OWASP + viés).
+  function trendsPanorama(R, N) {
+    R = R || {}; N = N || {};
+    var wk = (R.weekly || []).map(function (w) { return w.count; });
+    if (wk.length <= 8) return null; // precisa de 8 semanas p/ comparar 4 vs 4
+    var a = sumLast(wk, 4), b = sumLast(wk.slice(0, wk.length - 4), 4);
+    var pct = b ? Math.round((a - b) / b * 100) : 0, sign = pct > 0 ? '+' : '';
+    var say = [];
+
+    // ritmo do ransomware (acelerou / desacelerou / estável)
+    var rwKey = pct > 5 ? 'trends_pano_rw_up' : (pct < -5 ? 'trends_pano_rw_down' : 'trends_pano_rw_flat');
+    say.push(t(rwKey).replace('{a}', nf(a)).replace('{sign}', sign).replace('{pct}', pct).replace('{b}', nf(b)));
+
+    // grupo em movimento + alvos (uma frase)
+    var groups = R.groups || [];
+    if (groups.length) {
+      var bestUp = null, bestNew = null;
+      groups.forEach(function (g) {
+        if (g.prev > 0) { var p = (g.count - g.prev) / g.prev; if (!bestUp || p > bestUp.p) bestUp = { name: g.name, p: p }; }
+        else if (g.count > 0) { if (!bestNew || g.count > bestNew.count) bestNew = g; }
+      });
+      var gc;
+      if (bestUp && bestUp.p > 0) gc = t('trends_pano_grp_up').replace('{name}', bestUp.name).replace('{sign}', '+').replace('{pct}', Math.round(bestUp.p * 100));
+      else if (bestNew) gc = t('trends_pano_grp_new').replace('{name}', bestNew.name);
+      else gc = t('trends_pano_grp_top').replace('{name}', groups[0].name);
+      var sec = (R.sectors || [])[0], cty = (R.countries || [])[0];
+      gc += (sec && cty) ? t('trends_pano_targets').replace('{sector}', sec.name).replace('{country}', cty.name) : '.';
+      say.push(gc);
+    }
+
+    // frente de IA: risco OWASP dominante + viés da cobertura
+    var owasp = (N.owasp || [])[0], red = 0, blue = 0, purple = 0;
+    (N.weekly || []).forEach(function (w) { red += w.red; blue += w.blue; purple += w.purple; });
+    if (owasp && (red + blue + purple)) {
+      var leanKey = (blue >= red && blue >= purple) ? 'trends_lean_blue' : (red >= purple ? 'trends_lean_red' : 'trends_lean_purple');
+      say.push(t('trends_pano_cov').replace('{owasp}', owasp.name).replace('{lean}', t(leanKey)));
+    }
+
+    if (say.length < 2) return null; // só o ritmo do ransomware não é "síntese"
+    return h('section', { class: 'trends-pano' },
+      h('h2', { class: 'trends-pano-title', text: t('trends_pano_title') }),
+      h('p', { class: 'trends-pano-body', text: say.join(' ') }),
+      h('p', { class: 'trends-pano-sub muted small', text: t('trends_pano_sub') }));
   }
 
   var views = { newsletter: renderNewsletter, ameacas: renderThreats, fontes: renderSources, referencia: renderReference, vulnerabilidades: renderVulns, ferramentas: renderTools, tendencias: renderTrends, sobre: renderSobre };
