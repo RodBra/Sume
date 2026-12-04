@@ -15,6 +15,13 @@
   var TOOLS = window.HUB_TOOLS || null;  // avanços de IA p/ segurança + catálogo (internal/toolsdb → data/tools.js)
   var UND = window.HUB_UNDERGROUND || null; // sinais underground c/ confiança (internal/underground → data/underground.js)
 
+  // Inscrição por e-mail (RSS→e-mail via Buttondown). ÚNICO ponto de configuração: cole aqui o endereço da
+  // página de inscrição hospedada do Buttondown (ex.: 'https://buttondown.com/sume') quando a conta existir.
+  // Vazio → a seção aparece com "em breve" (nada quebra). Link externo (abre em nova aba): não envia dado pelo
+  // nosso site e não exige afrouxar a CSP (form-action 'none' continua valendo). Dois feeds alimentam as duas
+  // automações no Buttondown: data/feed.xml (resumo diário) e data/feed-hot.xml (alertas de notícia quente).
+  var SUBSCRIBE_URL = '';
+
   // definições autoritativas por risco OWASP LLM 2026. Conteúdo: PT agora; EN/ES caem no PT até serem traduzidas.
   var OWASP_DEFS = {
     'pt-BR': {
@@ -367,6 +374,26 @@
     }
   }
 
+  // Seção de inscrição por e-mail no topo da newsletter. Link externo p/ a página do provedor (Buttondown):
+  // zero mudança de CSP, nenhum dado passa pelo site. Os dois tipos de e-mail refletem a decisão do projeto
+  // (resumo diário + alertas de quente). URL vazia → estado "em breve".
+  function renderSignup() {
+    var url = safeUrl(SUBSCRIBE_URL);
+    var action = url
+      ? h('a', { class: 'subscribe-cta', href: url, target: '_blank', rel: 'noopener noreferrer', text: t('subscribe_cta') })
+      : h('span', { class: 'subscribe-soon muted', text: t('subscribe_soon') });
+    return h('section', { class: 'subscribe', 'aria-label': t('subscribe_title') },
+      h('div', { class: 'subscribe-body' },
+        h('h2', { class: 'subscribe-title', text: t('subscribe_title') }),
+        h('p', { class: 'subscribe-lead', text: t('subscribe_lead') }),
+        h('ul', { class: 'subscribe-list' },
+          h('li', null, h('b', { text: t('subscribe_digest_t') }), ' — ' + t('subscribe_digest_d')),
+          h('li', null, h('b', { text: t('subscribe_hot_t') }), ' — ' + t('subscribe_hot_d')))),
+      h('div', { class: 'subscribe-action' },
+        action,
+        h('p', { class: 'subscribe-note small muted', text: t('subscribe_note') })));
+  }
+
   function renderNewsletter() {
     var view = document.getElementById('view-newsletter');
     view.textContent = '';
@@ -520,6 +547,8 @@
         ((isRecent || newsState.edition === editions[0]) && NEWS && NEWS.generated) ? h('span', { class: 'ed-fresh', title: fmtDate(NEWS.generated, { dateStyle: 'long', timeStyle: 'short' }), text: t('updated_label') + ' ' + ago(NEWS.generated) }) : null),
       h('h1', { text: 'Sumé Security HUB — ' + t('security_in_ai') }),
       sections.length ? h('nav', { class: 'sections', 'aria-label': t('sections') }, h('span', { class: 'muted', text: t('sections') }), sections) : null));
+
+    main.appendChild(renderSignup());
 
     // informativo: o que é cada caderno (reaproveita details.more + .muted .small, sem CSS novo)
     var presentGroups = Object.keys(groups).filter(function (g) { return items.some(function (it) { return it.group === g; }); });

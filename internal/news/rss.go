@@ -93,8 +93,42 @@ func itemDate(a Item) time.Time {
 	return time.Time{}
 }
 
-// BuildRSS monta o feed a partir do arquivo de edições.
+// HotRankMin é a nota mínima do destaque por IA (internal/rank, 0–10) para um item virar "quente".
+// 8 = incidente/exploração real de alta relevância; medido em ~0,7 item/dia no acervo (alerta, não enxurrada).
+const HotRankMin = 8
+
+// IsHot: um item entra no feed de alertas se é exploração ativa (CISA KEV) ou tem nota alta do rank.
+// scores vem de state/rank.json (link → nota); nil/ausente → só KEV é quente.
+func IsHot(a Item, scores map[string]int) bool {
+	return a.Group == "kev" || scores[a.Link] >= HotRankMin
+}
+
+type feedMeta struct {
+	title, desc, selfPath string
+}
+
+// BuildRSS monta o feed completo (todas as notícias) a partir do arquivo de edições.
 func BuildRSS(archive []Item, o FeedOptions) ([]byte, error) {
+	return buildFeed(archive, o, feedMeta{
+		title:    "Sumé Security HUB — segurança em IA",
+		desc:     "Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.",
+		selfPath: "data/feed.xml",
+	}, nil)
+}
+
+// BuildHotRSS monta o feed de alertas (subconjunto "quente": KEV + nota alta do rank). Serve a automação
+// RSS→e-mail de alertas imediatos, separada da automação do feed completo (resumo diário).
+func BuildHotRSS(archive []Item, scores map[string]int, o FeedOptions) ([]byte, error) {
+	return buildFeed(archive, o, feedMeta{
+		title:    "Sumé Security HUB — alertas de notícia quente",
+		desc:     "Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.",
+		selfPath: "data/feed-hot.xml",
+	}, func(a Item) bool { return IsHot(a, scores) })
+}
+
+// buildFeed monta um feed RSS 2.0. meta define título/descrição/atom:link; keep (se != nil) filtra os itens
+// que entram — o resto da montagem é idêntico entre o feed completo e o de alertas (saída determinística).
+func buildFeed(archive []Item, o FeedOptions, meta feedMeta, keep func(Item) bool) ([]byte, error) {
 	base, err := siteBase(o.SiteURL)
 	if err != nil {
 		return nil, err
@@ -142,12 +176,12 @@ func BuildRSS(archive []Item, o FeedOptions) ([]byte, error) {
 	}
 
 	ch := rssChannel{
-		Title:       "Sumé Security HUB — segurança em IA",
+		Title:       meta.title,
 		Link:        base + "#newsletter",
-		Description: "Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.",
+		Description: meta.desc,
 		Language:    "pt-BR",
 		TTL:         60,
-		Self:        rssSelf{Href: base + "data/feed.xml", Rel: "self", Type: "application/rss+xml"},
+		Self:        rssSelf{Href: base + meta.selfPath, Rel: "self", Type: "application/rss+xml"},
 		Items:       []rssItem{},
 	}
 	for _, e := range all {
@@ -155,6 +189,9 @@ func BuildRSS(archive []Item, o FeedOptions) ([]byte, error) {
 			break
 		}
 		if e.Story != "" && rep[e.Story].Link != e.Link {
+			continue
+		}
+		if keep != nil && !keep(e.Item) {
 			continue
 		}
 		cats := []string{}
@@ -209,4 +246,13 @@ func WriteRSS(siteDir string, archive []Item, o FeedOptions) error {
 		return err
 	}
 	return jsonio.WriteText(filepath.Join(siteDir, "data", "feed.xml"), string(b))
+}
+
+// WriteHotRSS grava site/data/feed-hot.xml (feed de alertas "quentes").
+func WriteHotRSS(siteDir string, archive []Item, scores map[string]int, o FeedOptions) error {
+	b, err := BuildHotRSS(archive, scores, o)
+	if err != nil {
+		return err
+	}
+	return jsonio.WriteText(filepath.Join(siteDir, "data", "feed-hot.xml"), string(b))
 }

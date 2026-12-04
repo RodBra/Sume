@@ -39,9 +39,24 @@ type Candidate struct {
 
 // Result é a coleta de todas as fontes.
 type Result struct {
-	Items    []Candidate
-	Stats    []Stat   // por fonte, na ordem do config
-	Failures []string // "fonte: erro"
+	Items     []Candidate
+	Stats     []Stat   // por fonte, na ordem do config
+	Failures  []string // "fonte: erro"
+	Attempted int      // fontes habilitadas que tentaram coletar (exclui as desativadas)
+	Failed    int      // fontes que não responderam (erro de rede ou, p/ OSV, todos os pacotes sem resposta)
+}
+
+// NetworkAlert devolve um aviso em CAIXA ALTA quando uma fração alta das fontes falhou — o sinal típico de
+// queda de DNS/rede — para o run não confundir "nenhum feed respondeu" com "dia quieto" (o run sai 0x0 nos
+// dois casos). Devolve "" quando está tudo normal (nenhuma falha ou poucas, só fontes esporádicas).
+func NetworkAlert(attempted, failed int) string {
+	if attempted == 0 || failed == 0 {
+		return ""
+	}
+	if failed*100 >= attempted*60 { // ≥60% das fontes caíram = provável rede, não cadência
+		return fmt.Sprintf("⚠ ALERTA DE REDE: %d de %d fontes falharam — provável queda de DNS/rede (não é um dia quieto)", failed, attempted)
+	}
+	return ""
 }
 
 // Stat é a linha "fonte — resultado" mostrada na aba Fontes.
@@ -156,6 +171,15 @@ func (c *Collector) Collect(ctx context.Context) *Result {
 		r.Stats = append(r.Stats, Stat{src.Name, outs[i].stat})
 		if outs[i].fail != "" {
 			r.Failures = append(r.Failures, outs[i].fail)
+		}
+		if src.Disabled() {
+			continue
+		}
+		r.Attempted++
+		// "falhou" = erro duro (feed/arXiv/KEV/NVD). OSV não falha duro: devolve aviso + 0 itens quando
+		// todos os pacotes caem — nesse caso (aviso presente e nada coletado) também conta como falha de rede.
+		if outs[i].stat == "falhou" || (src.Type == "osv" && outs[i].fail != "" && len(outs[i].items) == 0) {
+			r.Failed++
 		}
 	}
 	return r

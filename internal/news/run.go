@@ -69,9 +69,27 @@ type Summary struct {
 	DigestFile string
 	Stats      []Stat
 	Failures   []string
+	Attempted  int // fontes habilitadas que tentaram coletar
+	Failed     int // fontes que não responderam (ver Result.Failed)
 }
 
 func normKey(k string) string { return strings.TrimRight(strings.ToLower(k), "/") }
+
+// loadRankScores lê state/rank.json (link → nota do destaque por IA). Struct local de propósito: importar
+// internal/rank daria ciclo (ele importa este pacote). Ausente/ilegível → nil (feed quente fica só com KEV).
+func loadRankScores(stateDir string) map[string]int {
+	var raw map[string]struct {
+		Score int `json:"score"`
+	}
+	if jsonio.ReadJSON(filepath.Join(stateDir, "rank.json"), &raw) != nil {
+		return nil
+	}
+	scores := make(map[string]int, len(raw))
+	for k, v := range raw {
+		scores[k] = v.Score
+	}
+	return scores
+}
 
 // editionDate devolve a edição a que um instante pertence. Cada edição é uma janela de 24h que
 // começa às 08:00 LOCAIS: a edição "D" cobre [D 08:00, D+1 08:00). Basta subtrair 8h e tomar a data —
@@ -216,8 +234,8 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 			archive[i].Edition = editionDate(t, loc)
 		}
 	}
-	refreshNVDTitles(archive)         // manchetes limpas valem retroativamente (determinístico, idempotente)
-	retagExcessiveAgency(c, archive)  // tira "Excessive Agency" falso (só menção de MCP) de itens já no arquivo
+	refreshNVDTitles(archive)        // manchetes limpas valem retroativamente (determinístico, idempotente)
+	retagExcessiveAgency(c, archive) // tira "Excessive Agency" falso (só menção de MCP) de itens já no arquivo
 	minEdition := local.AddDate(0, 0, -o.ArchiveDays).Format("2006-01-02")
 	kept := archive[:0]
 	for _, a := range archive {
@@ -236,7 +254,7 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 		d, _ := text.ParseDate(a.Published)
 		digestItems = append(digestItems, digestItem{a.Group, a.Source, a.Title, a.Link, d, a.Summary, a.Tags})
 	}
-	md := renderDigest(digestItems, len(fresh), curEd, local, o.LookbackDays, rules, res.Stats, res.Failures)
+	md := renderDigest(digestItems, len(fresh), curEd, local, o.LookbackDays, rules, res.Stats, res.Failures, NetworkAlert(res.Attempted, res.Failed))
 	if err := os.MkdirAll(o.DigestDir, 0o755); err != nil {
 		return nil, err
 	}
@@ -321,11 +339,18 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 		return nil, err
 	}
 	if f := o.Config.Feed; f != nil {
-		if err := WriteRSS(o.SiteDir, archive, FeedOptions{SiteURL: f.SiteURL, Items: f.Items}); err != nil {
+		fo := FeedOptions{SiteURL: f.SiteURL, Items: f.Items}
+		if err := WriteRSS(o.SiteDir, archive, fo); err != nil {
 			return nil, fmt.Errorf("feed.xml: %w", err)
 		}
+		// feed de alertas "quentes" (KEV + nota alta do rank). As notas vêm de state/rank.json, gerado pela
+		// etapa `rank` (que roda DEPOIS desta): KEV entra na hora; item por nota alta aparece na hora seguinte.
+		if err := WriteHotRSS(o.SiteDir, archive, loadRankScores(o.StateDir), fo); err != nil {
+			return nil, fmt.Errorf("feed-hot.xml: %w", err)
+		}
 	}
-	return &Summary{Fresh: len(fresh), DigestFile: digestFile, Stats: stats, Failures: res.Failures}, nil
+	return &Summary{Fresh: len(fresh), DigestFile: digestFile, Stats: stats, Failures: res.Failures,
+		Attempted: res.Attempted, Failed: res.Failed}, nil
 }
 
 // ---------------------------------------------------------------- digest Markdown
@@ -336,11 +361,15 @@ type digestItem struct {
 	Tags                       []string
 }
 
-func renderDigest(items []digestItem, fresh int, today string, local time.Time, lookback int, rules *teams.Rules, stats []Stat, failures []string) string {
+func renderDigest(items []digestItem, fresh int, today string, local time.Time, lookback int, rules *teams.Rules, stats []Stat, failures []string, alert string) string {
 	var b strings.Builder
 	ln := func(s string) { b.WriteString(s); b.WriteString(newline) }
 	ln("# Digest de segurança em IA — " + today)
 	ln("")
+	if alert != "" { // queda de rede: destaca no topo p/ não parecer um dia quieto
+		ln("> **" + text.SafeMD(alert) + "**")
+		ln("")
+	}
 	ln(fmt.Sprintf("> %d itens na edição de hoje (%d novos na última execução) · janela de %d dias · atualizado %s",
 		len(items), fresh, lookback, local.Format("2006-01-02 15:04")))
 	ln("")

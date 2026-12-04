@@ -112,6 +112,68 @@ func TestRSSSiteURLInvalido(t *testing.T) {
 	}
 }
 
+func TestHotRSS(t *testing.T) {
+	o := FeedOptions{SiteURL: "https://rodbra.github.io/Sume/"}
+
+	// sem notas: só o item KEV é quente
+	b, err := BuildHotRSS(sample(), nil, o)
+	if err != nil {
+		t.Fatal(err)
+	}
+	f := parse(t, b)
+	if len(f.Channel.Items) != 1 || f.Channel.Items[0].Link != "https://cisa.example/k" {
+		t.Fatalf("sem notas, só KEV deveria entrar; veio: %+v", f.Channel.Items)
+	}
+	if f.Channel.Title != "Sumé Security HUB — alertas de notícia quente" {
+		t.Errorf("título do canal: %q", f.Channel.Title)
+	}
+	if !bytes.Contains(b, []byte(`href="https://rodbra.github.io/Sume/data/feed-hot.xml"`)) {
+		t.Error("atom:link self deveria apontar p/ feed-hot.xml")
+	}
+
+	// nota alta (≥8) no item do THN: entra junto com o KEV; a história s1 ainda colapsa em 1
+	scores := map[string]int{"https://thn.example/a?x=1&y=2": HotRankMin, "https://arxiv.org/abs/1": HotRankMin - 1}
+	f2 := parse(t, mustBuildHot(t, sample(), scores, o))
+	var links []string
+	for _, it := range f2.Channel.Items {
+		links = append(links, it.Link)
+	}
+	// THN (nota alta, mais recente) + KEV; arXiv nota 7 fica fora; Bleeping é a mesma história s1 do THN
+	if got := strings.Join(links, "|"); got != "https://thn.example/a?x=1&y=2|https://cisa.example/k" {
+		t.Fatalf("quentes:\n got %s\nwant %s", got, "https://thn.example/a?x=1&y=2|https://cisa.example/k")
+	}
+
+	// o feed quente é subconjunto do completo (mesma ordem relativa)
+	all := parse(t, mustBuild(t, sample(), o))
+	allLinks := map[string]bool{}
+	for _, it := range all.Channel.Items {
+		allLinks[it.Link] = true
+	}
+	for _, it := range f2.Channel.Items {
+		if !allLinks[it.Link] {
+			t.Errorf("item quente %q não está no feed completo", it.Link)
+		}
+	}
+}
+
+func mustBuild(t *testing.T, a []Item, o FeedOptions) []byte {
+	t.Helper()
+	b, err := BuildRSS(a, o)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return b
+}
+
+func mustBuildHot(t *testing.T, a []Item, scores map[string]int, o FeedOptions) []byte {
+	t.Helper()
+	b, err := BuildHotRSS(a, scores, o)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return b
+}
+
 func TestRSSVazio(t *testing.T) {
 	b, err := BuildRSS(nil, FeedOptions{SiteURL: "https://x.example/"})
 	if err != nil {

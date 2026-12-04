@@ -154,6 +154,12 @@ func cmdNews(args []string) error {
 		for _, f := range sum.Failures {
 			fmt.Println("  falha:", f)
 		}
+		if sum.Failed > 0 {
+			fmt.Printf("Fontes: %d/%d falharam\n", sum.Failed, sum.Attempted)
+		}
+		if a := news.NetworkAlert(sum.Attempted, sum.Failed); a != "" {
+			fmt.Println(a)
+		}
 		return nil
 	}
 	if *out == "" {
@@ -193,6 +199,12 @@ func cmdNews(args []string) error {
 	}
 	for _, f := range res.Failures {
 		fmt.Println("  falha:", f)
+	}
+	if res.Failed > 0 {
+		fmt.Printf("Fontes: %d/%d falharam\n", res.Failed, res.Attempted)
+	}
+	if a := news.NetworkAlert(res.Attempted, res.Failed); a != "" {
+		fmt.Println(a)
 	}
 	return nil
 }

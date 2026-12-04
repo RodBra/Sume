@@ -1,8 +1,34 @@
 package news
 
 import (
+	"strings"
 	"testing"
 )
+
+func TestNetworkAlert(t *testing.T) {
+	tests := []struct {
+		name            string
+		attempted, fail int
+		wantAlert       bool
+	}{
+		{"nada tentado", 0, 0, false},
+		{"sem falhas", 40, 0, false},
+		{"falha esporádica (1/40)", 40, 1, false},
+		{"flaky abaixo do limiar (23/40)", 40, 23, false},
+		{"exatamente 60% (24/40)", 40, 24, true},
+		{"quase tudo (38/39, OSV não falha duro)", 39, 38, true},
+		{"queda total (40/40)", 40, 40, true},
+	}
+	for _, tt := range tests {
+		got := NetworkAlert(tt.attempted, tt.fail)
+		if (got != "") != tt.wantAlert {
+			t.Errorf("%s: NetworkAlert(%d,%d) = %q; queria alerta=%v", tt.name, tt.attempted, tt.fail, got, tt.wantAlert)
+		}
+		if tt.wantAlert && !strings.Contains(got, "ALERTA DE REDE") {
+			t.Errorf("%s: alerta sem o rótulo esperado: %q", tt.name, got)
+		}
+	}
+}
 
 func TestEscapeData(t *testing.T) {
 	tests := []struct {

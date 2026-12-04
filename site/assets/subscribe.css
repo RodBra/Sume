@@ -1,0 +1,89 @@
+/* subscribe.css — seção de inscrição por e-mail no topo da newsletter (escopado em #view-newsletter).
+   Fora do style.css de propósito (padrão do threats.css/fontes.css). O CTA é um link externo p/ a página
+   do provedor (Buttondown): não precisa afrouxar a CSP. Cores só por variáveis; legível em claro/escuro. */
+
+#view-newsletter .subscribe {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 28px;
+  margin: 0 0 22px;
+  padding: 16px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+#view-newsletter .subscribe-body { min-width: 0; }
+
+#view-newsletter .subscribe-title {
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 4px;
+  color: var(--ink);
+}
+
+#view-newsletter .subscribe-lead {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+#view-newsletter .subscribe-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13.5px;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+#view-newsletter .subscribe-list li { position: relative; padding-left: 16px; }
+#view-newsletter .subscribe-list li + li { margin-top: 3px; }
+#view-newsletter .subscribe-list li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: .55em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+#view-newsletter .subscribe-list b { color: var(--ink); font-weight: 600; }
+
+#view-newsletter .subscribe-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+/* par de contraste AA nos dois temas (mesmo padrão do filtro APT selecionado): fundo = tinta de acento,
+   texto = cor da página. Accent puro + accent-ink seriam verde sobre verde (reprovado pelo axe). */
+#view-newsletter .subscribe-cta {
+  display: inline-block;
+  padding: 9px 22px;
+  background: var(--accent-ink);
+  color: var(--page);
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--radius);
+  text-decoration: none;
+  white-space: nowrap;
+}
+#view-newsletter .subscribe-cta:hover { filter: brightness(1.06); }
+
+#view-newsletter .subscribe-soon { font-size: 13px; font-style: italic; }
+
+#view-newsletter .subscribe-note { margin: 0; max-width: 36ch; }
+
+@media (max-width: 620px) {
+  #view-newsletter .subscribe { padding: 14px 16px; }
+  #view-newsletter .subscribe-action { width: 100%; }
+  #view-newsletter .subscribe-cta { width: 100%; text-align: center; }
+  #view-newsletter .subscribe-note { max-width: none; }
+}
