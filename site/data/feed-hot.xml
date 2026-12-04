@@ -24,7 +24,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</guid>
       <pubDate>Fri, 04 Dec 2026 01:08:48 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company&amp;#39;s systems and steal customer information. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company&amp;#39;s systems and steal customer information. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança), Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
@@ -61,6 +61,19 @@
       <pubDate>Thu, 03 Dec 2026 11:03:16 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;GitHub outlined how developers can check code for vulnerabilities as they write it, review pull requests before merging, and scan existing code. The company said it detected more than 200 million vulnerabilities from January through October 2026, citing internal data. In an ArmorCode survey of 200 senior security and technology leaders, 40% chose the volume of AI-generated code awaiting human review as their top soft…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies</title>
+      <link>https://arxiv.org/abs/2612.04847v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.04847v1</guid>
+      <pubDate>Thu, 03 Dec 2026 02:31:05 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;[Mukesh Mani Tripathi, Damodar Dhital, Himal Aryal] Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We introduce a threat model spanning user input, ret…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM05 Data/Model Poisoning · LLM09 Vector/Embedding&lt;/p&gt;</description>
     </item>
     <item>
       <title>Autonomous AI attack targeted Perplexity to steal cloud credentials</title>
@@ -454,15 +467,6 @@
       <category>Comunidade</category>
       <category>LLM04 Supply Chain</category>
       <description>&lt;p&gt;The FBI is warning that hackers are using an AI-powered penetration testing framework called ARTEX to automate cyberattacks against organizations worldwide, including a recent ConnectWise supply-chain breach that compromised Microsoft 365 customer environments. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cursor confirms security breach led to malicious Claude Code extension</title>
-      <link>https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/</guid>
-      <pubDate>Sat, 14 Nov 2026 17:27:25 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, The Hacker News&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

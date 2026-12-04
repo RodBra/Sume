@@ -335,3 +335,6 @@
 {"id":"4193fc44c085f136","discovered":"2026-12-04T13:16:15Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-04"}
 {"id":"e3ce9a39fbac7057","discovered":"2026-12-04T13:15:51Z","group":"everest","victim":null,"sector":null,"country":null,"first_seen":"2026-12-04"}
 {"id":"80b60d78106b0571","discovered":"2026-12-04T13:15:50Z","group":"everest","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-04"}
+{"id":"cd65a65876000a45","discovered":"2026-12-04T14:17:11Z","group":"redwire","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-04"}
+{"id":"73f57e0cd656bc2b","discovered":"2026-12-04T14:16:48Z","group":"inc ransom","victim":null,"sector":null,"country":null,"first_seen":"2026-12-04"}
+{"id":"7ffc68e9847314ef","discovered":"2026-12-04T14:16:45Z","group":"doommageddon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-04"}
