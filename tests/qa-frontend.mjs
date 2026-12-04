@@ -190,7 +190,13 @@ try {
 //  - 404 de data/img/*: as fotos de veículos são gitignoradas (ausentes no CI e no Pages), então
 //    a <img> tenta a local, toma 404 e cai no fallback remoto https — é o mecanismo do design,
 //    não defeito (o check funcional "imagens carregaram ou têm fallback https" ainda guarda a fiação).
-const KNOWN = [/Content-Security-Policy directive '(connect-src|form-action)'/, /Images loaded lazily/, /HTTP \d+: \S*\/data\/img\//];
+const KNOWN = [
+  /Content-Security-Policy directive '(connect-src|form-action)'/,
+  /Images loaded lazily/,
+  /HTTP \d+: \S*\/data\/img\//,       // 404 do arquivo local gitignorado, antes do fallback remoto
+  /network: Failed to load resource/, // o mesmo 404 logado sem URL (o "HTTP …: <url>" acima é o guarda real de 404)
+  /Tracking Prevention/,              // Edge bloqueia storage do host da imagem remota (privacidade do navegador)
+];
 const issues = [...new Set(ALL_ISSUES)].filter(i => !i.startsWith('[teste-csp]') && !KNOWN.some(k => k.test(i)));
 const fails = results.filter(r => !r.ok);
 for (const r of results) console.log(`${r.ok ? 'OK   ' : 'FALHA'} ${r.name}${r.ok ? '' : ' → ' + r.info}`);
