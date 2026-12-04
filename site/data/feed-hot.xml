@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:04:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:08:48 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>DoorDash discloses data breach caused by AI-powered cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</guid>
+      <pubDate>Fri, 04 Dec 2026 01:08:48 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company&amp;#39;s systems and steal customer information. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
       <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
@@ -119,6 +127,15 @@
       <description>&lt;p&gt;In a case Microsoft disclosed in early November 2026, an AI agent using an open-source AI pentesting framework searched public GitHub, found a leaked application client secret, and signed in to Microsoft Entra ID as a service principal. Five minutes after the search started, the agent began pulling data from Azure Key Vault. That intrusion was published by the Microsoft Threat Intelligence team, as part of a campaign…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Android Fraud Toolkit Puts 182 Banks in Crosshairs</title>
+      <link>https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs</link>
+      <guid isPermaLink="true">https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs</guid>
+      <pubDate>Mon, 30 Nov 2026 22:09:52 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Godfather Tech&amp;#39;s Android malware joins a growing number of mobile crimeware tools using AI to assess a victim&amp;#39;s financial standing.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>&#39;TrojanPony&#39; Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos</title>
       <link>https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos</link>
       <guid isPermaLink="true">https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos</guid>
@@ -151,7 +168,7 @@
       <guid isPermaLink="true">https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</guid>
       <pubDate>Mon, 30 Nov 2026 08:51:11 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that&amp;#39;s designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that&amp;#39;s designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
       <title>Clustering-Based Stateful Defences Won&#39;t Prevent Iterative Jailbreaking</title>
@@ -444,23 +461,6 @@
       <pubDate>Fri, 13 Nov 2026 20:20:27 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;The Android malware has expanded from focusing on cryptocurrency theft to full device control, and the attackers have added advanced analysis of stolen information.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FBI Says North Korean Hackers Stole Over $400 Million in Crypto Using Deepfake Video Calls</title>
-      <link>https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html</guid>
-      <pubDate>Fri, 13 Nov 2026 14:28:58 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The U.S. Federal Bureau of Investigation (FBI) has established that threat actors tied to the Democratic People&amp;#39;s Republic of Korea (DPRK aka North Korea) have stolen more than $400 million worth of cryptocurrency as part of a social engineering scheme codenamed FaceStealer in the last 18 months. As part of a coordinated set of actions announced by the U.S. government, the cloud-based&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>186 Fake AI Domains Redirect Users to ClickFix Lures, Browser Malware, and Search Hijackers</title>
-      <link>https://thehackernews.com/2026/11/186-fake-ai-domains-redirect-users-to.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/186-fake-ai-domains-redirect-users-to.html</guid>
-      <pubDate>Thu, 12 Nov 2026 15:15:40 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Cybersecurity researchers have found that lookalike domains masquerading as artificial intelligence (AI) tools are being used to serve ClickFix-style lures, browser-hijacking malware, and a set of extensions that hijack user searches. This delivery pattern has been codenamed TypoPrompting by Island. &amp;#34;AI-app lookalikes that turn an attempt to reach a familiar tool into a prompt to verify,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
