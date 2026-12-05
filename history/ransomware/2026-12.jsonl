@@ -404,3 +404,10 @@
 {"id":"5959828ae6386a93","discovered":"2026-12-05T04:17:08Z","group":"redwire","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-05"}
 {"id":"7edfad9c1741b2f4","discovered":"2026-12-05T03:16:52Z","group":"takahashi","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-05"}
 {"id":"761d37d7b0615c4e","discovered":"2026-12-05T01:17:15Z","group":"spirals","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-05"}
+{"id":"5d622d2ea35f10b0","discovered":"2026-12-05T16:18:31Z","group":"wallstreet","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-05"}
+{"id":"5f56b9767d9e5932","discovered":"2026-12-05T16:18:08Z","group":"lamashtu","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-05"}
+{"id":"f410d81e75e530ce","discovered":"2026-12-05T14:17:11Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-05"}
+{"id":"0cd0df1dea7f3464","discovered":"2026-12-05T12:19:11Z","group":"qilin","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-05"}
+{"id":"3f1ac2e8ad0ae5b4","discovered":"2026-12-05T12:19:10Z","group":"qilin","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-05"}
+{"id":"816cfa177f2aaa7f","discovered":"2026-12-05T12:18:50Z","group":"kotik","victim":null,"sector":null,"country":null,"first_seen":"2026-12-05"}
+{"id":"f7412c09b2cefcc8","discovered":"2026-12-05T09:16:46Z","group":"pear","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-05"}
