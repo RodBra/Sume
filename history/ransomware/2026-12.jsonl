@@ -411,3 +411,6 @@
 {"id":"3f1ac2e8ad0ae5b4","discovered":"2026-12-05T12:19:10Z","group":"qilin","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-05"}
 {"id":"816cfa177f2aaa7f","discovered":"2026-12-05T12:18:50Z","group":"kotik","victim":null,"sector":null,"country":null,"first_seen":"2026-12-05"}
 {"id":"f7412c09b2cefcc8","discovered":"2026-12-05T09:16:46Z","group":"pear","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-05"}
+{"id":"056c079e5f1b77f4","discovered":"2026-12-05T20:17:55Z","group":"lamashtu","victim":null,"sector":"Construção","country":"Malásia","first_seen":"2026-12-05"}
+{"id":"3e50646fe8919631","discovered":"2026-12-05T18:17:47Z","group":"interlock","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-05"}
+{"id":"4143a8fd5e2cef98","discovered":"2026-12-05T17:18:14Z","group":"vexy","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-05"}

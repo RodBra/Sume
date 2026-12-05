@@ -5,9 +5,34 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:17:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:48:22 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead</title>
+      <link>https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/</guid>
+      <pubDate>Sat, 05 Dec 2026 18:48:22 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</title>
+      <link>https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</guid>
+      <pubDate>Sat, 05 Dec 2026 18:12:30 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week&amp;#39;s U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. &amp;#34;The weaknesses are in the underlying mathematics and have always existed,&amp;#34; the companies said. According to&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
+      <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</guid>
+      <pubDate>Sat, 05 Dec 2026 17:28:53 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>SiYuan: data amplification (CVE-2026-145566)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145566</link>
@@ -146,6 +171,22 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-770. markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust server memory or hang requests by supplying URLs to slow or oversized responses. Attackers can steer an LLM agent via prompt injection into calling webpage-to-markdown or related tools, causing safeFetch() to buffer unbounded bodies without timeout and crash t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How Frontier Models Change Everything &amp; Nothing About Cybersecurity</title>
+      <link>https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity</guid>
+      <pubDate>Fri, 04 Dec 2026 18:59:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Security Skeptic&#39;s Guide to Frontier Model Speculation</title>
+      <link>https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation</guid>
+      <pubDate>Fri, 04 Dec 2026 18:15:04 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don&amp;#39;t panic.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
       <title>LangChain4j: SQL injection (CVE-2026-145153)</title>
@@ -425,49 +466,6 @@
       <pubDate>Thu, 03 Dec 2026 23:27:00 +0000</pubDate>
       <category>Fontes primárias</category>
       <description>&lt;p&gt;To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory your cryptography footprint across your IT and cloud environments, see which system services already offer post-quantum protection, prioritize what to fix first, and continuously track towards comprehensive post-quantum s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Upgrading encryption is Y2K without a deadline – but even more painful</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456</link>
-      <guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456</guid>
-      <pubDate>Thu, 03 Dec 2026 22:51:23 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;No organization can live like this, making AI regulation imperative&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>American Bar Association battles AI-powered cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/</guid>
-      <pubDate>Thu, 03 Dec 2026 21:39:06 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Good Chocolate</title>
-      <link>https://blog.talosintelligence.com/the-good-chocolate/</link>
-      <guid isPermaLink="true">https://blog.talosintelligence.com/the-good-chocolate/</guid>
-      <pubDate>Thu, 03 Dec 2026 19:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Who can resist skipping straight to the &amp;#34;Good Chocolate&amp;#34; in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cisco Talos&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
-      <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</guid>
-      <pubDate>Thu, 03 Dec 2026 17:04:49 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes</title>
-      <link>https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115</guid>
-      <pubDate>Thu, 03 Dec 2026 16:30:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -115,6 +115,15 @@
       <description>&lt;p&gt;Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Canada joins UK, European Commission, &#39;fesses up to being pwned by AI-enabled attackers</title>
+      <link>https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677</guid>
+      <pubDate>Tue, 01 Dec 2026 17:23:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures</title>
       <link>https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</guid>
@@ -138,7 +147,7 @@
       <pubDate>Tue, 01 Dec 2026 10:29:55 +0000</pubDate>
       <category>Comunidade</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;Unauthorized activity has been detected inside Government of Canada networks over the past several weeks, and officials believe threat actors using AI-enabled tools are behind it. The Office of the Chief Information Officer (OCIO) disclosed the activity on Monday and warned that some public-facing government websites and services may be temporarily taken offline as a precaution while security patches are applied. On…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, BleepingComputer, The Register (segurança)&lt;/p&gt;</description>
+      <description>&lt;p&gt;Unauthorized activity has been detected inside Government of Canada networks over the past several weeks, and officials believe threat actors using AI-enabled tools are behind it. The Office of the Chief Information Officer (OCIO) disclosed the activity on Monday and warned that some public-facing government websites and services may be temporarily taken offline as a precaution while security patches are applied. On…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
     </item>
     <item>
       <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
@@ -458,15 +467,6 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Attackers&amp;#39; AI agents have been hunting for weak spots in internet-exposed AI apps such as LiteLLM, One API, and Dify to steal the AI provider keys stored inside, according to the agents&amp;#39; own records. The records, which Amazon&amp;#39;s threat intelligence team captured with decoy servers, describe stolen keys being used to run the AI models that powered the search for more keys. The team said this&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FBI warns ARTEX AI hacking tool is powering global cyberattacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/</guid>
-      <pubDate>Sun, 15 Nov 2026 18:29:53 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;The FBI is warning that hackers are using an AI-powered penetration testing framework called ARTEX to automate cyberattacks against organizations worldwide, including a recent ConnectWise supply-chain breach that compromised Microsoft 365 customer environments. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
