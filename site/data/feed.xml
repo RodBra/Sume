@@ -5,9 +5,59 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:19:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:16:56 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Incorrect Authorization vulnerability in Drupal AI Content Translator allows Forceful Browsing (CVE-2026-142517)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142517</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142517</guid>
+      <pubDate>Fri, 04 Dec 2026 23:16:56 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-863. Incorrect Authorization vulnerability in Drupal AI Content Translator allows Forceful Browsing. This issue affects AI Content Translator versions: from 0.0.0 to 1.0.2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MCPJungle: missing authentication (CVE-2026-145359)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145359</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145359</guid>
+      <pubDate>Fri, 04 Dec 2026 22:18:17 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-306. MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication, then register STDIO MCP servers for remote code execution.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>open-multi-agent: sandbox escape (CVE-2026-145356)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145356</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145356</guid>
+      <pubDate>Fri, 04 Dec 2026 22:18:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.7) · CWE-59. open-multi-agent 1.5.0 before 1.27.0 contains a sandbox escape vulnerability in resolvePathWithinCwd that allows attackers to access host files by committing .agent-workspace as a symlink to the filesystem root. Attackers can use prompt injection in repository content to make file_read retrieve .env files, SSH keys and cloud credentials, or abuse file_write and file_edit when ena…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Metorial Platform: incorrect authorization (CVE-2026-145357)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145357</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145357</guid>
+      <pubDate>Fri, 04 Dec 2026 22:18:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-863. Metorial Platform through commit 1b5ff9b contains an egress policy bypass vulnerability in the MCP runtime OAuth client that fails to enforce tenant allowlists on token refresh and redirects. Attackers controlling an OAuth discovery document or allowlisted token endpoint can use 307/308 redirects or rewritten token endpoints to exfiltrate refresh tokens, authorization codes, and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>markdownify-mcp: resource allocation without limits (CVE-2026-145358)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145358</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145358</guid>
+      <pubDate>Fri, 04 Dec 2026 22:18:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-770. markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust server memory or hang requests by supplying URLs to slow or oversized responses. Attackers can steer an LLM agent via prompt injection into calling webpage-to-markdown or related tools, causing safeFetch() to buffer unbounded bodies without timeout and crash t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
     <item>
       <title>LangChain4j: SQL injection (CVE-2026-145153)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145153</link>
@@ -127,6 +177,14 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it&amp;#39;s not ready to deploy.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fund, Fix, Kill in 2027</title>
+      <link>https://bishopfox.com/blog/fund-fix-kill-in-2027</link>
+      <guid isPermaLink="true">https://bishopfox.com/blog/fund-fix-kill-in-2027</guid>
+      <pubDate>Fri, 04 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Security budgets are tightening as AI-driven attacks accelerate. Vinnie Liu, Justin Greis, and Evan Wolff lay out what CISOs should fund, fix, and kill in 2027, from continuous testing and CTEM to shadow AI governance, so every dollar and engineering hour reduces real exposure.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Bishop Fox&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
     <item>
       <title>Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</title>
@@ -408,62 +466,6 @@
       <category>Red team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Sarthak Senapati, Parijat Chatterjee, Sutanshu Saksena Raj et al.] Multilingual jailbreak results are scored by LLM judges and safety guards that are validated, if at all, on original-script text. We test whether those judges survive a simple re-encoding: writing an Indian-language request in another Indian alphabet. We script-swap 400 harmful jailbreaks in eight Indian languages, collect answers from five related 3…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
-      <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</guid>
-      <pubDate>Thu, 03 Dec 2026 13:30:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness</title>
-      <link>https://arxiv.org/abs/2612.05583v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.05583v1</guid>
-      <pubDate>Thu, 03 Dec 2026 12:33:39 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Yuanwei Wu, Kanye Ye Wang, Yicheng Li et al.] Jailbreak attacks use crafted prompts or interactions to make large language models (LLMs) generate responses that violate their safety policies. Reliable evaluation is essential for comparing attack effectiveness and assessing defenses, yet existing methods differ in their criteria, judgment procedures, and definitions of success. These differences make it difficult to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance</title>
-      <link>https://arxiv.org/abs/2612.05556v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.05556v1</guid>
-      <pubDate>Thu, 03 Dec 2026 12:09:39 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Nils Lukas, Tameem Bakr] Prompt injection can turn AI agents against their users through instructions hidden in untrusted data. Methods for secure-by-design agentic control therefore adopt a pattern where a planner agent is isolated from untrusted data and writes code that an interpreter runs, at the cost of substantially reduced utility. Recent methods recover utility by giving the planner agent limited hints about…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A flaw was found in MLflow where credential-redaction regular expressions used when handling skill registration errors… (CVE-2026-143823)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143823</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-143823</guid>
-      <pubDate>Thu, 03 Dec 2026 11:17:33 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-1333. A flaw was found in MLflow where credential-redaction regular expressions used when handling skill registration errors could exhibit catastrophic backtracking (CWE-1333). A user with permission to register skills could submit crafted input via skill registration, bulk registration, or archive upload such that redaction of error text consumes excessive CPU on the MLflow tracking…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GitHub scans the code your pull request never touched</title>
-      <link>https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/</guid>
-      <pubDate>Thu, 03 Dec 2026 11:03:16 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;GitHub outlined how developers can check code for vulnerabilities as they write it, review pull requests before merging, and scan existing code. The company said it detected more than 200 million vulnerabilities from January through October 2026, citing internal data. In an ArmorCode survey of 200 senior security and technology leaders, 40% chose the volume of AI-generated code awaiting human review as their top soft…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain</title>
-      <link>https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/</link>
-      <guid isPermaLink="true">https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/</guid>
-      <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cisco Talos&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
