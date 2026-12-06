@@ -415,3 +415,28 @@
 {"id":"3e50646fe8919631","discovered":"2026-12-05T18:17:47Z","group":"interlock","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-05"}
 {"id":"4143a8fd5e2cef98","discovered":"2026-12-05T17:18:14Z","group":"vexy","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-05"}
 {"id":"ecd307f0224088b3","discovered":"2026-12-05T23:47:00Z","group":"emperador","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-06"}
+{"id":"3f403a2ad465a2eb","discovered":"2026-12-06T16:57:06Z","group":"2027 dataleaks","victim":null,"sector":null,"country":null,"first_seen":"2026-12-06"}
+{"id":"7b5d696e616a4177","discovered":"2026-12-06T16:56:46Z","group":"2027 dataleaks","victim":null,"sector":null,"country":null,"first_seen":"2026-12-06"}
+{"id":"66abed999e3d42ae","discovered":"2026-12-06T16:56:25Z","group":"2027 dataleaks","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-06"}
+{"id":"65c73d0ebd552e8e","discovered":"2026-12-06T16:56:04Z","group":"2027 dataleaks","victim":null,"sector":null,"country":null,"first_seen":"2026-12-06"}
+{"id":"cd2ebe72d0348f71","discovered":"2026-12-06T16:55:46Z","group":"2027 dataleaks","victim":null,"sector":null,"country":"Canadá","first_seen":"2026-12-06"}
+{"id":"a70cb92b4514ce27","discovered":"2026-12-06T16:54:20Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":"Reino Unido","first_seen":"2026-12-06"}
+{"id":"740b5b49465b6c5d","discovered":"2026-12-06T16:53:14Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-06"}
+{"id":"87ff34707239b44e","discovered":"2026-12-06T16:49:03Z","group":"h4x0r laab","victim":null,"sector":null,"country":"Itália","first_seen":"2026-12-06"}
+{"id":"bc1a429a8efd22a7","discovered":"2026-12-06T16:47:54Z","group":"h4x0r laab","victim":null,"sector":null,"country":null,"first_seen":"2026-12-06"}
+{"id":"1223ed62c1c96da5","discovered":"2026-12-06T16:47:11Z","group":"h4x0r laab","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-06"}
+{"id":"3c5e8c61d0b36fdf","discovered":"2026-12-06T16:46:23Z","group":"h4x0r laab","victim":null,"sector":null,"country":null,"first_seen":"2026-12-06"}
+{"id":"ed68e6a4dbc689a9","discovered":"2026-12-06T16:45:46Z","group":"h4x0r laab","victim":null,"sector":null,"country":null,"first_seen":"2026-12-06"}
+{"id":"a10ec66cc2ac4957","discovered":"2026-12-06T16:44:52Z","group":"h4x0r laab","victim":null,"sector":null,"country":null,"first_seen":"2026-12-06"}
+{"id":"f846d78ef2ed1bf2","discovered":"2026-12-06T16:44:13Z","group":"h4x0r laab","victim":null,"sector":null,"country":null,"first_seen":"2026-12-06"}
+{"id":"2cde4bf3de981739","discovered":"2026-12-06T16:43:22Z","group":"h4x0r laab","victim":null,"sector":null,"country":null,"first_seen":"2026-12-06"}
+{"id":"2fb397f5c2e22946","discovered":"2026-12-06T16:25:58Z","group":"obsoft","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-06"}
+{"id":"8f76951507d78d15","discovered":"2026-12-06T15:33:15Z","group":"spirals","victim":null,"sector":null,"country":"Japão","first_seen":"2026-12-06"}
+{"id":"903eb021679b11ae","discovered":"2026-12-06T15:33:11Z","group":"obsoft","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-06"}
+{"id":"462d14d6aea7d52d","discovered":"2026-12-06T13:19:29Z","group":"qilin","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-06"}
+{"id":"128c15caaac4b5a2","discovered":"2026-12-06T09:16:43Z","group":"qilin","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-06"}
+{"id":"1359c71287fb18ed","discovered":"2026-12-06T09:16:42Z","group":"qilin","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-06"}
+{"id":"0a1fa63cba517361","discovered":"2026-12-06T09:16:41Z","group":"qilin","victim":null,"sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-12-06"}
+{"id":"a745b4436b1a4c8f","discovered":"2026-12-06T09:16:41Z","group":"qilin","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-06"}
+{"id":"266e0cb4a02f6ac9","discovered":"2026-12-06T09:16:39Z","group":"qilin","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-06"}
+{"id":"399024c468dcf667","discovered":"2026-12-06T09:16:38Z","group":"qilin","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-06"}
