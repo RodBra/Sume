@@ -440,3 +440,8 @@
 {"id":"a745b4436b1a4c8f","discovered":"2026-12-06T09:16:41Z","group":"qilin","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-06"}
 {"id":"266e0cb4a02f6ac9","discovered":"2026-12-06T09:16:39Z","group":"qilin","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-06"}
 {"id":"399024c468dcf667","discovered":"2026-12-06T09:16:38Z","group":"qilin","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-06"}
+{"id":"4e67c5b97209b389","discovered":"2026-12-06T21:23:03Z","group":"vexy","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-06"}
+{"id":"a30131c0bc432fb4","discovered":"2026-12-06T21:23:02Z","group":"vexy","victim":null,"sector":null,"country":"Espanha","first_seen":"2026-12-06"}
+{"id":"7b6b70b7e993e981","discovered":"2026-12-06T21:23:01Z","group":"vexy","victim":null,"sector":null,"country":"Bélgica","first_seen":"2026-12-06"}
+{"id":"068111058b37152a","discovered":"2026-12-06T19:57:00Z","group":"emperador","victim":null,"sector":"Varejo/Consumo","country":"Suíça","first_seen":"2026-12-06"}
+{"id":"00baae1bc60e6499","discovered":"2026-12-06T18:17:35Z","group":"qilin","victim":null,"sector":null,"country":null,"first_seen":"2026-12-06"}

@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:17:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:27:55 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
+      <link>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</guid>
+      <pubDate>Sun, 06 Dec 2026 21:27:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &amp;#34;hack back&amp;#34; and compromise the attacker&amp;#39;s environment. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hugging Face Transformers: incorrect authorization (CVE-2026-145808)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145808</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145808</guid>
+      <pubDate>Sun, 06 Dec 2026 19:16:56 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-863. Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command&amp;#39;s /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories that are never unloaded, exhausting host or GPU memory and, with trust_remote_code enabled, executing cho…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Extend Themes… (CVE-2026-136102)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136102</link>
@@ -183,7 +202,7 @@
       <pubDate>Sat, 05 Dec 2026 17:28:53 +0000</pubDate>
       <category>Comunidade</category>
       <category>Red team</category>
-      <description>&lt;p&gt;Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+      <description>&lt;p&gt;Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
     </item>
     <item>
       <title>SiYuan: data amplification (CVE-2026-145566)</title>
@@ -325,6 +344,14 @@
       <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-770. markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust server memory or hang requests by supplying URLs to slow or oversized responses. Attackers can steer an LLM agent via prompt injection into calling webpage-to-markdown or related tools, causing safeFetch() to buffer unbounded bodies without timeout and crash t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Cybersecurity Community Calls for Faster Transition to Post-Quantum Cryptography</title>
+      <link>https://cloudsecurityalliance.org/articles/cybersecurity-community-calls-for-faster-transition-to-post-quantum-cryptography</link>
+      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/cybersecurity-community-calls-for-faster-transition-to-post-quantum-cryptography</guid>
+      <pubDate>Fri, 04 Dec 2026 21:05:18 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Joint statement urges organizations to start with one critical service within 30 days and technology providers to give customers a migration plan they can use SEATTLE - December 4, 2026 – The Cloud Security Alliance (CSA), the world’s leading not-for-profit organization committed to AI, cloud, and Zero Trust cybersecurity education, today published a joint statement from the cybersecurity community urging organizatio…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>How Frontier Models Change Everything &amp; Nothing About Cybersecurity</title>
       <link>https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity</link>
       <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity</guid>
@@ -450,31 +477,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;AI-assisted &amp;#34;vibe hacking&amp;#34; is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Who&#39;s Responsible for the AI Agents Running in Your Network?</title>
-      <link>https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network</link>
-      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it&amp;#39;s not ready to deploy.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fund, Fix, Kill in 2027</title>
-      <link>https://bishopfox.com/blog/fund-fix-kill-in-2027</link>
-      <guid isPermaLink="true">https://bishopfox.com/blog/fund-fix-kill-in-2027</guid>
-      <pubDate>Fri, 04 Dec 2026 14:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Security budgets are tightening as AI-driven attacks accelerate. Vinnie Liu, Justin Greis, and Evan Wolff lay out what CISOs should fund, fix, and kill in 2027, from continuous testing and CTEM to shadow AI governance, so every dollar and engineering hour reduces real exposure.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Bishop Fox&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</title>
-      <link>https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/</guid>
-      <pubDate>Fri, 04 Dec 2026 13:18:36 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
