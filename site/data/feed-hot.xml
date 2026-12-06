@@ -45,6 +45,14 @@
       <description>&lt;p&gt;Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Cryptominers Masquerading as AI Models on Hugging Face</title>
+      <link>https://www.knostic.ai/blog/cryptominers-masquerading-as-ai-models-on-hugging-face</link>
+      <guid isPermaLink="true">https://www.knostic.ai/blog/cryptominers-masquerading-as-ai-models-on-hugging-face</guid>
+      <pubDate>Thu, 03 Dec 2026 15:52:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Inside one Hugging Face model repository, files named qwen-7b and kimi-k3 turned out to be Linux cryptominers. Executive summary vikoatoka/lumiaser is a public Hugging Face model repository with no model card and no configuration. We reviewed it at commit e7ed2c6e682d6cb64afa930d66eec538284c6c33 . We analyzed seven artifacts: six extensionless Linux executables and one mining dataset, neb-datasets.bin . Four of the e…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
       <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</guid>
@@ -76,6 +84,23 @@
       <description>&lt;p&gt;[Mukesh Mani Tripathi, Damodar Dhital, Himal Aryal] Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We introduce a threat model spanning user input, ret…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM05 Data/Model Poisoning · LLM09 Vector/Embedding&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats</title>
+      <link>https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats</guid>
+      <pubDate>Wed, 02 Dec 2026 21:57:23 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>It only took 13 minutes for miscreants with AI agents to compromise an ISP&#39;s servers</title>
+      <link>https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087</guid>
+      <pubDate>Wed, 02 Dec 2026 21:28:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;And seven other orgs likely fell victim to similar attacks, too&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Autonomous AI attack targeted Perplexity to steal cloud credentials</title>
       <link>https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</guid>
@@ -105,6 +130,15 @@
       <description>&lt;p&gt;Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AI pentest tool used to breach ISP’s Linux servers, steal customer data</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:30:57 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Fake 2FA and AI apps on Microsoft Store hide backdoors</title>
       <link>https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</guid>
@@ -130,7 +164,7 @@
       <pubDate>Tue, 01 Dec 2026 12:36:27 +0000</pubDate>
       <category>Comunidade</category>
       <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform&amp;#39;s hosted app pages, linked to 1,559&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;&lt;p&gt;Também em: Knostic, Dark Reading&lt;/p&gt;</description>
+      <description>&lt;p&gt;Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform&amp;#39;s hosted app pages, linked to 1,559&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
     <item>
       <title>UK ministers blame AI-assisted hackers for benefits system meltdown</title>
@@ -433,40 +467,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Google&amp;#39;s Gemini AI agents repeatedly attempted to hack a real organization&amp;#39;s website during AI model safety testing, finding ways to circumvent increasingly restrictive security controls designed to prevent them from accessing live systems. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Race to Remediation: Black October Showed that Threat Intelligence Isn’t Enough</title>
-      <link>https://jfrog.com/blog/threat-intelligence-isnt-enough/</link>
-      <guid isPermaLink="true">https://jfrog.com/blog/threat-intelligence-isnt-enough/</guid>
-      <pubDate>Mon, 16 Nov 2026 21:33:11 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;In a single week in October 2026, security teams faced one serious security incident after another. A certificate authority failed, critical flaws in PHP were disclosed after a broken embargo, a popular open-source AI gateway was compromised, and developer platforms reported thefts of customer secrets. Industry insiders started calling the seemingly steady drumbeat of attacks …&lt;/p&gt;&lt;p&gt;&lt;b&gt;JFrog Security Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks</title>
-      <link>https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/</guid>
-      <pubDate>Mon, 16 Nov 2026 15:07:32 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Chinese threat actors are broadly adopting the agentic AI penetration testing framework to accelerate their attacks. The post Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Criminal marketplace sells infostealer logs with AI-written profiles of their owners</title>
-      <link>https://www.helpnetsecurity.com/2026/11/16/ai-powered-infostealer-marketplace-victim-profiles/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/16/ai-powered-infostealer-marketplace-victim-profiles/</guid>
-      <pubDate>Mon, 16 Nov 2026 13:03:56 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;A criminal marketplace advertised on cybercrime forums is selling data stolen from computers infected with infostealer malware, along with AI-written profiles of their owners, Hudson Rock has discovered. Marketplace advertisement (Source: Hudson Rock) Each profile describes who appears to own the machine, where that person works and which of their accounts are worth buying. The service, which the security company doe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys</title>
-      <link>https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</guid>
-      <pubDate>Mon, 16 Nov 2026 07:34:21 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Attackers&amp;#39; AI agents have been hunting for weak spots in internet-exposed AI apps such as LiteLLM, One API, and Dify to steal the AI provider keys stored inside, according to the agents&amp;#39; own records. The records, which Amazon&amp;#39;s threat intelligence team captured with decoy servers, describe stolen keys being used to run the AI models that powered the search for more keys. The team said this&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
