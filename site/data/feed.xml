@@ -158,6 +158,17 @@
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-352. Open WebUI is an extensible, feature-rich, and user-friendly self-hosted AI platform. From 0.1.124 until 0.12.0, opening an attacker-supplied link in a browser signed in to the instance can cause chat initialization to submit an attacker-chosen prompt without confirmation, potentially generating model provider calls. From 0.6.37 until 0.12.0, the new-note route can also create a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Obfuscation as the Next Stage of Prompt Injections</title>
+      <link>https://arxiv.org/abs/2612.11588v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.11588v1</guid>
+      <pubDate>Mon, 07 Dec 2026 18:01:20 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;[Andrei Baroian, Jie Zhang, Avital Shafran et al.] Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the same way, but improved defenses pushed attackers toward ever more sophisticated obfuscation. We show that promptware will follow the same path. We build Dolos, an adversarial image that contains an obfuscated prompt injection targeted a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</title>
       <link>https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</guid>
@@ -466,16 +477,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.9. The following CVEs are assigned: CVE-2026-123135.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ZDI-26-1201: MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability</title>
-      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1201/</link>
-      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1201/</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-133997.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
