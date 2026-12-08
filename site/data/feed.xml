@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 19:18:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:18:38 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The SSRF protection in assertSafeUrl() validated only the initial URL, while the auth_fetch and download_media tools… (CVE-2026-77625)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77625</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77625</guid>
+      <pubDate>Tue, 08 Dec 2026 20:18:38 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-918. auth-fetch-mcp is an MCP server that lets AI assistants fetch content from authenticated web pages. Prior to 3.0.3, the SSRF protection in assertSafeUrl() validated only the initial URL, while the auth_fetch and download_media tools followed HTTP redirects without validating the redirect targets. An attacker who can influence the tool arguments, such as a malicious MCP peer or a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Turbo EA: origin validation error (CVE-2026-68556)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-68556</link>
@@ -473,16 +483,6 @@
       <category>Blue team</category>
       <category>Infra: SSRF</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-918. MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, attachment download/fetch tools pass attacker-supplied attachment URLs directly to the HTTP client without validation of the URL scheme or host. This can result in server-side request forgery enabling internal network reconnaissance and cloud metadata thef…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCP Atlassian: code injection (CVE-2026-145476)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145476</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145476</guid>
-      <pubDate>Mon, 07 Dec 2026 16:18:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-94. MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, Jira Query Language (JQL) strings are constructed by concatenating user-supplied input without parameterization. An attacker who can influence the JQL query (e.g. via a specially crafted Confluence page with LLM instructions) can break out of the intended…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
