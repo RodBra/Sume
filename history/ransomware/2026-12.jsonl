@@ -533,3 +533,4 @@
 {"id":"1a7e6ad5ec23aa93","discovered":"2026-12-08T06:16:09Z","group":"payload","victim":null,"sector":"Serviços empresariais","country":"Alemanha","first_seen":"2026-12-08"}
 {"id":"bb6992e0c635fc7e","discovered":"2026-12-08T06:15:49Z","group":"kotik","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
 {"id":"03c1d005759fa7d3","discovered":"2026-12-08T08:15:38Z","group":"morpheus","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-08"}
+{"id":"b63dd401384f803e","discovered":"2026-12-08T09:11:03Z","group":"wallstreet","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
