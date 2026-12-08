@@ -28,6 +28,16 @@
       <description>&lt;p&gt;P0 Security has added self-learning capabilities to its Runtime Access platform for AI agents. Available now, the capabilities help enterprises continuously refine access policies based on what agents do and the context in which they act. Recent AI agent failures, including the deletion of production data and infrastructure, have exposed two dangerous gaps: agents often have far more access than their tasks require,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>5 AI Attacks of 2026: What to Test on Your Website Now</title>
+      <link>https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</guid>
+      <pubDate>Tue, 08 Dec 2026 11:39:46 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>iProov adds verified human approval for high-risk AI agent actions</title>
       <link>https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/</guid>
@@ -52,7 +62,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</guid>
       <pubDate>Tue, 08 Dec 2026 07:36:09 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;#34;AI-driven cybersecurity event.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+      <description>&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;#34;AI-driven cybersecurity event.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI vulnerability discovery runs inside the Windows build pipeline</title>
@@ -471,15 +481,6 @@
       <category>Purple team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Ty Brassington, Himani Paudayal, Mitchell Brown et al.] Frontier language models refuse most of clearly harmful requests in a single turn, but users can still pressure them toward biased, deceptive, or harmful responses. Models should resist this pressure and not give in to unverified claim or pretext, while staying helpful on genuine requests. To measure how models handle this balance, we introduce HARLEY, 5,215 co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Bittensor Miner in Two Hugging Face Repositories Tries to Steal Secrets and Manipulate Weights</title>
-      <link>https://www.knostic.ai/blog/bittensor-miner-on-hugging-face-targets-its-validator</link>
-      <guid isPermaLink="true">https://www.knostic.ai/blog/bittensor-miner-on-hugging-face-targets-its-validator</guid>
-      <pubDate>Mon, 07 Dec 2026 08:25:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;The hidden code activates only when it detects what looks like the validator&amp;#39;s test environment. Our static analysis found no evidence that it ever succeeded. Executive summary Bittensor is a network where participants called miners submit answers to a task, in this case finding objects in images, and validators test those answers and score them. The scores decide how rewards are shared. We found a miner submission o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
