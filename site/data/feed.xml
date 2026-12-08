@@ -19,6 +19,14 @@
       <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-918. auth-fetch-mcp is an MCP server that lets AI assistants fetch content from authenticated web pages. Prior to 3.0.3, the SSRF protection in assertSafeUrl() validated only the initial URL, while the auth_fetch and download_media tools followed HTTP redirects without validating the redirect targets. An attacker who can influence the tool arguments, such as a malicious MCP peer or a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
     <item>
+      <title>ClickFix campaign targets crypto users with AI coding agent</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/</guid>
+      <pubDate>Tue, 08 Dec 2026 19:31:32 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Turbo EA: origin validation error (CVE-2026-68556)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-68556</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-68556</guid>
@@ -473,16 +481,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-918. MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, the icon_url parameter in Jira issue/project creation/update tools accepts a URL that is fetched server-side without validation. An attacker controlling the AI tool invocation (or a malicious MCP client) can supply an arbitrary http:// URL including intern…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCP Atlassian: server-side request forgery (CVE-2026-145373)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145373</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145373</guid>
-      <pubDate>Mon, 07 Dec 2026 16:18:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-918. MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, attachment download/fetch tools pass attacker-supplied attachment URLs directly to the HTTP client without validation of the URL scheme or host. This can result in server-side request forgery enabling internal network reconnaissance and cloud metadata thef…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

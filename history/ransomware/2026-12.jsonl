@@ -563,3 +563,5 @@
 {"id":"d3513b09b41d6ed7","discovered":"2026-12-08T19:15:41Z","group":"brain cipher","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-08"}
 {"id":"bbd6d130b9470a26","discovered":"2026-12-08T19:15:40Z","group":"brain cipher","victim":null,"sector":"Serviços empresariais","country":"Canadá","first_seen":"2026-12-08"}
 {"id":"db8c2ce6945d9e4b","discovered":"2026-12-08T20:16:23Z","group":"vortex","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-08"}
+{"id":"49fae2ce35ac041d","discovered":"2026-12-08T21:16:35Z","group":"play","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-08"}
+{"id":"6cb1202434a389f2","discovered":"2026-12-08T21:16:33Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
