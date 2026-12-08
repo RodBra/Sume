@@ -106,6 +106,7 @@ func cmdRun(args []string) error {
 	// referência OWASP e base de vulnerabilidades (leem o histórico, por isso depois dele); não falham o run
 	if !*skipHistory {
 		r.step("owasp", "owasp", "-site", s, "-history", filepath.Join(r.root, "history"))
+		r.step("atlas", "atlas", "-site", s, "-history", filepath.Join(r.root, "history"))
 		r.step("vulns", "vulns", "-site", s, "-history", filepath.Join(r.root, "history"))
 		r.step("tools", "tools", "-site", s, "-history", filepath.Join(r.root, "history"))
 		r.step("underground", "underground", "-site", s, "-history", filepath.Join(r.root, "history"), "-threats-config", filepath.Join(h, "threats.json"))
