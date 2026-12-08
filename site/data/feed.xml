@@ -5,9 +5,59 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:18:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:17:43 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Enclave: code injection (CVE-2026-85283)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85283</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-85283</guid>
+      <pubDate>Tue, 08 Dec 2026 17:17:43 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 10.0) · CWE-94, CWE-693. Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, sanitizeValue in libs/core/src/value-sanitizer.ts handled an array returned by sandboxed code by calling .map() on the untrusted value with a callback from the host realm. A script could return a Proxy over an empty array, which still passes Array.isArray, whose map trap…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Enclave: code injection (CVE-2026-85282)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85282</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-85282</guid>
+      <pubDate>Tue, 08 Dec 2026 17:17:42 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 10.0) · CWE-94, CWE-693. Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reached the sandbox without being wrapped. Calling .then() on the secure pro…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Enclave: In the default configuration and at every security level, a sandboxed script could obtain a function object of… (CVE-2026-129311)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129311</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129311</guid>
+      <pubDate>Tue, 08 Dec 2026 17:17:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 10.0) · CWE-693. Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, in the default configuration and at every security level, a sandboxed script could obtain a function object of the host realm and from it reach a working Function constructor. The membrane, implemented by createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts and by…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Enclave: Running scripts on Node.js 24 could crash the host process with a segmentation fault without any hostile script (CVE-2026-129310)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129310</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129310</guid>
+      <pubDate>Tue, 08 Dec 2026 17:17:23 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.2). Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, running scripts on Node.js 24 could crash the host process with a segmentation fault without any hostile script. The enclave runs a vm.Script repeatedly in fresh contexts, which instantiates the same compiled functions in each context. In V8 13.x, which Node.js 24 uses, entry into baseline-co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Enclave: Two weaknesses in the sandbox could be combined to escape it (CVE-2026-103934)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-103934</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-103934</guid>
+      <pubDate>Tue, 08 Dec 2026 17:17:22 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 10.0) · CWE-693. Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.1, two weaknesses in the sandbox could be combined to escape it. Property names computed at runtime, such as a constructor string built with String.fromCharCode, were not checked by the static property access rules, and the secure proxy that wraps host values returned the raw under…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>KServe: path traversal (CVE-2026-147437)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147437</link>
@@ -26,6 +76,25 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-78, CWE-862. Hermes Agent is an open-source autonomous AI agent built by Nous Research for running tool-using workflows across CLI, desktop, and messaging interfaces. From repository release 2026.8.13 until 2026.9.7, an allowed messaging sender could add a goal quality gate using /goal gate add without an administrator entry or approval. When allow_admin_from was unset, the default co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CVE-2026-131669 M365 Copilot Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131669</link>
+      <guid isPermaLink="true">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131669</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges locally.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft MSRC (Update Guide)&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CVE-2026-132567 GitHub Copilot Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132567</link>
+      <guid isPermaLink="true">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132567</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Uncontrolled search path element in Github Copilot allows an unauthorized attacker to execute code locally.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft MSRC (Update Guide)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
     <item>
       <title>What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability</title>
@@ -414,72 +483,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-522. Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provider API keys by setting an attacker-chosen base_url. Attackers can PATCH /api/providers/active with a repo_id to auto-trust their host, then call the validate endpoint to receive the operator&amp;#39;s OpenAI or Anthropic key in a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Unguided Automatic Jailbreaking</title>
-      <link>https://arxiv.org/abs/2612.11264v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.11264v1</guid>
-      <pubDate>Mon, 07 Dec 2026 15:10:54 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Amos Groß, Daniele Lunghi, Jordan Samhi et al.] Malicious users can manipulate LLMs into producing harmful outputs through crafted prompts, known as jailbreaks. To search the vast prompt space, automated red-teaming prescribes strategies that tell the attacker how to build jailbreaks and fixes an interaction structure that governs how its messages are spread across sessions with the target. Both constraints limit ho…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Opal Zero adds a kill switch to pause AI agents across the organization</title>
-      <link>https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:37:44 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Opal Security has launched Runtime Agent Steering in Opal Zero, extending its AI agent governance to the moment an agent acts. Opal Zero already discovers agents, links them to owners and governs their access on a just-in-time basis. The new feature evaluates each tool call before it runs, using context about the agent, its owner and the organization to allow the call, block it or redirect the agent to an approved pa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Saviynt brings AI agent authorization to existing enterprise gateways</title>
-      <link>https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:27:32 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Saviynt has announced the general availability of Agent Identity Authority, an identity provider (IDP) purpose-built for AI agents and non-human identities, within Saviynt Zuma. Unlike traditional IDPs that are designed to authenticate human identities, Agent Identity Authority establishes verifiable identities for AI agents, connects their actions to the humans or systems authorizing them, and preserves that delegat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Netwrix 1Secure maps the identities and credentials behind AI agents</title>
-      <link>https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:15:17 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Netwrix has announced it is extending Netwrix 1Secure with innovations to secure agentic AI. Using the new capabilities, now in beta, organizations can discover AI agents across their environments, identify ownership gaps, and see the sensitive data each agent can access. AI agents are already operating outside the view of IT and security teams, often with access to sensitive data. In Netwrix’s 2026 Data and Identity…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It</title>
-      <link>https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html</guid>
-      <pubDate>Mon, 07 Dec 2026 13:44:30 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards</title>
-      <link>https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/</guid>
-      <pubDate>Mon, 07 Dec 2026 13:25:47 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs</title>
-      <link>https://arxiv.org/abs/2612.11046v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.11046v1</guid>
-      <pubDate>Mon, 07 Dec 2026 13:24:56 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Sheng Guo, Sheng He, Shuo Li et al.] In this paper, we provide the principled designs for scaling the red-teaming capabilities (e.g., long-horizon system penetration and exploitation) for frontier LLMs. Genuine cyber red-teaming requires an autonomous agent to operate strictly black-box against live production systems, chain vulnerabilities across segmented networks, disregard non-productive decoy surfaces, adapt ex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

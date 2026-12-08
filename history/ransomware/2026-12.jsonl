@@ -546,3 +546,5 @@
 {"id":"921daa10b3de409b","discovered":"2026-12-08T16:15:50Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
 {"id":"7bf3f3468e150963","discovered":"2026-12-08T16:15:49Z","group":"brain cipher","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-08"}
 {"id":"c333709c568f36f7","discovered":"2026-12-08T16:15:48Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":"Canadá","first_seen":"2026-12-08"}
+{"id":"91b5559f71d6aa32","discovered":"2026-12-08T17:20:07Z","group":"brain cipher","victim":null,"sector":null,"country":"Canadá","first_seen":"2026-12-08"}
+{"id":"52565c81e33d1b5c","discovered":"2026-12-08T17:20:05Z","group":"aoqin leaks","victim":null,"sector":"Financeiro","country":"Vietnã","first_seen":"2026-12-08"}
