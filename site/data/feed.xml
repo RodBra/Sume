@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:17:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:00:42 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference</title>
+      <link>https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/</link>
+      <guid isPermaLink="true">https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:00:42 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Unit 42&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks</title>
+      <link>https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159</guid>
+      <pubDate>Mon, 07 Dec 2026 22:38:15 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agent helps intruder raid a logistics firm and two insurers in 5 days&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Nextcloud MCP Server: missing authentication (CVE-2026-62970)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-62970</link>
@@ -461,25 +479,6 @@
       <pubDate>Sun, 06 Dec 2026 18:41:12 +0000</pubDate>
       <category>Fontes primárias</category>
       <description>&lt;p&gt;AISMM honored as first framework to provide specific guidance on how enterprise security programs should be re-oriented to secure AI SEATTLE, Dec. 7, 2026 — The Cloud Security Alliance (CSA), the world’s leading not-for-profit organization committed to AI, cloud, and Zero Trust cybersecurity education, is pleased to announce that its AI Security Maturity Model (AISMM) has been named a winner of the 2027 CSO Awards. A…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Extend Themes… (CVE-2026-136102)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136102</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136102</guid>
-      <pubDate>Sun, 06 Dec 2026 13:17:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM10 Improper Output Handling</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in Extend Themes Kubio AI Page Builder kubio allows Stored XSS.This issue affects Kubio AI Page Builder: from n/a before 1.0.121.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BerriAI LiteLLM: improper input validation (CVE-2026-145673)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145673</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145673</guid>
-      <pubDate>Sun, 06 Dec 2026 01:18:31 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-20. BerriAI LiteLLM before 1.88.6, 1.89.x before 1.89.7, 1.90.x before 1.90.7, 1.91.x before 1.91.5, 1.92.x before 1.92.2, 1.93.x before 1.93.2, and 1.94.x before 1.94.3 lets authenticated users pass Vertex AI credentials in request_body to /utils/transform_request because the request-body blocklist omits vertex_ai_credentials (and before 1.85.0 did not inspect request_body). Attacker…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
