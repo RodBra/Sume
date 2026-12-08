@@ -541,3 +541,8 @@
 {"id":"d59828eb0466f494","discovered":"2026-12-08T15:15:39Z","group":"brain cipher","victim":null,"sector":"Governo","country":"Canadá","first_seen":"2026-12-08"}
 {"id":"5ee74824bbebe649","discovered":"2026-12-08T15:15:38Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
 {"id":"5e98f40060f0e0de","discovered":"2026-12-08T14:16:59Z","group":"aurora","victim":null,"sector":"Energia/Utilities","country":"EUA","first_seen":"2026-12-08"}
+{"id":"7f4c79d4775c25a6","discovered":"2026-12-08T16:15:52Z","group":"brain cipher","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-08"}
+{"id":"2a8d74474172843b","discovered":"2026-12-08T16:15:51Z","group":"brain cipher","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-08"}
+{"id":"921daa10b3de409b","discovered":"2026-12-08T16:15:50Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"7bf3f3468e150963","discovered":"2026-12-08T16:15:49Z","group":"brain cipher","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-08"}
+{"id":"c333709c568f36f7","discovered":"2026-12-08T16:15:48Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":"Canadá","first_seen":"2026-12-08"}
