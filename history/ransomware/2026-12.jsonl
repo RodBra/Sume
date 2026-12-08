@@ -536,3 +536,8 @@
 {"id":"b63dd401384f803e","discovered":"2026-12-08T09:11:03Z","group":"wallstreet","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
 {"id":"c4d384464a8e18c6","discovered":"2026-12-08T11:15:05Z","group":"ailock","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
 {"id":"1384c3e8cdfaa3b6","discovered":"2026-12-08T13:16:11Z","group":"aurora","victim":null,"sector":"Varejo/Consumo","country":"Austrália","first_seen":"2026-12-08"}
+{"id":"b5f762457987de9d","discovered":"2026-12-08T15:16:09Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-08"}
+{"id":"9d033de34d6f6498","discovered":"2026-12-08T15:15:40Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"d59828eb0466f494","discovered":"2026-12-08T15:15:39Z","group":"brain cipher","victim":null,"sector":"Governo","country":"Canadá","first_seen":"2026-12-08"}
+{"id":"5ee74824bbebe649","discovered":"2026-12-08T15:15:38Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"5e98f40060f0e0de","discovered":"2026-12-08T14:16:59Z","group":"aurora","victim":null,"sector":"Energia/Utilities","country":"EUA","first_seen":"2026-12-08"}

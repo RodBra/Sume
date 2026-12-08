@@ -5,9 +5,46 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:38:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:30:03 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability</title>
+      <link>https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways</guid>
+      <pubDate>Tue, 08 Dec 2026 14:30:03 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;New empirical telemetry from Wiz Research shows how AI has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Red team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Privilege escalation in the Machine Learning: General component (CVE-2026-147139)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147139</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147139</guid>
+      <pubDate>Tue, 08 Dec 2026 14:19:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-269. Privilege escalation in the Machine Learning: General component. This vulnerability was fixed in Firefox ESR 153.9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Information disclosure in the Machine Learning: Frontend component (CVE-2026-147101)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147101</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147101</guid>
+      <pubDate>Tue, 08 Dec 2026 14:19:07 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS. Information disclosure in the Machine Learning: Frontend component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Privilege escalation due to use-after-free in the Machine Learning: On Device component (CVE-2026-147095)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147095</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147095</guid>
+      <pubDate>Tue, 08 Dec 2026 14:19:06 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS. Privilege escalation due to use-after-free in the Machine Learning: On Device component. This vulnerability was fixed in Firefox 162.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Legion Security extends AI automation from alert triage to exposure management</title>
       <link>https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/</link>
@@ -441,45 +478,6 @@
       <pubDate>Mon, 07 Dec 2026 13:06:01 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Google has added a tool to help businesses spot when AI assistants are generating unnecessary text that could drive up costs. The Token Misuse detector is enabled by default in the private preview of Agent Anomaly Detection on the Gemini Enterprise Agent Platform. It’s available to teams using version 2.1.0 or later of Google’s Agent Development Kit (ADK). How AI usage can go to waste AI providers often charge by the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation</title>
-      <link>https://arxiv.org/abs/2612.10967v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.10967v1</guid>
-      <pubDate>Mon, 07 Dec 2026 12:37:19 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Zonghao Ying, Huize Luo, Wenxin Zhang et al.] Recent advances in vision-language models (VLMs) have expanded the capabilities of embodied agents, enabling their deployment in human-centric environments such as homes, warehouses, and hospitals. Unlike digital chatbots, whose compromises typically result in harmful text, attacks on embodied agents can cause physical damage and even endanger human lives. However, exist…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic tests digital tripwires for AI agents escaping their sandboxes</title>
-      <link>https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/</guid>
-      <pubDate>Mon, 07 Dec 2026 11:55:53 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Anthropic says digital tripwires known as honeytokens would have interrupted 93% of recorded AI agent sandbox escapes in a replay of tests conducted in deliberately weakened environments. The technique plants decoy data in areas an agent should stay out of. If the agent encounters a honeytoken and passes it back in a prompt, the system blocks the request before it reaches the model. Honeytokens take the form of crede…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was detected in samanhappy MCPHub up to 1.0.45 (CVE-2026-145884)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145884</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145884</guid>
-      <pubDate>Mon, 07 Dec 2026 11:17:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-200, CWE-284. A vulnerability was detected in samanhappy MCPHub up to 1.0.45. Impacted is the function createTransportFromConfig of the file src/services/mcpService.ts of the component MCP Server Configuration Expansion. The manipulation results in information disclosure. The attack can be executed remotely. Upgrading to version 1.0.46 is recommended to address this issue. The patch…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pydantic AI&#39;s Vercel AI and AG-UI adapters can execute a client-submitted tool call without a model request because… (CVE-2026-142786)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142786</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142786</guid>
-      <pubDate>Mon, 07 Dec 2026 10:17:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM08 Hidden Context Exposure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-670. Pydantic AI&amp;#39;s Vercel AI and AG-UI adapters can execute a client-submitted tool call without a model request because history cleanup occurs in the wrong order. Affected applications provide non-empty server-side message history, use server-managed system prompts, and rely on the model or model-request hooks to constrain calls to tools that do not require approval. This can bypass…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
