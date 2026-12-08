@@ -536,6 +536,44 @@ button.chip[aria-pressed="true"] .n {
   color: var(--page);
   opacity: .8;
 }
+/* MITRE ATLAS: código de técnica em mono + marcador losango neutro (sem cor nova) */
+button.chip.chip-atlas {
+  font-family: var(--mono);
+  font-size: .72rem;
+  font-weight: 500;
+  letter-spacing: -.01em;
+  line-height: 1.615;
+  border-radius: 4px;
+  background: var(--surface-2);
+  border-color: color-mix(in srgb, var(--border) 95%, var(--ink));
+}
+button.chip.chip-atlas::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  flex: none;
+  border-radius: 1px;
+  background: var(--muted);
+  transform: rotate(45deg);
+  transition: background-color .15s ease;
+}
+button.chip.chip-atlas:hover {
+  border-color: var(--accent);
+  color: var(--ink);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+button.chip.chip-atlas:hover::before {
+  background: var(--accent-ink);
+}
+button.chip.chip-atlas[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--page);
+  font-weight: 600;
+}
+button.chip.chip-atlas[aria-pressed="true"]::before {
+  background: var(--page);
+}
 
 /* grade de blocos (capa de jornal) */
 .front {
@@ -607,6 +645,31 @@ button.chip[aria-pressed="true"] .n {
   font-weight: 600;
   font-size: .66rem;
   letter-spacing: .03em;
+}
+.kick .tag.tag-atlas {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  border: 1px solid color-mix(in srgb, var(--border) 90%, var(--ink));
+  background: var(--surface-2);
+  color: var(--ink-2);
+  font-family: var(--mono);
+  font-size: .64rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  line-height: 1.35;
+}
+.kick > .tag.tag-atlas::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  flex: none;
+  border-radius: 1px;
+  background: var(--muted);
+  transform: rotate(45deg);
+  margin: 0;
 }
 .kick .lead-flag {
   background: var(--ink);
