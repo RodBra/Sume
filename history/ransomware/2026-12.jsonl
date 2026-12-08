@@ -527,3 +527,4 @@
 {"id":"eb769e0c4fee91b9","discovered":"2026-12-07T22:16:57Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
 {"id":"43e967f43961bfa5","discovered":"2026-12-08T02:20:15Z","group":"whitearmor","victim":null,"sector":"Energia/Utilities","country":"EUA","first_seen":"2026-12-08"}
 {"id":"562910e1e020d097","discovered":"2026-12-08T00:40:00Z","group":"emperador","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-08"}
+{"id":"a671797c7d0e1787","discovered":"2026-12-08T05:15:58Z","group":"redwire","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-08"}
