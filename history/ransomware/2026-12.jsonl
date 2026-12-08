@@ -528,3 +528,7 @@
 {"id":"43e967f43961bfa5","discovered":"2026-12-08T02:20:15Z","group":"whitearmor","victim":null,"sector":"Energia/Utilities","country":"EUA","first_seen":"2026-12-08"}
 {"id":"562910e1e020d097","discovered":"2026-12-08T00:40:00Z","group":"emperador","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-08"}
 {"id":"a671797c7d0e1787","discovered":"2026-12-08T05:15:58Z","group":"redwire","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-08"}
+{"id":"f4525e80cac4275a","discovered":"2026-12-08T06:16:11Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-08"}
+{"id":"e4d2be94e3bb396f","discovered":"2026-12-08T06:16:10Z","group":"payload","victim":null,"sector":"Tecnologia/TI","country":"Alemanha","first_seen":"2026-12-08"}
+{"id":"1a7e6ad5ec23aa93","discovered":"2026-12-08T06:16:09Z","group":"payload","victim":null,"sector":"Serviços empresariais","country":"Alemanha","first_seen":"2026-12-08"}
+{"id":"bb6992e0c635fc7e","discovered":"2026-12-08T06:15:49Z","group":"kotik","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}

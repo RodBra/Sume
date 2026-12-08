@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:44:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:00:35 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI agents escape significantly less once you close the door</title>
+      <link>https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:35 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years. It lets a local user become root, and in one virtualization setup it lets a guest VM write into the host’s QEMU process: a sandbox escape in the most literal sense…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Korea’s national AI datacenter cracked through an insecure Nvidia driver</title>
       <link>https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</link>
@@ -278,6 +287,16 @@
       <description>&lt;p&gt;Google has added a tool to help businesses spot when AI assistants are generating unnecessary text that could drive up costs. The Token Misuse detector is enabled by default in the private preview of Agent Anomaly Detection on the Gemini Enterprise Agent Platform. It’s available to teams using version 2.1.0 or later of Google’s Agent Development Kit (ADK). How AI usage can go to waste AI providers often charge by the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation</title>
+      <link>https://arxiv.org/abs/2612.10967v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10967v1</guid>
+      <pubDate>Mon, 07 Dec 2026 12:37:19 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Zonghao Ying, Huize Luo, Wenxin Zhang et al.] Recent advances in vision-language models (VLMs) have expanded the capabilities of embodied agents, enabling their deployment in human-centric environments such as homes, warehouses, and hospitals. Unlike digital chatbots, whose compromises typically result in harmful text, attacks on embodied agents can cause physical damage and even endanger human lives. However, exist…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Anthropic tests digital tripwires for AI agents escaping their sandboxes</title>
       <link>https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/</guid>
@@ -316,6 +335,16 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-201. Pydantic AI&amp;#39;s MCP capability can disclose credentials in an MCP server URL&amp;#39;s last path segment to authenticated users of a chat frontend. This affects locally run MCP capabilities without an explicit identifier when the server exposes MCP Apps tools and the application streams runs through the AG-UI or Vercel AI adapter. The derived server identifier exposes the credential throu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>HARLEY: Measuring single-turn misalignment under user pressure with matched controls</title>
+      <link>https://arxiv.org/abs/2612.10623v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10623v1</guid>
+      <pubDate>Mon, 07 Dec 2026 08:52:09 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Ty Brassington, Himani Paudayal, Mitchell Brown et al.] Frontier language models refuse most of clearly harmful requests in a single turn, but users can still pressure them toward biased, deceptive, or harmful responses. Models should resist this pressure and not give in to unverified claim or pretext, while staying helpful on genuine requests. To measure how models handle this balance, we introduce HARLEY, 5,215 co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>A Bittensor Miner in Two Hugging Face Repositories Tries to Steal Secrets and Manipulate Weights</title>
       <link>https://www.knostic.ai/blog/bittensor-miner-on-hugging-face-targets-its-validator</link>
       <guid isPermaLink="true">https://www.knostic.ai/blog/bittensor-miner-on-hugging-face-targets-its-validator</guid>
@@ -340,6 +369,14 @@
       <category>Fontes primárias</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;38 AI agent security resources for December 2026: Gemini agents attacking a live site, an evaluation agent escaping its sandbox, and kill switch gaps.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>firru: A Continuous Pipeline for Making Firewall Policy Meet Practice</title>
+      <link>https://arxiv.org/abs/2612.10437v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10437v1</guid>
+      <pubDate>Mon, 07 Dec 2026 06:40:13 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Pekka Pietikäinen] Firewall policy in mature environments is aspirational. It is written from intent, deployed partially, and left to drift. This paper presents a pipeline that derives policy from the state of the hosts. Listening sockets from every host, containers included, are annotated with their owning process and synthesized into vendor-neutral policy, which observed traffic tightens. Matching a candidate agai…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
     </item>
     <item>
       <title>ZDI-26-1195: LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability</title>
@@ -440,44 +477,6 @@
       <category>Comunidade</category>
       <category>Purple team</category>
       <description>&lt;p&gt;Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Purple team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Want an AI agent to do something it refused? Put the request in its plan</title>
-      <link>https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/</guid>
-      <pubDate>Mon, 07 Dec 2026 05:30:09 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM08 Hidden Context Exposure</category>
-      <description>&lt;p&gt;Type a harmful request into an AI chatbot and it will usually say no. University of Florida researchers tested what happens when the same words land inside an AI agent’s own paperwork: its system prompt, its execution plan, a reviewer’s approval note, its long-term memory. They copied the text over word for word, and in many cases the models went along with it. The team ran 420 attack cases against five models from O…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Allocation of Resources Without Limits or Throttling vulnerability in BeamMCP.Schema in ScriptKittyOS beam_mcp allows… (CVE-2026-129345)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129345</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129345</guid>
-      <pubDate>Mon, 07 Dec 2026 05:19:01 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-770. Allocation of Resources Without Limits or Throttling vulnerability in BeamMCP.Schema in ScriptKittyOS beam_mcp allows an MCP client to exhaust server memory via a tools/call request whose arguments fail validation below a long key that the client chose. When arguments contain unknown properties or lack required properties, BeamMCP.Schema.validate/2 returns a refusal that names e…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-run companies could copy themselves to dodge the law</title>
-      <link>https://www.helpnetsecurity.com/2026/12/07/copy-ai-run-companies/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/07/copy-ai-run-companies/</guid>
-      <pubDate>Mon, 07 Dec 2026 05:00:30 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;A draft Delaware bill, which has cleared a legislative subcommittee, would let AI agents manage companies. Argentine President Javier Milei proposed a new category of non-human corporation in June. A new study argues that these companies would inherit corporate rights while escaping much of the accountability, because software can copy itself and people cannot. Erik Hoel of Bicameral Labs and Anthony Aguirre of the F…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models</title>
-      <link>https://arxiv.org/abs/2612.10316v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.10316v1</guid>
-      <pubDate>Mon, 07 Dec 2026 04:32:14 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Jia-Kai Dong, Zhao Xu, Tong Xie et al.] Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating it without adaptation across four defenses and three LALMs.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
