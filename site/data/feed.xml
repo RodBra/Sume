@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:30:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:18:05 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>KServe: path traversal (CVE-2026-147437)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147437</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147437</guid>
+      <pubDate>Tue, 08 Dec 2026 16:18:05 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-22. KServe through 0.21.0 contains a path traversal vulnerability in the model agent that allows attackers to write files outside the model directory via crafted bucket object keys. Attackers controlling a TrainedModel storageUri bucket can supply keys with &amp;#39;..&amp;#39; segments to overwrite other models&amp;#39; files in the shared model volume, tampering with served models.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hermes Agent: OS command injection (CVE-2026-144411)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144411</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-144411</guid>
+      <pubDate>Tue, 08 Dec 2026 16:17:58 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-78, CWE-862. Hermes Agent is an open-source autonomous AI agent built by Nous Research for running tool-using workflows across CLI, desktop, and messaging interfaces. From repository release 2026.8.13 until 2026.9.7, an allowed messaging sender could add a goal quality gate using /goal gate add without an administrator entry or approval. When allow_admin_from was unset, the default co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability</title>
       <link>https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways</link>
@@ -117,7 +136,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</guid>
       <pubDate>Tue, 08 Dec 2026 07:36:09 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;#34;AI-driven cybersecurity event.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;#34;AI-driven cybersecurity event.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança), Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI vulnerability discovery runs inside the Windows build pipeline</title>
@@ -461,23 +480,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;[Sheng Guo, Sheng He, Shuo Li et al.] In this paper, we provide the principled designs for scaling the red-teaming capabilities (e.g., long-horizon system penetration and exploitation) for frontier LLMs. Genuine cyber red-teaming requires an autonomous agent to operate strictly black-box against live production systems, chain vulnerabilities across segmented networks, disregard non-productive decoy surfaces, adapt ex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NXDirection: Bringing the NX-bit to the Residual Stream</title>
-      <link>https://arxiv.org/abs/2612.11013v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.11013v1</guid>
-      <pubDate>Mon, 07 Dec 2026 13:06:17 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Tamás Vörös] Indirect prompt injection attacks exploit the absence of any enforced boundary between instructions and data in the shared token stream of a language model. We show that such a boundary is nevertheless encoded as a linear direction in the residual stream, recoverable by per-token difference-in-means on hidden states. Intervening on externally-sourced (untrusted) tokens at inference time, via forward-pas…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google previews a tool to catch AI assistants running up your bills</title>
-      <link>https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/</guid>
-      <pubDate>Mon, 07 Dec 2026 13:06:01 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Google has added a tool to help businesses spot when AI assistants are generating unnecessary text that could drive up costs. The Token Misuse detector is enabled by default in the private preview of Agent Anomaly Detection on the Gemini Enterprise Agent Platform. It’s available to teams using version 2.1.0 or later of Google’s Agent Development Kit (ADK). How AI usage can go to waste AI providers often charge by the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
