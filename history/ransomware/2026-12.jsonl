@@ -548,3 +548,11 @@
 {"id":"c333709c568f36f7","discovered":"2026-12-08T16:15:48Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":"Canadá","first_seen":"2026-12-08"}
 {"id":"91b5559f71d6aa32","discovered":"2026-12-08T17:20:07Z","group":"brain cipher","victim":null,"sector":null,"country":"Canadá","first_seen":"2026-12-08"}
 {"id":"52565c81e33d1b5c","discovered":"2026-12-08T17:20:05Z","group":"aoqin leaks","victim":null,"sector":"Financeiro","country":"Vietnã","first_seen":"2026-12-08"}
+{"id":"da08c9adf1024c4a","discovered":"2026-12-08T18:17:12Z","group":"leakeddata","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"9627ed4ab924af47","discovered":"2026-12-08T18:17:10Z","group":"leakeddata","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"5d74f119c213c180","discovered":"2026-12-08T18:17:00Z","group":"brain cipher","victim":null,"sector":"Saúde","country":"Canadá","first_seen":"2026-12-08"}
+{"id":"994412a6cfbb0455","discovered":"2026-12-08T18:16:59Z","group":"brain cipher","victim":null,"sector":"Saúde","country":"Canadá","first_seen":"2026-12-08"}
+{"id":"305f303efb1a5bbd","discovered":"2026-12-08T18:16:58Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"e923ff3c449de070","discovered":"2026-12-08T18:16:57Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-08"}
+{"id":"6fa024f4ee2f0204","discovered":"2026-12-08T18:16:56Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"a25b499c80b01f8e","discovered":"2026-12-08T18:16:54Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-08"}
