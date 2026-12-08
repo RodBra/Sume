@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:38:28 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Legion Security extends AI automation from alert triage to exposure management</title>
+      <link>https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:38:28 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Legion Security has announced the Legion Agentic Security Workforce, a coordinated legion of AI agents that takes on security processes across the entire organization, from investigation to response and posture management. Legion’s agents connect to the tools, signals and security stack an enterprise already runs, with each agent drawing on a shared understanding of each organization’s lore, meaning the processes, sy…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DataVisor gives banks real-time control over how they respond to AI agents</title>
+      <link>https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/</guid>
+      <pubDate>Tue, 08 Dec 2026 13:29:57 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;DataVisor has announced the launch of Agentic Detection, a new capability that shows when an AI agent is acting in a digital session and which agent it is. The signals feed DataVisor’s real-time decisioning, where each financial institution sets its own policies and chooses the action to take before the event completes. AI assistants are becoming an everyday way for consumers to research, compare and act. A McKinsey…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A patching playbook built from 500+ merged fixes</title>
       <link>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</link>
@@ -462,25 +480,6 @@
       <category>Blue team</category>
       <category>LLM08 Hidden Context Exposure</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-670. Pydantic AI&amp;#39;s Vercel AI and AG-UI adapters can execute a client-submitted tool call without a model request because history cleanup occurs in the wrong order. Affected applications provide non-empty server-side message history, use server-managed system prompts, and rely on the model or model-request hooks to constrain calls to tools that do not require approval. This can bypass…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pydantic AI&#39;s MCP capability can disclose credentials in an MCP server URL&#39;s last path segment to authenticated users… (CVE-2026-142788)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142788</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-142788</guid>
-      <pubDate>Mon, 07 Dec 2026 10:17:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-201. Pydantic AI&amp;#39;s MCP capability can disclose credentials in an MCP server URL&amp;#39;s last path segment to authenticated users of a chat frontend. This affects locally run MCP capabilities without an explicit identifier when the server exposes MCP Apps tools and the application streams runs through the AG-UI or Vercel AI adapter. The derived server identifier exposes the credential throu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HARLEY: Measuring single-turn misalignment under user pressure with matched controls</title>
-      <link>https://arxiv.org/abs/2612.10623v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.10623v1</guid>
-      <pubDate>Mon, 07 Dec 2026 08:52:09 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Ty Brassington, Himani Paudayal, Mitchell Brown et al.] Frontier language models refuse most of clearly harmful requests in a single turn, but users can still pressure them toward biased, deceptive, or harmful responses. Models should resist this pressure and not give in to unverified claim or pretext, while staying helpful on genuine requests. To measure how models handle this balance, we introduce HARLEY, 5,215 co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
