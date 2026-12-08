@@ -5,9 +5,25 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:00:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:44:54 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Korea’s national AI datacenter cracked through an insecure Nvidia driver</title>
+      <link>https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</guid>
+      <pubDate>Tue, 08 Dec 2026 01:44:54 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Hypervisor breached, and guest VMs started to do odd things at NHN Cloud&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AARP takes systems offline over AI-related security concerns</title>
+      <link>https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:25:53 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference</title>
       <link>https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/</link>
@@ -461,24 +477,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &amp;#34;hack back&amp;#34; and compromise the attacker&amp;#39;s environment. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hugging Face Transformers: incorrect authorization (CVE-2026-145808)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145808</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145808</guid>
-      <pubDate>Sun, 06 Dec 2026 19:16:56 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-863. Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command&amp;#39;s /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories that are never unloaded, exhausting host or GPU memory and, with trust_remote_code enabled, executing cho…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CSO Awards Names Cloud Security Alliance’s AI Security Maturity Model (AISMM) as 2027 Winner</title>
-      <link>https://cloudsecurityalliance.org/articles/cso-awards-names-cloud-security-alliance-ai-security-maturity-model-as-2027-winner</link>
-      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/cso-awards-names-cloud-security-alliance-ai-security-maturity-model-as-2027-winner</guid>
-      <pubDate>Sun, 06 Dec 2026 18:41:12 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;AISMM honored as first framework to provide specific guidance on how enterprise security programs should be re-oriented to secure AI SEATTLE, Dec. 7, 2026 — The Cloud Security Alliance (CSA), the world’s leading not-for-profit organization committed to AI, cloud, and Zero Trust cybersecurity education, is pleased to announce that its AI Security Maturity Model (AISMM) has been named a winner of the 2027 CSO Awards. A…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
