@@ -565,3 +565,6 @@
 {"id":"db8c2ce6945d9e4b","discovered":"2026-12-08T20:16:23Z","group":"vortex","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-08"}
 {"id":"49fae2ce35ac041d","discovered":"2026-12-08T21:16:35Z","group":"play","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-08"}
 {"id":"6cb1202434a389f2","discovered":"2026-12-08T21:16:33Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"2e92997ed67fb6e7","discovered":"2026-12-08T21:56:27Z","group":"azur group","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-08"}
+{"id":"09d58ed11fe3ca7f","discovered":"2026-12-08T21:16:38Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"36fd8fc79213cebd","discovered":"2026-12-08T21:16:36Z","group":"play","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-08"}
