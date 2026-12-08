@@ -5,9 +5,109 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:38:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:56:57 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:56:57 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SQLite MCP Server: SQL injection (CVE-2026-77631)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77631</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77631</guid>
+      <pubDate>Tue, 08 Dec 2026 22:19:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-89. SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP. Prior to 1.1.0, the create_table tool passed user-supplied SQL to validateCreateTableQuery, which verified that the text started with CREATE TABLE but did not call queryHasMultipleStatements. An unauthenticated remote client of a Streamable HTTP deploymen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: uncontrolled resource consumption (CVE-2026-133454)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133454</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133454</guid>
+      <pubDate>Tue, 08 Dec 2026 22:19:17 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-674. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.11.2, AgentExecutorBlock allowed a workflow created through create_new_graph and reassign_ids to invoke itself directly or through another workflow, and each parent waited indefinitely for another child run. From 0.11.0, ExecutionManager.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: server-side request forgery (CVE-2026-133457)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133457</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133457</guid>
+      <pubDate>Tue, 08 Dec 2026 22:19:17 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-918. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.50 until 0.9.0, BrowserNavigateTool in autogpt_platform/backend/backend/copilot/tools/agent_browser.py called validate_url_host only for the initial browser_navigate URL and then passed it to agent-browser, whose Chromium process independently follo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: race condition (CVE-2026-133447)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133447</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133447</guid>
+      <pubDate>Tue, 08 Dec 2026 22:19:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 3.1) · CWE-362. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.41 until 0.9.0, refresh_tokens in autogpt_platform/backend/backend/data/auth/oauth.py read a refresh-token record, checked revokedAt, and then performed a separate unconditional update before issuing replacements. Concurrent refresh requests using t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: missing authorization (CVE-2026-133450)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133450</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133450</guid>
+      <pubDate>Tue, 08 Dec 2026 22:19:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.6) · CWE-862. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.67 until 0.11.3, the Slack and Telegram /setup handlers, and from 0.7.2 the Teams /setup handler, called create_server_link_token without verifying that the requester was a workspace administrator, group administrator, or team owner, and confirm_ser…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: open redirect (CVE-2026-132262)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132262</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132262</guid>
+      <pubDate>Tue, 08 Dec 2026 22:19:15 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.1) · CWE-601. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.7.0, the legacy OAuth callback route autogpt_platform/frontend/src/app/(platform)/auth/callback/route.ts read the next query parameter and passed a host-changing value to NextResponse.redirect without applying sanitizeAuthNext. A victim who comple…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When AutoMod was enabled, the user had the AUTOMOD feature flag, and automod_fail_open was False, timeouts in both… (CVE-2026-132263)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132263</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132263</guid>
+      <pubDate>Tue, 08 Dec 2026 22:19:15 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.2) · CWE-636. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.11.2, when AutoMod was enabled, the user had the AUTOMOD feature flag, and automod_fail_open was False, timeouts in both public moderation methods in autogpt_platform/backend/backend/executor/automod/manager.py returned no moderation error, while…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: server-side request forgery (CVE-2026-132266)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132266</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132266</guid>
+      <pubDate>Tue, 08 Dec 2026 22:19:15 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-918. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.67 until 0.11.3, SlackAdapter._extract_attachments passed event-controlled url_private and url_private_download values to SlackAdapter._download_slack_file in autogpt_platform/backend/backend/copilot/bot/adapters/slack/adapter.py, which sent the Slac…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: uncontrolled resource consumption (CVE-2026-132269)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132269</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132269</guid>
+      <pubDate>Tue, 08 Dec 2026 22:19:15 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-770. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.10.0, the shared Requests helper in autogpt_platform/backend/backend/util/request.py used await response.read() without a Content-Length gate or streamed byte limit, while store_media_file in autogpt_platform/backend/backend/util/file.py…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoGPT: server-side request forgery (CVE-2026-132261)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132261</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132261</guid>
+      <pubDate>Tue, 08 Dec 2026 22:19:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-918, CWE-1389. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.9.0, _is_ip_blocked and BLOCKED_IP_NETWORKS in autogpt_platform/backend/backend/util/request.py normalized only IPv4-mapped IPv6 addresses. The Requests path through validate_url_host therefore treated 6to4, Teredo, NAT64, IPv4-translate…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem</title>
       <link>https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem</link>
@@ -374,112 +474,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-306, CWE-639, CWE-862. Nextcloud MCP Server is a production-ready MCP server that connects AI assistants to a Nextcloud instance. Prior to 0.126.4, the management endpoints PATCH /api/v1/users/{user_id}/scopes and GET /api/v1/users/{user_id}/access use _extract_basic_auth to compare the Basic authentication username to the requested user ID without validating the password. The update_…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ray: deserialization of untrusted data (CVE-2026-126195)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-126195</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-126195</guid>
-      <pubDate>Mon, 07 Dec 2026 21:17:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.0) · CWE-502. Ray is an AI compute engine. Prior to 2.57.0, the NumpyDatasource used by the public ray.data.read_numpy() API in python/ray/data/_internal/datasource/numpy_datasource.py calls numpy.load() with allow_pickle=True unconditionally, so Python pickle streams embedded in object-dtype .npy files are deserialized and executed when the file is read. Because allow_pickle=True is bound bef…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Credentials embedded in SEARXNG_URL are included without redaction in stderr when the STDIO server starts and in MCP… (CVE-2026-129298)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129298</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129298</guid>
-      <pubDate>Mon, 07 Dec 2026 21:17:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-209, CWE-532. mcp-searxng is a Model Context Protocol server that gives AI assistants web search and URL-reading capabilities through SearXNG. Prior to 1.12.0, credentials embedded in SEARXNG_URL are included without redaction in stderr when the STDIO server starts and in MCP notifications/message logging notifications when a client connects. parseSearxngUrls() and getSearxngInstance…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FrontMCP: server-side request forgery (CVE-2026-67533)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-67533</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-67533</guid>
-      <pubDate>Mon, 07 Dec 2026 20:18:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.9) · CWE-918. FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP). Prior to 1.5.6, the OpenAPI adapter&amp;#39;s OpenApiSpecPoller.doFetch() in libs/adapters/src/openapi/openapi-spec-poller.ts uses raw fetch() to repeatedly request a spec URL, bypassing the safeFetch and assertUrlSafe protections used by OpenAPIToolGenerator.fromURL() during the initial load. Exploitation re…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FrontMCP: path traversal (CVE-2026-67534)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-67534</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-67534</guid>
-      <pubDate>Mon, 07 Dec 2026 20:18:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-22. FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP). Prior to 1.5.7, frontmcp install reads a fetched package&amp;#39;s *.manifest.json without validating its name and bundle fields. In libs/cli/src/commands/package/install.ts, the unvalidated name is passed to appDir and can traverse outside ~/.frontmcp/apps/, while copyIfExists copies attacker-controlled bundle…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LLM Council: information exposure (CVE-2026-77304)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77304</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77304</guid>
-      <pubDate>Mon, 07 Dec 2026 20:18:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-200. LLM Council is a multi-LLM council system with peer review and synthesis. From 0.22.0 until 0.39.0, verify() reads files from a Git snapshot and sends their contents in prompts to configured third-party LLM providers. When target_paths=None, the default verification and MCP verify path uses git diff-tree --name-only to select files without applying the text and garbage filters.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mobile Next: missing authentication (CVE-2026-108391)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-108391</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-108391</guid>
-      <pubDate>Mon, 07 Dec 2026 20:17:53 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-306, CWE-1327. Mobile Next is an MCP server for mobile development and automation. Prior to 0.0.51, starting mobile-mcp in SSE mode using --port causes app.listen(port, callback) to bind to 0.0.0.0 without authentication or access controls while the log indicates localhost. An attacker on the same network can invoke the unauthenticated /mcp endpoints to access attached mobile devices,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: cross-site request forgery (CVE-2026-140117)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140117</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140117</guid>
-      <pubDate>Mon, 07 Dec 2026 18:17:55 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-352. Open WebUI is an extensible, feature-rich, and user-friendly self-hosted AI platform. From 0.1.124 until 0.12.0, opening an attacker-supplied link in a browser signed in to the instance can cause chat initialization to submit an attacker-chosen prompt without confirmation, potentially generating model provider calls. From 0.6.37 until 0.12.0, the new-note route can also create a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Obfuscation as the Next Stage of Prompt Injections</title>
-      <link>https://arxiv.org/abs/2612.11588v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.11588v1</guid>
-      <pubDate>Mon, 07 Dec 2026 18:01:20 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;[Andrei Baroian, Jie Zhang, Avital Shafran et al.] Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the same way, but improved defenses pushed attackers toward ever more sophisticated obfuscation. We show that promptware will follow the same path. We build Dolos, an adversarial image that contains an obfuscated prompt injection targeted a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</title>
-      <link>https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</guid>
-      <pubDate>Mon, 07 Dec 2026 17:50:04 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack &amp;#34;faster and more technically complex than the last.&amp;#34; According to CrowdStrike Counter Adversary Operations (CAO), the &amp;#34;human guided agentic attack&amp;#34; took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Keeping Safety Monitors When the Model Changes</title>
-      <link>https://arxiv.org/abs/2612.11554v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.11554v1</guid>
-      <pubDate>Mon, 07 Dec 2026 17:36:21 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Antonio-Gabriel Chacón Menke, Marcos Galván-López] Linear detectors on an LLM&amp;#39;s activations can scan every reply for safety-relevant behaviours, such as harmful content, prompt injection or a drift away from its assistant persona. They are cheap to run and can give a signal before the model finishes replying, which makes them a practical runtime defence for deployed models. A team that relies on these usually scans…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Copilot Fusion: #1 among coding agents, at one-third the cost</title>
-      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:54:29 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here&amp;#39;s how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Security Lab&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
