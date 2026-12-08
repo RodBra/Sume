@@ -11,6 +11,7 @@
   var WHY = (window.HUB_WHY && window.HUB_WHY.notes) || {};
   var THR  = window.HUB_THREATS || null;
   var REF  = window.HUB_OWASP || null;   // referência OWASP LLM (internal/owaspref → data/owasp.js)
+  var ATLAS = window.HUB_ATLAS || null;  // referência MITRE ATLAS (internal/atlasref → data/atlas.js)
   var VULNS = window.HUB_VULNS || null;  // base de vulns de tooling de IA (internal/vulndb → data/vulns.js)
   var TOOLS = window.HUB_TOOLS || null;  // avanços de IA p/ segurança + catálogo (internal/toolsdb → data/tools.js)
   var UND = window.HUB_UNDERGROUND || null; // sinais underground c/ confiança (internal/underground → data/underground.js)
@@ -63,6 +64,94 @@
     }
   };
   function owaspDef(code) { var m = OWASP_DEFS[currentLanguage] || OWASP_DEFS['pt-BR']; return m[code] || OWASP_DEFS['pt-BR'][code] || ''; }
+
+  // definições das técnicas MITRE ATLAS curadas (nomes oficiais em build.go). PT agora; EN/ES com fallback no PT.
+  var ATLAS_DEFS = {
+    'pt-BR': {
+      'AML.T0051': 'Entradas maliciosas que fazem o LLM ignorar suas instruções originais e seguir as do atacante — diretas, ou indiretas (vindas de conteúdo que o modelo lê).',
+      'AML.T0054': 'Induzir o LLM a ignorar, burlar ou sobrepor suas defesas de segurança/alinhamento para obter saídas que ele deveria recusar.',
+      'AML.T0056': 'Extrair o prompt de sistema do LLM — via injeção de prompt ou de um arquivo de configuração — expondo instruções que deveriam ficar ocultas.',
+      'AML.T0057': 'Prompts que induzem o LLM a vazar informação sensível: dados privados de usuários ou dados proprietários.',
+      'AML.T0053': 'Abusar do acesso a um agente de IA para invocar as ferramentas conectadas a ele (serviços, APIs, sistemas).',
+      'AML.T0080': 'Manipular o contexto que o LLM de um agente usa, mudando de forma persistente as respostas e ações do agente.',
+      'AML.T0110': 'Envenenar ferramentas usadas por agentes (inclusive via MCP) para obter persistência, comprometendo ferramentas já integradas ao ambiente.',
+      'AML.T0070': 'Injetar conteúdo malicioso nos dados indexados por um sistema RAG, contaminando respostas futuras baseadas na busca.',
+      'AML.T0020': 'Alterar os dados (ou rótulos) usados para treinar um modelo, embutindo vulnerabilidades difíceis de detectar.',
+      'AML.T0018': 'Manipular diretamente o modelo — alterando pesos ou inserindo código/backdoor — para uma mudança persistente de comportamento.',
+      'AML.T0010': 'Acesso inicial comprometendo a cadeia de suprimentos de IA: modelos, dados, pacotes ou software maliciosos ou vulneráveis.',
+      'AML.T0015': 'Dados adversariais que fazem o modelo classificar errado, ou deepfakes que enganam um modelo que espera dado autêntico.',
+      'AML.T0029': 'Sobrecarregar um sistema de IA com um fluxo de requisições para degradar ou derrubar o serviço (compute é gargalo caro).',
+      'AML.T0034': 'Levar os serviços de IA da vítima além da capacidade normal, com o intuito de inflar o custo de operação.',
+      'AML.T0061': 'Injeção de prompt feita para o LLM replicar o próprio prompt na saída, propagando-se a outros LLMs (worm de IA).',
+      'AML.T0060': 'Registrar uma entidade controlada pelo atacante (pacote, domínio) com o nome que um LLM alucina, capturando quem confia na saída (slopsquatting).',
+      'AML.T0049': 'Explorar uma falha (bug ou design) em aplicação/serviço de IA exposto à internet para comportamento não-intencional — RCE, SSRF, path traversal.'
+    },
+    'en': {
+      'AML.T0051': 'Malicious inputs that make the LLM ignore its original instructions and follow the attacker\'s instead — direct, or indirect (from content the model reads).',
+      'AML.T0054': 'Inducing the LLM to ignore, circumvent or override its safety/alignment guardrails to elicit outputs it is meant to withhold.',
+      'AML.T0056': 'Extracting the LLM\'s system prompt — via prompt injection or a config file — exposing instructions that should stay hidden.',
+      'AML.T0057': 'Prompts that induce the LLM to leak sensitive information: private user data or proprietary data.',
+      'AML.T0053': 'Abusing access to an AI agent to invoke the tools connected to it (services, APIs, systems).',
+      'AML.T0080': 'Manipulating the context an agent\'s LLM uses, persistently changing the responses it generates or the actions it takes.',
+      'AML.T0110': 'Poisoning tools used by AI agents (including via MCP) for persistence, compromising tools already integrated into the environment.',
+      'AML.T0070': 'Injecting malicious content into data indexed by a RAG system, contaminating future results that rely on retrieval.',
+      'AML.T0020': 'Altering the data (or labels) used to train a model, embedding vulnerabilities that are hard to detect.',
+      'AML.T0018': 'Directly manipulating the model — altering weights or inserting code/backdoor — for a persistent change in behavior.',
+      'AML.T0010': 'Initial access by compromising the AI supply chain: malicious or vulnerable models, data, packages or software.',
+      'AML.T0015': 'Adversarial data that makes the model misclassify, or deepfakes that fool a model expecting authentic input.',
+      'AML.T0029': 'Flooding an AI system with requests to degrade or take down the service (compute is an expensive bottleneck).',
+      'AML.T0034': 'Driving the victim\'s AI services beyond normal capacity with the intent of inflating operating cost.',
+      'AML.T0061': 'A prompt injection crafted so the LLM replicates the prompt in its output, propagating to other LLMs (AI worm).',
+      'AML.T0060': 'Registering an attacker-controlled entity (package, domain) under a name an LLM hallucinates, catching whoever trusts the output (slopsquatting).',
+      'AML.T0049': 'Exploiting a weakness (bug or design) in an internet-facing AI application/service for unintended behavior — RCE, SSRF, path traversal.'
+    },
+    'es': {
+      'AML.T0051': 'Entradas maliciosas que hacen que el LLM ignore sus instrucciones originales y siga las del atacante — directas, o indirectas (desde contenido que el modelo lee).',
+      'AML.T0054': 'Inducir al LLM a ignorar, eludir o anular sus defensas de seguridad/alineación para obtener salidas que debería rechazar.',
+      'AML.T0056': 'Extraer el prompt de sistema del LLM — vía inyección de prompt o un archivo de configuración — exponiendo instrucciones que deberían permanecer ocultas.',
+      'AML.T0057': 'Prompts que inducen al LLM a filtrar información sensible: datos privados de usuarios o datos propietarios.',
+      'AML.T0053': 'Abusar del acceso a un agente de IA para invocar las herramientas conectadas a él (servicios, APIs, sistemas).',
+      'AML.T0080': 'Manipular el contexto que usa el LLM de un agente, cambiando de forma persistente sus respuestas y acciones.',
+      'AML.T0110': 'Envenenar herramientas usadas por agentes (incluso vía MCP) para lograr persistencia, comprometiendo herramientas ya integradas al entorno.',
+      'AML.T0070': 'Inyectar contenido malicioso en los datos indexados por un sistema RAG, contaminando respuestas futuras basadas en la búsqueda.',
+      'AML.T0020': 'Alterar los datos (o etiquetas) usados para entrenar un modelo, incrustando vulnerabilidades difíciles de detectar.',
+      'AML.T0018': 'Manipular directamente el modelo — alterando pesos o insertando código/backdoor — para un cambio persistente de comportamiento.',
+      'AML.T0010': 'Acceso inicial comprometiendo la cadena de suministro de IA: modelos, datos, paquetes o software maliciosos o vulnerables.',
+      'AML.T0015': 'Datos adversariales que hacen que el modelo clasifique mal, o deepfakes que engañan a un modelo que espera datos auténticos.',
+      'AML.T0029': 'Saturar un sistema de IA con un flujo de solicitudes para degradar o derribar el servicio (el cómputo es un cuello de botella caro).',
+      'AML.T0034': 'Llevar los servicios de IA de la víctima más allá de su capacidad normal, con la intención de inflar el costo de operación.',
+      'AML.T0061': 'Una inyección de prompt diseñada para que el LLM replique el prompt en su salida, propagándose a otros LLMs (gusano de IA).',
+      'AML.T0060': 'Registrar una entidad controlada por el atacante (paquete, dominio) con el nombre que un LLM alucina, atrapando a quien confía en la salida (slopsquatting).',
+      'AML.T0049': 'Explotar una falla (bug o diseño) en una aplicación/servicio de IA expuesto a internet para un comportamiento no intencionado — RCE, SSRF, path traversal.'
+    }
+  };
+  function atlasDef(id) { var m = ATLAS_DEFS[currentLanguage] || ATLAS_DEFS['pt-BR']; return m[id] || ATLAS_DEFS['pt-BR'][id] || ''; }
+
+  // strings da seção MITRE ATLAS (cabeçalho/intro/insight). PT/EN/ES, mesma convenção do OWASP_DEFS.
+  var ATLAS_I18N = {
+    'pt-BR': {
+      heading: 'MITRE ATLAS — técnicas adversárias',
+      intro: 'Complementar ao OWASP: enquanto o Top 10 nomeia os riscos, o ATLAS mapeia as técnicas que atacantes usam contra sistemas de IA. Classificamos cada incidente do nosso histórico num subconjunto curado de técnicas AML.T*.',
+      insight: 'A técnica mais observada no nosso acervo é {name} ({id}): {count} incidentes, {pct}% do total mapeado.',
+      tactic: 'Tática',
+      note: 'Subconjunto curado das técnicas ATLAS relevantes a LLM, agentes e tooling de IA — não o matrix inteiro.'
+    },
+    'en': {
+      heading: 'MITRE ATLAS — adversary techniques',
+      intro: 'Complementary to OWASP: where the Top 10 names the risks, ATLAS maps the techniques attackers use against AI systems. We classify each incident in our history into a curated subset of AML.T* techniques.',
+      insight: 'The most observed technique in our corpus is {name} ({id}): {count} incidents, {pct}% of the total mapped.',
+      tactic: 'Tactic',
+      note: 'A curated subset of ATLAS techniques relevant to LLMs, agents and AI tooling — not the full matrix.'
+    },
+    'es': {
+      heading: 'MITRE ATLAS — técnicas adversarias',
+      intro: 'Complementario a OWASP: mientras el Top 10 nombra los riesgos, ATLAS mapea las técnicas que los atacantes usan contra sistemas de IA. Clasificamos cada incidente de nuestro historial en un subconjunto curado de técnicas AML.T*.',
+      insight: 'La técnica más observada en nuestro acervo es {name} ({id}): {count} incidentes, {pct}% del total mapeado.',
+      tactic: 'Táctica',
+      note: 'Un subconjunto curado de técnicas ATLAS relevantes a LLM, agentes y tooling de IA — no el matrix completo.'
+    }
+  };
+  function atlasI18n() { return ATLAS_I18N[currentLanguage] || ATLAS_I18N['pt-BR']; }
   // copy editorial do catálogo de Ferramentas e dos marcos (EN/ES; PT vem do Go em tools.js, é o fallback).
   // tools por id; marcos por rótulo de data PT (chave estável). Ver internal/toolsdb/catalog.go.
   var TOOLS_COPY = {
@@ -1944,11 +2033,141 @@
       cardsContainer
     );
 
+    // 5. MITRE ATLAS — técnicas adversárias (complementa o OWASP; dados de HUB_ATLAS)
+    var atlasSection = null;
+    if (ATLAS && ATLAS.techniques && ATLAS.techniques.length) {
+      var aI = atlasI18n();
+      var aTotal = 0, aTop = null;
+      ATLAS.techniques.forEach(function (tq) {
+        aTotal += tq.count;
+        if (!aTop || tq.count > aTop.count) aTop = tq;
+      });
+      var aTopPct = aTotal > 0 && aTop ? Math.round((aTop.count / aTotal) * 100) : 0;
+
+      var aPrevRows = ATLAS.techniques.map(function (tq) {
+        var apct = aTotal > 0 ? (tq.count / aTotal) * 100 : 0;
+        var apctF = apct >= 10 ? apct.toFixed(0) : apct.toFixed(1);
+        var aLeader = aTop && tq.id === aTop.id && tq.count > 0;
+        var abarW = tq.count > 0 ? Math.max(apct, 2) : 0;
+        var aAnchor = tq.id.toLowerCase();
+        return h('a', {
+          href: '#ref-' + aAnchor,
+          class: 'ref-prev-row' + (aLeader ? ' is-leader' : ''),
+          'aria-label': tq.id + ' ' + tq.name + ': ' + nf(tq.count) + ' ' + t('ref_tracked') + ' (' + apctF + '%)',
+          onclick: function (e) {
+            e.preventDefault();
+            var el = document.getElementById('ref-' + aAnchor);
+            if (el) {
+              var d = el.querySelector('details'); if (d) d.open = true;
+              history.replaceState(null, '', '#referencia/' + aAnchor);
+              el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              el.classList.add('is-target');
+              setTimeout(function () { el.classList.remove('is-target'); }, 2000);
+            }
+          }
+        },
+          h('span', { class: 'ref-prev-code', text: tq.id }),
+          h('span', { class: 'ref-prev-name', text: tq.name }),
+          h('span', { class: 'ref-prev-track', 'aria-hidden': 'true' }, h('span', { class: 'ref-prev-bar', style: 'width: ' + abarW + '%;' })),
+          h('span', { class: 'ref-prev-stats' },
+            h('span', { class: 'ref-prev-count', text: nf(tq.count) }),
+            h('span', { class: 'ref-prev-pct', text: '(' + apctF + '%)' })
+          )
+        );
+      });
+
+      var aCards = h('div', { class: 'ref-cards' });
+      ATLAS.techniques.forEach(function (tq) {
+        var aitems = tq.items || [];
+        var apct = aTotal > 0 ? (tq.count / aTotal) * 100 : 0;
+        var apctF = apct >= 10 ? apct.toFixed(0) : apct.toFixed(1);
+        var aAnchor = tq.id.toLowerCase();
+
+        var aCiteTxt = h('span', { class: 'ref-cite-txt', text: '#' + tq.id });
+        var aCiteBtn = h('button', {
+          type: 'button', class: 'ref-cite-btn',
+          title: t('ref_share_link'), 'aria-label': t('ref_share_link') + ' ' + tq.id,
+          onclick: function (e) {
+            e.stopPropagation();
+            var permalink = location.origin + location.pathname + '#referencia/' + aAnchor;
+            copyText(permalink, function () {
+              aCiteBtn.classList.add('copied'); aCiteTxt.textContent = t('ref_share_copied');
+              setTimeout(function () { aCiteBtn.classList.remove('copied'); aCiteTxt.textContent = '#' + tq.id; }, 2000);
+            });
+            history.replaceState(null, '', '#referencia/' + aAnchor);
+          }
+        }, aCiteTxt);
+
+        var aStatTag = tq.count > 0
+          ? h('span', { class: 'ref-stat-tag has-cases', text: nf(tq.count) + ' ' + t('ref_tracked') + ' · ' + apctF + '% ' + t('ref_pct_share') })
+          : h('span', { class: 'ref-stat-tag no-cases', text: t('ref_no_cases_badge') });
+
+        var aCardMeta = h('div', { class: 'ref-card-meta' },
+          h('div', { class: 'ref-card-tags' },
+            h('span', { class: 'ref-code-tag', text: 'ATLAS ' + tq.id }),
+            tq.tactic ? h('span', { class: 'ref-stat-tag', text: aI.tactic + ': ' + tq.tactic }) : null,
+            aStatTag
+          ),
+          aCiteBtn
+        );
+        var aCardHead = h('div', { class: 'ref-card-head' }, aCardMeta, h('h3', { text: tq.name }));
+        var aDefBox = h('div', { class: 'ref-def-box' },
+          h('div', { class: 'ref-def-label', text: t('ref_def_heading') }),
+          h('p', { class: 'ref-def-text', text: atlasDef(tq.id) })
+        );
+        var aEvidence;
+        if (tq.count > 0) {
+          var aList = h('ul', { class: 'ref-list' }, aitems.map(function (it) {
+            return h('li', null,
+              h('span', { class: 'ref-date', text: it.date }),
+              h('span', { class: 'ref-main' },
+                link(it.link, it.title, 'ref-title'),
+                h('span', { class: 'ref-src', text: it.source }),
+                (it.team && TEAMS[it.team]) ? teamBadge(it) : null
+              )
+            );
+          }));
+          var aMore = tq.count > aitems.length
+            ? h('p', { class: 'ref-more', text: t('ref_showing').replace('{n}', aitems.length) + ' (' + t('of') + ' ' + nf(tq.count) + ')' })
+            : null;
+          aEvidence = h('details', { class: 'ref-incidents' },
+            h('summary', null,
+              h('span', { class: 'ref-summary-title', text: t('ref_evidence_summary').replace('{n}', nf(tq.count)) }),
+              h('span', { class: 'ref-summary-hint', text: t('click_expand') })
+            ),
+            h('div', { class: 'ref-incidents-body' }, aList, aMore)
+          );
+        } else {
+          aEvidence = h('div', { class: 'ref-empty-box' },
+            h('span', { class: 'ref-empty-icon', 'aria-hidden': 'true', text: 'ⓘ' }),
+            h('p', { class: 'ref-empty-text', text: t('ref_evidence_empty') })
+          );
+        }
+        aCards.appendChild(h('article', { class: 'ref-card', id: 'ref-' + aAnchor }, aCardHead, aDefBox, aEvidence));
+      });
+
+      var aInsight = aTop ? aI.insight.replace('{name}', aTop.name).replace('{id}', aTop.id).replace('{count}', nf(aTop.count)).replace('{pct}', aTopPct) : '';
+      atlasSection = h('section', { class: 'ref-atlas', 'aria-label': aI.heading },
+        h('div', { class: 'ref-sec-head' },
+          h('h2', { text: aI.heading }),
+          h('p', { text: aI.intro })
+        ),
+        (aTop && aTop.count > 0) ? h('div', { class: 'ref-insight', role: 'note' },
+          h('strong', { class: 'ref-insight-label', text: t('ref_insight_title') }),
+          h('span', { class: 'ref-insight-text', text: aInsight })
+        ) : null,
+        h('div', { class: 'ref-prev-chart' }, aPrevRows),
+        aCards,
+        h('p', { class: 'ref-atlas-note muted small', text: aI.note })
+      );
+    }
+
     view.appendChild(hero);
     view.appendChild(kpis);
     view.appendChild(analysis);
     if (timeline) view.appendChild(timeline);
     view.appendChild(catalog);
+    if (atlasSection) view.appendChild(atlasSection);
   }
 
   // Conteúdo "Sobre nós" por idioma (identidade). EN/ES com fallback no PT, igual OWASP_DEFS.

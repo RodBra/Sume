@@ -17,6 +17,7 @@ import (
 	"path/filepath"
 	"time"
 
+	"github.com/RodBra/Sume/internal/atlasref"
 	"github.com/RodBra/Sume/internal/config"
 	"github.com/RodBra/Sume/internal/fetch"
 	"github.com/RodBra/Sume/internal/history"
@@ -64,6 +65,11 @@ func main() {
 			fmt.Fprintln(os.Stderr, "erro:", err)
 			os.Exit(1)
 		}
+	case "atlas":
+		if err := cmdAtlas(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "erro:", err)
+			os.Exit(1)
+		}
 	case "vulns":
 		if err := cmdVulns(os.Args[2:]); err != nil {
 			fmt.Fprintln(os.Stderr, "erro:", err)
@@ -106,6 +112,7 @@ func usage() {
 	fmt.Fprintln(os.Stderr, "     sume threats [-config pilar1-intel/threats.json] [-state dir] [-site dir] [-refresh-attack] [-posts-file arquivo.json]")
 	fmt.Fprintln(os.Stderr, "     sume history [-state dir] [-site dir] [-history dir] [-threats-config pilar1-intel/threats.json]")
 	fmt.Fprintln(os.Stderr, "     sume owasp [-site dir] [-history dir]")
+	fmt.Fprintln(os.Stderr, "     sume atlas [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume vulns [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume tools [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume underground [-site dir] [-history dir]")
@@ -286,6 +293,20 @@ func cmdOwasp(args []string) error {
 		return err
 	}
 	fmt.Printf("Referência OWASP: site/data/owasp.js (%d incidentes por risco contabilizados)\n", total)
+	return nil
+}
+
+func cmdAtlas(args []string) error {
+	fs := flag.NewFlagSet("atlas", flag.ExitOnError)
+	site := fs.String("site", "site", "pasta do site (grava data/atlas.js)")
+	hist := fs.String("history", "history", "pasta do histórico (lê news/*.jsonl)")
+	max := fs.Int("max", 25, "incidentes listados por técnica")
+	fs.Parse(args)
+	total, err := atlasref.Run(atlasref.Options{HistoryDir: *hist, SiteDir: *site, MaxPerTech: *max, Now: time.Now()})
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Referência ATLAS: site/data/atlas.js (%d incidentes por técnica contabilizados)\n", total)
 	return nil
 }
 

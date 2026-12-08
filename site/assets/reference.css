@@ -631,3 +631,16 @@
     display: none;
   }
 }
+
+/* Seção MITRE ATLAS — reaproveita os cards .ref-* do OWASP; só a separa como seção nova */
+#view-referencia .ref-atlas {
+  margin-top: 44px;
+  padding-top: 32px;
+  border-top: 2px solid var(--border);
+}
+#view-referencia .ref-atlas .ref-prev-chart {
+  margin-bottom: 28px;
+}
+#view-referencia .ref-atlas-note {
+  margin-top: 18px;
+}
