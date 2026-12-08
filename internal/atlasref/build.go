@@ -48,6 +48,11 @@ var compiled = func() []compiledTech {
 	return out
 }()
 
+// MatchTechniques: IDs das técnicas ATLAS cujo padrão casa título+resumo (ordem do catálogo, sem repetir).
+// Exportada para o coletor de notícias taguear cada item inline com a mesma regex da camada de referência
+// (fonte única da taxonomia). Determinística, sem LLM.
+func MatchTechniques(title, summary string) []string { return matchTechniques(title, summary) }
+
 // matchTechniques: IDs das técnicas cujo padrão casa título+resumo do item (sem repetir, ordem do catálogo).
 func matchTechniques(title, summary string) []string {
 	text := title + " " + summary

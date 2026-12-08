@@ -15,6 +15,7 @@ import (
 	"strings"
 	"time"
 
+	"github.com/RodBra/Sume/internal/atlasref"
 	"github.com/RodBra/Sume/internal/config"
 	"github.com/RodBra/Sume/internal/jsonio"
 	"github.com/RodBra/Sume/internal/stories"
@@ -38,6 +39,7 @@ type Item struct {
 	ImageTried  string   `json:"imageTried,omitempty"`
 	Team        string   `json:"team,omitempty"`
 	Story       string   `json:"story,omitempty"`
+	Atlas       []string `json:"atlas,omitempty"`
 }
 
 // Groups são os cadernos, na ordem em que aparecem no digest e no site.
@@ -285,6 +287,12 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 	// time: recalculado para o arquivo todo a cada execução — mudar as regras vale retroativamente
 	for i := range archive {
 		archive[i].Team = rules.Get(archive[i].Title, archive[i].Summary, archive[i].Group)
+	}
+
+	// técnica MITRE ATLAS: classificação determinística (mesma regex da camada de referência, internal/atlasref)
+	// recalculada no arquivo todo a cada execução — expandir o catálogo vale retroativamente. Sem LLM.
+	for i := range archive {
+		archive[i].Atlas = atlasref.MatchTechniques(archive[i].Title, archive[i].Summary)
 	}
 
 	// mesma história em veículos diferentes: recalcula só as edições recentes (comparação é par a par)

@@ -12,6 +12,9 @@
   var THR  = window.HUB_THREATS || null;
   var REF  = window.HUB_OWASP || null;   // referência OWASP LLM (internal/owaspref → data/owasp.js)
   var ATLAS = window.HUB_ATLAS || null;  // referência MITRE ATLAS (internal/atlasref → data/atlas.js)
+  var ATLAS_NAME = {};                   // id AML.T* → nome oficial, p/ chips/tooltips nas notícias
+  if (ATLAS && ATLAS.techniques) ATLAS.techniques.forEach(function (tq) { ATLAS_NAME[tq.id] = tq.name; });
+  function atlasTitle(id) { return ATLAS_NAME[id] ? id + ' · ' + ATLAS_NAME[id] : id; }
   var VULNS = window.HUB_VULNS || null;  // base de vulns de tooling de IA (internal/vulndb → data/vulns.js)
   var TOOLS = window.HUB_TOOLS || null;  // avanços de IA p/ segurança + catálogo (internal/toolsdb → data/tools.js)
   var UND = window.HUB_UNDERGROUND || null; // sinais underground c/ confiança (internal/underground → data/underground.js)
@@ -607,6 +610,8 @@
     var groups = NEWS.groups || {};
     var tags = {};
     items.forEach(function (it) { (it.tags || []).forEach(function (t) { tags[t] = (tags[t] || 0) + 1; }); });
+    var atlasCounts = {};
+    items.forEach(function (it) { (it.atlas || []).forEach(function (a) { atlasCounts[a] = (atlasCounts[a] || 0) + 1; }); });
     storySize = {};
     items.forEach(function (it) { if (it.story) storySize[it.story] = (storySize[it.story] || 0) + 1; });
 
@@ -617,6 +622,7 @@
         if (newsState.group && it.group !== newsState.group) return false;
         if (newsState.team && it.team !== newsState.team) return false;
         if (newsState.tag && (it.tags || []).indexOf(newsState.tag) < 0) return false;
+        if (newsState.atlas && (it.atlas || []).indexOf(newsState.atlas) < 0) return false;
         if (qq && (it.title + ' ' + it.summary + ' ' + it.source).toLowerCase().indexOf(qq) < 0) return false;
         return true;
       });
@@ -631,6 +637,7 @@
     var go = function (ed) {
       newsState.edition = ed;
       newsState.tag = null;
+      newsState.atlas = null;
       newsState.group = null;
       newsState.team = null;
       try { location.hash = '#newsletter/' + ed; } catch (e) {}
@@ -684,6 +691,7 @@
         if (newsState.group) fparts.push('Caderno: ' + (groupShort(newsState.group, groups[newsState.group]) || newsState.group));
         if (newsState.team && TEAMS[newsState.team]) fparts.push('Time: ' + TEAMS[newsState.team]);
         if (newsState.tag) fparts.push('Categoria: ' + newsState.tag);
+        if (newsState.atlas) fparts.push('ATLAS: ' + newsState.atlas);
         if (newsState.q) fparts.push('Busca: "' + newsState.q + '"');
         var mdContent = generateMarkdownDigest(newsState.edition, shown, groups, fparts);
         var filename = 'sume-digest-' + newsState.edition + (fparts.length ? '-filtrado' : '') + '.md';
@@ -751,11 +759,17 @@
           onclick: function () { newsState.team = newsState.team === k ? null : k; renderNewsletter(); } },
           TEAMS[k].replace(' team', ''), h('span', { class: 'n', text: String(teamCount[k]) })) : null;
       })) : null;
+    var atlasNames = Object.keys(atlasCounts).sort(function (a, b) { return atlasCounts[b] - atlasCounts[a]; });
     main.appendChild(h('div', { class: 'toolbar' }, search, teamFilter,
       tagNames.length ? h('div', { class: 'chips', role: 'group', 'aria-label': t('filter_by_owasp') }, tagNames.map(function (t) {
         return h('button', { type: 'button', class: 'chip', title: t, 'aria-pressed': String(newsState.tag === t),
           onclick: function () { newsState.tag = newsState.tag === t ? null : t; renderNewsletter(); } },
           tagLabel(t), h('span', { class: 'n', text: String(tags[t]) }));
+      })) : null,
+      atlasNames.length ? h('div', { class: 'chips atlas-chips', role: 'group', 'aria-label': t('filter_by_atlas') }, atlasNames.map(function (a) {
+        return h('button', { type: 'button', class: 'chip chip-atlas', title: atlasTitle(a), 'aria-pressed': String(newsState.atlas === a),
+          onclick: function () { newsState.atlas = newsState.atlas === a ? null : a; renderNewsletter(); } },
+          a, h('span', { class: 'n', text: String(atlasCounts[a]) }));
       })) : null));
 
     var listHost = h('div');
@@ -909,6 +923,7 @@
           size === 'lead' ? h('span', { class: 'lead-flag', text: t('lead') }) : null,
           h('span', { text: groupShort(it.group, groups[it.group]) }),
           (it.tags || []).slice(0, size === 'lead' ? 3 : 1).map(function (t) { return h('span', { class: 'tag', title: t, text: tagLabel(t) }); }),
+          (it.atlas || []).slice(0, size === 'lead' ? 2 : 1).map(function (a) { return h('span', { class: 'tag tag-atlas', title: atlasTitle(a), text: a }); }),
           teamBadge(it)),
         h(Tag, { class: 'block-title' }, link(it.link, it.title)),
         whyLine,
