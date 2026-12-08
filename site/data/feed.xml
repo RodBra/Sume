@@ -5,9 +5,49 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:17:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:24:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>llm-d-router: server-side request forgery (CVE-2026-147571)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147571</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147571</guid>
+      <pubDate>Tue, 08 Dec 2026 18:24:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. llm-d-router 0.4.0 through 1.1.0 contains a server-side request forgery vulnerability in the P/D routing sidecar because --enable-ssrf-protection defaults to false. Unauthenticated attackers reaching the sidecar port can set the x-llm-d-prefiller-host-port header to make the decode pod send requests to internal pods, cluster services, or node-local endpoints.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Local Operator: path traversal (CVE-2026-146405)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146405</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-146405</guid>
+      <pubDate>Tue, 08 Dec 2026 18:24:09 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-22, CWE-200. Local Operator is an open-source AI agent hub that hosts, supervises and connects agents. Prior to 0.47.5, the /v1/chat/agents/{agent_id}/edit endpoint resolves a client-supplied file_path without checking that it stays inside the agent&amp;#39;s workspace, so an unauthenticated network client can read any file the server process can read, such as /etc/passwd. The file contents a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Uncontrolled search path element in Github Copilot allows an unauthorized attacker to execute code locally. (CVE-2026-132567)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132567</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132567</guid>
+      <pubDate>Tue, 08 Dec 2026 18:22:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-427. Uncontrolled search path element in Github Copilot allows an unauthorized attacker to execute code locally.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges locally. (CVE-2026-131669)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131669</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131669</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:59 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-285. Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges locally.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Enclave: code injection (CVE-2026-85283)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85283</link>
@@ -57,6 +97,15 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 10.0) · CWE-693. Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.1, two weaknesses in the sandbox could be combined to escape it. Property names computed at runtime, such as a constructor string built with String.fromCharCode, were not checked by the static property access rules, and the secure proxy that wraps host values returned the raw under…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories</title>
+      <link>https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html</guid>
+      <pubDate>Tue, 08 Dec 2026 16:41:03 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign &amp;#34;tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a &amp;#39;backup skill&amp;#39; at /index.md, a&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>KServe: path traversal (CVE-2026-147437)</title>
@@ -205,7 +254,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</guid>
       <pubDate>Tue, 08 Dec 2026 07:36:09 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;#34;AI-driven cybersecurity event.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança), Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;#34;AI-driven cybersecurity event.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança), The Hacker News, Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI vulnerability discovery runs inside the Windows build pipeline</title>
@@ -435,54 +484,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;How much can go wrong while you&amp;#39;re doing everything you&amp;#39;re supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week&amp;#39;s security news. What&amp;#39;s worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models</title>
-      <link>https://arxiv.org/abs/2612.11370v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.11370v1</guid>
-      <pubDate>Mon, 07 Dec 2026 16:07:52 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Yusuf Hussein, Kobe Sauwens, Tim Van hamme et al.] Model providers expose large language models (LLMs) as black boxes, through APIs that return little more than the model&amp;#39;s output. This makes attacks such as jailbreaking, prompt injection, and model distillation more difficult and expensive. We show that decision models (DMs) that share a backbone with a provider&amp;#39;s LLM are effective surrogates for these attacks. A D…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Don&#39;t wait for the patch: how to find your risk before vendor coverage arrives</title>
-      <link>https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Plugins confirm you’re vulnerable, and exposure data tells you where to start. Here’s a 24-hour playbook after vulnerability disclosure. Key takeaways Start with “where does this software run?” Software inventory, attack surface data, and cloud emerging threats views let you act the day of a vulnerability disclosure. Use what Tenable One already knows. Software inventory, attack surface management, cloud security eme…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents</title>
-      <link>https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;SPONSORED FEATURE: When AI moves from recommending actions to taking them, observability data must also evolve&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>chessimg2pos: deserialization of untrusted data (CVE-2026-146661)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146661</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-146661</guid>
-      <pubDate>Mon, 07 Dec 2026 15:22:54 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-502. chessimg2pos from 0.2.0 before 0.2.1 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying crafted PyTorch checkpoints loaded with torch.load(weights_only=False). Attackers can embed a pickle __reduce__ gadget in a .pt weights file loaded via load_predictor, predict_fen, CHESSIMG2POS_V2_WEIGHTS, or --weights to run code as the victi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Repowise: insufficiently protected credentials (CVE-2026-146595)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146595</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-146595</guid>
-      <pubDate>Mon, 07 Dec 2026 15:22:47 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-522. Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provider API keys by setting an attacker-chosen base_url. Attackers can PATCH /api/providers/active with a repo_id to auto-trust their host, then call the validate endpoint to receive the operator&amp;#39;s OpenAI or Anthropic key in a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
