@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:24:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:18:59 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Turbo EA: origin validation error (CVE-2026-68556)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-68556</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-68556</guid>
+      <pubDate>Tue, 08 Dec 2026 19:18:59 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-346. Turbo EA is a source-available enterprise architecture management solution. Prior to 1.64.4, the MCP OAuth server in mcp-server/turbo_ea_mcp/oauth.py accepts arbitrary client_id and redirect_uri values at /oauth/authorize without matching the client and redirect destination to a registered OAuth client. The vulnerable configuration requires Turbo EA to run with --profile mcp and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>HyperFrames: improper isolation (CVE-2026-147592)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147592</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147592</guid>
+      <pubDate>Tue, 08 Dec 2026 19:18:51 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-653. HyperFrames before 0.10.17 contains an improper isolation vulnerability that runs composition scripts on the Studio editor origin because the iframe allows both allow-scripts and allow-same-origin. Attackers can deliver a malicious composition opened via hyperframes preview to call the Studio project API, register AI assistant tools, and publish content from the victim&amp;#39;s HeyGen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>llm-d-router: server-side request forgery (CVE-2026-147571)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147571</link>
@@ -465,25 +483,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-94. MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, Jira Query Language (JQL) strings are constructed by concatenating user-supplied input without parameterization. An attacker who can influence the JQL query (e.g. via a specially crafted Confluence page with LLM instructions) can break out of the intended…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCP Atlassian: cross-site scripting (CVE-2026-145477)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145477</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145477</guid>
-      <pubDate>Mon, 07 Dec 2026 16:18:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-79. MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, content written to Confluence comments/pages is not sanitized before storage. An attacker can inject JavaScript via an AI agent session that creates/updates Confluence content, and the malicious script executes when a human views the Confluence page in a b…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More</title>
-      <link>https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html</guid>
-      <pubDate>Mon, 07 Dec 2026 16:12:42 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;How much can go wrong while you&amp;#39;re doing everything you&amp;#39;re supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week&amp;#39;s security news. What&amp;#39;s worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
