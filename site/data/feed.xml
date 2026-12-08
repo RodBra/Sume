@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:30:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:36:09 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:36:09 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;#34;AI-driven cybersecurity event.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI vulnerability discovery runs inside the Windows build pipeline</title>
+      <link>https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:30:59 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: RCE</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution. A use-after-free happens when code keeps using memory after…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Most risky AI agent behavior needs no attacker</title>
       <link>https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/</link>
@@ -456,26 +476,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-133997.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ZDI-26-1202: MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability</title>
-      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1202/</link>
-      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1202/</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-133998.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ZDI-26-1203: MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability</title>
-      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1203/</link>
-      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1203/</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-133999.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
