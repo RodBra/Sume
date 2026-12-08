@@ -5,9 +5,37 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:17:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A patching playbook built from 500+ merged fixes</title>
+      <link>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</link>
+      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation. We created the playbook using lessons we’ve learned from our work on Patch the Planet, which has produced over 500 merged fixes for critical open-source software…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>P0 Security lets teams test AI agent access policies before enforcement</title>
+      <link>https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/</guid>
+      <pubDate>Tue, 08 Dec 2026 11:46:16 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;P0 Security has added self-learning capabilities to its Runtime Access platform for AI agents. Available now, the capabilities help enterprises continuously refine access policies based on what agents do and the context in which they act. Recent AI agent failures, including the deletion of production data and infrastructure, have exposed two dangerous gaps: agents often have far more access than their tasks require,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>iProov adds verified human approval for high-risk AI agent actions</title>
+      <link>https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/</guid>
+      <pubDate>Tue, 08 Dec 2026 11:26:49 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;iProov has announced the availability of a new capability in the iProov Workforce Solution Suite enabling a verified human to approve high-risk actions taken by AI agents. Each approval creates independently verifiable proof that a specific, authorized person approved a specific action, so enterprises can give agents more autonomy without giving up security or accountability. Enterprise use of AI agents is accelerati…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Missing authorization in ChatController.CreateChat and SearchController in CervantesSec Cervantes version v1.3-beta… (CVE-2026-146995)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146995</link>
@@ -452,31 +480,6 @@
       <category>Fontes primárias</category>
       <category>Red team</category>
       <description>&lt;p&gt;The hidden code activates only when it detects what looks like the validator&amp;#39;s test environment. Our static analysis found no evidence that it ever succeeded. Executive summary Bittensor is a network where participants called miners submit answers to a task, in this case finding objects in images, and validators test those answers and score them. The scores decide how rewards are shared. We found a miner submission o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How workflow changes increase agent security exposure</title>
-      <link>https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/</guid>
-      <pubDate>Mon, 07 Dec 2026 07:00:40 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Imagine a support team enabling an agent inside a ticketing platform that security approved before the AI feature became available. It summarizes cases and drafts responses from the team’s knowledge base. The work fits the company’s AI acceptable-use policy, so the team proceeds without a separate security review. A month later, an administrator connects another repository to improve answers. The employee who created…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Top AI agent security resources — December 2026</title>
-      <link>https://adversa.ai/blog/top-ai-agent-security-resources-december-2026/</link>
-      <guid isPermaLink="true">https://adversa.ai/blog/top-ai-agent-security-resources-december-2026/</guid>
-      <pubDate>Mon, 07 Dec 2026 06:50:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;38 AI agent security resources for December 2026: Gemini agents attacking a live site, an evaluation agent escaping its sandbox, and kill switch gaps.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>firru: A Continuous Pipeline for Making Firewall Policy Meet Practice</title>
-      <link>https://arxiv.org/abs/2612.10437v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.10437v1</guid>
-      <pubDate>Mon, 07 Dec 2026 06:40:13 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Pekka Pietikäinen] Firewall policy in mature environments is aspirational. It is written from intent, deployed partially, and left to drift. This paper presents a pipeline that derives policy from the state of the hosts. Listening sockets from every host, containers included, are annotated with their owning process and synthesized into vendor-neutral policy, which observed traffic tightens. Matching a candidate agai…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
