@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:36:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:17:04 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Missing authorization in ChatController.CreateChat and SearchController in CervantesSec Cervantes version v1.3-beta… (CVE-2026-146995)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146995</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-146995</guid>
+      <pubDate>Tue, 08 Dec 2026 10:17:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-1262. Missing authorization in ChatController.CreateChat and SearchController in CervantesSec Cervantes version v1.3-beta could allow an authenticated non-member user to read other projects&amp;#39; client PII, finding PoCs and vault entry names, and leak them to the configured LLM provider, via a Project-type AI chat with an arbitrary ProjectId or the search function.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
       <link>https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</link>
@@ -467,16 +477,6 @@
       <pubDate>Mon, 07 Dec 2026 06:40:13 +0000</pubDate>
       <category>Pesquisa</category>
       <description>&lt;p&gt;[Pekka Pietikäinen] Firewall policy in mature environments is aspirational. It is written from intent, deployed partially, and left to drift. This paper presents a pipeline that derives policy from the state of the hosts. Listening sockets from every host, containers included, are annotated with their owning process and synthesized into vendor-neutral policy, which observed traffic tightens. Matching a candidate agai…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ZDI-26-1195: LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability</title>
-      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1195/</link>
-      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1195/</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.9. The following CVEs are assigned: CVE-2026-123135.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
