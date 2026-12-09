@@ -5,9 +5,40 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:04:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:43:36 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:43:36 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Pomeroy Technologies has announced the launch of SmartCyber, an AI-native managed security offering that embeds agentic AI directly into the delivery of enterprise security services. Powered by BanzAI, Pomeroy’s adaptive AI platform, SmartCyber moves beyond generating insights and recommendations to executing approved security tasks, accelerating threat response and reducing reliance on manual processes. Despite sign…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Zscaler gives security teams a way to retrace AI agent actions after an incident</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:35:51 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Zscaler has launched new AI security innovations designed for organizations to securely adopt AI agents more broadly. Zscaler’s latest innovations build on the company’s AI security leadership and help customers discover AI agents, understand their activity, control their actions, and protect sensitive information wherever they operate, giving organizations a unified way to secure AI agents and sensitive data. AI age…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:17:15 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Red Hat has announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, expands AI gateway capabilities to govern business tools and external models and debuts AI service provider enhancements including multi-cluster Models-as-a-Service (MaaS) capabilities to turn distributed infrastructure i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework</title>
       <link>https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</link>
@@ -443,34 +474,6 @@
       <category>LLM02 Sensitive Info Disclosure</category>
       <category>LLM07 Misinformation</category>
       <description>&lt;p&gt;[Sai Yashwant, Siddhartha Jain, Shreyash Gupta et al.] Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an untrusted-document boundary: an uploaded resume can contain instructions directed at an LLM, machine-readable tex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM02 Sensitive Info Disclosure · LLM07 Misinformation&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Legion Security extends AI automation from alert triage to exposure management</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/</guid>
-      <pubDate>Tue, 08 Dec 2026 13:38:28 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Legion Security has announced the Legion Agentic Security Workforce, a coordinated legion of AI agents that takes on security processes across the entire organization, from investigation to response and posture management. Legion’s agents connect to the tools, signals and security stack an enterprise already runs, with each agent drawing on a shared understanding of each organization’s lore, meaning the processes, sy…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DataVisor gives banks real-time control over how they respond to AI agents</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/</guid>
-      <pubDate>Tue, 08 Dec 2026 13:29:57 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;DataVisor has announced the launch of Agentic Detection, a new capability that shows when an AI agent is acting in a digital session and which agent it is. The signals feed DataVisor’s real-time decisioning, where each financial institution sets its own policies and chooses the action to take before the event completes. AI assistants are becoming an everyday way for consumers to research, compare and act. A McKinsey…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Agentic AI Red Teaming Framework in the Military Domain</title>
-      <link>https://arxiv.org/abs/2612.13035v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13035v1</guid>
-      <pubDate>Tue, 08 Dec 2026 12:05:44 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Clara Maathuis, Kasper Cools, Danial Hawari] As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces an Agentic AI Red Teaming Framework for the military domain that is designed to capture the security and safety robu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
