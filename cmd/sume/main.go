@@ -21,6 +21,7 @@ import (
 	"github.com/RodBra/Sume/internal/config"
 	"github.com/RodBra/Sume/internal/fetch"
 	"github.com/RodBra/Sume/internal/history"
+	"github.com/RodBra/Sume/internal/inforef"
 	"github.com/RodBra/Sume/internal/jsonio"
 	"github.com/RodBra/Sume/internal/news"
 	"github.com/RodBra/Sume/internal/owaspref"
@@ -70,6 +71,11 @@ func main() {
 			fmt.Fprintln(os.Stderr, "erro:", err)
 			os.Exit(1)
 		}
+	case "infra":
+		if err := cmdInfra(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "erro:", err)
+			os.Exit(1)
+		}
 	case "vulns":
 		if err := cmdVulns(os.Args[2:]); err != nil {
 			fmt.Fprintln(os.Stderr, "erro:", err)
@@ -113,6 +119,7 @@ func usage() {
 	fmt.Fprintln(os.Stderr, "     sume history [-state dir] [-site dir] [-history dir] [-threats-config pilar1-intel/threats.json]")
 	fmt.Fprintln(os.Stderr, "     sume owasp [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume atlas [-site dir] [-history dir]")
+	fmt.Fprintln(os.Stderr, "     sume infra [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume vulns [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume tools [-site dir] [-history dir]")
 	fmt.Fprintln(os.Stderr, "     sume underground [-site dir] [-history dir]")
@@ -307,6 +314,20 @@ func cmdAtlas(args []string) error {
 		return err
 	}
 	fmt.Printf("Referência ATLAS: site/data/atlas.js (%d incidentes por técnica contabilizados)\n", total)
+	return nil
+}
+
+func cmdInfra(args []string) error {
+	fs := flag.NewFlagSet("infra", flag.ExitOnError)
+	site := fs.String("site", "site", "pasta do site (grava data/infra.js)")
+	hist := fs.String("history", "history", "pasta do histórico (lê news/*.jsonl)")
+	max := fs.Int("max", 25, "incidentes listados por classe")
+	fs.Parse(args)
+	total, err := inforef.Run(inforef.Options{HistoryDir: *hist, SiteDir: *site, MaxPerClass: *max, Now: time.Now()})
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Referência Infra: site/data/infra.js (%d incidentes por classe contabilizados)\n", total)
 	return nil
 }
 

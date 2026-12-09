@@ -15,6 +15,7 @@
   var ATLAS_NAME = {};                   // id AML.T* → nome oficial, p/ chips/tooltips nas notícias
   if (ATLAS && ATLAS.techniques) ATLAS.techniques.forEach(function (tq) { ATLAS_NAME[tq.id] = tq.name; });
   function atlasTitle(id) { return ATLAS_NAME[id] ? id + ' · ' + ATLAS_NAME[id] : id; }
+  var INFRA = window.HUB_INFRA || null;  // referência por classe de infra/app-sec (internal/inforef → data/infra.js)
   var VULNS = window.HUB_VULNS || null;  // base de vulns de tooling de IA (internal/vulndb → data/vulns.js)
   var TOOLS = window.HUB_TOOLS || null;  // avanços de IA p/ segurança + catálogo (internal/toolsdb → data/tools.js)
   var UND = window.HUB_UNDERGROUND || null; // sinais underground c/ confiança (internal/underground → data/underground.js)
@@ -155,6 +156,54 @@
     }
   };
   function atlasI18n() { return ATLAS_I18N[currentLanguage] || ATLAS_I18N['pt-BR']; }
+
+  // definições das classes de infra/app-sec (CWE-aligned), por idioma (EN/ES com fallback no PT).
+  var INFRA_DEFS = {
+    'pt-BR': {
+      'rce': 'Execução remota de código: o atacante faz a aplicação rodar comandos ou código à sua escolha no servidor — por injeção de comando do SO, injeção de código, deserialização insegura ou abuso de sandbox. É o impacto mais grave; em tooling de IA aparece muito em servidores MCP, runners de ferramentas e parsers de modelo (ex.: GGUF).',
+      'ssrf': 'Server-Side Request Forgery: o atacante induz o servidor a fazer requisições de rede que ele escolhe, alcançando serviços internos, metadados de nuvem (169.254.169.254) ou endpoints que deveriam ser inacessíveis. Comum em recursos de IA que buscam URLs (fetchers, RAG, webhooks, proxies de modelo).',
+      'auth-bypass': 'Bypass de autenticação: acesso a funções ou dados sem a credencial exigida — endpoint sem checagem, autenticação ausente por padrão, token/sessão previsível ou falha de controle de acesso. Recorrente em painéis e APIs de tooling de IA expostos sem autenticação.',
+      'sqli': 'SQL Injection: entrada não sanitizada muda a estrutura de uma consulta SQL, deixando ler, alterar ou apagar dados — ou escalar para execução. Menos frequente em tooling de IA (que costuma usar APIs/vetores no lugar de SQL direto), mas aparece em back-ends e camadas de persistência.'
+    },
+    'en': {
+      'rce': 'Remote code execution: the attacker makes the application run commands or code of their choosing on the server — via OS command injection, code injection, insecure deserialization or sandbox abuse. The most severe impact; in AI tooling it shows up heavily in MCP servers, tool runners and model parsers (e.g. GGUF).',
+      'ssrf': 'Server-Side Request Forgery: the attacker coerces the server into making network requests they control, reaching internal services, cloud metadata (169.254.169.254) or endpoints meant to be unreachable. Common in AI features that fetch URLs (fetchers, RAG, webhooks, model proxies).',
+      'auth-bypass': 'Authentication bypass: access to functions or data without the required credential — an unchecked endpoint, auth missing by default, a predictable token/session, or broken access control. Recurrent in AI tooling dashboards and APIs exposed without authentication.',
+      'sqli': 'SQL injection: unsanitized input alters the structure of a SQL query, allowing reads, writes or deletes — or escalation to execution. Less frequent in AI tooling (which tends to use APIs/vector stores instead of direct SQL), but present in back-ends and persistence layers.'
+    },
+    'es': {
+      'rce': 'Ejecución remota de código: el atacante hace que la aplicación ejecute comandos o código de su elección en el servidor — por inyección de comandos del SO, inyección de código, deserialización insegura o abuso de sandbox. El impacto más grave; en tooling de IA aparece mucho en servidores MCP, runners de herramientas y parsers de modelo (ej.: GGUF).',
+      'ssrf': 'Server-Side Request Forgery: el atacante induce al servidor a hacer peticiones de red que él controla, alcanzando servicios internos, metadatos de nube (169.254.169.254) o endpoints que deberían ser inaccesibles. Común en funciones de IA que recuperan URLs (fetchers, RAG, webhooks, proxies de modelo).',
+      'auth-bypass': 'Bypass de autenticación: acceso a funciones o datos sin la credencial requerida — endpoint sin verificación, autenticación ausente por defecto, token/sesión predecible o control de acceso roto. Recurrente en paneles y APIs de tooling de IA expuestos sin autenticación.',
+      'sqli': 'Inyección SQL: entrada no saneada cambia la estructura de una consulta SQL, permitiendo leer, alterar o borrar datos — o escalar a ejecución. Menos frecuente en tooling de IA (que suele usar APIs/vectores en vez de SQL directo), pero presente en back-ends y capas de persistencia.'
+    }
+  };
+  function infraDef(code) { var m = INFRA_DEFS[currentLanguage] || INFRA_DEFS['pt-BR']; return m[code] || INFRA_DEFS['pt-BR'][code] || ''; }
+
+  var INFRA_I18N = {
+    'pt-BR': {
+      heading: 'Classes de infraestrutura — bugs clássicos de aplicação',
+      intro: 'Terceira lente, complementar: o OWASP nomeia o risco de IA, o ATLAS a técnica adversária, e aqui ficam as classes de vulnerabilidade clássicas de aplicação (RCE, SSRF, bypass de autenticação, SQLi) que atingem o tooling de IA — em especial servidores MCP e APIs expostas. Agrupa as tags Infra: que a Sumé já atribui.',
+      insight: 'A classe mais frequente no nosso acervo é {name} ({short}): {count} incidentes, {pct}% do total classificado — a exploração clássica de aplicação é o grosso da superfície de ataque do tooling de IA.',
+      cwe: 'CWE',
+      note: 'Classes que a Sumé tagueia hoje (RCE, SSRF, bypass de autenticação, SQLi) — expansível conforme as regras de classificação de infra crescerem.'
+    },
+    'en': {
+      heading: 'Infrastructure classes — classic application bugs',
+      intro: 'A third, complementary lens: OWASP names the AI risk, ATLAS the adversary technique, and here sit the classic application vulnerability classes (RCE, SSRF, authentication bypass, SQLi) that hit AI tooling — especially MCP servers and exposed APIs. Groups the Infra: tags Sumé already assigns.',
+      insight: 'The most frequent class in our corpus is {name} ({short}): {count} incidents, {pct}% of the total classified — classic application exploitation is the bulk of AI tooling\'s attack surface.',
+      cwe: 'CWE',
+      note: 'The classes Sumé tags today (RCE, SSRF, authentication bypass, SQLi) — expandable as the infra classification rules grow.'
+    },
+    'es': {
+      heading: 'Clases de infraestructura — bugs clásicos de aplicación',
+      intro: 'Una tercera lente, complementaria: OWASP nombra el riesgo de IA, ATLAS la técnica adversaria, y aquí están las clases de vulnerabilidad clásicas de aplicación (RCE, SSRF, bypass de autenticación, SQLi) que afectan al tooling de IA — en especial servidores MCP y APIs expuestas. Agrupa las etiquetas Infra: que Sumé ya asigna.',
+      insight: 'La clase más frecuente en nuestro acervo es {name} ({short}): {count} incidentes, {pct}% del total clasificado — la explotación clásica de aplicación es el grueso de la superficie de ataque del tooling de IA.',
+      cwe: 'CWE',
+      note: 'Las clases que Sumé etiqueta hoy (RCE, SSRF, bypass de autenticación, SQLi) — ampliable a medida que crezcan las reglas de clasificación de infra.'
+    }
+  };
+  function infraI18n() { return INFRA_I18N[currentLanguage] || INFRA_I18N['pt-BR']; }
   // copy editorial do catálogo de Ferramentas e dos marcos (EN/ES; PT vem do Go em tools.js, é o fallback).
   // tools por id; marcos por rótulo de data PT (chave estável). Ver internal/toolsdb/catalog.go.
   var TOOLS_COPY = {
@@ -2178,12 +2227,142 @@
       );
     }
 
+    // 6. Classes de infra — bugs clássicos de aplicação (3ª lente; dados de HUB_INFRA)
+    var infraSection = null;
+    if (INFRA && INFRA.classes && INFRA.classes.length) {
+      var iI = infraI18n();
+      var iTotal = 0, iTop = null;
+      INFRA.classes.forEach(function (cl) {
+        iTotal += cl.count;
+        if (!iTop || cl.count > iTop.count) iTop = cl;
+      });
+      var iTopPct = iTotal > 0 && iTop ? Math.round((iTop.count / iTotal) * 100) : 0;
+
+      var iPrevRows = INFRA.classes.map(function (cl) {
+        var ipct = iTotal > 0 ? (cl.count / iTotal) * 100 : 0;
+        var ipctF = ipct >= 10 ? ipct.toFixed(0) : ipct.toFixed(1);
+        var iLeader = iTop && cl.code === iTop.code && cl.count > 0;
+        var ibarW = cl.count > 0 ? Math.max(ipct, 2) : 0;
+        var iAnchor = 'infra-' + cl.code;
+        return h('a', {
+          href: '#ref-' + iAnchor,
+          class: 'ref-prev-row' + (iLeader ? ' is-leader' : ''),
+          'aria-label': cl.short + ' ' + cl.name + ': ' + nf(cl.count) + ' ' + t('ref_tracked') + ' (' + ipctF + '%)',
+          onclick: function (e) {
+            e.preventDefault();
+            var el = document.getElementById('ref-' + iAnchor);
+            if (el) {
+              var d = el.querySelector('details'); if (d) d.open = true;
+              history.replaceState(null, '', '#referencia/' + iAnchor);
+              el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              el.classList.add('is-target');
+              setTimeout(function () { el.classList.remove('is-target'); }, 2000);
+            }
+          }
+        },
+          h('span', { class: 'ref-prev-code', text: cl.short }),
+          h('span', { class: 'ref-prev-name', text: cl.name }),
+          h('span', { class: 'ref-prev-track', 'aria-hidden': 'true' }, h('span', { class: 'ref-prev-bar', style: 'width: ' + ibarW + '%;' })),
+          h('span', { class: 'ref-prev-stats' },
+            h('span', { class: 'ref-prev-count', text: nf(cl.count) }),
+            h('span', { class: 'ref-prev-pct', text: '(' + ipctF + '%)' })
+          )
+        );
+      });
+
+      var iCards = h('div', { class: 'ref-cards' });
+      INFRA.classes.forEach(function (cl) {
+        var iitems = cl.items || [];
+        var ipct = iTotal > 0 ? (cl.count / iTotal) * 100 : 0;
+        var ipctF = ipct >= 10 ? ipct.toFixed(0) : ipct.toFixed(1);
+        var iAnchor = 'infra-' + cl.code;
+
+        var iCiteTxt = h('span', { class: 'ref-cite-txt', text: '#' + cl.short });
+        var iCiteBtn = h('button', {
+          type: 'button', class: 'ref-cite-btn',
+          title: t('ref_share_link'), 'aria-label': t('ref_share_link') + ' ' + cl.short,
+          onclick: function (e) {
+            e.stopPropagation();
+            var permalink = location.origin + location.pathname + '#referencia/' + iAnchor;
+            copyText(permalink, function () {
+              iCiteBtn.classList.add('copied'); iCiteTxt.textContent = t('ref_share_copied');
+              setTimeout(function () { iCiteBtn.classList.remove('copied'); iCiteTxt.textContent = '#' + cl.short; }, 2000);
+            });
+            history.replaceState(null, '', '#referencia/' + iAnchor);
+          }
+        }, iCiteTxt);
+
+        var iStatTag = cl.count > 0
+          ? h('span', { class: 'ref-stat-tag has-cases', text: nf(cl.count) + ' ' + t('ref_tracked') + ' · ' + ipctF + '% ' + t('ref_pct_share') })
+          : h('span', { class: 'ref-stat-tag no-cases', text: t('ref_no_cases_badge') });
+
+        var iCardMeta = h('div', { class: 'ref-card-meta' },
+          h('div', { class: 'ref-card-tags' },
+            h('span', { class: 'ref-code-tag', text: 'Infra · ' + cl.short }),
+            cl.cwe ? h('span', { class: 'ref-stat-tag', text: iI.cwe + ': ' + cl.cwe }) : null,
+            iStatTag
+          ),
+          iCiteBtn
+        );
+        var iCardHead = h('div', { class: 'ref-card-head' }, iCardMeta, h('h3', { text: cl.name }));
+        var iDefBox = h('div', { class: 'ref-def-box' },
+          h('div', { class: 'ref-def-label', text: t('ref_def_heading') }),
+          h('p', { class: 'ref-def-text', text: infraDef(cl.code) })
+        );
+        var iEvidence;
+        if (cl.count > 0) {
+          var iList = h('ul', { class: 'ref-list' }, iitems.map(function (it) {
+            return h('li', null,
+              h('span', { class: 'ref-date', text: it.date }),
+              h('span', { class: 'ref-main' },
+                link(it.link, it.title, 'ref-title'),
+                h('span', { class: 'ref-src', text: it.source }),
+                (it.team && TEAMS[it.team]) ? teamBadge(it) : null
+              )
+            );
+          }));
+          var iMore = cl.count > iitems.length
+            ? h('p', { class: 'ref-more', text: t('ref_showing').replace('{n}', iitems.length) + ' (' + t('of') + ' ' + nf(cl.count) + ')' })
+            : null;
+          iEvidence = h('details', { class: 'ref-incidents' },
+            h('summary', null,
+              h('span', { class: 'ref-summary-title', text: t('ref_evidence_summary').replace('{n}', nf(cl.count)) }),
+              h('span', { class: 'ref-summary-hint', text: t('click_expand') })
+            ),
+            h('div', { class: 'ref-incidents-body' }, iList, iMore)
+          );
+        } else {
+          iEvidence = h('div', { class: 'ref-empty-box' },
+            h('span', { class: 'ref-empty-icon', 'aria-hidden': 'true', text: 'ⓘ' }),
+            h('p', { class: 'ref-empty-text', text: t('ref_evidence_empty') })
+          );
+        }
+        iCards.appendChild(h('article', { class: 'ref-card', id: 'ref-' + iAnchor }, iCardHead, iDefBox, iEvidence));
+      });
+
+      var iInsight = iTop ? iI.insight.replace('{name}', iTop.name).replace('{short}', iTop.short).replace('{count}', nf(iTop.count)).replace('{pct}', iTopPct) : '';
+      infraSection = h('section', { class: 'ref-atlas ref-infra', 'aria-label': iI.heading },
+        h('div', { class: 'ref-sec-head' },
+          h('h2', { text: iI.heading }),
+          h('p', { text: iI.intro })
+        ),
+        (iTop && iTop.count > 0) ? h('div', { class: 'ref-insight', role: 'note' },
+          h('strong', { class: 'ref-insight-label', text: t('ref_insight_title') }),
+          h('span', { class: 'ref-insight-text', text: iInsight })
+        ) : null,
+        h('div', { class: 'ref-prev-chart' }, iPrevRows),
+        iCards,
+        h('p', { class: 'ref-atlas-note muted small', text: iI.note })
+      );
+    }
+
     view.appendChild(hero);
     view.appendChild(kpis);
     view.appendChild(analysis);
     if (timeline) view.appendChild(timeline);
     view.appendChild(catalog);
     if (atlasSection) view.appendChild(atlasSection);
+    if (infraSection) view.appendChild(infraSection);
   }
 
   // Conteúdo "Sobre nós" por idioma (identidade). EN/ES com fallback no PT, igual OWASP_DEFS.
