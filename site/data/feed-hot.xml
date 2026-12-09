@@ -47,6 +47,31 @@
       <description>&lt;p&gt;F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Prazo federal: 2026-12-23. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:56:57 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ClickFix campaign targets crypto users with AI coding agent</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/</guid>
+      <pubDate>Tue, 08 Dec 2026 19:31:32 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories</title>
+      <link>https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html</guid>
+      <pubDate>Tue, 08 Dec 2026 16:41:03 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign &amp;#34;tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a &amp;#39;backup skill&amp;#39; at /index.md, a&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
       <link>https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</guid>
@@ -442,34 +467,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: mm/hugetlb: fix use-after-free of a new anon folio For a fault in a private mapping with nothing in the page cache, hugetlb_no_page() allocates a folio, locks it and maps it. The folio has one reference, which belongs to the page table entry from then on. After dropping the page table lock the function still sets the migratable f…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Credential stealer slipped into Microsoft’s official Python agent framework</title>
-      <link>https://www.helpnetsecurity.com/2026/11/19/microsoft-agent-framework-package-pypi-compromised/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/19/microsoft-agent-framework-package-pypi-compromised/</guid>
-      <pubDate>Thu, 19 Nov 2026 12:53:44 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Two releases of Microsoft’s official agent-framework package on the Python Package Index (PyPI) carried code that steals cloud and CI/CD credentials from developers’ systems. Agent Framework is Microsoft’s open-source toolkit for building AI agents and running them in workflows. Three supply chain security companies, StepSecurity, OX Security and Socket, caught the malicious versions and shared their analysis. “On No…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks</title>
-      <link>https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html</guid>
-      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Synology DiskStation Manager (DSM), BerriAI LiteLLM, Apache Axis, and Vanderbilt University Research Electronic Data Capture (REDCap) to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam</title>
-      <link>https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/</guid>
-      <pubDate>Wed, 18 Nov 2026 20:49:32 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Coinbase says it blocked $4.7 million in cryptocurrency transfers to scammers promoting a fake giveaway using an AI-generated deepfake of Elon Musk during a Tesla livestream that attracted more than 500,000 viewers. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
