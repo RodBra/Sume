@@ -217,5 +217,10 @@
     "model": "",
     "days": 7,
     "maxPerRun": 40
+  },
+  "ai": {
+    "_comment": "Provedor de modelo do rank/why. 'cloudflare' (Workers AI) destrava rank/why na nuvem (Actions não tem GPU/Ollama) e SÓ ativa quando env CF_ACCOUNT_ID + CF_AI_TOKEN (secret) estão presentes; caso contrário cai no Ollama local (em dev) ou pula (no Actions sem o secret), como antes. O token nunca fica em arquivo. Trocar o modelo aqui é 1 linha.",
+    "provider": "cloudflare",
+    "cloudflare": { "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast" }
   }
 }

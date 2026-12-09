@@ -10,15 +10,12 @@
 package why
 
 import (
-	"bytes"
 	"context"
 	"encoding/json"
 	"errors"
 	"fmt"
-	"io"
 	"net"
 	"net/http"
-	"net/url"
 	"path/filepath"
 	"regexp"
 	"sort"
@@ -26,6 +23,7 @@ import (
 	"time"
 
 	"github.com/RodBra/Sume/internal/jsonio"
+	"github.com/RodBra/Sume/internal/llm"
 	"github.com/RodBra/Sume/internal/news"
 	"github.com/RodBra/Sume/internal/text"
 )
@@ -34,8 +32,11 @@ import (
 type Options struct {
 	StateDir  string // pilar1-intel/state (lê news-archive.json, grava why.json)
 	SiteDir   string // site (grava data/why.js)
-	Endpoint  string // http://127.0.0.1:11434
-	Model     string // ex.: qwen3:4b
+	Provider  string // "ollama" (padrão) | "cloudflare"
+	Endpoint  string // Ollama: http://127.0.0.1:11434
+	Model     string // modelo em uso (Ollama qwen3:4b OU id da Workers AI) — vai p/ o cache e o log
+	CFAccount string // Cloudflare (env)
+	CFToken   string // Cloudflare (env, secret)
 	Days      int    // só edições dos últimos N dias (7)
 	MaxPerRun int    // teto de notícias por execução (40)
 	Budget    time.Duration
@@ -133,124 +134,20 @@ func sanitize(s string) string {
 	return s
 }
 
-func loopback(endpoint string) error {
-	u, err := url.Parse(endpoint)
-	if err != nil || u.Scheme != "http" {
-		return fmt.Errorf("endpoint do Ollama inválido: %q", endpoint)
-	}
-	if h := u.Hostname(); h == "localhost" {
-		return nil
-	} else if ip := net.ParseIP(h); ip != nil && ip.IsLoopback() {
-		return nil
-	}
-	return fmt.Errorf("endpoint do Ollama precisa ser local (127.0.0.1/localhost): %q", endpoint)
-}
-
-type client struct {
-	endpoint, model string
-	hc              *http.Client
-}
-
-func (c client) listNames(ctx context.Context, path string) ([]string, error) {
-	var r struct {
-		Models []struct {
-			Name string `json:"name"`
-		} `json:"models"`
-	}
-	req, _ := http.NewRequestWithContext(ctx, "GET", c.endpoint+path, nil)
-	res, err := c.hc.Do(req)
-	if err != nil {
-		return nil, fmt.Errorf("Ollama não respondeu em %s", c.endpoint)
-	}
-	defer res.Body.Close()
-	if err := json.NewDecoder(io.LimitReader(res.Body, 1<<20)).Decode(&r); err != nil {
-		return nil, fmt.Errorf("resposta inesperada do Ollama: %v", err)
-	}
-	out := make([]string, len(r.Models))
-	for i, m := range r.Models {
-		out[i] = m.Name
-	}
-	return out, nil
-}
-
-// available: Ollama no ar e com o modelo baixado.
-func (c client) available(ctx context.Context) error {
-	names, err := c.listNames(ctx, "/api/tags")
-	if err != nil {
-		return err
-	}
-	want := c.model
-	if !strings.Contains(want, ":") {
-		want += ":latest"
-	}
-	for _, n := range names {
-		if n == want {
-			return nil
-		}
-	}
-	return fmt.Errorf("modelo %s não está no Ollama (ollama pull %s)", c.model, c.model)
-}
-
-// idle: nenhum OUTRO modelo carregado (não desaloja o que estiver em uso numa GPU pequena).
-func (c client) idle(ctx context.Context) error {
-	names, err := c.listNames(ctx, "/api/ps")
-	if err != nil {
-		return err
-	}
-	for _, n := range names {
-		if n != c.model && n != c.model+":latest" {
-			return fmt.Errorf("Ollama ocupado com %s — não desaloja; tenta na próxima execução", n)
-		}
-	}
-	return nil
-}
-
-func (c client) explain(ctx context.Context, it news.Item) (string, error) {
-	b, err := json.Marshal(map[string]any{
-		"model": c.model,
-		"messages": []map[string]string{
-			{"role": "system", "content": system},
-			{"role": "user", "content": Prompt(it)},
-		},
-		"stream":     false,
-		"think":      false,
-		"format":     schema,
-		"keep_alive": "2m",
-		"options":    map[string]any{"temperature": 0, "num_ctx": 2048, "num_predict": 160},
+// explain pede a frase PT-BR ao modelo e a saneia ANTES de devolver (o texto É publicado → contenção LLM01).
+func explain(ctx context.Context, c llm.Client, it news.Item) (string, error) {
+	content, err := c.Chat(ctx, llm.Opts{
+		System: system, User: Prompt(it),
+		Temperature: 0, MaxTokens: 160, NumCtx: 2048, Schema: schema,
 	})
 	if err != nil {
-		return "", err
-	}
-	req, err := http.NewRequestWithContext(ctx, "POST", c.endpoint+"/api/chat", bytes.NewReader(b))
-	if err != nil {
-		return "", err
-	}
-	req.Header.Set("Content-Type", "application/json")
-	res, err := c.hc.Do(req)
-	if err != nil {
-		return "", err
-	}
-	defer res.Body.Close()
-	data, err := io.ReadAll(io.LimitReader(res.Body, 1<<20))
-	if err != nil {
-		return "", err
-	}
-	if res.StatusCode != 200 {
-		return "", fmt.Errorf("ollama /api/chat: HTTP %d: %s", res.StatusCode, strings.TrimSpace(string(data)))
-	}
-	var r struct {
-		Message struct {
-			Content string `json:"content"`
-		} `json:"message"`
-	}
-	if err := json.Unmarshal(data, &r); err != nil {
 		return "", err
 	}
 	var out struct {
 		PT string `json:"pt"`
 	}
-	if err := json.Unmarshal([]byte(strings.TrimSpace(r.Message.Content)), &out); err != nil {
-		return "", fmt.Errorf("resposta não é JSON {\"pt\":…}: %.80q", r.Message.Content)
+	if err := json.Unmarshal([]byte(strings.TrimSpace(content)), &out); err != nil {
+		return "", fmt.Errorf("resposta não é JSON {\"pt\":…}: %.80q", content)
 	}
 	return sanitize(out.PT), nil
 }
@@ -272,11 +169,15 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 	if o.Client == nil {
 		o.Client = &http.Client{Timeout: 2 * time.Minute}
 	}
-	if err := loopback(o.Endpoint); err != nil {
-		return nil, err
-	}
 	if o.Model == "" {
 		return nil, errors.New("modelo não configurado (sources.json → why.model ou rank.model)")
+	}
+	c, err := llm.New(llm.ClientConfig{
+		Provider: o.Provider, Endpoint: o.Endpoint, Model: o.Model,
+		CFAccount: o.CFAccount, CFToken: o.CFToken, CFModel: o.Model, HTTP: o.Client,
+	})
+	if err != nil {
+		return nil, err
 	}
 	start := time.Now()
 	sum := &Summary{}
@@ -308,13 +209,8 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 		return todo[i].Published > todo[j].Published
 	})
 
-	c := client{endpoint: strings.TrimRight(o.Endpoint, "/"), model: o.Model, hc: o.Client}
 	if len(todo) > 0 {
-		err := c.available(ctx)
-		if err == nil {
-			err = c.idle(ctx)
-		}
-		if err != nil {
+		if err := c.Ready(ctx); err != nil {
 			sum.Skipped = err.Error()
 			sum.Pending = len(todo)
 		}
@@ -325,7 +221,7 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 				sum.Pending = len(todo) - i
 				break
 			}
-			txt, err := c.explain(ctx, it)
+			txt, err := explain(ctx, c, it)
 			if err != nil {
 				sum.Failed++
 				var ne net.Error

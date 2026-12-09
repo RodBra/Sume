@@ -64,19 +64,6 @@ func TestPromptNeutralizaDelimitador(t *testing.T) {
 	}
 }
 
-func TestEndpointSoLocal(t *testing.T) {
-	for _, u := range []string{"http://127.0.0.1:11434", "http://localhost:11434", "http://[::1]:11434"} {
-		if err := loopback(u); err != nil {
-			t.Errorf("%s: %v", u, err)
-		}
-	}
-	for _, u := range []string{"http://10.0.0.5:11434", "https://api.example.com", "http://ollama.example.com:11434", "file:///x"} {
-		if err := loopback(u); err == nil {
-			t.Errorf("%s deveria ser recusado", u)
-		}
-	}
-}
-
 // fakeOllama responde /api/tags com os modelos dados, /api/ps com os carregados (loaded) e /api/chat com security+incident+widely_used (nota 8).
 func fakeOllama(t *testing.T, models []string, calls *int32, loaded ...string) *httptest.Server {
 	return httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {

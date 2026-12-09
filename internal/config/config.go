@@ -97,6 +97,15 @@ type Rank struct {
 	MaxPerRun int    `json:"maxPerRun"`
 }
 
+// AI escolhe o provedor de modelo de rank/why. Provider "cloudflare" só ativa de fato quando
+// as credenciais (env CF_ACCOUNT_ID/CF_AI_TOKEN) e o modelo estão presentes; senão cai no Ollama local.
+type AI struct {
+	Provider   string `json:"provider"` // "ollama" (padrão) | "cloudflare"
+	Cloudflare *struct {
+		Model string `json:"model"` // ex.: @cf/meta/llama-3.1-8b-instruct
+	} `json:"cloudflare"`
+}
+
 // Sources é o sources.json inteiro.
 type Sources struct {
 	Keywords     []string     `json:"keywords"`
@@ -109,6 +118,7 @@ type Sources struct {
 	Feed         *Feed        `json:"feed"`
 	Rank         *Rank        `json:"rank"`
 	Why          *Rank        `json:"why"` // "por que importa" PT-BR por modelo local (internal/why); mesmo shape do rank
+	AI           *AI          `json:"ai"`  // provedor de rank/why (ollama local ou Cloudflare Workers AI na nuvem)
 }
 
 // LoadSources lê e valida o arquivo.
