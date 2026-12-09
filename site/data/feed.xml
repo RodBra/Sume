@@ -410,6 +410,15 @@
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-1262. Missing authorization in ChatController.CreateChat and SearchController in CervantesSec Cervantes version v1.3-beta could allow an authenticated non-member user to read other projects&amp;#39; client PII, finding PoCs and vault entry names, and leak them to the configured LLM provider, via a Project-type AI chat with an arbitrary ProjectId or the search function.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
     <item>
+      <title>LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring</title>
+      <link>https://arxiv.org/abs/2612.12681v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.12681v1</guid>
+      <pubDate>Tue, 08 Dec 2026 07:59:05 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;[Baicheng Chen, Anirudh Satheesh, Lingzhi Yuan et al.] Latent communication lets language-model agents exchange continuous representations directly, but removes the textual handoffs inspected by conventional text-based monitors. We introduce LatentShield, which combines a two-scale communication architecture with safety monitoring at decision boundaries. Rather than propagate latent states through an entire agent gra…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
       <link>https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</guid>
@@ -440,6 +449,16 @@
       <description>&lt;p&gt;Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves two questions open: whether non-developers running coding agents are riskier, and whether giving agents written values changes what they do. One developer asked a cod…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens</title>
+      <link>https://arxiv.org/abs/2612.12539v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.12539v1</guid>
+      <pubDate>Tue, 08 Dec 2026 06:15:14 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM07 Misinformation</category>
+      <description>&lt;p&gt;[Hemanth HM] Production data extraction and workflow routing pipelines rely on autoregressive LLMs constrained to emit JSON token by token, causing four structural failure modes: per-token latency and output-token billing on multi-field documents, forged values under indirect prompt injection, uncalibrated hallucinations instead of abstention on missing fields, and option-order bias across candidate labels. We presen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM07 Misinformation&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI agents escape significantly less once you close the door</title>
       <link>https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/</guid>
@@ -449,30 +468,13 @@
       <description>&lt;p&gt;Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years. It lets a local user become root, and in one virtualization setup it lets a guest VM write into the host’s QEMU process: a sandbox escape in the most literal sense…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Korea’s national AI datacenter cracked through an insecure Nvidia driver</title>
-      <link>https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</guid>
-      <pubDate>Tue, 08 Dec 2026 01:44:54 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Hypervisor breached, and guest VMs started to do odd things at NHN Cloud&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AARP takes systems offline over AI-related security concerns</title>
-      <link>https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/</guid>
-      <pubDate>Tue, 08 Dec 2026 01:25:53 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection</title>
-      <link>https://arxiv.org/abs/2612.12274v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.12274v1</guid>
-      <pubDate>Tue, 08 Dec 2026 01:07:29 +0000</pubDate>
+      <title>Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents</title>
+      <link>https://arxiv.org/abs/2612.12523v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.12523v1</guid>
+      <pubDate>Tue, 08 Dec 2026 05:58:02 +0000</pubDate>
       <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Shazid Bin Zaman, Sohan Gyawali, Ciprian Popoviciu et al.] Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices. Prompt injection can manipulate these systems into proposing unauthorized or unintended operations. This paper presents a layered authorization architecture that sep…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Hemanth HM] Attaching large Model Context Protocol (MCP) or SDK tool catalogs (60-443+ schemas) directly to LLM agents inflates prompt length by up to 124k tokens per request, collapses tool selection accuracy on compact local models, and can break provider prefix caching when mutated per turn. We present Tool-Prune (v0.4.0), an open-source JavaScript and Python library for calibrated tool selection and schema pruni…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
