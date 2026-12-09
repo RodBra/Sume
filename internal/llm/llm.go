@@ -226,10 +226,12 @@ func (c *cloudflare) Chat(ctx context.Context, o Opts) (string, error) {
 		"temperature": o.Temperature,
 		"max_tokens":  o.MaxTokens,
 	}
-	// JSON mode: força saída JSON válida (o formato exato vem do prompt; o parse+saneamento em rank/why validam).
-	// Usamos json_object (simples, portável entre modelos) em vez de json_schema (layout varia por modelo).
+	// JSON mode com o schema REAL: o json_object (sem schema) fazia o Llama 70B-fp8 corromper a saída
+	// (chaves sem aspas, lixo) em ~65% das classificações do rank; passar o JSON Schema restringe a gramática
+	// do decodificador à estrutura exata. Shape conforme a doc da Workers AI: json_schema = o schema direto
+	// (sem wrapper {name,schema,strict}). O parse+saneamento em rank/why validam o resultado.
 	if len(o.Schema) > 0 {
-		body["response_format"] = map[string]any{"type": "json_object"}
+		body["response_format"] = map[string]any{"type": "json_schema", "json_schema": o.Schema}
 	}
 	b, _ := json.Marshal(body)
 	urlStr := "https://api.cloudflare.com/client/v4/accounts/" + c.account + "/ai/run/" + c.model
