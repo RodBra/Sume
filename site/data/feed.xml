@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:00:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:00:56 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Three questions your board will ask about AI agents in 2027 Standfirst</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:56 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Three questions your board will ask about AI agents in 2027 Standfirst: Employees spent 2026 building agents, skills and automations on the AI tools their companies approved. In 2027, boards and auditors will want to know what all of it can reach. Here is how security teams can have the answers ready. Every new technology in the enterprise follows the same arc. First people adopt it because it makes their work faster…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI agent governance has an off switch problem</title>
       <link>https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/</link>
@@ -468,16 +477,6 @@
       <category>Infra: RCE</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution. A use-after-free happens when code keeps using memory after…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Most risky AI agent behavior needs no attacker</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/</guid>
-      <pubDate>Tue, 08 Dec 2026 06:30:55 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves two questions open: whether non-developers running coding agents are riskier, and whether giving agents written values changes what they do. One developer asked a cod…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
