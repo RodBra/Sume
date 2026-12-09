@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:36:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:05:17 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Anthropic tests giving Claude agents their own credentials</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:05:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Claude Tag and private beta for Claude Managed Agents. Source: Anthropic How agents get access When agents share an API key or service account, services can have trouble determining which agent made a request. A shared cred…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NIST updates privacy guidance on how AI can infer sensitive details you never shared</title>
       <link>https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/</link>
@@ -463,15 +472,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>iProov adds verified human approval for high-risk AI agent actions</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/</guid>
-      <pubDate>Tue, 08 Dec 2026 11:26:49 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;iProov has announced the availability of a new capability in the iProov Workforce Solution Suite enabling a verified human to approve high-risk actions taken by AI agents. Each approval creates independently verifiable proof that a specific, authorized person approved a specific action, so enterprises can give agents more autonomy without giving up security or accountability. Enterprise use of AI agents is accelerati…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
