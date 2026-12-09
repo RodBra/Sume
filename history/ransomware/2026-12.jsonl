@@ -689,3 +689,6 @@
 {"id":"786cdc6f90fca199","discovered":"2026-12-09T18:15:07Z","group":"brain cipher","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-09"}
 {"id":"0f8c2748eea2739e","discovered":"2026-12-09T19:15:39Z","group":"qilin","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-09"}
 {"id":"c5fc9480d2465798","discovered":"2026-12-09T19:15:18Z","group":"leakeddata","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"dca7c8edc3b1cc60","discovered":"2026-12-09T20:16:11Z","group":"pear","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-09"}
+{"id":"3daca81f17e37e31","discovered":"2026-12-09T20:16:10Z","group":"pear","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-09"}
+{"id":"158af976d10a0901","discovered":"2026-12-09T20:15:41Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}

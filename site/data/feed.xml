@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:40:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:08:25 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>CVE-2026-141125: Apache Airflow Huggingface provider: Hugging Face StreamDatasetOperator: push_to_hub publishes worker files named in an outside dataset</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1074</link>
+      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1074</guid>
+      <pubDate>Wed, 09 Dec 2026 20:08:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Posted by Shahar Epstein on Dec 09 Severity: moderate Affected versions: - Apache Airflow Huggingface provider 0.1.0 before 0.1.1 Description: In the Apache Airflow Hugging Face provider (apache-airflow-providers-huggingface), when a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can commit to that source dataset could name local files or URLs in a media column (such as an Imag…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CVE-2026-146866: Apache Airflow FAB provider: FAB auth manager: logout leaves the server-side session alive, so a copied cookie keeps minting JWTs</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1069</link>
+      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1069</guid>
+      <pubDate>Wed, 09 Dec 2026 19:56:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Posted by Shahar Epstein on Dec 09 Severity: low Affected versions: - Apache Airflow FAB provider 3.0.2 before 3.12.0 Description: In the Apache Airflow FAB auth manager, logout did not end the server-side session. Anyone holding a copy of a user&amp;#39;s session cookie could keep using it after logout to obtain new API tokens for that user. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later. Credi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>How Agentic AI Is Changing the Healthcare Cyberthreat Landscape</title>
       <link>https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/</link>
@@ -458,24 +476,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 3.1) · CWE-362. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.41 until 0.9.0, refresh_tokens in autogpt_platform/backend/backend/data/auth/oauth.py read a refresh-token record, checked revokedAt, and then performed a separate unconditional update before issuing replacements. Concurrent refresh requests using t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT: missing authorization (CVE-2026-133450)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133450</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133450</guid>
-      <pubDate>Tue, 08 Dec 2026 22:19:16 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.6) · CWE-862. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.67 until 0.11.3, the Slack and Telegram /setup handlers, and from 0.7.2 the Teams /setup handler, called create_server_link_token without verifying that the requester was a workspace administrator, group administrator, or team owner, and confirm_ser…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoGPT: open redirect (CVE-2026-132262)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132262</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132262</guid>
-      <pubDate>Tue, 08 Dec 2026 22:19:15 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.1) · CWE-601. AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.7.0, the legacy OAuth callback route autogpt_platform/frontend/src/app/(platform)/auth/callback/route.ts read the next query parameter and passed a host-changing value to NextResponse.redirect without applying sanitizeAuthNext. A victim who comple…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
