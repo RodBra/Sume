@@ -641,3 +641,6 @@
 {"id":"76f675f4baa741c0","discovered":"2026-12-09T14:15:38Z","group":"booba team","victim":null,"sector":null,"country":"Suíça","first_seen":"2026-12-09"}
 {"id":"25a3ef41f6791476","discovered":"2026-12-09T14:15:37Z","group":"booba team","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-09"}
 {"id":"74fdc0b4e406bd77","discovered":"2026-12-09T14:15:36Z","group":"booba team","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-09"}
+{"id":"7606b1e5165388e4","discovered":"2026-12-09T16:16:10Z","group":"rhysida","victim":null,"sector":"Construção","country":"Dinamarca","first_seen":"2026-12-09"}
+{"id":"b172ae5e55c1354a","discovered":"2026-12-09T16:15:38Z","group":"aurora","victim":null,"sector":"Varejo/Consumo","country":"Itália","first_seen":"2026-12-09"}
+{"id":"3a66b91b2c0fad46","discovered":"2026-12-09T15:19:58Z","group":"rhysida","victim":null,"sector":"Construção","country":"Dinamarca","first_seen":"2026-12-09"}

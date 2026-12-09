@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:46:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:41:45 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Linux Bug Enables Sandbox Escape in Claude Cowork</title>
+      <link>https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork</link>
+      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork</guid>
+      <pubDate>Wed, 09 Dec 2026 15:41:45 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you&amp;#39;re not looking.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Bedrock Data’s Metadata Lake ranks services for post-quantum migration by data exposure</title>
       <link>https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/</link>
@@ -465,15 +475,6 @@
       <category>Red team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;New empirical telemetry from Wiz Research shows how AI has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Red team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Privilege escalation in the Machine Learning: General component (CVE-2026-147139)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147139</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147139</guid>
-      <pubDate>Tue, 08 Dec 2026 14:19:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-269. Privilege escalation in the Machine Learning: General component. This vulnerability was fixed in Firefox ESR 153.9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
