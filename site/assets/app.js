@@ -463,6 +463,7 @@
   // ------------------------------------------------------------ NEWSLETTER (primeira página de jornal)
   setupLanguageSwitcher();
   var newsState = { edition: null, tag: null, group: null, team: null, q: '' };
+  var vulnDeepCve = null;  // CVE do deep-link #vulnerabilidades/CVE-… (filtra + rola até o card)
   // visão rolante "Recentes": janela de 48h por data de publicação, à frente das edições datadas (08:00→08:00).
   // Resolve o "checo no meio do dia e a edição ainda está magra" sem desfazer as edições por data.
   var RECENT_ED = 'recentes';
@@ -2449,7 +2450,7 @@
     );
 
     // 2 — estado + controles
-    var state = { q: '', sev: '', source: '', eco: '', infra: '', owasp: '', kev: false, limit: PAGE };
+    var state = { q: vulnDeepCve ? vulnDeepCve.toLowerCase() : '', sev: '', source: '', eco: '', infra: '', owasp: '', kev: false, limit: PAGE };
     var severities = ['critica', 'alta', 'media', 'baixa'];
     var sources = distinct(all.map(function (v) { return v.source; })).sort();
     var ecos = distinct(all.map(function (v) { return v.ecosystem; })).sort();
@@ -2464,7 +2465,8 @@
       return sel;
     }
     var search = h('input', { type: 'search', class: 'vuln-search', placeholder: t('vuln_search_ph'), 'aria-label': t('vuln_search_ph') });
-    search.addEventListener('input', function () { state.q = search.value.toLowerCase().trim(); state.limit = PAGE; apply(); });
+    if (state.q) search.value = vulnDeepCve;
+    search.addEventListener('input', function () { state.q = search.value.toLowerCase().trim(); state.limit = PAGE; vulnDeepCve = null; apply(); });
 
     var selSev = facet('vuln_sev', severities.map(function (s) { return { value: s, label: sevLabel(s) }; }), 'sev');
     var selSrc = facet('vuln_source', sources.map(function (s) { return { value: s, label: s }; }), 'source');
@@ -2481,6 +2483,9 @@
       state = { q: '', sev: '', source: '', eco: '', infra: '', owasp: '', kev: false, limit: PAGE };
       search.value = ''; kevChk.checked = false;
       [selSev, selSrc, selOwasp, selInfra, selEco].forEach(function (s) { if (s) s.value = ''; });
+      vulnDeepCve = null;
+      // tira o CVE da URL sem re-rotear (deep-link não deve "grudar" depois de limpar)
+      if (location.hash.indexOf('/') >= 0) { try { lastRoutedHash = 'vulnerabilidades'; history.replaceState(null, '', '#vulnerabilidades'); } catch (e) {} }
       apply();
     });
 
@@ -2496,7 +2501,7 @@
       var head = h('div', { class: 'vuln-head' },
         h('span', { class: 'vuln-sev sev-' + (v.severity || 'none') },
           sevLabel(v.severity) + (v.cvss ? ' · ' + v.cvss : '')),
-        v.cve ? h('span', { class: 'vuln-cve', text: v.cve }) : null,
+        v.cve ? h('a', { class: 'vuln-cve', href: '#vulnerabilidades/' + v.cve, title: t('vuln_cve_link') }, v.cve) : null,
         v.kev ? h('span', { class: 'vuln-kevbadge', title: t('vuln_kev_title'), text: t('vuln_kev_badge') }) : null,
         h('span', { class: 'vuln-date', text: v.date })
       );
@@ -2508,7 +2513,7 @@
         v.infra ? h('span', { class: 'vuln-tag infra', text: v.infra }) : null,
         h('span', { class: 'vuln-src', text: v.source })
       );
-      return h('article', { class: 'vuln-card' }, head, heading, desc, meta);
+      return h('article', { class: 'vuln-card', id: v.cve ? 'vuln-' + v.cve.toLowerCase() : null }, head, heading, desc, meta);
     }
 
     function matches(v) {
@@ -2842,6 +2847,11 @@
       }
     }
 
+    if (v === 'vulnerabilidades') {
+      var cve = sub ? sub.toUpperCase() : null;         // #vulnerabilidades/CVE-2026-0001
+      if (cve !== vulnDeepCve) { vulnDeepCve = cve; rendered.vulnerabilidades = false; }
+    }
+
     Object.keys(views).forEach(function (k) { document.getElementById('view-' + k).hidden = k !== v; });
     document.querySelectorAll('.tabs a').forEach(function (a) {
       if (a.getAttribute('data-view') === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -2871,6 +2881,12 @@
           var d = el.querySelector('details'); if (d) d.open = true;
           el.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
+      }, 100);
+    }
+    if (v === 'vulnerabilidades' && sub) {
+      setTimeout(function () {
+        var el = document.getElementById('vuln-' + sub.toLowerCase());
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }, 100);
     }
     hideTip();

@@ -143,6 +143,14 @@
 #view-vulnerabilidades .vuln-cve {
   font: 600 .78rem/1 var(--mono);
   color: var(--ink-2);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--border);
+  cursor: pointer;
+}
+#view-vulnerabilidades a.vuln-cve:hover,
+#view-vulnerabilidades a.vuln-cve:focus-visible {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
 }
 #view-vulnerabilidades .vuln-kevbadge {
   font: 700 .64rem/1 var(--sans);

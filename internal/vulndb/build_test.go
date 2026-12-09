@@ -1,6 +1,9 @@
 package vulndb
 
-import "testing"
+import (
+	"strings"
+	"testing"
+)
 
 func TestParseNVD(t *testing.T) {
 	it := Item{
@@ -99,6 +102,46 @@ func TestParseKEV(t *testing.T) {
 	// o rodapé "Prazo federal / Ransomware" deve sair da descrição
 	if want := "BerriAI LiteLLM contains an unprotected alternate channel vulnerability allowing RCE."; v.Desc != want {
 		t.Errorf("desc = %q", v.Desc)
+	}
+}
+
+func TestMailThreadPrefixStripped(t *testing.T) {
+	// thread de resposta do oss-security: o prefixo "Re:" deve sair do título,
+	// o CVE deve ser mantido, e o produto deve ser derivado ("aiohttp" antes do ":").
+	it := Item{
+		Title:   "Re: aiohttp: header hardening for CVE-2025-69224 covers the request parser",
+		Source:  "oss-security",
+		Link:    "https://www.openwall.com/lists/oss-security/2026/11/05/1",
+		Summary: "The fix for CVE-2025-69224 is incomplete.",
+		Group:   "advisory",
+		Date:    "2026-11-05",
+	}
+	v, ok := parseVuln(it)
+	if !ok {
+		t.Fatal("deveria reconhecer (tem CVE)")
+	}
+	if strings.HasPrefix(strings.ToLower(v.Title), "re:") {
+		t.Errorf("prefixo de thread não foi removido: %q", v.Title)
+	}
+	if v.CVE != "CVE-2025-69224" {
+		t.Errorf("CVE perdido: %q", v.CVE)
+	}
+	if v.Product != "aiohttp" {
+		t.Errorf("product = %q (esperado aiohttp)", v.Product)
+	}
+}
+
+func TestMailThreadDedupWithOriginal(t *testing.T) {
+	// a resposta "Re:" deve deduplicar com o aviso original (mesmo CVE) → 1 registro.
+	items := []Item{
+		{Title: "aiohttp request smuggling (CVE-2025-69224)", Source: "oss-security", Link: "l1",
+			Summary: "Severidade alta. Request smuggling.", Group: "advisory", Date: "2026-11-03"},
+		{Title: "Re: Re: aiohttp request smuggling (CVE-2025-69224)", Source: "oss-security", Link: "l2",
+			Summary: "Follow-up discussion.", Group: "advisory", Date: "2026-11-05"},
+	}
+	out := Build(items)
+	if len(out) != 1 {
+		t.Fatalf("esperava 1 vuln deduplicada, veio %d", len(out))
 	}
 }
 

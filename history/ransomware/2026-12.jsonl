@@ -556,3 +556,91 @@
 {"id":"e923ff3c449de070","discovered":"2026-12-08T18:16:57Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-08"}
 {"id":"6fa024f4ee2f0204","discovered":"2026-12-08T18:16:56Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
 {"id":"a25b499c80b01f8e","discovered":"2026-12-08T18:16:54Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-08"}
+{"id":"0b7949c714b73ae8","discovered":"2026-12-08T19:16:15Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"4b2f69af8e97dfca","discovered":"2026-12-08T19:16:14Z","group":"vortex","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-08"}
+{"id":"144239a6f7866889","discovered":"2026-12-08T19:15:43Z","group":"brain cipher","victim":null,"sector":"Saúde","country":"Canadá","first_seen":"2026-12-08"}
+{"id":"cbd8ae2fc730be1c","discovered":"2026-12-08T19:15:42Z","group":"brain cipher","victim":null,"sector":"Saúde","country":"Canadá","first_seen":"2026-12-08"}
+{"id":"d3513b09b41d6ed7","discovered":"2026-12-08T19:15:41Z","group":"brain cipher","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-08"}
+{"id":"bbd6d130b9470a26","discovered":"2026-12-08T19:15:40Z","group":"brain cipher","victim":null,"sector":"Serviços empresariais","country":"Canadá","first_seen":"2026-12-08"}
+{"id":"db8c2ce6945d9e4b","discovered":"2026-12-08T20:16:23Z","group":"vortex","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-08"}
+{"id":"49fae2ce35ac041d","discovered":"2026-12-08T21:16:35Z","group":"play","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-08"}
+{"id":"6cb1202434a389f2","discovered":"2026-12-08T21:16:33Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"2e92997ed67fb6e7","discovered":"2026-12-08T21:56:27Z","group":"azur group","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-08"}
+{"id":"09d58ed11fe3ca7f","discovered":"2026-12-08T21:16:38Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-08"}
+{"id":"36fd8fc79213cebd","discovered":"2026-12-08T21:16:36Z","group":"play","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-08"}
+{"id":"74c7f8d9c5f8feee","discovered":"2026-12-08T22:23:54Z","group":"qilin","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-08"}
+{"id":"a5e0b1e7e609ae51","discovered":"2026-12-09T02:15:30Z","group":"inc ransom","victim":null,"sector":"Saúde","country":"Canadá","first_seen":"2026-12-09"}
+{"id":"fa99d0dcfb0505b9","discovered":"2026-12-09T05:15:42Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"560358e7eff713d1","discovered":"2026-12-09T05:15:41Z","group":"bavacai","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-09"}
+{"id":"a8b2550f3e37a130","discovered":"2026-12-09T05:15:40Z","group":"bavacai","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-09"}
+{"id":"95628e587aaae1f4","discovered":"2026-12-09T05:15:39Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-09"}
+{"id":"91dc7fd447be0aff","discovered":"2026-12-09T05:15:38Z","group":"bavacai","victim":null,"sector":"Indústria","country":"Marrocos","first_seen":"2026-12-09"}
+{"id":"80a1f60d28566b5d","discovered":"2026-12-09T05:15:37Z","group":"bavacai","victim":null,"sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-12-09"}
+{"id":"40981128858c9dbe","discovered":"2026-12-09T05:15:36Z","group":"bavacai","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-09"}
+{"id":"a3ef3040f3da9eec","discovered":"2026-12-09T05:15:35Z","group":"bavacai","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-09"}
+{"id":"1f9b7246e2d38741","discovered":"2026-12-09T05:15:34Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-09"}
+{"id":"959c5167d056e0cf","discovered":"2026-12-09T05:15:33Z","group":"bavacai","victim":null,"sector":"Governo","country":"Colômbia","first_seen":"2026-12-09"}
+{"id":"6a8f7aa3b4e39198","discovered":"2026-12-09T05:15:32Z","group":"bavacai","victim":null,"sector":null,"country":"Bulgária","first_seen":"2026-12-09"}
+{"id":"3da9936be73d31be","discovered":"2026-12-09T05:15:31Z","group":"bavacai","victim":null,"sector":null,"country":"Espanha","first_seen":"2026-12-09"}
+{"id":"49c08d025adfc5f0","discovered":"2026-12-09T05:15:31Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"983f56805beaef36","discovered":"2026-12-09T05:15:30Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"2ab0f8f47486d79b","discovered":"2026-12-09T05:15:29Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"c7e5224b162014e1","discovered":"2026-12-09T05:15:28Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"8711bb3d32f98c2a","discovered":"2026-12-09T05:15:27Z","group":"bavacai","victim":null,"sector":"Saúde","country":"Austrália","first_seen":"2026-12-09"}
+{"id":"42161919d7dbef5c","discovered":"2026-12-09T05:15:25Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"c4b5f9219882f2be","discovered":"2026-12-09T05:15:24Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"ac71c5d77a3d3291","discovered":"2026-12-09T05:15:24Z","group":"bavacai","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-09"}
+{"id":"e5b3abe32cea5c9c","discovered":"2026-12-09T05:15:23Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-09"}
+{"id":"f33f51217d674403","discovered":"2026-12-09T05:15:22Z","group":"bavacai","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-09"}
+{"id":"5bb1ca7443a79bdd","discovered":"2026-12-09T05:15:21Z","group":"bavacai","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-09"}
+{"id":"2810b17f0cb28338","discovered":"2026-12-09T05:15:20Z","group":"bavacai","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-09"}
+{"id":"b4f27daddf8967fb","discovered":"2026-12-09T05:15:19Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":"Tchéquia","first_seen":"2026-12-09"}
+{"id":"b508848595e55556","discovered":"2026-12-09T05:15:18Z","group":"bavacai","victim":null,"sector":"Indústria","country":"França","first_seen":"2026-12-09"}
+{"id":"977ce7915d55cb29","discovered":"2026-12-09T05:15:17Z","group":"bavacai","victim":null,"sector":"Indústria","country":"Brasil","first_seen":"2026-12-09"}
+{"id":"8ad968d40a0c0a2b","discovered":"2026-12-09T05:15:16Z","group":"bavacai","victim":null,"sector":"Financeiro","country":"Índia","first_seen":"2026-12-09"}
+{"id":"f713ab7048f313cc","discovered":"2026-12-09T05:15:15Z","group":"bavacai","victim":null,"sector":null,"country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"eab15597ead2c37f","discovered":"2026-12-09T05:15:13Z","group":"bavacai","victim":null,"sector":"Logística","country":"África do Sul","first_seen":"2026-12-09"}
+{"id":"a58af8cce22d1c57","discovered":"2026-12-09T05:15:13Z","group":"bavacai","victim":null,"sector":"Defesa","country":"França","first_seen":"2026-12-09"}
+{"id":"6227ef64f786daf5","discovered":"2026-12-09T05:15:12Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"117bdc1010660070","discovered":"2026-12-09T05:15:11Z","group":"bavacai","victim":null,"sector":"Educação","country":"Tailândia","first_seen":"2026-12-09"}
+{"id":"d43c54be037787f6","discovered":"2026-12-09T05:15:10Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":"África do Sul","first_seen":"2026-12-09"}
+{"id":"628d23c68e973072","discovered":"2026-12-09T05:15:09Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"53e6e6f33480e0b4","discovered":"2026-12-09T05:15:08Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"b438b070f332ebae","discovered":"2026-12-09T05:15:07Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"837971a0ac5d0d5f","discovered":"2026-12-09T05:15:06Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"4d42cf149dfb9d49","discovered":"2026-12-09T05:15:05Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"a13abade949d2246","discovered":"2026-12-09T05:15:04Z","group":"bavacai","victim":null,"sector":null,"country":"Brasil","first_seen":"2026-12-09"}
+{"id":"36d98f613c2af74c","discovered":"2026-12-09T05:15:03Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"b793283bd3b3146a","discovered":"2026-12-09T05:15:02Z","group":"bavacai","victim":null,"sector":null,"country":"Espanha","first_seen":"2026-12-09"}
+{"id":"342dde92fd02ac0a","discovered":"2026-12-09T05:15:01Z","group":"bavacai","victim":null,"sector":null,"country":"Itália","first_seen":"2026-12-09"}
+{"id":"f4bfd6c93fb38942","discovered":"2026-12-09T05:15:00Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-09"}
+{"id":"54f4c0b8026c718c","discovered":"2026-12-09T05:14:59Z","group":"bavacai","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-09"}
+{"id":"bce6d55b1ef9aabe","discovered":"2026-12-09T05:14:58Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"356888c932eaa947","discovered":"2026-12-09T05:14:57Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"dceb6d0ccf01a2c5","discovered":"2026-12-09T08:15:01Z","group":"inc ransom","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"d2b0a625e4b4b2b9","discovered":"2026-12-09T09:15:08Z","group":"aurora","victim":null,"sector":"Construção","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"561b30400572bb0b","discovered":"2026-12-09T10:15:53Z","group":"rhysida","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"62f53554d31746e4","discovered":"2026-12-09T11:15:57Z","group":"qilin","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-09"}
+{"id":"8670340ef38e242c","discovered":"2026-12-09T12:16:11Z","group":"qilin","victim":null,"sector":"Varejo/Consumo","country":"Tailândia","first_seen":"2026-12-09"}
+{"id":"f6a9345571b0e2b0","discovered":"2026-12-09T12:16:10Z","group":"qilin","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-09"}
+{"id":"1423df2e39f49d38","discovered":"2026-12-09T12:16:09Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-09"}
+{"id":"ae3cebfe482db604","discovered":"2026-12-09T12:16:08Z","group":"pear","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-09"}
+{"id":"1443635f1855cd51","discovered":"2026-12-09T12:16:07Z","group":"pear","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-09"}
+{"id":"5d801d8a44e8857c","discovered":"2026-12-09T12:15:38Z","group":"booba team","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-09"}
+{"id":"ea19e927a3320804","discovered":"2026-12-09T12:15:37Z","group":"booba team","victim":null,"sector":"Terceiro setor","country":"EUA","first_seen":"2026-12-09"}
+{"id":"fa1c711628118f52","discovered":"2026-12-09T12:15:36Z","group":"booba team","victim":null,"sector":"Governo","country":"Alemanha","first_seen":"2026-12-09"}
+{"id":"f489e80b832d169c","discovered":"2026-12-09T12:15:35Z","group":"booba team","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-09"}
+{"id":"a26e817fd12dde7f","discovered":"2026-12-09T12:15:34Z","group":"booba team","victim":null,"sector":"Educação","country":"Holanda","first_seen":"2026-12-09"}
+{"id":"29faee9f2f41fe6f","discovered":"2026-12-09T12:15:33Z","group":"booba team","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-09"}
+{"id":"bdf7723bff02f2b5","discovered":"2026-12-09T12:15:32Z","group":"aurora","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-09"}
+{"id":"4dd9558810133bbb","discovered":"2026-12-09T13:16:33Z","group":"booba team","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-09"}
+{"id":"ad004fd2d785c296","discovered":"2026-12-09T13:16:32Z","group":"booba team","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-09"}
+{"id":"ffb4ef114f5c7de6","discovered":"2026-12-09T13:16:31Z","group":"booba team","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-09"}
+{"id":"158441c6caea0406","discovered":"2026-12-09T14:16:11Z","group":"rhysida","victim":null,"sector":"Saúde","country":"Itália","first_seen":"2026-12-09"}
+{"id":"5c0ccf32f60ba4fd","discovered":"2026-12-09T14:15:45Z","group":"insomnia","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-09"}
+{"id":"76f675f4baa741c0","discovered":"2026-12-09T14:15:38Z","group":"booba team","victim":null,"sector":null,"country":"Suíça","first_seen":"2026-12-09"}
+{"id":"25a3ef41f6791476","discovered":"2026-12-09T14:15:37Z","group":"booba team","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-09"}
+{"id":"74fdc0b4e406bd77","discovered":"2026-12-09T14:15:36Z","group":"booba team","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-09"}
+{"id":"7606b1e5165388e4","discovered":"2026-12-09T16:16:10Z","group":"rhysida","victim":null,"sector":"Construção","country":"Dinamarca","first_seen":"2026-12-09"}
+{"id":"b172ae5e55c1354a","discovered":"2026-12-09T16:15:38Z","group":"aurora","victim":null,"sector":"Varejo/Consumo","country":"Itália","first_seen":"2026-12-09"}
+{"id":"3a66b91b2c0fad46","discovered":"2026-12-09T15:19:58Z","group":"rhysida","victim":null,"sector":"Construção","country":"Dinamarca","first_seen":"2026-12-09"}
