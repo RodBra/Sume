@@ -645,3 +645,45 @@
 {"id":"b172ae5e55c1354a","discovered":"2026-12-09T16:15:38Z","group":"aurora","victim":null,"sector":"Varejo/Consumo","country":"Itália","first_seen":"2026-12-09"}
 {"id":"3a66b91b2c0fad46","discovered":"2026-12-09T15:19:58Z","group":"rhysida","victim":null,"sector":"Construção","country":"Dinamarca","first_seen":"2026-12-09"}
 {"id":"629d91e468fd1798","discovered":"2026-12-09T17:15:48Z","group":"rhysida","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-09"}
+{"id":"3542d61acc54f230","discovered":"2026-12-09T18:16:15Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"25b5307b4deb971d","discovered":"2026-12-09T18:16:14Z","group":"n0n","victim":null,"sector":"Tecnologia/TI","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"70f1d4f4b1f00c93","discovered":"2026-12-09T18:16:13Z","group":"n0n","victim":null,"sector":"Construção","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"fbcc2fdbb9e70f72","discovered":"2026-12-09T18:16:12Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"59f2aa3d2f9c7d52","discovered":"2026-12-09T18:16:11Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"e9a996e584c95803","discovered":"2026-12-09T18:16:10Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"736a2e8a1bd07376","discovered":"2026-12-09T18:16:09Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"3f24961fad7ceeab","discovered":"2026-12-09T18:16:08Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"2095c73fb69efd2d","discovered":"2026-12-09T18:16:07Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"1c752715688038df","discovered":"2026-12-09T18:16:06Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"df91a75acc059e36","discovered":"2026-12-09T18:16:05Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"a592e8c5293ec3e8","discovered":"2026-12-09T18:16:04Z","group":"n0n","victim":null,"sector":"Financeiro","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"c2b9354997513899","discovered":"2026-12-09T18:16:03Z","group":"n0n","victim":null,"sector":"Mídia","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"20546b2442d0a2d4","discovered":"2026-12-09T18:16:02Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"4945bbddfd64ee79","discovered":"2026-12-09T18:16:01Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Irlanda","first_seen":"2026-12-09"}
+{"id":"79896068d304fe57","discovered":"2026-12-09T18:16:00Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"6bdf9bd3f37ecb81","discovered":"2026-12-09T18:15:59Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"2cc96ace94dc7409","discovered":"2026-12-09T18:15:58Z","group":"n0n","victim":null,"sector":"Construção","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"d85c36519b8484c5","discovered":"2026-12-09T18:15:57Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"f2f7c48b6b73b1aa","discovered":"2026-12-09T18:15:56Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"69a0c1284a1897c4","discovered":"2026-12-09T18:15:55Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"145a02a037fb37a8","discovered":"2026-12-09T18:15:54Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"00ea7a963888779e","discovered":"2026-12-09T18:15:53Z","group":"n0n","victim":null,"sector":"Mídia","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"c83bbc16802c671f","discovered":"2026-12-09T18:15:52Z","group":"n0n","victim":null,"sector":null,"country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"942a0e0b4ba1dbda","discovered":"2026-12-09T18:15:51Z","group":"n0n","victim":null,"sector":"Financeiro","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"de170f2084708f4e","discovered":"2026-12-09T18:15:50Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"ebc485e9acfa45f0","discovered":"2026-12-09T18:15:49Z","group":"n0n","victim":null,"sector":null,"country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"9fa59f6f90082a25","discovered":"2026-12-09T18:15:48Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"ce729ff6bc891306","discovered":"2026-12-09T18:15:47Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"999145929bf8815d","discovered":"2026-12-09T18:15:46Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"61c006dc7ff963ae","discovered":"2026-12-09T18:15:45Z","group":"n0n","victim":null,"sector":"Indústria","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"21bb9e34e072d254","discovered":"2026-12-09T18:15:44Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"e9bdde18a75552a1","discovered":"2026-12-09T18:15:43Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"ef786392801257d9","discovered":"2026-12-09T18:15:42Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"6258c8dba4bce6ef","discovered":"2026-12-09T18:15:41Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"01b35a4d736e0f92","discovered":"2026-12-09T18:15:40Z","group":"n0n","victim":null,"sector":"Financeiro","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"777ee3d92f301103","discovered":"2026-12-09T18:15:39Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"c3a8bbe02b814089","discovered":"2026-12-09T18:15:38Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"551cb271e4297731","discovered":"2026-12-09T18:15:37Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"d64a0545623d0ebc","discovered":"2026-12-09T18:15:36Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"64c41d639747160d","discovered":"2026-12-09T18:15:35Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-09"}
+{"id":"786cdc6f90fca199","discovered":"2026-12-09T18:15:07Z","group":"brain cipher","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-09"}
