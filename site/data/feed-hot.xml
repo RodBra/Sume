@@ -27,6 +27,16 @@
       <description>&lt;p&gt;Posted by Shahar Epstein on Dec 09 Severity: low Affected versions: - Apache Airflow FAB provider 3.0.2 before 3.12.0 Description: In the Apache Airflow FAB auth manager, logout did not end the server-side session. Anyone holding a copy of a user&amp;#39;s session cookie could keep using it after logout to obtain new API tokens for that user. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later. Credi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework</title>
+      <link>https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</guid>
+      <pubDate>Wed, 09 Dec 2026 12:04:16 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Infra: RCE</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild. Key Takeaways CVE-2026-142748, dubbed NemesIIS, is a critical unauthenticated remote code execution vulnerability in ASP.NET on Mi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>CVE-2026-144435 — F5 AI Guardrails and Red Team: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144435</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-144435</guid>
@@ -460,15 +470,6 @@
       <pubDate>Wed, 18 Nov 2026 20:49:32 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Coinbase says it blocked $4.7 million in cryptocurrency transfers to scammers promoting a fake giveaway using an AI-generated deepfake of Elon Musk during a Tesla livestream that attracted more than 500,000 viewers. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-40217 — BerriAI LiteLLM: BerriAI LiteLLM Unprotected Alternate Channel Vulnerability</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-40217</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-40217</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Exploração ativa</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI. Prazo federal: 2026-12-02. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
