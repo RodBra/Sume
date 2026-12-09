@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:56:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:55:55 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI may have become dangerously radioactive, Microsoft president warns</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457</link>
+      <guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457</guid>
+      <pubDate>Wed, 09 Dec 2026 01:55:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Calls for government to take over research and cloudy rivals to vet users&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness</title>
       <link>https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</link>
@@ -457,22 +465,14 @@
       <description>&lt;p&gt;AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference</title>
-      <link>https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/</link>
-      <guid isPermaLink="true">https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/</guid>
-      <pubDate>Mon, 07 Dec 2026 23:00:42 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Unit 42&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks</title>
-      <link>https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159</guid>
-      <pubDate>Mon, 07 Dec 2026 22:38:15 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AI agent helps intruder raid a logistics firm and two insurers in 5 days&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+      <title>Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection</title>
+      <link>https://arxiv.org/abs/2612.12274v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.12274v1</guid>
+      <pubDate>Tue, 08 Dec 2026 01:07:29 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Shazid Bin Zaman, Sohan Gyawali, Ciprian Popoviciu et al.] Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices. Prompt injection can manipulate these systems into proposing unauthorized or unintended operations. This paper presents a layered authorization architecture that sep…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
