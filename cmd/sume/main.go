@@ -394,6 +394,24 @@ func cmdUnderground(args []string) error {
 	return nil
 }
 
+// resolveAI decide o provedor de rank/why. "cloudflare" só vale com credenciais (env CF_ACCOUNT_ID/CF_AI_TOKEN)
+// E o modelo presentes; senão cai em "ollama" (local) — preservando o comportamento de hoje (no Actions sem
+// Ollama nem token, a etapa se pula e o cache carrega adiante). O token é um secret, nunca de arquivo.
+func resolveAI(cfg *config.Sources) (provider, cfModel, cfAccount, cfToken string) {
+	cfAccount = os.Getenv("CF_ACCOUNT_ID")
+	cfToken = os.Getenv("CF_AI_TOKEN")
+	if cfg.AI != nil {
+		provider = cfg.AI.Provider
+		if cfg.AI.Cloudflare != nil {
+			cfModel = cfg.AI.Cloudflare.Model
+		}
+	}
+	if provider == "cloudflare" && (cfAccount == "" || cfToken == "" || cfModel == "") {
+		provider = "ollama"
+	}
+	return
+}
+
 func cmdRank(args []string) error {
 	fs := flag.NewFlagSet("rank", flag.ExitOnError)
 	cfgPath := fs.String("config", filepath.Join("pilar1-intel", "sources.json"), "sources.json (bloco rank)")
@@ -412,14 +430,17 @@ func cmdRank(args []string) error {
 		return nil
 	}
 	o := rank.Options{StateDir: *state, SiteDir: *site, Endpoint: rc.Endpoint, Model: rc.Model, Days: rc.Days, MaxPerRun: rc.MaxPerRun, Now: time.Now()}
+	if o.Endpoint == "" {
+		o.Endpoint = "http://127.0.0.1:11434"
+	}
+	if provider, cfModel, cfAccount, cfToken := resolveAI(cfg); provider == "cloudflare" {
+		o.Provider, o.Model, o.CFAccount, o.CFToken = "cloudflare", cfModel, cfAccount, cfToken
+	}
 	if *model != "" {
 		o.Model = *model
 	}
 	if *max > 0 {
 		o.MaxPerRun = *max
-	}
-	if o.Endpoint == "" {
-		o.Endpoint = "http://127.0.0.1:11434"
 	}
 	sum, err := rank.Run(context.Background(), o)
 	if err != nil {
@@ -462,14 +483,17 @@ func cmdWhy(args []string) error {
 			o.Endpoint = cfg.Rank.Endpoint
 		}
 	}
+	if o.Endpoint == "" {
+		o.Endpoint = "http://127.0.0.1:11434"
+	}
+	if provider, cfModel, cfAccount, cfToken := resolveAI(cfg); provider == "cloudflare" {
+		o.Provider, o.Model, o.CFAccount, o.CFToken = "cloudflare", cfModel, cfAccount, cfToken
+	}
 	if *model != "" {
 		o.Model = *model
 	}
 	if *max > 0 {
 		o.MaxPerRun = *max
-	}
-	if o.Endpoint == "" {
-		o.Endpoint = "http://127.0.0.1:11434"
 	}
 	sum, err := why.Run(context.Background(), o)
 	if err != nil {

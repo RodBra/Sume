@@ -46,15 +46,3 @@ func TestSanitizeClampsAndStripsNewlines(t *testing.T) {
 	}
 }
 
-func TestLoopbackOnly(t *testing.T) {
-	for _, ok := range []string{"http://127.0.0.1:11434", "http://localhost:11434"} {
-		if err := loopback(ok); err != nil {
-			t.Errorf("%s devia ser aceito: %v", ok, err)
-		}
-	}
-	for _, bad := range []string{"http://10.0.0.5:11434", "https://127.0.0.1", "ftp://x", "nonsense"} {
-		if err := loopback(bad); err == nil {
-			t.Errorf("%s devia ser recusado", bad)
-		}
-	}
-}

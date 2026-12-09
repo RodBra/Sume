@@ -62,6 +62,11 @@ jobs:
       # o passo seguinte commita.
       - name: Coletar (newsletter + grupos de ameaça + histórico)
         if: github.event_name != 'push'
+        # rank/why usam a Cloudflare Workers AI na nuvem (não há GPU/Ollama aqui). Os segredos ativam o provedor;
+        # ausentes, o sume cai no Ollama local → como não existe aqui, a etapa se pula e o cache carrega adiante (como antes).
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
         run: ./bin/sume run
 
       - name: Commitar dados
