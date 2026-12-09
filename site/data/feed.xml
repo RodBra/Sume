@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:55:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:00:35 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI agent governance has an off switch problem</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/</guid>
+      <pubDate>Wed, 09 Dec 2026 05:00:35 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Ask a security leader whether they could pull the plug on a misbehaving AI agent, and you’ll probably hear yes. Ask them to walk you through it, and that one plug turns into several, spread across different systems, and some might not come out at all. Survey platform Gather put that question to 214 leaders in November, and two out of three couldn’t cut an agent off in a single move. That gets more uncomfortable … Mor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI may have become dangerously radioactive, Microsoft president warns</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457</link>
@@ -22,7 +32,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</guid>
       <pubDate>Tue, 08 Dec 2026 22:56:57 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+      <description>&lt;p&gt;Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>SQLite MCP Server: SQL injection (CVE-2026-77631)</title>
@@ -468,16 +478,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves two questions open: whether non-developers running coding agents are riskier, and whether giving agents written values changes what they do. One developer asked a cod…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens</title>
-      <link>https://arxiv.org/abs/2612.12539v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.12539v1</guid>
-      <pubDate>Tue, 08 Dec 2026 06:15:14 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM07 Misinformation</category>
-      <description>&lt;p&gt;[Hemanth HM] Production data extraction and workflow routing pipelines rely on autoregressive LLMs constrained to emit JSON token by token, causing four structural failure modes: per-token latency and output-token billing on multi-field documents, forged values under indirect prompt injection, uncalibrated hallucinations instead of abstention on missing fields, and option-order bias across candidate labels. We presen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM07 Misinformation&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
