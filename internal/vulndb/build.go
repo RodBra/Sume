@@ -38,6 +38,10 @@ var (
 	reNoScore  = regexp.MustCompile(`(?i)^ainda sem nota[^.]*\.\s*`)
 	reDescWord = regexp.MustCompile(`(?i)^description[:\s]+`)
 	reVerToken = regexp.MustCompile(`\d`)
+	// prefixo de thread de lista de discussão (oss-security/Full Disclosure): "Re:", "Fwd:",
+	// "Re: Re:" etc. São respostas, não o aviso primário — tiramos o prefixo p/ o título ficar
+	// limpo e o item deduplicar com o original (mantendo o CVE que a thread carrega).
+	reMailPrefix = regexp.MustCompile(`(?i)^\s*(?:(?:re|fwd|fw)\s*:\s*)+`)
 )
 
 // sevRank ordena por gravidade (maior primeiro).
@@ -189,6 +193,7 @@ func parseVuln(it Item) (Vuln, bool) {
 		return Vuln{}, false
 	}
 	title := reDescWord.ReplaceAllString(strings.TrimSpace(it.Title), "")
+	title = strings.TrimSpace(reMailPrefix.ReplaceAllString(title, ""))
 	v := Vuln{Title: title, Link: it.Link, Date: it.Date, Source: shortSource(it.Source)}
 	if m := reCVE.FindString(it.Title); m != "" {
 		v.CVE = m
