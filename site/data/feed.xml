@@ -5,9 +5,37 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:05:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:04:16 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework</title>
+      <link>https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</guid>
+      <pubDate>Wed, 09 Dec 2026 12:04:16 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Infra: RCE</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild. Key Takeaways CVE-2026-142748, dubbed NemesIIS, is a critical unauthenticated remote code execution vulnerability in ASP.NET on Mi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Transmit Security brings real-time AI agent authorization to existing CIAM stacks</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:55:32 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Transmit Security has announced Agent Identity Firewall, the second module of its Agentic Trust solution. Deployed inline via leading CDNs like Cloudflare, Akamai and Fastly, it adds continuous runtime authorization to any CIAM stack without platform migrations or code changes. Sitting in front of existing applications, it detects even undeclared AI agents and enforces granular, per-interaction policies – granting tr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Top 5 Predictions for AI Penetration Testing in 2027</title>
+      <link>https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:30:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Anthropic tests giving Claude agents their own credentials</title>
       <link>https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/</link>
@@ -443,35 +471,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;[Clara Maathuis, Kasper Cools, Danial Hawari] As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces an Agentic AI Red Teaming Framework for the military domain that is designed to capture the security and safety robu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A patching playbook built from 500+ merged fixes</title>
-      <link>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation. We created the playbook using lessons we’ve learned from our work on Patch the Planet, which has produced over 500 merged fixes for critical open-source software…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>P0 Security lets teams test AI agent access policies before enforcement</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/</guid>
-      <pubDate>Tue, 08 Dec 2026 11:46:16 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;P0 Security has added self-learning capabilities to its Runtime Access platform for AI agents. Available now, the capabilities help enterprises continuously refine access policies based on what agents do and the context in which they act. Recent AI agent failures, including the deletion of production data and infrastructure, have exposed two dangerous gaps: agents often have far more access than their tasks require,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>5 AI Attacks of 2026: What to Test on Your Website Now</title>
-      <link>https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</guid>
-      <pubDate>Tue, 08 Dec 2026 11:39:46 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

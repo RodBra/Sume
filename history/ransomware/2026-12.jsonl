@@ -621,3 +621,15 @@
 {"id":"d2b0a625e4b4b2b9","discovered":"2026-12-09T09:15:08Z","group":"aurora","victim":null,"sector":"Construção","country":"Reino Unido","first_seen":"2026-12-09"}
 {"id":"561b30400572bb0b","discovered":"2026-12-09T10:15:53Z","group":"rhysida","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
 {"id":"62f53554d31746e4","discovered":"2026-12-09T11:15:57Z","group":"qilin","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-09"}
+{"id":"8670340ef38e242c","discovered":"2026-12-09T12:16:11Z","group":"qilin","victim":null,"sector":"Varejo/Consumo","country":"Tailândia","first_seen":"2026-12-09"}
+{"id":"f6a9345571b0e2b0","discovered":"2026-12-09T12:16:10Z","group":"qilin","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-09"}
+{"id":"1423df2e39f49d38","discovered":"2026-12-09T12:16:09Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-09"}
+{"id":"ae3cebfe482db604","discovered":"2026-12-09T12:16:08Z","group":"pear","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-09"}
+{"id":"1443635f1855cd51","discovered":"2026-12-09T12:16:07Z","group":"pear","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-09"}
+{"id":"5d801d8a44e8857c","discovered":"2026-12-09T12:15:38Z","group":"booba team","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-09"}
+{"id":"ea19e927a3320804","discovered":"2026-12-09T12:15:37Z","group":"booba team","victim":null,"sector":"Terceiro setor","country":"EUA","first_seen":"2026-12-09"}
+{"id":"fa1c711628118f52","discovered":"2026-12-09T12:15:36Z","group":"booba team","victim":null,"sector":"Governo","country":"Alemanha","first_seen":"2026-12-09"}
+{"id":"f489e80b832d169c","discovered":"2026-12-09T12:15:35Z","group":"booba team","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-09"}
+{"id":"a26e817fd12dde7f","discovered":"2026-12-09T12:15:34Z","group":"booba team","victim":null,"sector":"Educação","country":"Holanda","first_seen":"2026-12-09"}
+{"id":"29faee9f2f41fe6f","discovered":"2026-12-09T12:15:33Z","group":"booba team","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-09"}
+{"id":"bdf7723bff02f2b5","discovered":"2026-12-09T12:15:32Z","group":"aurora","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-09"}
