@@ -5,9 +5,25 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:00:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:00:50 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>RawTrail: Open-source tool records what Claude Code does on a Mac</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:00:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;RawTrail, an open-source macOS tool, records what an AI coding agent sets in motion on a Mac: processes, file changes and network connections. It ties that activity to the Claude Code session that caused it and raises an alert when something in the session opens an SSH key or cloud credentials with a program other than that file’s own tool. In protect mode, it refuses the read. Claude Code keeps a log of the tool … M…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:30:47 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Your organization has rolled out AI coding agents. They act as your employees, with the same permissions, and faster than anyone can review. A security lead who could once take apart any incident by hand now faces a growing backlog and sees a different agent configuration on every laptop. The Adversa AI AIDR platform watches agents such as Claude Code, Copilot, Cursor, and Codex, and the MCP servers and other tools t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Three questions your board will ask about AI agents in 2027 Standfirst</title>
       <link>https://www.helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness/</link>
@@ -457,26 +473,6 @@
       <category>Pesquisa</category>
       <category>Blue team</category>
       <description>&lt;p&gt;[Baicheng Chen, Anirudh Satheesh, Lingzhi Yuan et al.] Latent communication lets language-model agents exchange continuous representations directly, but removes the textual handoffs inspected by conventional text-based monitors. We introduce LatentShield, which combines a two-scale communication architecture with safety monitoring at decision boundaries. Rather than propagate latent states through an entire agent gra…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</guid>
-      <pubDate>Tue, 08 Dec 2026 07:36:09 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;#34;AI-driven cybersecurity event.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança), The Hacker News, Help Net Security&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI vulnerability discovery runs inside the Windows build pipeline</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/</guid>
-      <pubDate>Tue, 08 Dec 2026 07:30:59 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: RCE</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution. A use-after-free happens when code keeps using memory after…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
