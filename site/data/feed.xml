@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:43:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:46:05 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Bedrock Data’s Metadata Lake ranks services for post-quantum migration by data exposure</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:46:05 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Bedrock Data has announced post-quantum readiness support in ArgusAI, its AI security and governance product. ArgusAI gives security teams two capabilities for the post-quantum transition. Agent DLP, ArgusAI’s runtime data loss prevention for AI agents, stops AI agents from adding services that rely on classical-only cryptography, the encryption that quantum computing and recent AI discoveries put at risk. The Bedroc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Zenity runs AI agent skills in a sandbox to catch malicious behavior</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:38:06 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Zenity has expanded AI agent supply chain security capabilities with the addition of Detonation Chamber to its platform and enhancements to its Software Package Protection. These advancements help enterprises assess the security risks of AI agent skills before use and prevent the installation of malicious and vulnerable software packages. AI agents are changing the nature of software supply chain risk. In traditional…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Purple team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight</title>
       <link>https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/</link>
@@ -128,6 +148,15 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Ask a security leader whether they could pull the plug on a misbehaving AI agent, and you’ll probably hear yes. Ask them to walk you through it, and that one plug turns into several, spread across different systems, and some might not come out at all. Survey platform Gather put that question to 214 leaders in November, and two out of three couldn’t cut an agent off in a single move. That gets more uncomfortable … Mor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Snyk builds a 180-run security benchmark with Cursor</title>
+      <link>https://snyk.io/blog/180-run-security-benchmark-cursor/</link>
+      <guid isPermaLink="true">https://snyk.io/blog/180-run-security-benchmark-cursor/</guid>
+      <pubDate>Wed, 09 Dec 2026 04:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Purple team</category>
+      <description>&lt;p&gt;Snyk used Cursor to build VulnBench 2.0, a public security benchmark covering 108 attacker-reachable vulnerabilities across 20 applications. The team completed 180 runs across nine configurations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Snyk&lt;/b&gt; · Fontes primárias · Purple team&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI may have become dangerously radioactive, Microsoft president warns</title>
@@ -445,35 +474,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-269. Privilege escalation in the Machine Learning: General component. This vulnerability was fixed in Firefox ESR 153.9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Information disclosure in the Machine Learning: Frontend component (CVE-2026-147101)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147101</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147101</guid>
-      <pubDate>Tue, 08 Dec 2026 14:19:07 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. Information disclosure in the Machine Learning: Frontend component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Privilege escalation due to use-after-free in the Machine Learning: On Device component (CVE-2026-147095)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147095</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147095</guid>
-      <pubDate>Tue, 08 Dec 2026 14:19:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. Privilege escalation due to use-after-free in the Machine Learning: On Device component. This vulnerability was fixed in Firefox 162.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats</title>
-      <link>https://arxiv.org/abs/2612.13226v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13226v1</guid>
-      <pubDate>Tue, 08 Dec 2026 14:07:50 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM07 Misinformation</category>
-      <description>&lt;p&gt;[Sai Yashwant, Siddhartha Jain, Shreyash Gupta et al.] Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an untrusted-document boundary: an uploaded resume can contain instructions directed at an LLM, machine-readable tex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM02 Sensitive Info Disclosure · LLM07 Misinformation&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
