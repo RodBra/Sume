@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:00:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:30:53 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Microsoft’s AI safety framework treats AI agents as insider risks</title>
+      <link>https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:53 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Microsoft wants AI agents to carry their own identities and accountable owners. It also wants high-consequence systems to have a kill switch the AI can’t turn off. The company’s December framework, “AI Safety Can’t Wait,” pairs those controls with a call for mandatory government testing of the most advanced models before release. Once another company deploys a model, that company would generally have to report a crit…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>RawTrail: Open-source tool records what Claude Code does on a Mac</title>
       <link>https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/</link>
@@ -464,15 +473,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-1262. Missing authorization in ChatController.CreateChat and SearchController in CervantesSec Cervantes version v1.3-beta could allow an authenticated non-member user to read other projects&amp;#39; client PII, finding PoCs and vault entry names, and leak them to the configured LLM provider, via a Project-type AI chat with an arbitrary ProjectId or the search function.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring</title>
-      <link>https://arxiv.org/abs/2612.12681v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.12681v1</guid>
-      <pubDate>Tue, 08 Dec 2026 07:59:05 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;[Baicheng Chen, Anirudh Satheesh, Lingzhi Yuan et al.] Latent communication lets language-model agents exchange continuous representations directly, but removes the textual handoffs inspected by conventional text-based monitors. We introduce LatentShield, which combines a two-scale communication architecture with safety monitoring at decision boundaries. Rather than propagate latent states through an entire agent gra…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
