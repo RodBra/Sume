@@ -127,18 +127,24 @@ main { padding-bottom: 40px; min-height: 70vh; }
   --c-research: #2952b8;
   --c-community: #8a6400;
   --c-advisory: #b4530a;
+  /* variante acessível p/ TEXTO pequeno em fundo claro (o --c-advisory #b4530a dá ~4.3 < AA 4.5
+     quando é texto miúdo; como chapéu/filete ele é texto grande e passa). No escuro = o próprio
+     --c-advisory, que já passa. Usado só onde o laranja é texto pequeno (ex.: aba Vulnerabilidades). */
+  --c-advisory-ink: #9c4708;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --c-research: #86a8ff;
     --c-community: #ffce3a;
     --c-advisory: #ffa45c;
+    --c-advisory-ink: #ffa45c;
   }
 }
 :root[data-theme="dark"] {
   --c-research: #86a8ff;
   --c-community: #ffce3a;
   --c-advisory: #ffa45c;
+  --c-advisory-ink: #ffa45c;
 }
 
 .g-kev { --gc: var(--critical); }
