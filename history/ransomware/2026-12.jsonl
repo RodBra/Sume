@@ -694,3 +694,4 @@
 {"id":"158af976d10a0901","discovered":"2026-12-09T20:15:41Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
 {"id":"c359f0f5581e7c51","discovered":"2026-12-09T20:24:21Z","group":"the gentlemen","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-09"}
 {"id":"9700f3af90ea2257","discovered":"2026-12-09T20:49:05Z","group":"the gentlemen","victim":null,"sector":null,"country":"Canadá","first_seen":"2026-12-09"}
+{"id":"64d8f6af9fc2961b","discovered":"2026-12-09T19:36:00Z","group":"emperador","victim":null,"sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-09"}
