@@ -56,8 +56,9 @@ type Summary struct {
 	Skipped  string // motivo, se a etapa foi pulada
 	Scored   int
 	Failed   int
-	Pending  int // ficaram para a próxima execução (teto/tempo)
-	Total    int // notas publicadas no rank.js
+	FirstErr string // motivo da 1ª falha (diagnóstico: truncamento/HTTP/formato)
+	Pending  int    // ficaram para a próxima execução (teto/tempo)
+	Total    int    // notas publicadas no rank.js
 	Elapsed  time.Duration
 	Examples []string
 }
@@ -161,7 +162,9 @@ func Prompt(it news.Item) string {
 func classify(ctx context.Context, c llm.Client, it news.Item) (Features, error) {
 	content, err := c.Chat(ctx, llm.Opts{
 		System: system, User: Prompt(it),
-		Temperature: 0, MaxTokens: 96, NumCtx: 2048, Schema: schema,
+		// 256: o objeto de 6 booleanos é minúsculo, mas em JSON mode alguns modelos (ex.: Llama 70B na
+		// Workers AI) emitem JSON indentado — 96 truncava e o parse falhava. Tokens de saída são poucos de todo jeito.
+		Temperature: 0, MaxTokens: 256, NumCtx: 2048, Schema: schema,
 	})
 	if err != nil {
 		return Features{}, err
@@ -255,6 +258,9 @@ func Run(ctx context.Context, o Options) (*Summary, error) {
 			f, err := classify(ctx, c, it)
 			if err != nil {
 				sum.Failed++
+				if sum.FirstErr == "" {
+					sum.FirstErr = err.Error()
+				}
 				var ne net.Error
 				if errors.As(err, &ne) && ne.Timeout() { // GPU disputada ou modelo travado: não gasta o resto da hora
 					sum.Pending = len(todo) - i

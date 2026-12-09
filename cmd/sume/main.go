@@ -451,6 +451,9 @@ func cmdRank(args []string) error {
 	}
 	fmt.Printf("Destaque por IA (%s): %d avaliada(s), %d falha(s), %d pendente(s), %d nota(s) no site · %.1fs\n",
 		o.Model, sum.Scored, sum.Failed, sum.Pending, sum.Total, sum.Elapsed.Seconds())
+	if sum.FirstErr != "" {
+		fmt.Printf("  1ª falha: %s\n", sum.FirstErr)
+	}
 	for _, e := range sum.Examples {
 		fmt.Println("  " + e)
 	}
