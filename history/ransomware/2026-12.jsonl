@@ -618,3 +618,4 @@
 {"id":"bce6d55b1ef9aabe","discovered":"2026-12-09T05:14:58Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
 {"id":"356888c932eaa947","discovered":"2026-12-09T05:14:57Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
 {"id":"dceb6d0ccf01a2c5","discovered":"2026-12-09T08:15:01Z","group":"inc ransom","victim":null,"sector":null,"country":null,"first_seen":"2026-12-09"}
+{"id":"d2b0a625e4b4b2b9","discovered":"2026-12-09T09:15:08Z","group":"aurora","victim":null,"sector":"Construção","country":"Reino Unido","first_seen":"2026-12-09"}
