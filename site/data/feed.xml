@@ -344,6 +344,17 @@
       <description>&lt;p&gt;Ainda sem nota CVSS. Privilege escalation due to use-after-free in the Machine Learning: On Device component. This vulnerability was fixed in Firefox 162.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats</title>
+      <link>https://arxiv.org/abs/2612.13226v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13226v1</guid>
+      <pubDate>Tue, 08 Dec 2026 14:07:50 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM07 Misinformation</category>
+      <description>&lt;p&gt;[Sai Yashwant, Siddhartha Jain, Shreyash Gupta et al.] Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an untrusted-document boundary: an uploaded resume can contain instructions directed at an LLM, machine-readable tex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM02 Sensitive Info Disclosure · LLM07 Misinformation&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Legion Security extends AI automation from alert triage to exposure management</title>
       <link>https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/</guid>
@@ -360,6 +371,16 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;DataVisor has announced the launch of Agentic Detection, a new capability that shows when an AI agent is acting in a digital session and which agent it is. The signals feed DataVisor’s real-time decisioning, where each financial institution sets its own policies and chooses the action to take before the event completes. AI assistants are becoming an everyday way for consumers to research, compare and act. A McKinsey…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Agentic AI Red Teaming Framework in the Military Domain</title>
+      <link>https://arxiv.org/abs/2612.13035v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13035v1</guid>
+      <pubDate>Tue, 08 Dec 2026 12:05:44 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Clara Maathuis, Kasper Cools, Danial Hawari] As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces an Agentic AI Red Teaming Framework for the military domain that is designed to capture the security and safety robu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>A patching playbook built from 500+ merged fixes</title>
@@ -457,24 +478,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>LLM07 Misinformation</category>
       <description>&lt;p&gt;[Hemanth HM] Production data extraction and workflow routing pipelines rely on autoregressive LLMs constrained to emit JSON token by token, causing four structural failure modes: per-token latency and output-token billing on multi-field documents, forged values under indirect prompt injection, uncalibrated hallucinations instead of abstention on missing fields, and option-order bias across candidate labels. We presen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM07 Misinformation&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI agents escape significantly less once you close the door</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:35 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years. It lets a local user become root, and in one virtualization setup it lets a guest VM write into the host’s QEMU process: a sandbox escape in the most literal sense…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents</title>
-      <link>https://arxiv.org/abs/2612.12523v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.12523v1</guid>
-      <pubDate>Tue, 08 Dec 2026 05:58:02 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Hemanth HM] Attaching large Model Context Protocol (MCP) or SDK tool catalogs (60-443+ schemas) directly to LLM agents inflates prompt length by up to 124k tokens per request, collapses tool selection accuracy on compact local models, and can break provider prefix caching when mutated per turn. We present Tool-Prune (v0.4.0), an open-source JavaScript and Python library for calibrated tool selection and schema pruni…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
