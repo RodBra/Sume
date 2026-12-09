@@ -47,10 +47,10 @@ type Options struct {
 // promptVersion muda quando o system prompt muda, para forçar a regeneração do cache.
 const promptVersion = "pt2"
 
-// whyGroups: só cadernos estruturados (CVE/aviso). O modelo 4b traduz CVE com fidelidade, mas erra em prosa
-// (notícia/opinião/paper) de forma visível — e numa plataforma de credibilidade PT-BR torto é pior que nada.
-// Logo, a frase "por que importa" só é gerada e publicada para estes cadernos; os demais ficam só com o resumo.
-var whyGroups = map[string]bool{"kev": true, "advisory": true}
+// whyGroups: cadernos onde a frase "por que importa" é gerada. Antes só CVE/aviso, porque o 4b LOCAL errava
+// em prosa (notícia/opinião/paper); com o 70B da Cloudflare (Workers AI) a prosa PT-BR ficou confiável, então
+// cobre todos os cadernos (decisão do Rodrigo, 09/12/2026). O prompt já trata lançamento/opinião/roundup.
+var whyGroups = map[string]bool{"kev": true, "advisory": true, "research": true, "primary": true, "aggregator": true}
 
 // Entry é a frase guardada de uma notícia.
 type Entry struct {
