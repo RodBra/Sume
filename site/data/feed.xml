@@ -5,9 +5,56 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:52:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:18:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI (CVE-2026-95855)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95855</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-95855</guid>
+      <pubDate>Wed, 09 Dec 2026 22:18:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.0) · CWE-346, CWE-918. CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI (CVE-2026-95856)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95856</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-95856</guid>
+      <pubDate>Wed, 09 Dec 2026 22:18:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.5) · CWE-78. CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.16.1, the run_evaluation_tests tool accepts promptFiles[].fileName as an unconstrained string and interpolates it without quoting into shell commands in a generated CircleCI pipeline configuration. In documented shared-token remote deployments, affected versions require no authentication wh…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI (CVE-2026-95854)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95854</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-95854</guid>
+      <pubDate>Wed, 09 Dec 2026 22:17:59 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.4) · CWE-269, CWE-693. CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.18.0, the run_pipeline, rerun_workflow, and run_rollback_pipeline tools omit the destructiveHint annotation, so MCP hosts that rely on tool annotations may invoke pipeline reruns or rollbacks without destructive-action confirmation or elevated-risk handling. This issue is fixed in v…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability (CVE-2026-133995)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133995</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133995</guid>
+      <pubDate>Wed, 09 Dec 2026 22:17:45 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.8) · CWE-94. LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio. Authentication is not required to exploit this vulnerability. The specific flaw exists within the processing of MCP tool schemas. The issue results from the lack of proper validation of a user-…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GitLab has remediated an issue in GitLab EE affecting all versions from 19.5 before 19.5.10, and 19.6 before 19.6.3… (CVE-2026-135063)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135063</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135063</guid>
+      <pubDate>Wed, 09 Dec 2026 22:17:45 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-472. GitLab has remediated an issue in GitLab EE affecting all versions from 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to use AI models in GitLab Duo Agent Platform sessions that were not made available to them due to improper input validation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure</title>
       <link>https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704</link>
@@ -441,52 +488,6 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Claude Tag and private beta for Claude Managed Agents. Source: Anthropic How agents get access When agents share an API key or service account, services can have trouble determining which agent made a request. A shared cred…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NIST updates privacy guidance on how AI can infer sensitive details you never shared</title>
-      <link>https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/</guid>
-      <pubDate>Wed, 09 Dec 2026 09:36:58 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;The U.S. National Institute of Standards and Technology (NIST) has released version 1.1 of its Privacy Framework, adding guidance on how AI systems can expose sensitive information or carry bias into decisions that affect people. The update makes the voluntary framework easier to use alongside NIST’s Cybersecurity Framework 2.0. The framework gives organizations a way to examine what happens to data from the moment t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Microsoft’s AI safety framework treats AI agents as insider risks</title>
-      <link>https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/</guid>
-      <pubDate>Wed, 09 Dec 2026 07:30:53 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Microsoft wants AI agents to carry their own identities and accountable owners. It also wants high-consequence systems to have a kill switch the AI can’t turn off. The company’s December framework, “AI Safety Can’t Wait,” pairs those controls with a call for mandatory government testing of the most advanced models before release. Once another company deploys a model, that company would generally have to report a crit…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bytebase DBHub: read-only mode bypass (CVE-2026-147691)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147691</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147691</guid>
-      <pubDate>Wed, 09 Dec 2026 07:22:45 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-184. Bytebase DBHub 0.22.6 through 2.1.0 contains a read-only mode bypass vulnerability in checkReadOnly() that allows MCP clients to run SQLite PRAGMA setters using quoted, bracketed, or backticked pragma names. Attackers limited to a read-only execute_sql tool can issue statements like PRAGMA &amp;#34;journal_mode&amp;#34;(WAL) to persistently switch the database to WAL mode, affecting all other c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LiteLLM after 1.83.14 and before 1.84.4, 1.85.0 before 1.85.3, and 1.86.0 before 1.86.3 stores full virtual keys in… (CVE-2026-147682)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147682</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147682</guid>
-      <pubDate>Wed, 09 Dec 2026 07:22:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-532. LiteLLM after 1.83.14 and before 1.84.4, 1.85.0 before 1.85.3, and 1.86.0 before 1.86.3 stores full virtual keys in LiteLLM_SpendLogs, LiteLLM_ErrorLogs, and failure callbacks when a request fails authorization checks, because key hashing skipped values carrying the &amp;#34;Bearer &amp;#34; prefix. Attackers who can read these logs, the database, backups, or connected observability backends ca…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BerriAI LiteLLM: information exposure (CVE-2026-147683)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147683</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147683</guid>
-      <pubDate>Wed, 09 Dec 2026 07:22:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-200. BerriAI LiteLLM from 1.81.9 before 1.89.0 contains an information disclosure vulnerability that allows unauthenticated attackers to enumerate registered MCP servers via the /public/mcp_hub endpoint. Attackers can retrieve server names, aliases, IDs, transports, auth types, spec paths and internal target URLs to map internal infrastructure and target other MCP endpoints.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
