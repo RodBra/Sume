@@ -783,3 +783,5 @@
 {"id":"303dec28f97a46ba","discovered":"2026-12-10T15:01:28Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-10"}
 {"id":"f49bfcc1dfe9a6af","discovered":"2026-12-10T15:01:27Z","group":"metaencryptor","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-10"}
 {"id":"567c84bc14eb5926","discovered":"2026-12-10T15:01:26Z","group":"metaencryptor","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-10"}
+{"id":"1247ebc8d1a0f1c0","discovered":"2026-12-10T16:15:23Z","group":"everest","victim":null,"sector":null,"country":"Quênia","first_seen":"2026-12-10"}
+{"id":"60ebd98717face6b","discovered":"2026-12-10T16:15:21Z","group":"eclipse","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-10"}
