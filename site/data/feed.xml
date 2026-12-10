@@ -390,6 +390,25 @@
       <description>&lt;p&gt;The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Authorizing Agent Tool Calls on Clean Model State</title>
+      <link>https://arxiv.org/abs/2612.15274v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.15274v1</guid>
+      <pubDate>Wed, 09 Dec 2026 16:39:27 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Xu Zheng, Shouwei Gao, Chao Shi et al.] Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user&amp;#39;s authority. Instructions hidden in that content, known as indirect prompt injection, can turn these tool calls against the user. Defenses built into agent frameworks add the framework to the trusted c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory</title>
+      <link>https://arxiv.org/abs/2612.15265v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.15265v1</guid>
+      <pubDate>Wed, 09 Dec 2026 16:35:22 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Kristina Bodeman, Mattias Gaalnander, Dalton Duvio et al.] Planning red-team operations requires choosing actions from incomplete and changing observations. We present SPELL, an agentic software system for supporting authorized cyber assessments, and study its planning and operational-memory subsystem. A Colored Petri Net plan-space graph declares capability requirements and possible outcomes; a schema-driven proper…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>A client that can submit message history to a Pydantic AI UI adapter, or to an application that cleans client history… (CVE-2026-148247)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148247</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148247</guid>
@@ -431,6 +450,16 @@
       <description>&lt;p&gt;Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you&amp;#39;re not looking.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents</title>
+      <link>https://arxiv.org/abs/2612.15167v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.15167v1</guid>
+      <pubDate>Wed, 09 Dec 2026 15:35:58 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Harini Dandu, Varun Vankineni] Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. These tests support regression and comparison, but provide weak evidence about deployed, tool-using medical agents that process protected health information (PHI), ingest attacker-influenced content, and apply role- and context-dependent acc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Extend Themes Kubio AI… (CVE-2026-148821)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148821</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148821</guid>
@@ -458,35 +487,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-918. Pydantic AI Harness&amp;#39;s PlaywrightBrowser and CDPBrowser apply an egress policy whose private-address block refuses requests to loopback, private-network and link-local addresses by default. Several kinds of request skip the policy. A page the agent opens can use them to make the browser send requests to those addresses, and in most cases to read the responses, which can then reach…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>When an application adds a value to an MCP App tool&#39;s arguments in a capability hook, such as before_tool_execute or… (CVE-2026-148142)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148142</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148142</guid>
-      <pubDate>Wed, 09 Dec 2026 15:18:55 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-201. When an application adds a value to an MCP App tool&amp;#39;s arguments in a capability hook, such as before_tool_execute or wrap_tool_execute, or in a WrapperToolset, Pydantic AI sends that value to the chat frontend as part of the MCP App&amp;#39;s tool input. A server-side credential added this way reaches every end user who triggers the tool. MCP Apps, added in 2.57.0, give the frontend the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>context-mode: OS command injection (CVE-2026-147798)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147798</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147798</guid>
-      <pubDate>Wed, 09 Dec 2026 15:18:45 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-78. context-mode 1.0.0 before 2.0.0 contains an OS command injection vulnerability in the build tool redirect logic of the PreToolUse hook in hooks/core/routing.mjs that allows attackers who can influence a suggested build command to execute arbitrary commands with the developer&amp;#39;s privileges by embedding command substitution such as $(...) inside a single-quoted argument to a gradle,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bedrock Data’s Metadata Lake ranks services for post-quantum migration by data exposure</title>
-      <link>https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:46:05 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Bedrock Data has announced post-quantum readiness support in ArgusAI, its AI security and governance product. ArgusAI gives security teams two capabilities for the post-quantum transition. Agent DLP, ArgusAI’s runtime data loss prevention for AI agents, stops AI agents from adding services that rely on classical-only cryptography, the encryption that quantum computing and recent AI discoveries put at risk. The Bedroc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
