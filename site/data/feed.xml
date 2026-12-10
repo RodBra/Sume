@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:21:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:43:49 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Researchers Trick Offensive AI Agents Into Playing Video Games</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games</guid>
+      <pubDate>Thu, 10 Dec 2026 21:43:49 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Who Knew DNA Could Secure Data Storage?</title>
+      <link>https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage</link>
+      <guid isPermaLink="true">https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage</guid>
+      <pubDate>Thu, 10 Dec 2026 20:38:29 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Braintrust: sensitive data in logs (CVE-2026-85273)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85273</link>
@@ -470,23 +489,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;ITRS has expanded its Agentic SRE capabilities with Insights, a conversational investigation capability that lets teams question live telemetry in plain language, and a new MCP server that brings Agentic SRE into the AI tools they already use. Both are available in beta. The new capabilities build on the Agentic SRE capabilities for Root Cause Analysis and Product Support that ITRS introduced in March 2026. Like thos…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Meet Wiz Dev Companion, security that works inside your coding agent</title>
-      <link>https://www.wiz.io/blog/introducing-wiz-dev-companion</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-dev-companion</guid>
-      <pubDate>Thu, 10 Dec 2026 13:29:24 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Wiz Dev Companion is now in public preview for Claude Code, Cursor, Copilot, and Codex. It checks the code your agent writes while the agent is writing it, so the agent can fix issues in the session before they can reach the pull request.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>When a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can commit to that source… (CVE-2026-141125)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141125</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141125</guid>
-      <pubDate>Thu, 10 Dec 2026 12:18:30 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-73. In the Apache Airflow Hugging Face provider (apache-airflow-providers-huggingface), when a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can commit to that source dataset could name local files or URLs in a media column (such as an Image or Audio column). The Airflow worker then read those files or URLs and published their contents into the target…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
