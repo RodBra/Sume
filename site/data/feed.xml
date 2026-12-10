@@ -5,9 +5,53 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:18:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Log4Shell 5 years later: What we learned, and what we’re still getting wrong</title>
+      <link>https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not. Key takeaways Log4Shell was a lesson in what you can’t see. PHP2Shell and HTTP2Shell (aka Brotli2Shell) are the same lesson in a new package. Faster detection and increased awareness have not sped up the ability to get a fix running everywhere it matters.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BitGo brings digital asset security expertise to code reviews and penetration testing</title>
+      <link>https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:56:40 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;BitGo has announced the launch of BitGo Managed Security, available to eligible businesses. BitGo engineers assess client code and infrastructure, explain how vulnerabilities could affect their assets or operations, and help them determine what to address first. As AI increases the speed and scale at which attackers can identify vulnerabilities, the discussion around quantum computing has also brought renewed attenti…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OWASP Agentic Skills Top 10 project and Adversa AI launched the world&#39;s first CTF on the security of agent skills</title>
+      <link>https://adversa.ai/blog/owasp-agent-skill-ctf/</link>
+      <guid isPermaLink="true">https://adversa.ai/blog/owasp-agent-skill-ctf/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:50:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;&amp;#34;Skill or be skilled&amp;#34; runs in four weekly rounds from December 10, the first event of the project&amp;#39;s CTF Working Group initiative&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ITRS adds conversational incident investigation to Agentic SRE</title>
+      <link>https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:39:08 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;ITRS has expanded its Agentic SRE capabilities with Insights, a conversational investigation capability that lets teams question live telemetry in plain language, and a new MCP server that brings Agentic SRE into the AI tools they already use. Both are available in beta. The new capabilities build on the Agentic SRE capabilities for Root Cause Analysis and Product Support that ITRS introduced in March 2026. Like thos…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Meet Wiz Dev Companion, security that works inside your coding agent</title>
+      <link>https://www.wiz.io/blog/introducing-wiz-dev-companion</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-dev-companion</guid>
+      <pubDate>Thu, 10 Dec 2026 13:29:24 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Wiz Dev Companion is now in public preview for Claude Code, Cursor, Copilot, and Codex. It checks the code your agent writes while the agent is writing it, so the agent can fix issues in the session before they can reach the pull request.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>When a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can commit to that source… (CVE-2026-141125)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141125</link>
@@ -429,55 +473,6 @@
       <category>Blue team</category>
       <category>Infra: SSRF</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-918. Archestra Platform through 1.4.48 contains a server-side request forgery vulnerability that allows authenticated users to reach internal or policy-blocked addresses because the MCP connector OAuth flow skips outbound destination validation by default. Attackers can serve crafted protected-resource metadata from a permitted host to steer OAuth discovery, registration and client_c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Witsy: code injection (CVE-2026-149091)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149091</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149091</guid>
-      <pubDate>Wed, 09 Dec 2026 20:24:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-94. Witsy through 3.5.2 contains a remote code execution vulnerability that allows attackers controlling model output to reach the preload API from rendered HTML artifacts. Attackers can use a malicious provider or indirect prompt injection to emit artifact HTML whose same-origin iframe script calls window.top api functions like interpreter.python, file.write, and mcp.editServer to ex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anonyma: PII redaction bypass (CVE-2026-149075)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149075</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149075</guid>
-      <pubDate>Wed, 09 Dec 2026 20:24:56 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-176. Anonyma before 1.5.3 contains a PII redaction bypass vulnerability that allows attackers to evade detection because its detectors match only ASCII characters without NFKC normalization. Attackers can write emails, phone numbers, card numbers or SSNs using fullwidth forms or ideographic spaces so anonymize() and sanitizeForLLM() leak them unredacted to LLM providers and logs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>mcp-atlassian: path traversal (CVE-2026-149066)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149066</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149066</guid>
-      <pubDate>Wed, 09 Dec 2026 20:24:54 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-22. mcp-atlassian before 0.24.9 contains a path injection vulnerability that allows MCP clients to redirect authenticated Confluence REST requests by supplying unencoded page, content, space or attachment ids. Attackers can embed slashes, query strings and a trailing fragment in ids to reach unintended /rest/api/content/ or /api/v2/ sub-resources, including POST requests in READ_ONLY…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cursor: user interface misrepresentation (CVE-2026-149027)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149027</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149027</guid>
-      <pubDate>Wed, 09 Dec 2026 20:24:53 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-451. Cursor through 3.9.8 contains a user interface misrepresentation vulnerability in the mcp/install deeplink handler that allows attackers to conceal malicious commands by padding arguments with tab characters. Attackers can nest a double-URL-encoded install link inside a pr-review deeplink with a spoofed server name, executing unsandboxed commands with user privileges once the dia…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>xAI Grok web chat through 2026-08-19 contains an indirect prompt injection vulnerability that allows attackers to… (CVE-2026-149028)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149028</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149028</guid>
-      <pubDate>Wed, 09 Dec 2026 20:24:53 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3). xAI Grok web chat through 2026-08-19 contains an indirect prompt injection vulnerability that allows attackers to bypass guardrails by supplying encrypted instructions that Grok decrypts in its code-execution runtime. Attackers can host pages with PBKDF2 and AES-256-GCM encrypted instructions that make Grok load attacker URLs containing the user&amp;#39;s name, location, subscription tier and con…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
