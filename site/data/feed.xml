@@ -272,6 +272,14 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-862. Missing Authorization vulnerability in boldthemes AIKO – AI Developer Lite aiko-developer-lite allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects AIKO – AI Developer Lite: from n/a before 2.0.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Testing ubiquitous binary formats, Part 1: zlib(s)</title>
+      <link>https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</link>
+      <guid isPermaLink="true">https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept)…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Google Project Zero&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Product showcase: Tenzir gives analysts and AI agents clean, complete security data</title>
       <link>https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/</guid>
@@ -466,15 +474,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-613, CWE-672, CWE-863. OpenA2A AIM provides cryptographic identity, capability authorization, and audit trails for AI agents. From 1.0.0 to before 1.0.3, the verifyDelegation and verifyDelegationChain functions in the @opena2a/aim-sdk npm package checked a delegation&amp;#39;s Ed25519 signature, delegator identity binding, and scope narrowing. They did not evaluate the signed createdAt and ex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Taskosaur: authorization bypass (CVE-2026-77509)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77509</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77509</guid>
-      <pubDate>Wed, 09 Dec 2026 20:29:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.6) · CWE-639, CWE-862, CWE-863. Taskosaur is an open source project management platform with conversational AI for task execution in-app. In 0.1.0 and earlier, Taskosaur applies authentication globally but does not consistently enforce tenant authorization. When the optional scope parameter is omitted, GET /time-entries, GET /organization-members, and GET /project-members return records fro…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
