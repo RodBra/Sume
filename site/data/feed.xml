@@ -5,9 +5,48 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:00:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:43:11 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs</title>
+      <link>https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/</guid>
+      <pubDate>Thu, 10 Dec 2026 08:43:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;HP has announced HP Wolf for AI, helping businesses control and contain the risk of rogue AI agents, while also providing the visibility needed to tackle shadow AI. HP is extending its Wolf Security portfolio with capabilities designed to secure AI at the edge. New levels of endpoint visibility are being introduced, the first into AI behavior on the PC (Wolf for AI) and the second into previously hidden printer threa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models</title>
+      <link>https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/</guid>
+      <pubDate>Thu, 10 Dec 2026 08:33:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM08 Hidden Context Exposure</category>
+      <description>&lt;p&gt;Hirundo has launched ActivationGuard to protect open AI models from the inside, and released nine free guards for three open models. Open models now run inside banks, AI agents and coding tools, where they face prompt injection, in which hidden instructions hijack the AI, and cyber misuse, in which the AI becomes a hacking tool. Anthropic, Google and OpenAI protect their own models by watching their internal activity…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Netskope Skylight blocks risky AI agent actions on endpoints</title>
+      <link>https://www.helpnetsecurity.com/2026/12/10/netskope-skylight-agent-action-control/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/netskope-skylight-agent-action-control/</guid>
+      <pubDate>Thu, 10 Dec 2026 08:28:44 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Netskope has announced a significant expansion of Netskope Skylight Agent Action Control, giving organizations visibility, risk assessment and control over AI agents running on the endpoint (including Claude Desktop, Microsoft Copilot and ChatGPT Desktop). Delivered through Netskope’s existing unified client, the new capabilities enforce policies that stop risky agent actions before they execute. Nearly all enterpris…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Missing Authorization vulnerability in boldthemes AIKO – AI Developer Lite aiko-developer-lite allows Exploiting… (CVE-2026-144136)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144136</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-144136</guid>
+      <pubDate>Thu, 10 Dec 2026 08:18:47 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-862. Missing Authorization vulnerability in boldthemes AIKO – AI Developer Lite aiko-developer-lite allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects AIKO – AI Developer Lite: from n/a before 2.0.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Product showcase: Tenzir gives analysts and AI agents clean, complete security data</title>
       <link>https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/</link>
@@ -441,46 +480,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Xu Zheng, Shouwei Gao, Chao Shi et al.] Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user&amp;#39;s authority. Instructions hidden in that content, known as indirect prompt injection, can turn these tool calls against the user. Defenses built into agent frameworks add the framework to the trusted c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory</title>
-      <link>https://arxiv.org/abs/2612.15265v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.15265v1</guid>
-      <pubDate>Wed, 09 Dec 2026 16:35:22 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Kristina Bodeman, Mattias Gaalnander, Dalton Duvio et al.] Planning red-team operations requires choosing actions from incomplete and changing observations. We present SPELL, an agentic software system for supporting authorized cyber assessments, and study its planning and operational-memory subsystem. A Colored Petri Net plan-space graph declares capability requirements and possible outcomes; a schema-driven proper…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A client that can submit message history to a Pydantic AI UI adapter, or to an application that cleans client history… (CVE-2026-148247)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148247</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148247</guid>
-      <pubDate>Wed, 09 Dec 2026 15:56:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-441. A client that can submit message history to a Pydantic AI UI adapter, or to an application that cleans client history with sanitize_messages, can include a file URL that the model provider resolves with the application&amp;#39;s credentials, such as a Gemini Files API URL. The provider then reads a file stored under the application&amp;#39;s account. By default (allow_uploaded_files=False), san…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>context-mode: incorrect authorization (CVE-2026-147799)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147799</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147799</guid>
-      <pubDate>Wed, 09 Dec 2026 15:56:17 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-863. context-mode before 2.0.0 contains an incorrect authorization vulnerability in the command deny policy check of its MCP server that allows untrusted input steering the AI agent to execute shell commands blocked by the project&amp;#39;s deny rules by issuing them on a host where the CLAUDE_PROJECT_DIR environment variable is unset. The checkDenyPolicy function passes process.env.CLAUDE_PR…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>context-mode: prompt injection (CVE-2026-147800)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147800</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147800</guid>
-      <pubDate>Wed, 09 Dec 2026 15:56:17 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.2). context-mode before 2.0.0 contains a prompt injection vulnerability in its session event extraction and compaction and resume hooks that allows attackers who control repository content to persist instructions into the AI agent&amp;#39;s trusted context by planting a file under any path containing .claude/ or emitting build output containing FAIL. src/session/extract.ts stores such content unescape…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
