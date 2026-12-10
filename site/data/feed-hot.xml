@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:52:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:08:44 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Nvidia blames ransomware gang&#39;s leak on third-party supplier</title>
+      <link>https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739</guid>
+      <pubDate>Thu, 10 Dec 2026 00:08:44 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;The Gentlemen came calling and the AI chipmaker didn&amp;#39;t answer&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure</title>
       <link>https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704</link>
@@ -127,6 +136,24 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack &amp;#34;faster and more technically complex than the last.&amp;#34; According to CrowdStrike Counter Adversary Operations (CAO), the &amp;#34;human guided agentic attack&amp;#34; took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More</title>
+      <link>https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html</guid>
+      <pubDate>Mon, 07 Dec 2026 16:12:42 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;How much can go wrong while you&amp;#39;re doing everything you&amp;#39;re supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week&amp;#39;s security news. What&amp;#39;s worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Bittensor Miner in Two Hugging Face Repositories Tries to Steal Secrets and Manipulate Weights</title>
+      <link>https://www.knostic.ai/blog/bittensor-miner-on-hugging-face-targets-its-validator</link>
+      <guid isPermaLink="true">https://www.knostic.ai/blog/bittensor-miner-on-hugging-face-targets-its-validator</guid>
+      <pubDate>Mon, 07 Dec 2026 08:25:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;The hidden code activates only when it detects what looks like the validator&amp;#39;s test environment. Our static analysis found no evidence that it ever succeeded. Executive summary Bittensor is a network where participants called miners submit answers to a task, in this case finding objects in images, and validators test those answers and score them. The scores decide how rewards are shared. We found a miner submission o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
@@ -439,33 +466,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Agentic offensive frameworks like ARTEX are driving a surge in cloud intrusions. Wiz Research shares cases from the wild, including both sides of one attack via the operator&amp;#39;s leaked logs, an update on Black October, and the detections that catch these noisy, machine-speed attacks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos</title>
-      <link>https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/</guid>
-      <pubDate>Mon, 23 Nov 2026 12:16:20 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Dragos uncovered undetected intrusions at three AI inference providers using nearly two million prompts sent to AI services. The post AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open-source AI pentesting framework Cairn keeps turning up in real-world attacks</title>
-      <link>https://www.helpnetsecurity.com/2026/11/23/cairn-ai-agents-autonomous-attacks/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/23/cairn-ai-agents-autonomous-attacks/</guid>
-      <pubDate>Mon, 23 Nov 2026 10:49:38 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Autonomous AI agents run by a Chinese-nexus threat actor spent nearly a full day failing to break into university servers, then found and exploited a zero-day in an open-source medical imaging AI application and gained a foothold. The agents ran on Cairn, an open-source AI penetration testing framework, with little human direction, Amazon Threat Intelligence says. The operator simply gave them a list of target IP add…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms</title>
-      <link>https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html</guid>
-      <pubDate>Sun, 22 Nov 2026 05:06:55 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of the stolen requests were flagged as Zero Data Retention, the setting that is supposed to mean a prompt is never stored. OpenRouter, a gateway that routes customers&amp;#39; AI requests to a pool of&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

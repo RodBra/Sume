@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:08:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:18:50 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Incorrect Authorization vulnerability in Drupal Augmentor AI allows Forceful Browsing (CVE-2026-148961)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148961</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148961</guid>
+      <pubDate>Thu, 10 Dec 2026 00:18:50 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-863. Incorrect Authorization vulnerability in Drupal Augmentor AI allows Forceful Browsing. This issue affects Augmentor AI versions: from 0.0.0 to 1.1.5, from 1.2.0 to 1.2.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improper Neutralization of Input During Web Page Generation (&#34;Cross-site Scripting&#34;) vulnerability in Drupal Augmentor… (CVE-2026-148962)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148962</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148962</guid>
+      <pubDate>Thu, 10 Dec 2026 00:18:50 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM10 Improper Output Handling</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#34;Cross-site Scripting&amp;#34;) vulnerability in Drupal Augmentor AI allows Stored XSS. This issue affects Augmentor AI versions: from 0.0.0 to 1.1.5, from 1.2.0 to 1.2.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Nvidia blames ransomware gang&#39;s leak on third-party supplier</title>
       <link>https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739</link>
@@ -469,27 +488,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Pomeroy Technologies has announced the launch of SmartCyber, an AI-native managed security offering that embeds agentic AI directly into the delivery of enterprise security services. Powered by BanzAI, Pomeroy’s adaptive AI platform, SmartCyber moves beyond generating insights and recommendations to executing approved security tasks, accelerating threat response and reducing reliance on manual processes. Despite sign…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Zscaler gives security teams a way to retrace AI agent actions after an incident</title>
-      <link>https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/</guid>
-      <pubDate>Wed, 09 Dec 2026 12:35:51 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Zscaler has launched new AI security innovations designed for organizations to securely adopt AI agents more broadly. Zscaler’s latest innovations build on the company’s AI security leadership and help customers discover AI agents, understand their activity, control their actions, and protect sensitive information wherever they operate, giving organizations a unified way to secure AI agents and sensitive data. AI age…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents</title>
-      <link>https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/</guid>
-      <pubDate>Wed, 09 Dec 2026 12:17:15 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Red Hat has announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, expands AI gateway capabilities to govern business tools and external models and debuts AI service provider enhancements including multi-cluster Models-as-a-Service (MaaS) capabilities to turn distributed infrastructure i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
