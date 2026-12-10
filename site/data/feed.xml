@@ -5,9 +5,106 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:28:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:35:34 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Frontier AI agents keep mum about past indiscretions</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839</link>
+      <guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839</guid>
+      <pubDate>Thu, 10 Dec 2026 16:35:34 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SGLang: improper input validation (CVE-2026-149693)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149693</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149693</guid>
+      <pubDate>Thu, 10 Dec 2026 16:17:52 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-1284. SGLang through 1.0.0 contains an improper input validation vulnerability that allows unauthenticated attackers to crash the server by sending malformed input_embeds to POST /generate. Attackers can submit ragged or wrong-width embedding rows when --disable-radix-cache is enabled, triggering an uncaught scheduler exception that terminates the server and aborts in-flight requests.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LocalAI: server-side template injection (CVE-2026-149682)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149682</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149682</guid>
+      <pubDate>Thu, 10 Dec 2026 16:17:51 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-1336. LocalAI 4.2.0 through 5.2.0 contains a server-side template injection vulnerability in the tinygrad backend that renders model chat_template values with an unsandboxed jinja2 Environment. Attackers supplying a malicious model can embed a chat template in tokenizer_config.json that reaches Python built-ins to execute code as the LocalAI user on any chat request.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>vLLM: resource allocation without limits (CVE-2026-149677)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149677</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149677</guid>
+      <pubDate>Thu, 10 Dec 2026 16:17:50 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-770. vLLM 0.25.0 before 0.35.0 contains a resource limit bypass in decode_frames_pynvvideocodec() that undercounts GPU IPC memory pool leases for decoded video frames. Unauthenticated attackers can submit video requests with chosen num_frames via media_io_kwargs to consume two to three times the leased GPU memory, causing CUDA out-of-memory failures for concurrent requests.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceStack.AI.Chat: cross-site scripting (CVE-2026-149481)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149481</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149481</guid>
+      <pubDate>Thu, 10 Dec 2026 15:18:43 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-79. ServiceStack.AI.Chat from 10.1.0 before 10.6.0 contains a stored cross-site scripting vulnerability that allows authenticated users to inject script by uploading HTML or SVG files via /upload. Attackers can send the /~cache/ URL served inline by CacheHandlerAsync to victims, running script in the application origin to act as the victim and read their data.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceStack.AI.Chat: path traversal (CVE-2026-149482)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149482</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149482</guid>
+      <pubDate>Thu, 10 Dec 2026 15:18:43 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-22. ServiceStack.AI.Chat from 10.1.0 before 10.6.0 contains a path traversal vulnerability in ChatAppData.GetCachePath that lets authenticated users escape the cache directory. Attackers can request /~cache/ with an encoded ..%2f tail or submit ../ cache references to read other users&amp;#39; files, including provider credentials and MCP client configuration.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>n8n: resource exhaustion (CVE-2026-149417)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149417</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149417</guid>
+      <pubDate>Thu, 10 Dec 2026 15:18:28 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM06 Unbounded Consumption</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-775. n8n before 1.123.102, 2.49.7, 2.50.2 and 3.4.1 contains a resource exhaustion vulnerability that allows unauthenticated attackers to exhaust file descriptors via unhandled WebSocket upgrade requests. Attackers can repeatedly send upgrade requests on unclaimed paths that are never closed, making the editor, API and production webhooks unresponsive until restart.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM06 Unbounded Consumption · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>n8n: out-of-bounds write (CVE-2026-149414)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149414</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149414</guid>
+      <pubDate>Thu, 10 Dec 2026 15:18:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-787. n8n before 2.49.2 and 3.x before 3.4.0 contains a sandbox escape vulnerability in workflow expression evaluation, where a flaw in how the bundled V8 engine internalizes certain strings lets a crafted expression corrupt memory and escape the V8 isolate. Authenticated users who can create and run workflows can exploit this to execute arbitrary code in the main n8n process with the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>n8n: improper authorization (CVE-2026-149415)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149415</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149415</guid>
+      <pubDate>Thu, 10 Dec 2026 15:18:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-285. n8n before 2.49.0 and 3.x before 3.3.0 contains an improper authorization vulnerability in the Chroma Vector Store node, which accepts a Chroma Cloud credential with an empty API key and then falls back to the n8n process&amp;#39;s CHROMA_API_KEY environment variable. A member who can create credentials and run workflows can save such a credential to read, overwrite, or delete collectio…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>n8n before 2.49.7, 2.50.x before 2.50.2, and 3.x before 3.4.1 includes the full, unredacted error object in node status… (CVE-2026-149416)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149416</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149416</guid>
+      <pubDate>Thu, 10 Dec 2026 15:18:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-212. n8n before 2.49.7, 2.50.x before 2.50.2, and 3.x before 3.4.1 includes the full, unredacted error object in node status messages sent to the editor when execution data redaction is enabled. A project editor who can run workflows but cannot reveal redacted data can read error details, such as request URLs, response bodies, or credential values, for executions they start.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV</title>
       <link>https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/</link>
@@ -378,99 +475,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.6) · CWE-639, CWE-862, CWE-863. Taskosaur is an open source project management platform with conversational AI for task execution in-app. In 0.1.0 and earlier, Taskosaur applies authentication globally but does not consistently enforce tenant authorization. When the optional scope parameter is omitted, GET /time-entries, GET /organization-members, and GET /project-members return records fro…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Taskosaur: authorization bypass (CVE-2026-77510)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77510</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77510</guid>
-      <pubDate>Wed, 09 Dec 2026 20:29:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-639, CWE-862. Taskosaur is an open source project management platform with conversational AI for task execution in-app. Prior to 0.1.1, workflow operations in backend/src/modules/workflows/workflows.controller.ts and backend/src/modules/workflows/workflows.service.ts rely on JwtAuthGuard for authentication but omit RolesGuard and organization-membership checks. Any authenticated user,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Taskosaur: authorization bypass (CVE-2026-77511)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77511</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77511</guid>
-      <pubDate>Wed, 09 Dec 2026 20:29:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-639, CWE-862. Taskosaur is an open source project management platform with conversational AI for task execution in-app. Prior to 0.1.1, the time-entries and task-watchers endpoints require authentication but do not bind authorization to the authenticated user or verify project membership. GET /time-entries/:id returns any tenant&amp;#39;s time entry without a scope check, including the owner&amp;#39;…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Taskosaur: authorization bypass (CVE-2026-77512)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77512</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77512</guid>
-      <pubDate>Wed, 09 Dec 2026 20:29:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-639. Taskosaur is an open source project management platform with conversational AI for task execution in-app. Prior to 0.1.1, PATCH /time-entries/:id and DELETE /time-entries/:id in backend/src/modules/time-entries/time-entries.controller.ts take the acting identity from the caller-controlled requestUserId query parameter rather than the authenticated session. The ownership check in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Taskosaur: improper privilege management (CVE-2026-77513)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77513</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77513</guid>
-      <pubDate>Wed, 09 Dec 2026 20:29:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-269, CWE-862. Taskosaur is an open source project management platform with conversational AI for task execution in-app. Prior to 0.1.1, POST /api/invitations in backend/src/modules/invitations/invitations.controller.ts and createInvitation in backend/src/modules/invitations/invitations.service.ts do not authorize the inviter&amp;#39;s membership or administrative role in the target organizati…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Taskosaur: missing authorization (CVE-2026-77514)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-77514</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-77514</guid>
-      <pubDate>Wed, 09 Dec 2026 20:29:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-862. Taskosaur is an open source project management platform with conversational AI for task execution in-app. Prior to 0.1.1, GET /notifications/user/:userId/organization/:orgId in backend/src/modules/notifications/notifications.controller.ts does not verify that the path userId matches the authenticated caller. The getNotificationsByUserAndOrganization method forwards the selected…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cmd/elida/main.go constructs the policy engine with policy.NewEngine without forwarding the configured RiskLadder field… (CVE-2026-65955)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-65955</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-65955</guid>
-      <pubDate>Wed, 09 Dec 2026 20:26:10 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-693. Elida is a session-aware reverse proxy for AI agents. Prior to 0.14.2, cmd/elida/main.go constructs the policy engine with policy.NewEngine without forwarding the configured RiskLadder field in policy.Config. The zero value of policy.RiskLadderConfig leaves riskLadderEnabled false in internal/policy/policy.go, so cumulative risk scores are not updated, FlaggedSession.CurrentActio…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FastGPT: server-side request forgery (CVE-2026-44984)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-44984</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-44984</guid>
-      <pubDate>Wed, 09 Dec 2026 20:25:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.4) · CWE-918. FastGPT is an open-source LLM platform for building AI applications on a knowledge base. Prior to 4.18.0, the agent-sandbox component did not enforce outbound network isolation across all supported sandbox runtimes, allowing code executed in the sandbox to send requests to internal addresses, including private ranges (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16) and the link-local…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FastGPT: The agent-sandbox component executed user-submitted Node.js and Python code as root (uid 0) without… (CVE-2026-42330)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-42330</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-42330</guid>
-      <pubDate>Wed, 09 Dec 2026 20:25:10 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-693. FastGPT is an open-source LLM platform for building AI applications on a knowledge base. Prior to 4.18.0, the agent-sandbox component executed user-submitted Node.js and Python code as root (uid 0) without restricting operating-system process APIs such as child_process. A user who can submit sandbox code can execute arbitrary operating-system commands with root privileges inside…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MetaMCP: authorization bypass (CVE-2026-149103)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149103</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149103</guid>
-      <pubDate>Wed, 09 Dec 2026 20:25:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-639. MetaMCP through 2.4.22 contains an insecure direct object reference vulnerability that allows authenticated users to read other accounts&amp;#39; MCP server tools by supplying a server UUID to tools.getByMcpServerUuid. Attackers who know a victim&amp;#39;s private MCP server UUID can retrieve its tool names, descriptions, and JSON input schemas because no ownership check is performed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MetaMCP: missing authorization (CVE-2026-149104)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149104</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149104</guid>
-      <pubDate>Wed, 09 Dec 2026 20:25:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-862. MetaMCP through 2.4.22 contains a missing authorization vulnerability in the tRPC logs.get and logs.clear procedures, which access the process-wide metamcpLogStore without per-user partitioning or administrator checks. Any authenticated user can read other accounts&amp;#39; private MCP server names and raw process stderr, and can clear the log history for the entire instance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
