@@ -5,9 +5,26 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:00:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:50:25 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>TensorFlow 2.22: What’s new and what breaks</title>
+      <link>https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:50:25 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;TensorFlow is Google’s open source machine learning framework, the library developers use to build, train and deploy neural networks. Google released TensorFlow 2.22, and code that writes training logs can fail on import. Version 2.22 no longer installs TensorBoard, TensorFlow’s visualization toolkit, by default. Any call to the tf.summary APIs or the Keras TensorBoard callback raises an ImportError until you install…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Just 7% of organizations using AI agents can track, stop and identify them</title>
+      <link>https://www.helpnetsecurity.com/2026/12/10/ai-agent-oversight-issues/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/ai-agent-oversight-issues/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:30:37 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Ask a company that uses AI agents three questions. Can you show what an agent did? Can you stop one in the middle of a job? Can you tell which agent did what? Only 7% of organizations using agents can say yes to all three. More than a third, 35%, can’t say yes to any of them. That would matter less if agents always stuck to the job. In the past year, a third of … More → The post Just 7% of organizations using AI agen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>At most companies AppSec teams aren’t the ones securing AI features</title>
       <link>https://www.helpnetsecurity.com/2026/12/10/mend-io-ai-assisted-coding-security-report/</link>
@@ -467,26 +484,6 @@
       <category>Purple team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Harini Dandu, Varun Vankineni] Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. These tests support regression and comparison, but provide weak evidence about deployed, tool-using medical agents that process protected health information (PHI), ingest attacker-influenced content, and apply role- and context-dependent acc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Extend Themes Kubio AI… (CVE-2026-148821)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148821</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148821</guid>
-      <pubDate>Wed, 09 Dec 2026 15:19:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM10 Improper Output Handling</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-80. Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Extend Themes Kubio AI Page Builder kubio allows Code Injection.This issue affects Kubio AI Page Builder: from n/a through 2.9.5.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A missing permission check in Jenkins MCP Server Plugin 0.196.vf1b_3e3eb_005a_ and earlier allows attackers with… (CVE-2026-148504)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148504</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148504</guid>
-      <pubDate>Wed, 09 Dec 2026 15:18:57 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. A missing permission check in Jenkins MCP Server Plugin 0.196.vf1b_3e3eb_005a_ and earlier allows attackers with Overall/Read permission, but lacking Item/Read permission, to obtain details of queue items for jobs they do not have permission to view.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
