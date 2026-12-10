@@ -1957,7 +1957,7 @@
       );
     });
 
-    var analysis = h('section', { class: 'ref-analysis', 'aria-label': t('ref_prevalence_heading') },
+    var analysis = h('section', { class: 'ref-analysis', id: 'ref-layer-owasp', 'aria-label': t('ref_prevalence_heading') },
       h('div', { class: 'ref-sec-head' },
         h('h2', { text: t('ref_prevalence_heading') }),
         h('p', { text: t('ref_prevalence_desc') })
@@ -2212,7 +2212,7 @@
       });
 
       var aInsight = aTop ? aI.insight.replace('{name}', aTop.name).replace('{id}', aTop.id).replace('{count}', nf(aTop.count)).replace('{pct}', aTopPct) : '';
-      atlasSection = h('section', { class: 'ref-atlas', 'aria-label': aI.heading },
+      atlasSection = h('section', { class: 'ref-atlas', id: 'ref-layer-atlas', 'aria-label': aI.heading },
         h('div', { class: 'ref-sec-head' },
           h('h2', { text: aI.heading }),
           h('p', { text: aI.intro })
@@ -2341,7 +2341,7 @@
       });
 
       var iInsight = iTop ? iI.insight.replace('{name}', iTop.name).replace('{short}', iTop.short).replace('{count}', nf(iTop.count)).replace('{pct}', iTopPct) : '';
-      infraSection = h('section', { class: 'ref-atlas ref-infra', 'aria-label': iI.heading },
+      infraSection = h('section', { class: 'ref-atlas ref-infra', id: 'ref-layer-infra', 'aria-label': iI.heading },
         h('div', { class: 'ref-sec-head' },
           h('h2', { text: iI.heading }),
           h('p', { text: iI.intro })
@@ -2356,8 +2356,26 @@
       );
     }
 
+    // Nav de salto entre as 3 camadas de taxonomia (só quando ATLAS e Infra existem)
+    var layerNav = null;
+    if (atlasSection && infraSection) {
+      var mkJump = function (targetId, label) {
+        return h('button', {
+          type: 'button', class: 'ref-layer-jump', text: label,
+          onclick: function () { var el = document.getElementById(targetId); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+        });
+      };
+      layerNav = h('nav', { class: 'ref-layernav', 'aria-label': t('ref_layers_label') },
+        h('span', { class: 'ref-layernav-label', text: t('ref_layers_label') }),
+        mkJump('ref-layer-owasp', 'OWASP'),
+        mkJump('ref-layer-atlas', 'MITRE ATLAS'),
+        mkJump('ref-layer-infra', t('ref_layer_infra'))
+      );
+    }
+
     view.appendChild(hero);
     view.appendChild(kpis);
+    if (layerNav) view.appendChild(layerNav);
     view.appendChild(analysis);
     if (timeline) view.appendChild(timeline);
     view.appendChild(catalog);
