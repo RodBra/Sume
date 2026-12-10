@@ -5,9 +5,26 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:50:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:00:38 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Product showcase: Tenzir gives analysts and AI agents clean, complete security data</title>
+      <link>https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:38 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Security data is scattered. Logs arrive in dozens of formats across SIEMs, data lakes, EDR consoles, and cold archives, split between tools charging by the gigabyte and tools keeping only days of history. As AI agents join the SOC to triage alerts and investigate incidents, they inherit every gap: an agent seeing only part of the history reaches only part of a conclusion. Instead of forcing another migration, Tenzir…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-written CUDA kernels can pass their tests and still be unsafe</title>
+      <link>https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:30:25 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;NVIDIA researchers had eight AI models write CUDA kernels, the small programs that do the heavy math for AI models on NVIDIA GPUs. Then they checked the ones that passed their tests. About one in 17 still read past the end of a buffer, read memory nothing had written, or let two threads collide on the same data. Of 2,876 kernels the benchmark accepted, 5.9% had a confirmed violation. That matters because coding agent…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>TensorFlow 2.22: What’s new and what breaks</title>
       <link>https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/</link>
@@ -464,26 +481,6 @@
       <category>LLM02 Sensitive Info Disclosure</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.2). context-mode before 2.0.0 contains a prompt injection vulnerability in its session event extraction and compaction and resume hooks that allows attackers who control repository content to persist instructions into the AI agent&amp;#39;s trusted context by planting a file under any path containing .claude/ or emitting build output containing FAIL. src/session/extract.ts stores such content unescape…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Linux Bug Enables Sandbox Escape in Claude Cowork</title>
-      <link>https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork</link>
-      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork</guid>
-      <pubDate>Wed, 09 Dec 2026 15:41:45 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you&amp;#39;re not looking.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents</title>
-      <link>https://arxiv.org/abs/2612.15167v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.15167v1</guid>
-      <pubDate>Wed, 09 Dec 2026 15:35:58 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Harini Dandu, Varun Vankineni] Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. These tests support regression and comparison, but provide weak evidence about deployed, tool-using medical agents that process protected health information (PHI), ingest attacker-influenced content, and apply role- and context-dependent acc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
