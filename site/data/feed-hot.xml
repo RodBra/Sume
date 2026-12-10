@@ -156,6 +156,34 @@
       <description>&lt;p&gt;The hidden code activates only when it detects what looks like the validator&amp;#39;s test environment. Our static analysis found no evidence that it ever succeeded. Executive summary Bittensor is a network where participants called miners submit answers to a task, in this case finding objects in images, and validators test those answers and score them. The scores decide how rewards are shared. We found a miner submission o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models</title>
+      <link>https://arxiv.org/abs/2612.10316v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10316v1</guid>
+      <pubDate>Mon, 07 Dec 2026 04:32:14 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Jia-Kai Dong, Zhao Xu, Tong Xie et al.] Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating it without adaptation across four defenses and three LALMs.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
+      <link>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</guid>
+      <pubDate>Sun, 06 Dec 2026 21:27:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &amp;#34;hack back&amp;#34; and compromise the attacker&amp;#39;s environment. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
+      <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</guid>
+      <pubDate>Sat, 05 Dec 2026 17:28:53 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
       <link>https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</guid>
@@ -436,36 +464,6 @@
       <pubDate>Tue, 24 Nov 2026 11:32:41 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day</title>
-      <link>https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html</guid>
-      <pubDate>Tue, 24 Nov 2026 06:02:45 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The critical vulnerabilities are listed below - CVE-2026-134624 (CVSS score: 9.3) - A server-side request forgery (SSRF) vulnerability in N-able MailAssure&amp;#39;s LDAP&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes</guid>
-      <pubDate>Mon, 23 Nov 2026 16:17:21 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Agentic Attacks: In The Wild</title>
-      <link>https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks</guid>
-      <pubDate>Mon, 23 Nov 2026 14:46:19 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Agentic offensive frameworks like ARTEX are driving a surge in cloud intrusions. Wiz Research shares cases from the wild, including both sides of one attack via the operator&amp;#39;s leaked logs, an update on Black October, and the detections that catch these noisy, machine-speed attacks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

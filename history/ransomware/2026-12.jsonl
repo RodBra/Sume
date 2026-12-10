@@ -703,3 +703,4 @@
 {"id":"270971232e0a6200","discovered":"2026-12-10T00:16:16Z","group":"orova","victim":null,"sector":null,"country":null,"first_seen":"2026-12-10"}
 {"id":"6ca3ca12a069398b","discovered":"2026-12-10T00:15:52Z","group":"genesis","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-10"}
 {"id":"5ab71e97fdb26e52","discovered":"2026-12-10T00:15:51Z","group":"genesis","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-10"}
+{"id":"b2d9e9e535f443dd","discovered":"2026-12-10T02:15:54Z","group":"whitearmor","victim":null,"sector":"Hotelaria/Turismo","country":"Brasil","first_seen":"2026-12-10"}
