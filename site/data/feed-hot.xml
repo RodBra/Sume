@@ -52,7 +52,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</guid>
       <pubDate>Tue, 08 Dec 2026 22:56:57 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security, The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>ClickFix campaign targets crypto users with AI coding agent</title>
@@ -70,6 +70,63 @@
       <category>Comunidade</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign &amp;#34;tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a &amp;#39;backup skill&amp;#39; at /index.md, a&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats</title>
+      <link>https://arxiv.org/abs/2612.13226v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13226v1</guid>
+      <pubDate>Tue, 08 Dec 2026 14:07:50 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM07 Misinformation</category>
+      <description>&lt;p&gt;[Sai Yashwant, Siddhartha Jain, Shreyash Gupta et al.] Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an untrusted-document boundary: an uploaded resume can contain instructions directed at an LLM, machine-readable tex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM02 Sensitive Info Disclosure · LLM07 Misinformation&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:36:09 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;#34;AI-driven cybersecurity event.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, The Register (segurança), The Hacker News, Help Net Security&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens</title>
+      <link>https://arxiv.org/abs/2612.12539v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.12539v1</guid>
+      <pubDate>Tue, 08 Dec 2026 06:15:14 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM07 Misinformation</category>
+      <description>&lt;p&gt;[Hemanth HM] Production data extraction and workflow routing pipelines rely on autoregressive LLMs constrained to emit JSON token by token, causing four structural failure modes: per-token latency and output-token billing on multi-field documents, forged values under indirect prompt injection, uncalibrated hallucinations instead of abstention on missing fields, and option-order bias across candidate labels. We presen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM07 Misinformation&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents</title>
+      <link>https://arxiv.org/abs/2612.12436v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.12436v1</guid>
+      <pubDate>Tue, 08 Dec 2026 03:56:07 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Qiang Yu, Chuanyi Liu] Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost of a marked drop in task completion. We propose SRGuard, which derives the verdict on each tool call through guided step-by-step reasoning…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Korea’s national AI datacenter cracked through an insecure Nvidia driver</title>
+      <link>https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</guid>
+      <pubDate>Tue, 08 Dec 2026 01:44:54 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Hypervisor breached, and guest VMs started to do odd things at NHN Cloud&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</title>
+      <link>https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</guid>
+      <pubDate>Mon, 07 Dec 2026 17:50:04 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack &amp;#34;faster and more technically complex than the last.&amp;#34; According to CrowdStrike Counter Adversary Operations (CAO), the &amp;#34;human guided agentic attack&amp;#34; took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
     </item>
     <item>
       <title>Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
@@ -409,64 +466,6 @@
       <pubDate>Sun, 22 Nov 2026 05:06:55 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of the stolen requests were flagged as Zero Data Retention, the setting that is supposed to mean a prompt is never stored. OpenRouter, a gateway that routes customers&amp;#39; AI requests to a pool of&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attackers&#39; AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access</title>
-      <link>https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html</guid>
-      <pubDate>Sat, 21 Nov 2026 11:03:17 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server&amp;#39;s storage folder, and it affects MONAI Label 0.8.5 and earlier in the default setup,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bell Canada says &#39;agentic&#39; hacker stole enterprise customer data</title>
-      <link>https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/</guid>
-      <pubDate>Fri, 20 Nov 2026 18:51:43 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Bell Canada has confirmed that an &amp;#34;agentic&amp;#34; threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and provision telecommunications circuits. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server</title>
-      <link>https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382</guid>
-      <pubDate>Fri, 20 Nov 2026 17:30:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;&amp;#39;Agents kept adapting for nearly a full day without human direction,&amp;#39; Amazon CISO said&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering</title>
-      <link>https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering</guid>
-      <pubDate>Thu, 19 Nov 2026 22:40:03 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ServiceNow has addressed a code injection security issue that was identified in the ServiceNow AI Platform (CVE-2026-125288)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125288</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125288</guid>
-      <pubDate>Thu, 19 Nov 2026 20:17:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-94. ServiceNow has addressed a code injection security issue that was identified in the ServiceNow AI Platform. This issue could enable an authenticated user with template editing privileges to execute code in the context of another user&amp;#39;s session. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. We are not currently…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The following vulnerability has been resolved: mm/hugetlb: fix use-after-free of a new anon folio For a fault in a… (CVE-2026-99506)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99506</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-99506</guid>
-      <pubDate>Thu, 19 Nov 2026 15:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. In the Linux kernel, the following vulnerability has been resolved: mm/hugetlb: fix use-after-free of a new anon folio For a fault in a private mapping with nothing in the page cache, hugetlb_no_page() allocates a folio, locks it and maps it. The folio has one reference, which belongs to the page table entry from then on. After dropping the page table lock the function still sets the migratable f…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

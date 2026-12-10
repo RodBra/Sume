@@ -5,9 +5,48 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:18:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:08:44 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Nvidia blames ransomware gang&#39;s leak on third-party supplier</title>
+      <link>https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739</guid>
+      <pubDate>Thu, 10 Dec 2026 00:08:44 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;The Gentlemen came calling and the AI chipmaker didn&amp;#39;t answer&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI (CVE-2026-95857)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95857</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-95857</guid>
+      <pubDate>Wed, 09 Dec 2026 23:17:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-22. CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.19.1, get_build_failure_logs and download_usage_api_data pass caller-controlled outputDir values directly to filesystem directory and write operations, while find_underused_resource_classes accepts an unchecked csvFilePath and jobId, startDate, and endDate can escape output directories through…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI (CVE-2026-95858)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95858</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-95858</guid>
+      <pubDate>Wed, 09 Dec 2026 23:17:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.0) · CWE-287, CWE-1327. CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. From 0.16.1 until 0.19.2, the remote transport can run with REQUIRE_REQUEST_TOKEN=false while MCP_BIND_HOST selects a non-loopback interface, and its Host and Origin checks do not authenticate non-browser clients because those clients control the headers. A network-adjacent unauthenticated…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SGLang: denial of service (CVE-2026-149140)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149140</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149140</guid>
+      <pubDate>Wed, 09 Dec 2026 23:17:19 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-129. SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the server by supplying unvalidated multi_item_delimiter_indices when multi-item scoring is enabled. Attackers can send a single prefill-only logprob request to POST /generate or /v1/score with empty or out-of-range delimiter positions, triggering uncaught excepti…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI (CVE-2026-95855)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95855</link>
@@ -451,43 +490,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Red Hat has announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, expands AI gateway capabilities to govern business tools and external models and debuts AI service provider enhancements including multi-cluster Models-as-a-Service (MaaS) capabilities to turn distributed infrastructure i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework</title>
-      <link>https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework</guid>
-      <pubDate>Wed, 09 Dec 2026 12:04:16 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Infra: RCE</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild. Key Takeaways CVE-2026-142748, dubbed NemesIIS, is a critical unauthenticated remote code execution vulnerability in ASP.NET on Mi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Transmit Security brings real-time AI agent authorization to existing CIAM stacks</title>
-      <link>https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:55:32 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Transmit Security has announced Agent Identity Firewall, the second module of its Agentic Trust solution. Deployed inline via leading CDNs like Cloudflare, Akamai and Fastly, it adds continuous runtime authorization to any CIAM stack without platform migrations or code changes. Sitting in front of existing applications, it detects even undeclared AI agents and enforces granular, per-interaction policies – granting tr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Top 5 Predictions for AI Penetration Testing in 2027</title>
-      <link>https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html</guid>
-      <pubDate>Wed, 09 Dec 2026 11:30:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic tests giving Claude agents their own credentials</title>
-      <link>https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:05:17 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Claude Tag and private beta for Claude Managed Agents. Source: Anthropic How agents get access When agents share an API key or service account, services can have trouble determining which agent made a request. A shared cred…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
