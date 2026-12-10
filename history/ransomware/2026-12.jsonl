@@ -789,3 +789,6 @@
 {"id":"506ce8dd2e173fb4","discovered":"2026-12-10T17:16:02Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-10"}
 {"id":"314308af56515f16","discovered":"2026-12-10T17:15:30Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-10"}
 {"id":"b0bd1fd540d6d332","discovered":"2026-12-10T18:15:54Z","group":"azur group","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-10"}
+{"id":"7b6056557e1e452b","discovered":"2026-12-10T19:18:51Z","group":"rhysida","victim":null,"sector":"Governo","country":"Alemanha","first_seen":"2026-12-10"}
+{"id":"85d21da6615c783f","discovered":"2026-12-10T19:18:29Z","group":"leaknet","victim":null,"sector":null,"country":null,"first_seen":"2026-12-10"}
+{"id":"f527d1f3d5dfc739","discovered":"2026-12-10T19:18:23Z","group":"everstake","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-10"}

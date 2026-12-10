@@ -5,9 +5,284 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:35:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:22:04 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Gortex: information exposure (CVE-2026-87003)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-87003</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-87003</guid>
+      <pubDate>Thu, 10 Dec 2026 19:22:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-59, CWE-200. Gortex is a high-performance code-intelligence engine for AI agents and integrated development environments. Prior to 0.63.0, the repository file walk in internal/indexer/indexer.go admits a symlinked file whose target is outside the indexed repository because path-based language detection accepts the link name without verifying its resolved target. The search_text tool…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Crw-server applies crw_core::url_safety only to the caller-supplied URL before a request with renderJs:true enters the… (CVE-2026-87007)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-87007</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-87007</guid>
+      <pubDate>Thu, 10 Dec 2026 19:22:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-441, CWE-918. fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.30.0, crw-server applies crw_core::url_safety only to the caller-supplied URL before a request with renderJs:true enters the Chrome or LightPanda CDP rendering tiers in crates/crw-renderer/src/cdp.rs. The shared Page.navigate path then permits browser-fol…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PasteGuard: cross-site request forgery (CVE-2026-86998)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-86998</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-86998</guid>
+      <pubDate>Thu, 10 Dec 2026 19:22:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-352, CWE-942. PasteGuard is a privacy proxy that masks personal data and secrets before forwarding requests to AI providers. Prior to 0.9.2, PasteGuard applies wildcard cross-origin resource sharing to the /openai, /anthropic, and /codex proxy routes, allowing an attacker-controlled website visited by an operator to send requests to a browser-reachable PasteGuard instance and read the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenLore analyzes source repositories and generates OpenSpec specifications (CVE-2026-87001)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-87001</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-87001</guid>
+      <pubDate>Thu, 10 Dec 2026 19:22:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.7) · CWE-20, CWE-22, CWE-73. OpenLore analyzes source repositories and generates OpenSpec specifications. Prior to 2.1.8, the openlore generate command sends raw analyzed-repository content to the Stage-3 extraction call, accepts an attacker-influenced ExtractedService.domain value, and passes it through OpenSpecFormatGenerator into OpenSpecWriter without traversal sanitization or project-roo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and… (CVE-2026-71860)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71860</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71860</guid>
+      <pubDate>Thu, 10 Dec 2026 19:21:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-639, CWE-862, CWE-863. Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11, six model-transfer-job routes authorize the namespace query parameter while their handlers operate on the jobNamespace query parameter or a request-body namespace, and internal auth mode executes Kubernetes ope…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and… (CVE-2026-63631)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-63631</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-63631</guid>
+      <pubDate>Thu, 10 Dec 2026 19:21:56 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.9) · CWE-668, CWE-862, CWE-923. Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11 , the core REST server relies on manifests/kustomize/options/istio/istio-authorization-policy.yaml for tenant isolation, but the policy allows any in-mesh caller with a nonempty Authorization header and no ku…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FrontMCP: improper authentication (CVE-2026-67532)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-67532</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-67532</guid>
+      <pubDate>Thu, 10 Dec 2026 19:21:56 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-287. FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept any claim on a token signed by a configured JWKS key. session:verify in libs/sdk/src/auth/flows/sessi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open-Generative-AI desktop (Electron) through build 2.1.0, prior to commit 33a4c53, contains a DOM-based cross-site… (CVE-2026-147818)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147818</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147818</guid>
+      <pubDate>Thu, 10 Dec 2026 19:21:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-22, CWE-79. Open-Generative-AI desktop (Electron) through build 2.1.0, prior to commit 33a4c53, contains a DOM-based cross-site scripting vulnerability that allows an attacker controlling or intercepting the configured Wan2GP MCP server to inject unescaped progress status strings into the generate button&amp;#39;s innerHTML in VideoStudio.js and ImageStudio.js, executing in the renderer due…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>pgAdmin: missing authorization (CVE-2026-145784)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145784</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145784</guid>
+      <pubDate>Thu, 10 Dec 2026 19:21:07 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-862. pgAdmin 4 9.3 added roles whose permissions can be restricted, including a Query Tool permission that lets a role run its own SQL and read the results. In server mode, many routes of the Query Tool and View/Edit Data that run SQL and return the output required only a login, not that permission. A user whose role lacked the Query Tool permission could therefore run SQL as their o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In server mode pgAdmin 4 lets a user point the Anthropic or OpenAI API key file preference, or the api_key_file… (CVE-2026-145787)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145787</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145787</guid>
+      <pubDate>Thu, 10 Dec 2026 19:21:07 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-22. In server mode pgAdmin 4 lets a user point the Anthropic or OpenAI API key file preference, or the api_key_file parameter of the model list refresh requests, at a file, and reads the API key from it. The check accepted a file inside the user&amp;#39;s own storage directory and also inside an old-style directory named after the part of the username before the at sign. That old-style name…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability (CVE-2026-134003)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134003</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134003</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:35 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the loading of XGBoost models. The issue results from the la…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MLflow PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability (CVE-2026-134004)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134004</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134004</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:35 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the loading of PyTorch models. The issue results from…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability (CVE-2026-133998)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133998</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133998</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the loading of LlamaIndex models…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability (CVE-2026-133999)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133999</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133999</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the _load_con…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MLflow Spark _load_spark_connect_model Code Injection Remote Code Execution Vulnerability (CVE-2026-134000)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134000</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134000</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow Spark _load_spark_connect_model Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the _load_spark_connec…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability (CVE-2026-134001)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134001</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134001</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the loading of TensorFlow models. The issue results from…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability (CVE-2026-134002)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134002</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134002</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the loading of TensorFlow models. The issue results from…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MLflow Statsmodels _load_model Deserialization of Untrusted Data Remote Code Execution Vulnerability (CVE-2026-133996)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133996</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133996</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-502. MLflow Statsmodels _load_model Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the _load_…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability (CVE-2026-133997)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133997</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133997</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the parsing of configuration files. The issue results…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability (CVE-2026-131837)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131837</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131837</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-416. llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of HTTP requests during the server&amp;#39;s sleep transition. The issue resul…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability (CVE-2026-131835)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131835</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131835</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:26 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-122. llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must load a malicious model file. The specific flaw exists within the handling of HunyuanVL v…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability (CVE-2026-131836)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131836</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131836</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:26 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-122. llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must load a malicious model file. The specific flaw exists within the handling of MiniCPM-V v…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>llama.cpp GGUF File Parsing set_swa_pattern Heap-based Buffer Overflow Remote Code Execution Vulnerability (CVE-2026-131833)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131833</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131833</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-122. llama.cpp GGUF File Parsing set_swa_pattern Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>llama.cpp Multimodal GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability (CVE-2026-131834)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131834</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131834</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-787. llama.cpp Multimodal GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the processing of multimodal projector…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability (CVE-2026-131831)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131831</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131831</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-125. llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability. This vulnerability allows remote attackers to cause a denial of service on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the parsing of multimodal projector…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability (CVE-2026-131832)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131832</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131832</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-122. llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must load a malicious model file. The specific flaw exists within the handling of GEMMA4A audio…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability (CVE-2026-131828)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131828</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131828</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:23 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-190. llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the parsing of GGUF files.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>llama.cpp GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability (CVE-2026-131830)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131830</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131830</guid>
+      <pubDate>Thu, 10 Dec 2026 19:20:23 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-190. llama.cpp GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability. This vulnerability allows remote attackers to create a denial-of-service condition on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the processing of multimodal projector GGU…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Frontier AI agents keep mum about past indiscretions</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839</link>
@@ -211,269 +486,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-1333. The URI of every registered resource template in the Quarkus MCP server (io.quarkiverse.mcp:quarkus-mcp-server-core) is compiled into a regular expression in which each template variable becomes an unanchored ([^/]+) capture group and the surrounding literals are spliced in verbatim. When a client sends a resources/read request, the requested URI is matched against each templat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>This flaw entry was automatically created by SACI, an agentic triage system using AI (CVE-2026-146710)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146710</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-146710</guid>
-      <pubDate>Thu, 10 Dec 2026 09:17:36 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-401. This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the information carefully and edit as necessary BEFORE creating trackers or making it public. You can find the investigation notes in the internal comments section.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>This flaw entry was automatically created by SACI, an agentic triage system using AI (CVE-2026-146711)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146711</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-146711</guid>
-      <pubDate>Thu, 10 Dec 2026 09:17:36 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-400. This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the information carefully and edit as necessary BEFORE creating trackers or making it public. You can find the investigation notes in the internal comments section.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs</title>
-      <link>https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/</guid>
-      <pubDate>Thu, 10 Dec 2026 08:43:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;HP has announced HP Wolf for AI, helping businesses control and contain the risk of rogue AI agents, while also providing the visibility needed to tackle shadow AI. HP is extending its Wolf Security portfolio with capabilities designed to secure AI at the edge. New levels of endpoint visibility are being introduced, the first into AI behavior on the PC (Wolf for AI) and the second into previously hidden printer threa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models</title>
-      <link>https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/</guid>
-      <pubDate>Thu, 10 Dec 2026 08:33:50 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM08 Hidden Context Exposure</category>
-      <description>&lt;p&gt;Hirundo has launched ActivationGuard to protect open AI models from the inside, and released nine free guards for three open models. Open models now run inside banks, AI agents and coding tools, where they face prompt injection, in which hidden instructions hijack the AI, and cyber misuse, in which the AI becomes a hacking tool. Anthropic, Google and OpenAI protect their own models by watching their internal activity…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Netskope Skylight blocks risky AI agent actions on endpoints</title>
-      <link>https://www.helpnetsecurity.com/2026/12/10/netskope-skylight-agent-action-control/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/netskope-skylight-agent-action-control/</guid>
-      <pubDate>Thu, 10 Dec 2026 08:28:44 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Netskope has announced a significant expansion of Netskope Skylight Agent Action Control, giving organizations visibility, risk assessment and control over AI agents running on the endpoint (including Claude Desktop, Microsoft Copilot and ChatGPT Desktop). Delivered through Netskope’s existing unified client, the new capabilities enforce policies that stop risky agent actions before they execute. Nearly all enterpris…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Missing Authorization vulnerability in boldthemes AIKO – AI Developer Lite aiko-developer-lite allows Exploiting… (CVE-2026-144136)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144136</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-144136</guid>
-      <pubDate>Thu, 10 Dec 2026 08:18:47 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-862. Missing Authorization vulnerability in boldthemes AIKO – AI Developer Lite aiko-developer-lite allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects AIKO – AI Developer Lite: from n/a before 2.0.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Testing ubiquitous binary formats, Part 1: zlib(s)</title>
-      <link>https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</link>
-      <guid isPermaLink="true">https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept)…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Google Project Zero&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Product showcase: Tenzir gives analysts and AI agents clean, complete security data</title>
-      <link>https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/</guid>
-      <pubDate>Thu, 10 Dec 2026 07:00:38 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Security data is scattered. Logs arrive in dozens of formats across SIEMs, data lakes, EDR consoles, and cold archives, split between tools charging by the gigabyte and tools keeping only days of history. As AI agents join the SOC to triage alerts and investigate incidents, they inherit every gap: an agent seeing only part of the history reaches only part of a conclusion. Instead of forcing another migration, Tenzir…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-written CUDA kernels can pass their tests and still be unsafe</title>
-      <link>https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/</guid>
-      <pubDate>Thu, 10 Dec 2026 06:30:25 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;NVIDIA researchers had eight AI models write CUDA kernels, the small programs that do the heavy math for AI models on NVIDIA GPUs. Then they checked the ones that passed their tests. About one in 17 still read past the end of a buffer, read memory nothing had written, or let two threads collide on the same data. Of 2,876 kernels the benchmark accepted, 5.9% had a confirmed violation. That matters because coding agent…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>TensorFlow 2.22: What’s new and what breaks</title>
-      <link>https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/</guid>
-      <pubDate>Thu, 10 Dec 2026 05:50:25 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;TensorFlow is Google’s open source machine learning framework, the library developers use to build, train and deploy neural networks. Google released TensorFlow 2.22, and code that writes training logs can fail on import. Version 2.22 no longer installs TensorBoard, TensorFlow’s visualization toolkit, by default. Any call to the tf.summary APIs or the Keras TensorBoard callback raises an ImportError until you install…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Just 7% of organizations using AI agents can track, stop and identify them</title>
-      <link>https://www.helpnetsecurity.com/2026/12/10/ai-agent-oversight-issues/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/ai-agent-oversight-issues/</guid>
-      <pubDate>Thu, 10 Dec 2026 05:30:37 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Ask a company that uses AI agents three questions. Can you show what an agent did? Can you stop one in the middle of a job? Can you tell which agent did what? Only 7% of organizations using agents can say yes to all three. More than a third, 35%, can’t say yes to any of them. That would matter less if agents always stuck to the job. In the past year, a third of … More → The post Just 7% of organizations using AI agen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>At most companies AppSec teams aren’t the ones securing AI features</title>
-      <link>https://www.helpnetsecurity.com/2026/12/10/mend-io-ai-assisted-coding-security-report/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/mend-io-ai-assisted-coding-security-report/</guid>
-      <pubDate>Thu, 10 Dec 2026 05:00:33 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;70% of security practitioners surveyed at large organizations said AI writes or substantially modifies at least a quarter of their production code. Half said their security backlogs grew over the previous year, according to Mend.io’s State of AI in AppSec report. The survey asked practitioners how AI was changing software development and how their teams were handling the security work that followed. Respondents repor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Contained, and Visible: Bringing Agentic Development Security and Dependency Firewall Into Docker</title>
-      <link>https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/</link>
-      <guid isPermaLink="true">https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/</guid>
-      <pubDate>Thu, 10 Dec 2026 04:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Docker Sandboxes isolate coding agents, while Snyk Evo adds visibility and controls for agent tools, code, and package installs. Explore the kit’s security capabilities and how to get started.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Snyk&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>KiwiFS 0.3.0: missing authentication (CVE-2026-149209)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149209</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149209</guid>
-      <pubDate>Thu, 10 Dec 2026 02:17:33 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-306. KiwiFS 0.3.0 before 0.19.65 and 0.20.0 contains a missing authentication vulnerability because Server.setupRoutes applies authMiddleware only to the /api/kiwi route group, leaving /raw/*, /llms.txt and /llms-full.txt unprotected. Unauthenticated attackers can read raw page and file contents including private pages, list and read all pages, and bypass per-space API key path prefix…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ever Gauzy: server-side request forgery (CVE-2026-149206)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149206</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149206</guid>
-      <pubDate>Thu, 10 Dec 2026 02:17:32 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. Ever Gauzy before 111.44.4 contains a server-side request forgery vulnerability in the ai-chat plugin that allows authenticated users with AI_CHAT_SETTINGS permission to reach internal addresses. Attackers can set an AI-provider credential baseUrl to loopback, internal, or cloud metadata hosts and trigger fetches via the models or transcribe endpoints to leak partial internal re…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Incorrect Authorization vulnerability in Drupal Augmentor AI allows Forceful Browsing (CVE-2026-148961)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148961</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148961</guid>
-      <pubDate>Thu, 10 Dec 2026 00:18:50 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-863. Incorrect Authorization vulnerability in Drupal Augmentor AI allows Forceful Browsing. This issue affects Augmentor AI versions: from 0.0.0 to 1.1.5, from 1.2.0 to 1.2.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper Neutralization of Input During Web Page Generation (&#34;Cross-site Scripting&#34;) vulnerability in Drupal Augmentor… (CVE-2026-148962)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148962</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148962</guid>
-      <pubDate>Thu, 10 Dec 2026 00:18:50 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM10 Improper Output Handling</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#34;Cross-site Scripting&amp;#34;) vulnerability in Drupal Augmentor AI allows Stored XSS. This issue affects Augmentor AI versions: from 0.0.0 to 1.1.5, from 1.2.0 to 1.2.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nvidia blames ransomware gang&#39;s leak on third-party supplier</title>
-      <link>https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739</guid>
-      <pubDate>Thu, 10 Dec 2026 00:08:44 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;The Gentlemen came calling and the AI chipmaker didn&amp;#39;t answer&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI (CVE-2026-95857)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95857</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-95857</guid>
-      <pubDate>Wed, 09 Dec 2026 23:17:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-22. CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.19.1, get_build_failure_logs and download_usage_api_data pass caller-controlled outputDir values directly to filesystem directory and write operations, while find_underused_resource_classes accepts an unchecked csvFilePath and jobId, startDate, and endDate can escape output directories through…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI (CVE-2026-95858)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95858</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-95858</guid>
-      <pubDate>Wed, 09 Dec 2026 23:17:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.0) · CWE-287, CWE-1327. CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. From 0.16.1 until 0.19.2, the remote transport can run with REQUIRE_REQUEST_TOKEN=false while MCP_BIND_HOST selects a non-loopback interface, and its Host and Origin checks do not authenticate non-browser clients because those clients control the headers. A network-adjacent unauthenticated…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SGLang: denial of service (CVE-2026-149140)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149140</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149140</guid>
-      <pubDate>Wed, 09 Dec 2026 23:17:19 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-129. SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the server by supplying unvalidated multi_item_delimiter_indices when multi-item scoring is enabled. Attackers can send a single prefill-only logprob request to POST /generate or /v1/score with empty or out-of-range delimiter positions, triggering uncaught excepti…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI (CVE-2026-95855)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95855</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-95855</guid>
-      <pubDate>Wed, 09 Dec 2026 22:18:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.0) · CWE-346, CWE-918. CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI (CVE-2026-95856)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95856</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-95856</guid>
-      <pubDate>Wed, 09 Dec 2026 22:18:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.5) · CWE-78. CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.16.1, the run_evaluation_tests tool accepts promptFiles[].fileName as an unconstrained string and interpolates it without quoting into shell commands in a generated CircleCI pipeline configuration. In documented shared-token remote deployments, affected versions require no authentication wh…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI (CVE-2026-95854)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95854</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-95854</guid>
-      <pubDate>Wed, 09 Dec 2026 22:17:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.4) · CWE-269, CWE-693. CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.18.0, the run_pipeline, rerun_workflow, and run_rollback_pipeline tools omit the destructiveHint annotation, so MCP hosts that rely on tool annotations may invoke pipeline reruns or rollbacks without destructive-action confirmation or elevated-risk handling. This issue is fixed in v…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability (CVE-2026-133995)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133995</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133995</guid>
-      <pubDate>Wed, 09 Dec 2026 22:17:45 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.8) · CWE-94. LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio. Authentication is not required to exploit this vulnerability. The specific flaw exists within the processing of MCP tool schemas. The issue results from the lack of proper validation of a user-…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GitLab has remediated an issue in GitLab EE affecting all versions from 19.5 before 19.5.10, and 19.6 before 19.6.3… (CVE-2026-135063)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135063</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135063</guid>
-      <pubDate>Wed, 09 Dec 2026 22:17:45 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-472. GitLab has remediated an issue in GitLab EE affecting all versions from 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to use AI models in GitLab Duo Agent Platform sessions that were not made available to them due to improper input validation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure</title>
-      <link>https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704</guid>
-      <pubDate>Wed, 09 Dec 2026 20:52:52 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Thanks, AI&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenA2A AIM provides cryptographic identity, capability authorization, and audit trails for AI agents (CVE-2026-82400)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-82400</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-82400</guid>
-      <pubDate>Wed, 09 Dec 2026 20:29:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-613, CWE-672, CWE-863. OpenA2A AIM provides cryptographic identity, capability authorization, and audit trails for AI agents. From 1.0.0 to before 1.0.3, the verifyDelegation and verifyDelegationChain functions in the @opena2a/aim-sdk npm package checked a delegation&amp;#39;s Ed25519 signature, delegator identity binding, and scope narrowing. They did not evaluate the signed createdAt and ex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
