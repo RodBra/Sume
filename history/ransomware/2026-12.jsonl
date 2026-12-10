@@ -707,3 +707,6 @@
 {"id":"3e424a107ea6f5b6","discovered":"2026-12-10T03:15:22Z","group":"space bears","victim":null,"sector":"Financeiro","country":"Reino Unido","first_seen":"2026-12-10"}
 {"id":"b387675b340a8e5f","discovered":"2026-12-10T03:15:20Z","group":"scarlettgroup","victim":null,"sector":"Jurídico","country":"EUA","first_seen":"2026-12-10"}
 {"id":"7da81866fa1590c1","discovered":"2026-12-10T04:15:02Z","group":"hyflock","victim":null,"sector":"Varejo/Consumo","country":"Índia","first_seen":"2026-12-10"}
+{"id":"dd99f37d7dcbb1fb","discovered":"2026-12-10T05:15:12Z","group":"m3rx","victim":null,"sector":null,"country":"Itália","first_seen":"2026-12-10"}
+{"id":"a18ed3d39e62940e","discovered":"2026-12-10T05:14:52Z","group":"hyflock","victim":null,"sector":"Construção","country":"EUA","first_seen":"2026-12-10"}
+{"id":"fdfee4c3e45ec6a4","discovered":"2026-12-10T05:14:51Z","group":"hyflock","victim":null,"sector":"Governo","country":"México","first_seen":"2026-12-10"}

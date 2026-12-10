@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:17:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:00:33 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>At most companies AppSec teams aren’t the ones securing AI features</title>
+      <link>https://www.helpnetsecurity.com/2026/12/10/mend-io-ai-assisted-coding-security-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/mend-io-ai-assisted-coding-security-report/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:00:33 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;70% of security practitioners surveyed at large organizations said AI writes or substantially modifies at least a quarter of their production code. Half said their security backlogs grew over the previous year, according to Mend.io’s State of AI in AppSec report. The survey asked practitioners how AI was changing software development and how their teams were handling the security work that followed. Respondents repor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>KiwiFS 0.3.0: missing authentication (CVE-2026-149209)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149209</link>
@@ -478,15 +487,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Ainda sem nota CVSS. A missing permission check in Jenkins MCP Server Plugin 0.196.vf1b_3e3eb_005a_ and earlier allows attackers with Overall/Read permission, but lacking Item/Read permission, to obtain details of queue items for jobs they do not have permission to view.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pydantic AI Harness&#39;s PlaywrightBrowser and CDPBrowser apply an egress policy whose private-address block refuses… (CVE-2026-148141)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148141</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148141</guid>
-      <pubDate>Wed, 09 Dec 2026 15:18:55 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-918. Pydantic AI Harness&amp;#39;s PlaywrightBrowser and CDPBrowser apply an egress policy whose private-address block refuses requests to loopback, private-network and link-local addresses by default. Several kinds of request skip the policy. A page the agent opens can use them to make the browser send requests to those addresses, and in most cases to read the responses, which can then reach…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
