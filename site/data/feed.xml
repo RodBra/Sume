@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:15:11 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix</title>
+      <link>https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:15:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Unpatched critical vulnerabilities in orjson</title>
+      <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
+      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution in their tests. We consider these vulnerabilities to be a severe risk,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
     <item>
       <title>2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</title>
       <link>https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/</link>
@@ -461,25 +479,6 @@
       <category>Blue team</category>
       <category>Infra: SSRF</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. @langchain/core 1.1.21 through 1.5.3 contains a server-side request forgery protection bypass in validateSafeUrl() because bracketed IPv6 literal hostnames are not stripped before IP checks. Attackers who influence fetched URLs, such as links or redirect Location headers crawled by RecursiveUrlLoader, can use loopback or IPv4-mapped IPv6 addresses to read internal and cloud meta…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A local process running as the same user as Revit can impersonate a Revit instance to the Autodesk Revit MCP Server… (CVE-2026-135466)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135466</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135466</guid>
-      <pubDate>Wed, 09 Dec 2026 20:23:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.6) · CWE-940. A local process running as the same user as Revit can impersonate a Revit instance to the Autodesk Revit MCP Server connector by publishing a named pipe that reports a self-declared process ID. A malicious actor may leverage this vulnerability to receive requests intended for a genuine Revit instance, return attacker-controlled content to the requesting AI agent, or cause the ge…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-141125: Apache Airflow Huggingface provider: Hugging Face StreamDatasetOperator: push_to_hub publishes worker files named in an outside dataset</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1074</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1074</guid>
-      <pubDate>Wed, 09 Dec 2026 20:08:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Shahar Epstein on Dec 09 Severity: moderate Affected versions: - Apache Airflow Huggingface provider 0.1.0 before 0.1.1 Description: In the Apache Airflow Hugging Face provider (apache-airflow-providers-huggingface), when a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can commit to that source dataset could name local files or URLs in a media column (such as an Imag…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
