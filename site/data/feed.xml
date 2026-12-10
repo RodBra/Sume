@@ -192,7 +192,7 @@
       <category>Fontes primárias</category>
       <category>Red team</category>
       <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution in their tests. We consider these vulnerabilities to be a severe risk,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+      <description>&lt;p&gt;Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution in their tests. We consider these vulnerabilities to be a severe risk,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</title>
