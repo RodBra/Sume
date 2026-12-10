@@ -749,3 +749,6 @@
 {"id":"414a098833bd63f7","discovered":"2026-12-10T08:29:27Z","group":"the gentlemen","victim":null,"sector":"Varejo/Consumo","country":"Alemanha","first_seen":"2026-12-10"}
 {"id":"c6133c889878d3d7","discovered":"2026-12-10T08:24:55Z","group":"the gentlemen","victim":null,"sector":"Construção","country":"EUA","first_seen":"2026-12-10"}
 {"id":"2d7898b72bdd1be5","discovered":"2026-12-10T10:16:42Z","group":"rhysida","victim":null,"sector":"Tecnologia/TI","country":"Brasil","first_seen":"2026-12-10"}
+{"id":"9f94a96c6f241718","discovered":"2026-12-10T13:15:41Z","group":"aurora","victim":null,"sector":"Logística","country":"Reino Unido","first_seen":"2026-12-10"}
+{"id":"2070e2c2f4f43d61","discovered":"2026-12-10T12:18:56Z","group":"qilin","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-10"}
+{"id":"3e5df0d2e84af642","discovered":"2026-12-10T12:18:55Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-10"}
