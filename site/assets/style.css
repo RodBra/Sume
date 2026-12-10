@@ -131,6 +131,9 @@ main { padding-bottom: 40px; min-height: 70vh; }
      quando é texto miúdo; como chapéu/filete ele é texto grande e passa). No escuro = o próprio
      --c-advisory, que já passa. Usado só onde o laranja é texto pequeno (ex.: aba Vulnerabilidades). */
   --c-advisory-ink: #9c4708;
+  /* variante acessível p/ TEXTO pequeno crítico em fundo claro (--critical #c62f2f dá ~4.0 < AA 4.5
+     sobre o fundo do pill em 16%). No escuro = o próprio --critical, que já passa. */
+  --critical-ink: #a81f1f;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -138,6 +141,7 @@ main { padding-bottom: 40px; min-height: 70vh; }
     --c-community: #ffce3a;
     --c-advisory: #ffa45c;
     --c-advisory-ink: #ffa45c;
+    --critical-ink: #f0706f;
   }
 }
 :root[data-theme="dark"] {
@@ -145,6 +149,7 @@ main { padding-bottom: 40px; min-height: 70vh; }
   --c-community: #ffce3a;
   --c-advisory: #ffa45c;
   --c-advisory-ink: #ffa45c;
+  --critical-ink: #f0706f;
 }
 
 .g-kev { --gc: var(--critical); }

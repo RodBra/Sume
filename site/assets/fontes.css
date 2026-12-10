@@ -76,7 +76,7 @@
   font-weight: 600;
 }
 #view-fontes .src-item .pill.o { background: var(--chip); color: var(--muted); }
-#view-fontes .src-item .pill.f { background: color-mix(in srgb, var(--critical) 16%, transparent); color: var(--critical); }
+#view-fontes .src-item .pill.f { background: color-mix(in srgb, var(--critical) 16%, transparent); color: var(--critical-ink); }
 #view-fontes .src-item.o .nm { color: var(--muted); }
 #view-fontes .src-item.f .nm { color: var(--ink); }
 
