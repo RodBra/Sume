@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:17:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</title>
+      <link>https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The URI of every registered resource template in the Quarkus MCP server (io.quarkiverse.mcp:quarkus-mcp-server-core) is… (CVE-2026-149279)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149279</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149279</guid>
+      <pubDate>Thu, 10 Dec 2026 10:17:32 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-1333. The URI of every registered resource template in the Quarkus MCP server (io.quarkiverse.mcp:quarkus-mcp-server-core) is compiled into a regular expression in which each template variable becomes an unanchored ([^/]+) capture group and the surrounding literals are spliced in verbatim. When a client sends a resources/read request, the requested URI is matched against each templat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>This flaw entry was automatically created by SACI, an agentic triage system using AI (CVE-2026-146710)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146710</link>
@@ -462,24 +480,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Posted by Shahar Epstein on Dec 09 Severity: moderate Affected versions: - Apache Airflow Huggingface provider 0.1.0 before 0.1.1 Description: In the Apache Airflow Hugging Face provider (apache-airflow-providers-huggingface), when a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can commit to that source dataset could name local files or URLs in a media column (such as an Imag…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-146866: Apache Airflow FAB provider: FAB auth manager: logout leaves the server-side session alive, so a copied cookie keeps minting JWTs</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1069</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1069</guid>
-      <pubDate>Wed, 09 Dec 2026 19:56:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Shahar Epstein on Dec 09 Severity: low Affected versions: - Apache Airflow FAB provider 3.0.2 before 3.12.0 Description: In the Apache Airflow FAB auth manager, logout did not end the server-side session. Anyone holding a copy of a user&amp;#39;s session cookie could keep using it after logout to obtain new API tokens for that user. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later. Credi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How Agentic AI Is Changing the Healthcare Cyberthreat Landscape</title>
-      <link>https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/</link>
-      <guid isPermaLink="true">https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:40:58 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Unit 42&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
