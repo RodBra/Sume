@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:18:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:17:33 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>KiwiFS 0.3.0: missing authentication (CVE-2026-149209)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149209</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149209</guid>
+      <pubDate>Thu, 10 Dec 2026 02:17:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-306. KiwiFS 0.3.0 before 0.19.65 and 0.20.0 contains a missing authentication vulnerability because Server.setupRoutes applies authMiddleware only to the /api/kiwi route group, leaving /raw/*, /llms.txt and /llms-full.txt unprotected. Unauthenticated attackers can read raw page and file contents including private pages, list and read all pages, and bypass per-space API key path prefix…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ever Gauzy: server-side request forgery (CVE-2026-149206)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149206</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149206</guid>
+      <pubDate>Thu, 10 Dec 2026 02:17:32 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. Ever Gauzy before 111.44.4 contains a server-side request forgery vulnerability in the ai-chat plugin that allows authenticated users with AI_CHAT_SETTINGS permission to reach internal addresses. Attackers can set an AI-provider credential baseUrl to loopback, internal, or cloud metadata hosts and trigger fetches via the models or transcribe endpoints to leak partial internal re…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Incorrect Authorization vulnerability in Drupal Augmentor AI allows Forceful Browsing (CVE-2026-148961)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148961</link>
@@ -467,27 +487,6 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Bedrock Data has announced post-quantum readiness support in ArgusAI, its AI security and governance product. ArgusAI gives security teams two capabilities for the post-quantum transition. Agent DLP, ArgusAI’s runtime data loss prevention for AI agents, stops AI agents from adding services that rely on classical-only cryptography, the encryption that quantum computing and recent AI discoveries put at risk. The Bedroc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Zenity runs AI agent skills in a sandbox to catch malicious behavior</title>
-      <link>https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:38:06 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Purple team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Zenity has expanded AI agent supply chain security capabilities with the addition of Detonation Chamber to its platform and enhancements to its Software Package Protection. These advancements help enterprises assess the security risks of AI agent skills before use and prevent the installation of malicious and vulnerable software packages. AI agents are changing the nature of software supply chain risk. In traditional…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Purple team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight</title>
-      <link>https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/</guid>
-      <pubDate>Wed, 09 Dec 2026 12:43:36 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Pomeroy Technologies has announced the launch of SmartCyber, an AI-native managed security offering that embeds agentic AI directly into the delivery of enterprise security services. Powered by BanzAI, Pomeroy’s adaptive AI platform, SmartCyber moves beyond generating insights and recommendations to executing approved security tasks, accelerating threat response and reducing reliance on manual processes. Despite sign…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
