@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:43:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:17:36 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>This flaw entry was automatically created by SACI, an agentic triage system using AI (CVE-2026-146710)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146710</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-146710</guid>
+      <pubDate>Thu, 10 Dec 2026 09:17:36 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-401. This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the information carefully and edit as necessary BEFORE creating trackers or making it public. You can find the investigation notes in the internal comments section.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>This flaw entry was automatically created by SACI, an agentic triage system using AI (CVE-2026-146711)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146711</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-146711</guid>
+      <pubDate>Thu, 10 Dec 2026 09:17:36 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-400. This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the information carefully and edit as necessary BEFORE creating trackers or making it public. You can find the investigation notes in the internal comments section.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs</title>
       <link>https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/</link>
@@ -460,26 +480,6 @@
       <category>Fontes primárias</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Unit 42&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>&#39;Dolos&#39; AI Attack Hides Malicious Instructions Inside Images</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images</guid>
-      <pubDate>Wed, 09 Dec 2026 16:58:35 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Authorizing Agent Tool Calls on Clean Model State</title>
-      <link>https://arxiv.org/abs/2612.15274v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.15274v1</guid>
-      <pubDate>Wed, 09 Dec 2026 16:39:27 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Xu Zheng, Shouwei Gao, Chao Shi et al.] Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user&amp;#39;s authority. Instructions hidden in that content, known as indirect prompt injection, can turn these tool calls against the user. Defenses built into agent frameworks add the framework to the trusted c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
