@@ -5,9 +5,46 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:22:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:21:34 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Braintrust: sensitive data in logs (CVE-2026-85273)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85273</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-85273</guid>
+      <pubDate>Thu, 10 Dec 2026 20:21:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-532. Braintrust is a JavaScript tracing and evaluation library. From 0.4.0 until 3.23.1, Claude Agent SDK instrumentation added an apiKey passed through query({ options: { apiKey } }) to Braintrust span metadata. The key was transmitted to Braintrust and stored in customer traces, where users with access to the affected project could view it. This behavior affected wrapClaudeAgentSDK(…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Braintrust: sensitive data in logs (CVE-2026-85276)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85276</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-85276</guid>
+      <pubDate>Thu, 10 Dec 2026 20:21:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-532. Braintrust is a platform and SDK for tracing, evaluating, and improving AI applications. From 0.2.0 until 0.28.0, Braintrust LiteLLM instrumentation through wrap_litellm(), patch_litellm(), or braintrust.auto_instrument() copies most keyword arguments passed directly to instrumented LiteLLM calls into LiteLLM span metadata. Credentials such as API keys, authorization headers, and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BackupOnce and writeIfChanged in cmd/deja/install.go create credentials-bearing agent configuration backups and new… (CVE-2026-85991)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85991</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-85991</guid>
+      <pubDate>Thu, 10 Dec 2026 20:21:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.7) · CWE-78, CWE-88, CWE-732. deja-vu is a local memory and search tool for coding-agent session histories. Prior to 0.13.0, backupOnce and writeIfChanged in cmd/deja/install.go create credentials-bearing agent configuration backups and new configuration files with mode 0644, allowing other local users on multi-user Unix systems to read secrets stored in MCP environment blocks. Separately, re…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>gptme before 0.39.0 contains an incomplete disallowed input check in the shell tool&#39;s auto-approval hook that lets… (CVE-2026-149833)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149833</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149833</guid>
+      <pubDate>Thu, 10 Dec 2026 20:21:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-184. gptme before 0.39.0 contains an incomplete disallowed input check in the shell tool&amp;#39;s auto-approval hook that lets attackers bypass confirmation via bash ${var@P} parameter transformations. Attackers using prompt injection can make the agent emit commands like echo &amp;#39;$(CMD)&amp;#39; &amp;amp;&amp;amp; echo &amp;#34;${_@P}&amp;#34; that pass the allowlist and run arbitrary commands as the gptme user.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Gortex: information exposure (CVE-2026-87003)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-87003</link>
@@ -450,42 +487,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Ainda sem nota CVSS · CWE-73. In the Apache Airflow Hugging Face provider (apache-airflow-providers-huggingface), when a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can commit to that source dataset could name local files or URLs in a media column (such as an Image or Audio column). The Airflow worker then read those files or URLs and published their contents into the target…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix</title>
-      <link>https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</guid>
-      <pubDate>Thu, 10 Dec 2026 12:15:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Unpatched critical vulnerabilities in orjson</title>
-      <link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution in their tests. We consider these vulnerabilities to be a severe risk,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</title>
-      <link>https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/</guid>
-      <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The URI of every registered resource template in the Quarkus MCP server (io.quarkiverse.mcp:quarkus-mcp-server-core) is… (CVE-2026-149279)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149279</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149279</guid>
-      <pubDate>Thu, 10 Dec 2026 10:17:32 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-1333. The URI of every registered resource template in the Quarkus MCP server (io.quarkiverse.mcp:quarkus-mcp-server-core) is compiled into a regular expression in which each template variable becomes an unanchored ([^/]+) capture group and the surrounding literals are spliced in verbatim. When a client sends a resources/read request, the requested URI is matched against each templat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
