@@ -5,9 +5,55 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:20:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:18:25 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AbstractIntegratedModule: sensitive data in logs (CVE-2026-97383)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97383</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-97383</guid>
+      <pubDate>Fri, 11 Dec 2026 22:18:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.7) · CWE-532. AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P authentication path writes a valid authentication token in plaintext to both stdout and the log file when the affected production authentication scenarios occur. An attacker with access to ei…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The AbstractIntegratedModule P2P socket listener binds to 0.0.0.0 without IP restrictions at the bind level, exposing… (CVE-2026-97384)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97384</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-97384</guid>
+      <pubDate>Fri, 11 Dec 2026 22:18:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-668. AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P socket listener binds to 0.0.0.0 without IP restrictions at the bind level, exposing the listener on every network interface rather than restricting network reachability. This exposure is distinct fr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AbstractIntegratedModule: improper access control (CVE-2026-97385)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97385</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-97385</guid>
+      <pubDate>Fri, 11 Dec 2026 22:18:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-284. AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P IP access check treats an empty allowed_ips set, the default configuration, as allowing every source IP. The conditional membership check is skipped when the set is empty, allowing external peers thr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AbstractIntegratedModule: deserialization of untrusted data (CVE-2026-97386)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97386</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-97386</guid>
+      <pubDate>Fri, 11 Dec 2026 22:18:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-502. AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P socket receive path calls pickle.loads on untrusted peer data before _verify_signature checks the message signature. An attacker able to reach the socket can supply crafted pickle data that…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Preparing for the Fourth Wave: The CSAI Foundation’s 2027 Agenda</title>
+      <link>https://cloudsecurityalliance.org/articles/preparing-for-the-fourth-wave-the-csai-foundation-s-2027-agenda-csa</link>
+      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/preparing-for-the-fourth-wave-the-csai-foundation-s-2027-agenda-csa</guid>
+      <pubDate>Fri, 11 Dec 2026 22:08:11 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;How much does the Australian government spend on medicines for skin conditions? It doesn’t sound like a prompt that would become a cybersecurity incident. But in June, an AI agent investigating that question gained unauthorized access to Australia’s Medicare Statistics Reporting Service. While it appears no sensitive personal data was accessed, what should give every CISO pause is how ordinary the assignment was to b…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>MLflow: authorization bypass (CVE-2026-150441)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150441</link>
@@ -433,56 +479,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the _load_con…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MLflow Spark _load_spark_connect_model Code Injection Remote Code Execution Vulnerability (CVE-2026-134000)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134000</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134000</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow Spark _load_spark_connect_model Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the _load_spark_connec…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability (CVE-2026-134001)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134001</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134001</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the loading of TensorFlow models. The issue results from…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability (CVE-2026-134002)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134002</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134002</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the loading of TensorFlow models. The issue results from…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MLflow Statsmodels _load_model Deserialization of Untrusted Data Remote Code Execution Vulnerability (CVE-2026-133996)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133996</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133996</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:33 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-502. MLflow Statsmodels _load_model Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the _load_…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability (CVE-2026-133997)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133997</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133997</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:33 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the parsing of configuration files. The issue results…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
