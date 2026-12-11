@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:43:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:17:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>MaxKB 2.10.2: server-side request forgery (CVE-2026-149973)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149973</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149973</guid>
+      <pubDate>Fri, 11 Dec 2026 00:17:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. MaxKB 2.10.2 before 2.10.9 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server fetch arbitrary URLs through the Gemini image-to-video model. Attackers can send an image_list item URL to a public chat whose image-to-video node uses it as first_frame_url, making the server send GET requests to internal or loopback addresses…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPT-Load 2.0.0-beta.1: authorization bypass (CVE-2026-149964)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149964</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149964</guid>
+      <pubDate>Fri, 11 Dec 2026 00:17:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-639. GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on /v1/responses/{id} resource paths. Attackers holding a valid AccessKey sharing an upstream credential can send GET, DELETE, or cancel requests with another key&amp;#39;s response ID to read or remove private model output.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Researchers Trick Offensive AI Agents Into Playing Video Games</title>
       <link>https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games</link>
@@ -470,25 +490,6 @@
       <pubDate>Thu, 10 Dec 2026 13:56:40 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;BitGo has announced the launch of BitGo Managed Security, available to eligible businesses. BitGo engineers assess client code and infrastructure, explain how vulnerabilities could affect their assets or operations, and help them determine what to address first. As AI increases the speed and scale at which attackers can identify vulnerabilities, the discussion around quantum computing has also brought renewed attenti…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OWASP Agentic Skills Top 10 project and Adversa AI launched the world&#39;s first CTF on the security of agent skills</title>
-      <link>https://adversa.ai/blog/owasp-agent-skill-ctf/</link>
-      <guid isPermaLink="true">https://adversa.ai/blog/owasp-agent-skill-ctf/</guid>
-      <pubDate>Thu, 10 Dec 2026 13:50:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;&amp;#34;Skill or be skilled&amp;#34; runs in four weekly rounds from December 10, the first event of the project&amp;#39;s CTF Working Group initiative&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ITRS adds conversational incident investigation to Agentic SRE</title>
-      <link>https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/</guid>
-      <pubDate>Thu, 10 Dec 2026 13:39:08 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;ITRS has expanded its Agentic SRE capabilities with Insights, a conversational investigation capability that lets teams question live telemetry in plain language, and a new MCP server that brings Agentic SRE into the AI tools they already use. Both are available in beta. The new capabilities build on the Agentic SRE capabilities for Root Cause Analysis and Product Support that ITRS introduced in March 2026. Like thos…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
