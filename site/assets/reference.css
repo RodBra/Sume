@@ -437,6 +437,7 @@
   cursor: pointer;
   display: inline-flex;
   align-items: center;
+  min-height: 24px;
   gap: 4px;
   transition: all .15s ease;
 }
@@ -576,6 +577,8 @@
   color: var(--ink);
   font-weight: 500;
   line-height: 1.42;
+  overflow-wrap: anywhere;
+  min-width: 0;
 }
 #view-referencia .ref-title:hover {
   color: var(--accent-ink);
