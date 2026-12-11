@@ -827,3 +827,7 @@
 {"id":"da39e9b54fd12438","discovered":"2026-12-11T13:49:27Z","group":"the gentlemen","victim":null,"sector":"Logística","country":"Taiwan","first_seen":"2026-12-11"}
 {"id":"7e6bcac9de359901","discovered":"2026-12-11T13:37:02Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"Turquia","first_seen":"2026-12-11"}
 {"id":"eda796a8c8cda086","discovered":"2026-12-11T13:37:01Z","group":"the gentlemen","victim":null,"sector":"Hotelaria/Turismo","country":"Alemanha","first_seen":"2026-12-11"}
+{"id":"fc757bc713a0b009","discovered":"2026-12-11T15:16:06Z","group":"whitearmor","victim":null,"sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-11"}
+{"id":"18824b8ec04bd434","discovered":"2026-12-11T15:16:03Z","group":"rhysida","victim":null,"sector":"Mídia","country":"EUA","first_seen":"2026-12-11"}
+{"id":"b057426cb425d1c6","discovered":"2026-12-11T14:37:04Z","group":"the gentlemen","victim":null,"sector":"Varejo/Consumo","country":"Índia","first_seen":"2026-12-11"}
+{"id":"35088e18f5397213","discovered":"2026-12-11T14:24:44Z","group":"the gentlemen","victim":null,"sector":"Logística","country":"Malásia","first_seen":"2026-12-11"}

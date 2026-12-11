@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:08:14 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Introducing Wiz Supply Chain Gateway</title>
+      <link>https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway</guid>
+      <pubDate>Fri, 11 Dec 2026 14:08:14 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;AI coding agents install open-source packages at machine speed, creating new supply chain risks. Learn how Wiz Supply Chain Gateway blocks malicious npm and PyPI packages at install time using your policies and Wiz threat intelligence.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>How critical infrastructure organizations can withstand, contain, and recover from AI-based threats</title>
       <link>https://www.tenable.com/blog/securing-critical-infrastructure-agentic-ai-otcc-nist-cisa</link>
@@ -482,15 +491,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-190. llama.cpp GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability. This vulnerability allows remote attackers to create a denial-of-service condition on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the processing of multimodal projector GGU…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Frontier AI agents keep mum about past indiscretions</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839</link>
-      <guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839</guid>
-      <pubDate>Thu, 10 Dec 2026 16:35:34 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
