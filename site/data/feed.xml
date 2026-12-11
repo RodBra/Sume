@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:20:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:00:11 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Should organizations be required to maintain a human-controlled kill switch for AI agents?</title>
+      <link>https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report. Agents are overstepping their boundaries Forty-one percent of organizations run more than 1,000 agents in production. Eighty-one percent experienced an agent-related incident i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>$10 million+ losses more common at firms hit by both AI agent and identity incidents</title>
+      <link>https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/</guid>
+      <pubDate>Fri, 11 Dec 2026 05:30:59 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks. At 40.7% of organizations, an AI agent had already led to a security incident. More than half of respondents said their organizations depl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the… (CVE-2026-150030)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150030</link>
@@ -473,25 +492,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-787. n8n before 2.49.2 and 3.x before 3.4.0 contains a sandbox escape vulnerability in workflow expression evaluation, where a flaw in how the bundled V8 engine internalizes certain strings lets a crafted expression corrupt memory and escape the V8 isolate. Authenticated users who can create and run workflows can exploit this to execute arbitrary code in the main n8n process with the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>n8n: improper authorization (CVE-2026-149415)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149415</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149415</guid>
-      <pubDate>Thu, 10 Dec 2026 15:18:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-285. n8n before 2.49.0 and 3.x before 3.3.0 contains an improper authorization vulnerability in the Chroma Vector Store node, which accepts a Chroma Cloud credential with an empty API key and then falls back to the n8n process&amp;#39;s CHROMA_API_KEY environment variable. A member who can create credentials and run workflows can save such a credential to read, overwrite, or delete collectio…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>n8n before 2.49.7, 2.50.x before 2.50.2, and 3.x before 3.4.1 includes the full, unredacted error object in node status… (CVE-2026-149416)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149416</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149416</guid>
-      <pubDate>Thu, 10 Dec 2026 15:18:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-212. n8n before 2.49.7, 2.50.x before 2.50.2, and 3.x before 3.4.1 includes the full, unredacted error object in node status messages sent to the editor when execution data redaction is enabled. A project editor who can run workflows but cannot reveal redacted data can read error details, such as request URLs, response bodies, or credential values, for executions they start.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
