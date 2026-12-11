@@ -811,3 +811,9 @@
 {"id":"68111f643f11b0d5","discovered":"2026-12-11T07:15:21Z","group":"kotik","victim":null,"sector":null,"country":null,"first_seen":"2026-12-11"}
 {"id":"078e9e6573632887","discovered":"2026-12-11T10:12:52Z","group":"the gentlemen","victim":null,"sector":"Terceiro setor","country":"África do Sul","first_seen":"2026-12-11"}
 {"id":"cf9d90aabc4d5337","discovered":"2026-12-11T10:01:03Z","group":"the gentlemen","victim":null,"sector":"Educação","country":"EUA","first_seen":"2026-12-11"}
+{"id":"ab226592e8ce6e53","discovered":"2026-12-11T11:00:29Z","group":"the gentlemen","victim":null,"sector":"Indústria","country":"Noruega","first_seen":"2026-12-11"}
+{"id":"6b1be6e67080385b","discovered":"2026-12-11T10:48:22Z","group":"the gentlemen","victim":null,"sector":"Construção","country":"Turquia","first_seen":"2026-12-11"}
+{"id":"764b61a23963a2b6","discovered":"2026-12-11T10:48:21Z","group":"the gentlemen","victim":null,"sector":"Hotelaria/Turismo","country":"Turquia","first_seen":"2026-12-11"}
+{"id":"bb3197f8d6fe4f91","discovered":"2026-12-11T10:36:29Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"Costa Rica","first_seen":"2026-12-11"}
+{"id":"91cbfd98b3d499d5","discovered":"2026-12-11T10:24:31Z","group":"the gentlemen","victim":null,"sector":"Energia/Utilities","country":"EUA","first_seen":"2026-12-11"}
+{"id":"93da1bce0621b600","discovered":"2026-12-11T10:24:30Z","group":"the gentlemen","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-11"}
