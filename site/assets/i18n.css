@@ -3,7 +3,7 @@
    Usa os tokens de cor definidos em style.css (:root). */
 
 .lang-selector { display: flex; gap: 4px; flex: none; align-items: center; }
-.lang-btn { border: 1px solid var(--border); background: var(--surface); color: var(--ink-2); border-radius: 999px;
+.lang-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 24px; border: 1px solid var(--border); background: var(--surface); color: var(--ink-2); border-radius: 999px;
   padding: 4px 9px; font-size: .82rem; font-family: var(--display); line-height: 1; cursor: pointer; }
 .lang-btn:hover { background: var(--surface-2); }
 .lang-btn[aria-pressed="true"] { background: var(--ink); color: var(--page); border-color: var(--ink); }
