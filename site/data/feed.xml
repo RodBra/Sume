@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:20:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:24:21 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>mcp-shell-server provides an MCP server for allowlisted shell command execution with argument validation and audit… (CVE-2026-85735)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85735</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-85735</guid>
+      <pubDate>Fri, 11 Dec 2026 18:24:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-78, CWE-88, CWE-184. mcp-shell-server provides an MCP server for allowlisted shell command execution with argument validation and audit logging. Prior to 1.1.2, the Git-specific policy in src/mcp_shell_server/command_validator.py rejects only selected execution-capable git -c configuration keys, allowing other keys such as core.fsmonitor and diff.external to launch external commands.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Enclave: When the reference sidecar was enabled with allowComposites: false, which is the default at the STRICT and… (CVE-2026-129313)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129313</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129313</guid>
+      <pubDate>Fri, 11 Dec 2026 18:22:28 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-693. Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, when the reference sidecar was enabled with allowComposites: false, which is the default at the STRICT and SECURE security levels, the policy was enforced only where the + operator built a composite of stored references, not where a composite handle was resolved. Because resolve()…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Agenta: server-side request forgery (CVE-2026-150261)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150261</link>
@@ -471,26 +490,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-787. llama.cpp Multimodal GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the processing of multimodal projector…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability (CVE-2026-131831)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131831</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131831</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-125. llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability. This vulnerability allows remote attackers to cause a denial of service on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the parsing of multimodal projector…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability (CVE-2026-131832)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131832</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131832</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-122. llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must load a malicious model file. The specific flaw exists within the handling of GEMMA4A audio…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
