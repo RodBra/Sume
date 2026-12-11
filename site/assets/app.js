@@ -3086,9 +3086,90 @@
         if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }, 100);
     }
+    navMenuClose();           // fecha o menu hambúrguer ao navegar
+    mFilterOpen = false;      // novo view começa com o painel de filtros recolhido
+    if (typeof setupFilterCollapse === 'function') setupFilterCollapse();
     hideTip();
   }
   window.addEventListener('hashchange', route);
+
+  // ===== Celular: menu hambúrguer (abas) + painel "Filtros" colapsável =====
+  var navMenuClose = function () {};
+  function setupNavMenu() {
+    var toggle = document.getElementById('navToggle');
+    var nav = document.getElementById('primaryNav');
+    var bar = document.querySelector('.topbar');
+    if (!toggle || !nav || !bar) return;
+    function close() { bar.classList.remove('nav-open'); toggle.setAttribute('aria-expanded', 'false'); }
+    navMenuClose = close;
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = !bar.classList.contains('nav-open');
+      bar.classList.toggle('nav-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    nav.addEventListener('click', function (e) { if (e.target.closest('a')) close(); });
+    document.addEventListener('click', function (e) {
+      if (bar.classList.contains('nav-open') && !e.target.closest('.topbar')) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && bar.classList.contains('nav-open')) { close(); toggle.focus(); }
+    });
+  }
+
+  // As barras de filtro de cada aba; no celular colapsam atrás de um botão "Filtros".
+  var FILTER_BARS = '.toolbar, .threat-toolbar, .vuln-filters, .tool-filters';
+  var mFilterOpen = false, fcEnhancing = false;
+  function fcActiveCount(bar) {
+    var n = bar.querySelectorAll('[aria-pressed="true"]').length;
+    [].forEach.call(bar.querySelectorAll('select'), function (s) { if (s.selectedIndex > 0) n++; });
+    [].forEach.call(bar.querySelectorAll('input[type="checkbox"]'), function (c) { if (c.checked) n++; });
+    [].forEach.call(bar.querySelectorAll('input[type="search"],input[type="text"],input.search'), function (i) { if ((i.value || '').trim()) n++; });
+    return n;
+  }
+  function fcUpdateCount(bar) {
+    var el = bar._fcCount; if (!el) return;
+    var n = fcActiveCount(bar), txt = n ? String(n) : '';
+    if (el.textContent !== txt) el.textContent = txt;
+    var show = n > 0 ? 'inline-flex' : 'none';
+    if (el.style.display !== show) el.style.display = show;
+    if (bar._fcToggle) bar._fcToggle.classList.toggle('has-active', n > 0);
+  }
+  function fcApply(bar) {
+    bar.classList.toggle('open', mFilterOpen);
+    if (bar._fcToggle) { bar._fcToggle.classList.toggle('open', mFilterOpen); bar._fcToggle.setAttribute('aria-expanded', String(mFilterOpen)); }
+    fcUpdateCount(bar);
+  }
+  function setupFilterCollapse() {
+    fcEnhancing = true;
+    [].forEach.call(document.querySelectorAll(FILTER_BARS), function (bar) {
+      if (bar._fcReady) { fcApply(bar); return; }
+      bar._fcReady = true;
+      bar.classList.add('m-collapsible');
+      if (!bar.id) bar.id = 'fbar-' + Math.random().toString(36).slice(2, 7);
+      var count = h('span', { class: 'fc-count', 'aria-hidden': 'true' });
+      var toggle = h('button', {
+        type: 'button', class: 'fc-toggle', 'aria-expanded': String(mFilterOpen), 'aria-controls': bar.id,
+        onclick: function () { mFilterOpen = !mFilterOpen; fcApply(bar); }
+      }, h('span', { class: 'fc-label', text: t('filters_label') }), count, h('span', { class: 'fc-caret', 'aria-hidden': 'true', text: '▾' }));
+      bar._fcToggle = toggle; bar._fcCount = count;
+      bar.parentNode.insertBefore(toggle, bar);
+      var upd = function () { fcUpdateCount(bar); };
+      bar.addEventListener('input', upd); bar.addEventListener('change', upd); bar.addEventListener('click', upd);
+      fcApply(bar);
+    });
+    requestAnimationFrame(function () { fcEnhancing = false; });
+  }
+  (function () {
+    var host = document.getElementById('app');
+    if (host && window.MutationObserver) {
+      new MutationObserver(function () {
+        if (fcEnhancing) return;
+        requestAnimationFrame(setupFilterCollapse);
+      }).observe(host, { childList: true, subtree: true });
+    }
+    setupNavMenu();
+  })();
 
   var gens = [NEWS && NEWS.generated, THR && THR.generated].filter(Boolean).sort();
   document.getElementById('footGen').textContent = gens.length ? 'Dados atualizados em ' + fmtDate(gens[gens.length - 1], { dateStyle: 'long', timeStyle: 'short' }) + '.' : '';

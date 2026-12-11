@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="assets/tools.css?v=2">
   <link rel="stylesheet" href="assets/subscribe.css?v=1">
   <link rel="stylesheet" href="assets/trends.css?v=2">
+  <link rel="stylesheet" href="assets/mobile.css?v=1">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="Sumé Security HUB — segurança em IA" href="data/feed.xml">
   <link rel="alternate" type="application/rss+xml" title="Sumé Security HUB — alertas de notícia quente" href="data/feed-hot.xml">
@@ -35,7 +36,7 @@
         </svg>
         <span class="brand-name"><b>Sumé</b><span class="brand-sub">Security HUB</span></span>
       </a>
-      <nav class="tabs" aria-label="Seções">
+      <nav class="tabs" id="primaryNav" aria-label="Seções">
         <a href="#newsletter" data-view="newsletter" data-i18n="nav_newsletter">Newsletter</a>
         <a href="#ameacas" data-view="ameacas" data-i18n="nav_threats">Grupos de ameaça</a>
         <a href="#tendencias" data-view="tendencias" data-i18n="nav_trends">Tendências</a>
@@ -46,6 +47,9 @@
         <a href="#sobre" data-view="sobre" data-i18n="nav_about">Sobre</a>
       </nav>
       <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primaryNav" data-i18n-attr="aria-label:nav_menu">
+        <svg class="nav-toggle-ico" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
     </div>
   </header>
 
@@ -87,6 +91,6 @@
   <script src="data/underground.js"></script>
   <script src="data/trends.js"></script>
   <script src="assets/translations.js"></script>
-  <script src="assets/app.js?v=55"></script>
+  <script src="assets/app.js?v=56"></script>
 </body>
 </html>

@@ -1,0 +1,57 @@
+/* mobile.css — navegação (hambúrguer) e filtros colapsáveis no celular.
+   Carregado por último; usa os tokens de style.css (:root). Só atua em ≤768px;
+   acima disso o hambúrguer e o botão "Filtros" ficam ocultos e o layout é o original. */
+
+/* fora do celular esses controles não existem */
+.nav-toggle { display: none; }
+.fc-toggle { display: none; }
+
+@media (max-width: 768px) {
+  /* ---- topbar: logo · ◑ tema · PT/EN/ES · ☰ numa linha só; abas viram dropdown ---- */
+  .topbar-inner { flex-wrap: nowrap; height: 58px; min-height: 58px; row-gap: 0; padding-bottom: 0; gap: 8px; position: relative; }
+  .brand { order: 0; margin-right: auto; min-width: 0; }
+  .theme-btn { order: 2; }
+  .lang-selector { order: 3; }
+  .nav-toggle {
+    order: 4; display: inline-flex; align-items: center; justify-content: center;
+    width: 40px; height: 40px; min-height: 40px; flex: none; padding: 0;
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+    border-radius: 10px; cursor: pointer;
+  }
+  .nav-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .topbar.nav-open .nav-toggle { background: var(--ink); color: var(--page); border-color: var(--ink); }
+
+  .tabs {
+    order: 5; position: absolute; top: 100%; left: 0; right: 0; margin: 0;
+    flex-direction: column; gap: 2px; overflow: visible;
+    background: var(--surface); border: 1px solid var(--border); border-top: 0;
+    border-radius: 0 0 12px 12px; box-shadow: var(--shadow); padding: 6px;
+    display: none;
+  }
+  .topbar.nav-open .tabs { display: flex; }
+  .tabs a {
+    padding: 11px 14px; min-height: 44px; display: flex; align-items: center;
+    border-radius: 8px; font-size: .95rem; white-space: normal;
+  }
+
+  /* ---- filtros: botão "Filtros" (com contador de ativos) que colapsa a barra ---- */
+  .fc-toggle {
+    display: inline-flex; align-items: center; gap: 8px; width: 100%;
+    min-height: 44px; margin: 4px 0 12px; padding: 8px 14px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+    border-radius: 10px; font-family: var(--display); font-size: .92rem; font-weight: 600; cursor: pointer;
+  }
+  .fc-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .fc-toggle.has-active { border-color: var(--accent); }
+  .fc-label { flex: 1; text-align: left; }
+  .fc-count {
+    align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 6px;
+    border-radius: 999px; background: var(--accent-ink); color: var(--page);
+    font-size: .74rem; font-weight: 700; line-height: 1;
+  }
+  .fc-caret { color: var(--muted); transition: transform .15s ease; }
+  .fc-toggle.open .fc-caret { transform: rotate(180deg); }
+
+  /* a barra de filtros fica oculta até o usuário abrir o painel */
+  .m-collapsible:not(.open) { display: none; }
+}
