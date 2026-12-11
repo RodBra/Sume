@@ -819,3 +819,5 @@
 {"id":"93da1bce0621b600","discovered":"2026-12-11T10:24:30Z","group":"the gentlemen","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-11"}
 {"id":"9b5e6215654e9b7e","discovered":"2026-12-11T12:15:53Z","group":"rhysida","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-11"}
 {"id":"b4860ef13c2f0355","discovered":"2026-12-11T12:15:50Z","group":"qilin","victim":null,"sector":null,"country":null,"first_seen":"2026-12-11"}
+{"id":"0a92a44b1ef63d3b","discovered":"2026-12-11T13:12:19Z","group":"the gentlemen","victim":null,"sector":"Terceiro setor","country":"EUA","first_seen":"2026-12-11"}
+{"id":"d86dbac9a2241b04","discovered":"2026-12-11T12:49:18Z","group":"the gentlemen","victim":null,"sector":"Varejo/Consumo","country":"Tailândia","first_seen":"2026-12-11"}

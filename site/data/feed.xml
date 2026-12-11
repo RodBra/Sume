@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:13:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:40:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Inside Pentera Apps: How an AI Agent Reasons Through an Attack</title>
+      <link>https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:40:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Grafana Labs debuts AI models to investigate outages and catch silent agent failures</title>
+      <link>https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:38:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team’s own infrastructure, and Grafana Gavel-1, a family of decision models that’s optimized to read AI agent conversations and judge whether the agent did what the user asked. Teams want agents to do more, and they want t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</title>
       <link>https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</link>
@@ -131,7 +150,7 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+      <description>&lt;p&gt;The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>Who Knew DNA Could Secure Data Storage?</title>
@@ -473,26 +492,6 @@
       <category>LLM09 Vector/Embedding</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-1284. SGLang through 1.0.0 contains an improper input validation vulnerability that allows unauthenticated attackers to crash the server by sending malformed input_embeds to POST /generate. Attackers can submit ragged or wrong-width embedding rows when --disable-radix-cache is enabled, triggering an uncaught scheduler exception that terminates the server and aborts in-flight requests.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LocalAI: server-side template injection (CVE-2026-149682)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149682</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149682</guid>
-      <pubDate>Thu, 10 Dec 2026 16:17:51 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-1336. LocalAI 4.2.0 through 5.2.0 contains a server-side template injection vulnerability in the tinygrad backend that renders model chat_template values with an unsandboxed jinja2 Environment. Attackers supplying a malicious model can embed a chat template in tokenizer_config.json that reaches Python built-ins to execute code as the LocalAI user on any chat request.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>vLLM: resource allocation without limits (CVE-2026-149677)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149677</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149677</guid>
-      <pubDate>Thu, 10 Dec 2026 16:17:50 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-770. vLLM 0.25.0 before 0.35.0 contains a resource limit bypass in decode_frames_pynvvideocodec() that undercounts GPU IPC memory pool leases for decoded video frames. Unauthenticated attackers can submit video requests with chosen num_frames via media_io_kwargs to consume two to three times the leased GPU memory, causing CUDA out-of-memory failures for concurrent requests.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
