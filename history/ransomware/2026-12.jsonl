@@ -803,3 +803,5 @@
 {"id":"87449741d632666e","discovered":"2026-12-10T23:15:15Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-10"}
 {"id":"b575d07a5016d2a5","discovered":"2026-12-10T23:15:14Z","group":"2027 dataleaks","victim":null,"sector":"Serviços empresariais","country":"Porto Rico","first_seen":"2026-12-10"}
 {"id":"368447f116691efa","discovered":"2026-12-10T23:15:13Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-10"}
+{"id":"6e7e66e5c13c2a50","discovered":"2026-12-11T00:15:41Z","group":"inc ransom","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-11"}
+{"id":"44406bac8e8c2c57","discovered":"2026-12-11T00:15:40Z","group":"inc ransom","victim":null,"sector":"Serviços empresariais","country":"EUA","first_seen":"2026-12-11"}
