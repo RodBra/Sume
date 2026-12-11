@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:17:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:56:27 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>CVE-2026-28920 found in apple-zlib with LLM-assisted fuzzing</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1089</link>
+      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1089</guid>
+      <pubDate>Fri, 11 Dec 2026 01:56:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Posted by Alan Coopersmith on Dec 10 https://projectzero.google/2026/12/ubiquitous-binary-zlib.html describes how they found CVE-2026-28920, an uninitialized memory disclosure in the inflate implementation in Apple&amp;#39;s fork of zlib, that works on Apple devices, including those with Memory Integrity Enforcement (MIE), using an LLM to generate test cases that are &amp;#34;syntactically valid but semantically invalid&amp;#34;. Apple fixe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Unpatched vulnerabilities in orjson</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1088</link>
+      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1088</guid>
+      <pubDate>Fri, 11 Dec 2026 01:39:29 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Posted by Alan Coopersmith on Dec 10 https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/ discloses vulnerabilities found by Trail of Bits &amp;amp; OpenAI in the open source orjson Python module from https://github.com/ijl/orjson and their unsuccessful attempts to work with the maintainer to fix them. It states:&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>MaxKB 2.10.2: server-side request forgery (CVE-2026-149973)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149973</link>
@@ -473,23 +491,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 0.9) · CWE-693. A vulnerability was detected in Fangcun-AI SkillWard up to 7e406b78dcc18a1cb95cd6a616c3b9f5928d4345. Affected by this issue is the function _reconstruct_ast of the file skill-scanner/skill_scanner/core/analyzers/bytecode_analyzer.py of the component BytecodeAnalyzer. Performing a manipulation results in protection mechanism failure. Attacking locally is a requirement. The exploi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Log4Shell 5 years later: What we learned, and what we’re still getting wrong</title>
-      <link>https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong</guid>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not. Key takeaways Log4Shell was a lesson in what you can’t see. PHP2Shell and HTTP2Shell (aka Brotli2Shell) are the same lesson in a new package. Faster detection and increased awareness have not sped up the ability to get a fix running everywhere it matters.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BitGo brings digital asset security expertise to code reviews and penetration testing</title>
-      <link>https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/</guid>
-      <pubDate>Thu, 10 Dec 2026 13:56:40 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;BitGo has announced the launch of BitGo Managed Security, available to eligible businesses. BitGo engineers assess client code and infrastructure, explain how vulnerabilities could affect their assets or operations, and help them determine what to address first. As AI increases the speed and scale at which attackers can identify vulnerabilities, the discussion around quantum computing has also brought renewed attenti…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
