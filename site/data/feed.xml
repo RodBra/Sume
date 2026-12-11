@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:14:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:20:41 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>MLflow: authorization bypass (CVE-2026-150441)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150441</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150441</guid>
+      <pubDate>Fri, 11 Dec 2026 21:20:41 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-639. MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace&amp;#39;s tag at another trace&amp;#39;s artifact location, causing get-trace-artifact to return that trace&amp;#39;s data an…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>53AIHub through 0.5.5 contains a missing authorization vulnerability that allows authenticated common users to call… (CVE-2026-150357)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150357</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150357</guid>
+      <pubDate>Fri, 11 Dec 2026 21:20:40 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-862. 53AIHub through 0.5.5 contains a missing authorization vulnerability that allows authenticated common users to call administrator-only tenant user-management endpoints under /api/users. Attackers can send PUT /api/users/batch/admin with their own user_id to become tenant administrator, read other users&amp;#39; AI conversations, or modify and delete tenant users.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Crypto-wizards beg OpenAI and Anthropic for access to latest super-models</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228</link>
@@ -465,27 +483,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the parsing of configuration files. The issue results…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability (CVE-2026-131837)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131837</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131837</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-416. llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. Authentication is not required to exploit this vulnerability. The specific flaw exists within the handling of HTTP requests during the server&amp;#39;s sleep transition. The issue resul…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability (CVE-2026-131835)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131835</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131835</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:26 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-122. llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must load a malicious model file. The specific flaw exists within the handling of HunyuanVL v…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
