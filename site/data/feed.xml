@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:30:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:30:11 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>VERIMORPH AI security framework aims to make stolen credentials worthless in minutes</title>
+      <link>https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/</guid>
+      <pubDate>Fri, 11 Dec 2026 07:30:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) “A secret that never changes gives the attacker unlimited time; a system that reacts only after an alert gives the attacker a head start,” wrote Dr. Isuru Senarath, CEO of Cameron Digital…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass</title>
+      <link>https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</guid>
+      <pubDate>Fri, 11 Dec 2026 07:06:30 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <category>Infra: RCE</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. &amp;#34;As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Purple team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI cyberattacks are getting cheaper, and security spending has to change</title>
       <link>https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/</link>
@@ -472,26 +492,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-79. ServiceStack.AI.Chat from 10.1.0 before 10.6.0 contains a stored cross-site scripting vulnerability that allows authenticated users to inject script by uploading HTML or SVG files via /upload. Attackers can send the /~cache/ URL served inline by CacheHandlerAsync to victims, running script in the application origin to act as the victim and read their data.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ServiceStack.AI.Chat: path traversal (CVE-2026-149482)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149482</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149482</guid>
-      <pubDate>Thu, 10 Dec 2026 15:18:43 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-22. ServiceStack.AI.Chat from 10.1.0 before 10.6.0 contains a path traversal vulnerability in ChatAppData.GetCachePath that lets authenticated users escape the cache directory. Attackers can request /~cache/ with an encoded ..%2f tail or submit ../ cache references to read other users&amp;#39; files, including provider credentials and MCP client configuration.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>n8n: resource exhaustion (CVE-2026-149417)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149417</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149417</guid>
-      <pubDate>Thu, 10 Dec 2026 15:18:28 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM06 Unbounded Consumption</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-775. n8n before 1.123.102, 2.49.7, 2.50.2 and 3.4.1 contains a resource exhaustion vulnerability that allows unauthenticated attackers to exhaust file descriptors via unhandled WebSocket upgrade requests. Attackers can repeatedly send upgrade requests on unclaimed paths that are never closed, making the editor, API and production webhooks unresponsive until restart.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM06 Unbounded Consumption · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
