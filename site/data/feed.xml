@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:00:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:30:39 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI cyberattacks are getting cheaper, and security spending has to change</title>
+      <link>https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:39 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitability and business impact, and cut standing privileges. He also covers how CISOs can talk to boards about risk without hy…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Should organizations be required to maintain a human-controlled kill switch for AI agents?</title>
       <link>https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/</link>
@@ -483,15 +492,6 @@
       <category>LLM06 Unbounded Consumption</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-775. n8n before 1.123.102, 2.49.7, 2.50.2 and 3.4.1 contains a resource exhaustion vulnerability that allows unauthenticated attackers to exhaust file descriptors via unhandled WebSocket upgrade requests. Attackers can repeatedly send upgrade requests on unclaimed paths that are never closed, making the editor, API and production webhooks unresponsive until restart.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM06 Unbounded Consumption · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>n8n: out-of-bounds write (CVE-2026-149414)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149414</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149414</guid>
-      <pubDate>Thu, 10 Dec 2026 15:18:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-787. n8n before 2.49.2 and 3.x before 3.4.0 contains a sandbox escape vulnerability in workflow expression evaluation, where a flaw in how the bundled V8 engine internalizes certain strings lets a crafted expression corrupt memory and escape the V8 isolate. Authenticated users who can create and run workflows can exploit this to execute arbitrary code in the main n8n process with the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
