@@ -880,3 +880,4 @@
 {"id":"dd140f85a1953af1","discovered":"2026-12-12T10:15:04Z","group":"rhysida","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-12"}
 {"id":"598a9f2bed651571","discovered":"2026-12-12T11:15:03Z","group":"rhysida","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-12"}
 {"id":"4c4a53f50888ff3b","discovered":"2026-12-12T14:13:35Z","group":"the gentlemen","victim":null,"sector":"Agro","country":"Marrocos","first_seen":"2026-12-12"}
+{"id":"7ac9554f223325b7","discovered":"2026-12-12T15:16:22Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-12"}
