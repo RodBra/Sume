@@ -895,3 +895,4 @@
 {"id":"ddb81061cecc6be3","discovered":"2026-12-12T18:15:54Z","group":"bravox","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-12"}
 {"id":"abc104ea6b6cbf63","discovered":"2026-12-12T19:16:34Z","group":"qilin","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-12"}
 {"id":"2215136ba0735195","discovered":"2026-12-12T19:16:32Z","group":"orova","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-12"}
+{"id":"460c8793a9d137b9","discovered":"2026-12-12T21:15:18Z","group":"alduin","victim":null,"sector":"Varejo/Consumo","country":"França","first_seen":"2026-12-12"}
