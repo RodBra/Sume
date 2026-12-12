@@ -865,3 +865,5 @@
 {"id":"66432182858adff9","discovered":"2026-12-12T02:14:41Z","group":"inception","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-12"}
 {"id":"bbe1989b56d394c8","discovered":"2026-12-12T04:15:07Z","group":"wallstreet","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-12"}
 {"id":"baa8ed9815831979","discovered":"2026-12-12T04:14:42Z","group":"kotik","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
+{"id":"19788fa5b7d6adaf","discovered":"2026-12-12T05:15:02Z","group":"scarlettgroup","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-12"}
+{"id":"efae0a92501dd0ec","discovered":"2026-12-12T05:15:01Z","group":"scarlettgroup","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-12"}
