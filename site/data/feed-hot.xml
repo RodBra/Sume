@@ -80,7 +80,7 @@
       <category>Fontes primárias</category>
       <category>Infra: RCE</category>
       <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild. Key Takeaways CVE-2026-142748, dubbed NemesIIS, is a critical unauthenticated remote code execution vulnerability in ASP.NET on Mi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
+      <description>&lt;p&gt;NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild. Key Takeaways CVE-2026-142748, dubbed NemesIIS, is a critical unauthenticated remote code execution vulnerability in ASP.NET on Mi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Infra: RCE · Infra: Auth bypass&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>CVE-2026-144435 — F5 AI Guardrails and Red Team: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability</title>
