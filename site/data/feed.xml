@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:17:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:59:13 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>CVE-2026-136121: Apache Velocity Engine: SecureUberspector lets templates read system properties</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1130</link>
+      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1130</guid>
+      <pubDate>Sat, 12 Dec 2026 03:59:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Posted by Claude Brisson on Dec 11 Severity: low Affected versions: - Apache Velocity Engine 1.5 before 2.5 Description: Incomplete list of disallowed inputs in the SecureUberspector of Apache Velocity Engine 1.5 through 2.4.1 allows a template author to read JVM system properties via Integer.getInteger(), Long.getLong() and Boolean.getBoolean(). Applications that let untrusted users write templates are exposed even…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator (CVE-2026-150496)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150496</link>
@@ -472,15 +481,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-862. pgAdmin 4 9.3 added roles whose permissions can be restricted, including a Query Tool permission that lets a role run its own SQL and read the results. In server mode, many routes of the Query Tool and View/Edit Data that run SQL and return the output required only a login, not that permission. A user whose role lacked the Query Tool permission could therefore run SQL as their o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In server mode pgAdmin 4 lets a user point the Anthropic or OpenAI API key file preference, or the api_key_file… (CVE-2026-145787)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145787</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-145787</guid>
-      <pubDate>Thu, 10 Dec 2026 19:21:07 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-22. In server mode pgAdmin 4 lets a user point the Anthropic or OpenAI API key file preference, or the api_key_file parameter of the model list refresh requests, at a file, and reads the API key from it. The check accepted a file inside the user&amp;#39;s own storage directory and also inside an old-style directory named after the part of the username before the at sign. That old-style name…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
