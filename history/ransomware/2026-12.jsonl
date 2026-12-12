@@ -881,3 +881,7 @@
 {"id":"598a9f2bed651571","discovered":"2026-12-12T11:15:03Z","group":"rhysida","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-12"}
 {"id":"4c4a53f50888ff3b","discovered":"2026-12-12T14:13:35Z","group":"the gentlemen","victim":null,"sector":"Agro","country":"Marrocos","first_seen":"2026-12-12"}
 {"id":"7ac9554f223325b7","discovered":"2026-12-12T15:16:22Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-12"}
+{"id":"0b49f0eb9b78f4f8","discovered":"2026-12-12T16:15:34Z","group":"orova","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-12"}
+{"id":"82bb0cc96e35646c","discovered":"2026-12-12T16:15:33Z","group":"orova","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-12"}
+{"id":"dce100c0972df0b9","discovered":"2026-12-12T16:15:32Z","group":"orova","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
+{"id":"bbaf75e4941464ee","discovered":"2026-12-12T16:15:30Z","group":"orova","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-12"}
