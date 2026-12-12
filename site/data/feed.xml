@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:17:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:17:54 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator (CVE-2026-150496)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150496</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150496</guid>
+      <pubDate>Sat, 12 Dec 2026 00:17:54 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-269. Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant resources without proper authorization, these inputs could expose credentials or gr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NetBird: An unprivileged local user can cause the root-privileged desktop client daemon to read arbitrary files through… (CVE-2026-149154)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149154</link>
@@ -471,16 +481,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-22. In server mode pgAdmin 4 lets a user point the Anthropic or OpenAI API key file preference, or the api_key_file parameter of the model list refresh requests, at a file, and reads the API key from it. The check accepted a file inside the user&amp;#39;s own storage directory and also inside an old-style directory named after the part of the username before the at sign. That old-style name…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability (CVE-2026-134003)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134003</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134003</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:35 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the loading of XGBoost models. The issue results from the la…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

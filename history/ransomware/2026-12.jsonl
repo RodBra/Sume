@@ -851,3 +851,14 @@
 {"id":"089138f5b7d02225","discovered":"2026-12-11T21:21:06Z","group":"dark project","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-11"}
 {"id":"91c037aca8439fa1","discovered":"2026-12-12T00:16:14Z","group":"scarlettgroup","victim":null,"sector":"Tecnologia/TI","country":"França","first_seen":"2026-12-12"}
 {"id":"175072b73eb90b08","discovered":"2026-12-12T00:15:43Z","group":"bravox","victim":null,"sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-12-12"}
+{"id":"3ad9d3c1c3e42d21","discovered":"2026-12-12T00:40:29Z","group":"onslaught","victim":null,"sector":"Varejo/Consumo","country":"Suíça","first_seen":"2026-12-12"}
+{"id":"64e149c83b7ea56b","discovered":"2026-12-12T00:37:17Z","group":"shard","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-12"}
+{"id":"be1f1339a2cb3687","discovered":"2026-12-12T00:36:17Z","group":"shard","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
+{"id":"d6d24135b1ed46b5","discovered":"2026-12-12T00:35:18Z","group":"shard","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-12"}
+{"id":"830e1c7fb4e6b348","discovered":"2026-12-12T00:34:36Z","group":"shard","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-12"}
+{"id":"80632f4e57336bbe","discovered":"2026-12-12T00:32:27Z","group":"shard","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
+{"id":"d66afc266d654137","discovered":"2026-12-12T00:31:38Z","group":"shard","victim":null,"sector":"Logística","country":"EUA","first_seen":"2026-12-12"}
+{"id":"b4810a6b7516ba0a","discovered":"2026-12-12T00:30:18Z","group":"shard","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
+{"id":"447ebbc1d12af704","discovered":"2026-12-12T00:28:18Z","group":"shard","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
+{"id":"e86950b1b9bc9096","discovered":"2026-12-12T00:27:37Z","group":"shard","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
+{"id":"14f6a24204886eaa","discovered":"2026-12-12T00:26:49Z","group":"shard","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
