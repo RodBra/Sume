@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:10:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:19:23 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>SGLang: missing authentication (CVE-2026-150648)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150648</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150648</guid>
+      <pubDate>Sat, 12 Dec 2026 17:19:23 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-306. SGLang 0.5.9 through 1.0.0 with the Mori disaggregation backend contains a missing authentication vulnerability in MoriKVManager&amp;#39;s bootstrap worker, which accepts REGISTER and TRANSFER messages from any peer. Network-adjacent attackers can read the ZMQ socket address from the bootstrap /route endpoint and send uncapped registration frames to exhaust prefill memory or forge transf…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Mobile Apps Are on the Front Line of Financial Cybercrime</title>
       <link>https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/</link>
@@ -470,15 +480,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 4.7) · CWE-20, CWE-22, CWE-73. OpenLore analyzes source repositories and generates OpenSpec specifications. Prior to 2.1.8, the openlore generate command sends raw analyzed-repository content to the Stage-3 extraction call, accepts an attacker-influenced ExtractedService.domain value, and passes it through OpenSpecFormatGenerator into OpenSpecWriter without traversal sanitization or project-roo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and… (CVE-2026-71860)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-71860</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-71860</guid>
-      <pubDate>Thu, 10 Dec 2026 19:21:57 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-639, CWE-862, CWE-863. Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11, six model-transfer-job routes authorize the namespace query parameter while their handlers operate on the jobNamespace query parameter or a request-body namespace, and internal auth mode executes Kubernetes ope…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

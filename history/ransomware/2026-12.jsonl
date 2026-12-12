@@ -890,3 +890,6 @@
 {"id":"cecefe3de8a37fa3","discovered":"2026-12-12T17:15:16Z","group":"orova","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-12"}
 {"id":"018a238d8fb9f658","discovered":"2026-12-12T17:15:15Z","group":"orova","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
 {"id":"2539c4c4c6d63449","discovered":"2026-12-12T17:14:45Z","group":"azur group","victim":null,"sector":"Financeiro","country":"Canadá","first_seen":"2026-12-12"}
+{"id":"540c9ae092c8e203","discovered":"2026-12-12T18:16:04Z","group":"interlock","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-12"}
+{"id":"5c04cb21dd0b1dd3","discovered":"2026-12-12T18:16:03Z","group":"interlock","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-12"}
+{"id":"ddb81061cecc6be3","discovered":"2026-12-12T18:15:54Z","group":"bravox","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-12"}
