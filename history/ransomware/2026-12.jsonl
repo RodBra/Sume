@@ -871,3 +871,7 @@
 {"id":"fc6d31457a5b3243","discovered":"2026-12-12T06:14:59Z","group":"majinahanashi","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
 {"id":"e249bab5aed2967a","discovered":"2026-12-12T06:14:58Z","group":"majinahanashi","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
 {"id":"c32679c5da7f7b08","discovered":"2026-12-12T06:14:31Z","group":"black x","victim":null,"sector":null,"country":null,"first_seen":"2026-12-12"}
+{"id":"afbf6f3730cb7007","discovered":"2026-12-12T08:15:12Z","group":"redwire","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-12"}
+{"id":"549e6f4f525901ac","discovered":"2026-12-12T08:15:11Z","group":"redwire","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-12"}
+{"id":"5962085658ec1d13","discovered":"2026-12-12T08:15:05Z","group":"lockbit5","victim":null,"sector":"Financeiro","country":"Emirados Árabes","first_seen":"2026-12-12"}
+{"id":"e00d9bb6943afe42","discovered":"2026-12-12T08:14:48Z","group":"leakeddata","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-12"}
