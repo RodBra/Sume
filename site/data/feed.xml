@@ -5,9 +5,42 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:18:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:17:50 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>NetBird: An unprivileged local user can cause the root-privileged desktop client daemon to read arbitrary files through… (CVE-2026-149154)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149154</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149154</guid>
+      <pubDate>Fri, 11 Dec 2026 23:17:50 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-73. NetBird is a zero-trust networking platform that connects people, machines, and AI agents across any network. From 0.75.0 until 0.76.1, an unprivileged local user can cause the root-privileged desktop client daemon to read arbitrary files through the interaction of RegisterUILog and DebugBundle. The daemon control socket, exposed as /var/run/netbird.sock on Unix-like systems, acc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NextCRM is open-source customer relationship management (CRM) software (CVE-2026-102347)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102347</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-102347</guid>
+      <pubDate>Fri, 11 Dec 2026 23:17:48 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-639, CWE-862, CWE-863. NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, MCP project tools in lib/mcp/tools/projects.ts incorrectly use the read-like userBoardWhere() predicate, including sharedWith, to authorize board writes, and omit parent board or task authorization for several section, task, comment, and document-link operations. A low-privi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Crw-server applies API-key authentication only to the API router, leaving POST /admin/breakers/reset, GET /metrics, and… (CVE-2026-102288)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102288</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-102288</guid>
+      <pubDate>Fri, 11 Dec 2026 23:17:46 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: RCE</category>
+      <category>Infra: SSRF</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-306, CWE-942. fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.26.1, crw-server applies API-key authentication only to the API router, leaving POST /admin/breakers/reset, GET /metrics, and GET /metrics/renderer-breakers on the unauthenticated base router even when API keys are configured. An unauthenticated caller ca…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: RCE · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AbstractIntegratedModule: sensitive data in logs (CVE-2026-97383)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97383</link>
@@ -448,37 +481,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the loading of XGBoost models. The issue results from the la…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MLflow PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability (CVE-2026-134004)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134004</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134004</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:35 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The specific flaw exists within the loading of PyTorch models. The issue results from…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability (CVE-2026-133998)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133998</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133998</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the loading of LlamaIndex models…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability (CVE-2026-133999)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133999</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133999</guid>
-      <pubDate>Thu, 10 Dec 2026 19:20:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within the _load_con…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

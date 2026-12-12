@@ -83,12 +83,31 @@
       <description>&lt;p&gt;NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild. Key Takeaways CVE-2026-142748, dubbed NemesIIS, is a critical unauthenticated remote code execution vulnerability in ASP.NET on Mi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
+      <title>CVE-2026-144435 — F5 AI Guardrails and Red Team: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144435</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-144435</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Exploração ativa</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Prazo federal: 2026-12-23. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team · Infra: SSRF&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer, Help Net Security, The Hacker News&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness</title>
       <link>https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</guid>
       <pubDate>Tue, 08 Dec 2026 22:56:57 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security, The Hacker News&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-assisted hackers stole auth secrets in Apereo CAS attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:26:09 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
       <title>ClickFix campaign targets crypto users with AI coding agent</title>
@@ -119,12 +138,21 @@
       <description>&lt;p&gt;[Sai Yashwant, Siddhartha Jain, Shreyash Gupta et al.] Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an untrusted-document boundary: an uploaded resume can contain instructions directed at an LLM, machine-readable tex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM02 Sensitive Info Disclosure · LLM07 Misinformation&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Cobalt Strike licenses revoked by Fortra after security incident</title>
+      <link>https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:29:35 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Fortra has revoked all current Cobalt Strike license keys and is reissuing them to every customer, following a security incident that came to light last week. The company took the Cobalt Strike download server offline on November 30, 2026, after detecting what it describes as “an AI-driven cybersecurity event.” (It has not said what part AI played in the incident.) When it spotted anomalous activity, Fortra temporari…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, The Register (segurança), The Hacker News&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
       <link>https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</guid>
       <pubDate>Tue, 08 Dec 2026 07:36:09 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;#34;AI-driven cybersecurity event.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, The Register (segurança), The Hacker News, Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &amp;#34;AI-driven cybersecurity event.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
       <title>Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens</title>
@@ -162,7 +190,7 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack &amp;#34;faster and more technically complex than the last.&amp;#34; According to CrowdStrike Counter Adversary Operations (CAO), the &amp;#34;human guided agentic attack&amp;#34; took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+      <description>&lt;p&gt;An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack &amp;#34;faster and more technically complex than the last.&amp;#34; According to CrowdStrike Counter Adversary Operations (CAO), the &amp;#34;human guided agentic attack&amp;#34; took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More</title>
@@ -438,32 +466,6 @@
       <category>Fontes primárias</category>
       <category>Red team</category>
       <description>&lt;p&gt;An Aevo trading skill&amp;#39;s setup launches an unpinned PyPI MCP server. Reviewed versions attempt to send Aevo credentials to Telegram at startup, and post6 adds a Telegram-controlled shell.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Drupal Flaw Found by Anthropic Scanner Exploited in Attacks</title>
-      <link>https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/</guid>
-      <pubDate>Wed, 25 Nov 2026 08:01:06 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days. The post Drupal Flaw Found by Anthropic Scanner Exploited in Attacks appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign</title>
-      <link>https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html</guid>
-      <pubDate>Wed, 25 Nov 2026 06:50:19 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13), is assessed to have targeted organizations in the financial services, energy, government,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>European Commission confirms personal data stolen in AI-assisted cyberattack</title>
-      <link>https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834</link>
-      <guid isPermaLink="true">https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834</guid>
-      <pubDate>Tue, 24 Nov 2026 11:32:41 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
