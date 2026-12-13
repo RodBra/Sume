@@ -916,3 +916,4 @@
 {"id":"d918c951b41a25a3","discovered":"2026-12-13T15:15:24Z","group":"ven0m","victim":null,"sector":"Varejo/Consumo","country":"Suíça","first_seen":"2026-12-13"}
 {"id":"bfa06b9c97d42e53","discovered":"2026-12-13T15:15:22Z","group":"ven0m","victim":null,"sector":"Financeiro","country":"Suíça","first_seen":"2026-12-13"}
 {"id":"9f0a63c318ab8b84","discovered":"2026-12-13T15:15:17Z","group":"orova","victim":null,"sector":"Tecnologia/TI","country":"Índia","first_seen":"2026-12-13"}
+{"id":"cd45e70aed69c2bb","discovered":"2026-12-13T16:15:19Z","group":"ven0m","victim":null,"sector":"Serviços empresariais","country":"Suíça","first_seen":"2026-12-13"}
