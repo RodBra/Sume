@@ -922,3 +922,8 @@
 {"id":"77e75dc8948a194d","discovered":"2026-12-13T17:15:13Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-13"}
 {"id":"7132167d5c777b66","discovered":"2026-12-13T19:14:42Z","group":"n0n","victim":null,"sector":"Construção","country":"EUA","first_seen":"2026-12-13"}
 {"id":"19f28b484a2d525e","discovered":"2026-12-13T20:15:55Z","group":"inc ransom","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-13"}
+{"id":"c92068289abf257c","discovered":"2026-12-13T23:15:12Z","group":"whitearmor","victim":null,"sector":"Mídia","country":null,"first_seen":"2026-12-13"}
+{"id":"324ed78b17f259b5","discovered":"2026-12-13T22:19:40Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-13"}
+{"id":"4867cf877b32cc9d","discovered":"2026-12-13T22:19:39Z","group":"qilin","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-13"}
+{"id":"67d099e27a4864a1","discovered":"2026-12-13T22:19:38Z","group":"qilin","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-13"}
+{"id":"60f6b3f6686eac56","discovered":"2026-12-13T22:19:37Z","group":"qilin","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-13"}
