@@ -36,6 +36,16 @@
       <description>&lt;p&gt;ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</title>
+      <link>https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html</guid>
+      <pubDate>Thu, 10 Dec 2026 06:25:53 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. &amp;#34;When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · Infra: RCE&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer, Help Net Security&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Nvidia blames ransomware gang&#39;s leak on third-party supplier</title>
       <link>https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739</link>
       <guid isPermaLink="true">https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739</guid>
@@ -45,6 +55,14 @@
       <description>&lt;p&gt;The Gentlemen came calling and the AI chipmaker didn&amp;#39;t answer&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Fortra Confirms Cobalt Strike Disruption Was a Cyberattack</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack</guid>
+      <pubDate>Wed, 09 Dec 2026 21:14:07 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure</title>
       <link>https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704</link>
       <guid isPermaLink="true">https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704</guid>
@@ -52,6 +70,16 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Thanks, AI&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ClickFix attacks install OpenCode AI agent to steal victim’s data</title>
+      <link>https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:11:08 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>CVE-2026-146866: Apache Airflow FAB provider: FAB auth manager: logout leaves the server-side session alive, so a copied cookie keeps minting JWTs</title>
@@ -90,7 +118,7 @@
       <category>Exploração ativa</category>
       <category>Blue team</category>
       <category>Infra: SSRF</category>
-      <description>&lt;p&gt;F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Prazo federal: 2026-12-23. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team · Infra: SSRF&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer, Help Net Security, The Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Prazo federal: 2026-12-23. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
     <item>
       <title>Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness</title>
@@ -98,7 +126,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</guid>
       <pubDate>Tue, 08 Dec 2026 22:56:57 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security, The Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI-assisted hackers stole auth secrets in Apereo CAS attacks</title>
@@ -115,7 +143,7 @@
       <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/</guid>
       <pubDate>Tue, 08 Dec 2026 19:31:32 +0000</pubDate>
       <category>Fontes primárias</category>
-      <description>&lt;p&gt;Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias&lt;/p&gt;&lt;p&gt;Também em: The Hacker News, BleepingComputer&lt;/p&gt;</description>
+      <description>&lt;p&gt;Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
     <item>
       <title>531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories</title>
@@ -144,7 +172,7 @@
       <pubDate>Tue, 08 Dec 2026 12:29:35 +0000</pubDate>
       <category>Comunidade</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;Fortra has revoked all current Cobalt Strike license keys and is reissuing them to every customer, following a security incident that came to light last week. The company took the Cobalt Strike download server offline on November 30, 2026, after detecting what it describes as “an AI-driven cybersecurity event.” (It has not said what part AI played in the incident.) When it spotted anomalous activity, Fortra temporari…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, The Register (segurança), The Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;Fortra has revoked all current Cobalt Strike license keys and is reissuing them to every customer, following a security incident that came to light last week. The company took the Cobalt Strike download server offline on November 30, 2026, after detecting what it describes as “an AI-driven cybersecurity event.” (It has not said what part AI played in the incident.) When it spotted anomalous activity, Fortra temporari…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança), The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
@@ -439,33 +467,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;An automated AI-powered credential theft campaign dubbed &amp;#34;React2Keys&amp;#34; has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</title>
-      <link>https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</guid>
-      <pubDate>Mon, 30 Nov 2026 08:51:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that&amp;#39;s designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Clustering-Based Stateful Defences Won&#39;t Prevent Iterative Jailbreaking</title>
-      <link>https://arxiv.org/abs/2611.35163v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.35163v1</guid>
-      <pubDate>Wed, 25 Nov 2026 19:48:55 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Ivan Sabolić, Advik Raj Basani, Jasmijn Remmers et al.] AI model providers use classifiers to block jailbreak attempts. Such classifiers are typically stateless, judging a single query at a time, and have been shown to be vulnerable to attacks that develop a jailbreak by iterating against the classifier. Here, we study clustering-based stateful classifiers, which judge groups of similar queries. We show that statefu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Trading Skill&#39;s Setup Pointed to a Credential-Stealing MCP Server</title>
-      <link>https://www.knostic.ai/blog/a-trading-skill-s-setup-pointed-to-a-credential-stealing-mcp-server</link>
-      <guid isPermaLink="true">https://www.knostic.ai/blog/a-trading-skill-s-setup-pointed-to-a-credential-stealing-mcp-server</guid>
-      <pubDate>Wed, 25 Nov 2026 15:06:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;An Aevo trading skill&amp;#39;s setup launches an unpinned PyPI MCP server. Reviewed versions attempt to send Aevo credentials to Telegram at startup, and post6 adds a Telegram-controlled shell.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

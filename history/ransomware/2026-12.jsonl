@@ -900,3 +900,4 @@
 {"id":"8ce5bb47dd0eb295","discovered":"2026-12-12T21:21:25Z","group":"anubis","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-12"}
 {"id":"020e1afa31789254","discovered":"2026-12-12T23:14:25Z","group":"inception","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-12"}
 {"id":"325fae6a4498f10a","discovered":"2026-12-12T23:14:24Z","group":"inception","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-12"}
+{"id":"cd7563ab42eaef5a","discovered":"2026-12-13T00:15:37Z","group":"scarlettgroup","victim":null,"sector":"Terceiro setor","country":null,"first_seen":"2026-12-13"}

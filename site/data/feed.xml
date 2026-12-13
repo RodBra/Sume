@@ -303,6 +303,15 @@
       <description>&lt;p&gt;Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. &amp;#34;As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Purple team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Top MCP security resources — December 2026</title>
+      <link>https://adversa.ai/blog/top-mcp-security-resources-december-2026/</link>
+      <guid isPermaLink="true">https://adversa.ai/blog/top-mcp-security-resources-december-2026/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:50:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;MCP security in December 2026: two official SDKs trust a malicious server&amp;#39;s token endpoint, MCP Inspector RCE, and rogue servers that capture tool calls.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI cyberattacks are getting cheaper, and security spending has to change</title>
       <link>https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/</guid>
@@ -471,15 +480,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-352, CWE-942. PasteGuard is a privacy proxy that masks personal data and secrets before forwarding requests to AI providers. Prior to 0.9.2, PasteGuard applies wildcard cross-origin resource sharing to the /openai, /anthropic, and /codex proxy routes, allowing an attacker-controlled website visited by an operator to send requests to a browser-reachable PasteGuard instance and read the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenLore analyzes source repositories and generates OpenSpec specifications (CVE-2026-87001)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-87001</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-87001</guid>
-      <pubDate>Thu, 10 Dec 2026 19:22:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.7) · CWE-20, CWE-22, CWE-73. OpenLore analyzes source repositories and generates OpenSpec specifications. Prior to 2.1.8, the openlore generate command sends raw analyzed-repository content to the Stage-3 extraction call, accepts an attacker-influenced ExtractedService.domain value, and passes it through OpenSpecFormatGenerator into OpenSpecWriter without traversal sanitization or project-roo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
