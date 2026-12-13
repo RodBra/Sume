@@ -911,3 +911,4 @@
 {"id":"19755755d61e336c","discovered":"2026-12-13T08:14:26Z","group":"scarlettgroup","victim":null,"sector":"Indústria","country":"China","first_seen":"2026-12-13"}
 {"id":"f0f34a06807358d6","discovered":"2026-12-13T10:14:23Z","group":"qilin","victim":null,"sector":"Educação","country":"Austrália","first_seen":"2026-12-13"}
 {"id":"81581ad76e1ed74a","discovered":"2026-12-13T11:14:49Z","group":"m3rx","victim":null,"sector":"Varejo/Consumo","country":"Luxemburgo","first_seen":"2026-12-13"}
+{"id":"f4f2798b015dffd7","discovered":"2026-12-13T14:15:01Z","group":"soul","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-13"}
