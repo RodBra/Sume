@@ -912,3 +912,7 @@
 {"id":"f0f34a06807358d6","discovered":"2026-12-13T10:14:23Z","group":"qilin","victim":null,"sector":"Educação","country":"Austrália","first_seen":"2026-12-13"}
 {"id":"81581ad76e1ed74a","discovered":"2026-12-13T11:14:49Z","group":"m3rx","victim":null,"sector":"Varejo/Consumo","country":"Luxemburgo","first_seen":"2026-12-13"}
 {"id":"f4f2798b015dffd7","discovered":"2026-12-13T14:15:01Z","group":"soul","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-13"}
+{"id":"69932e46e713fe48","discovered":"2026-12-13T15:15:25Z","group":"ven0m","victim":null,"sector":"Construção","country":"Suíça","first_seen":"2026-12-13"}
+{"id":"d918c951b41a25a3","discovered":"2026-12-13T15:15:24Z","group":"ven0m","victim":null,"sector":"Varejo/Consumo","country":"Suíça","first_seen":"2026-12-13"}
+{"id":"bfa06b9c97d42e53","discovered":"2026-12-13T15:15:22Z","group":"ven0m","victim":null,"sector":"Financeiro","country":"Suíça","first_seen":"2026-12-13"}
+{"id":"9f0a63c318ab8b84","discovered":"2026-12-13T15:15:17Z","group":"orova","victim":null,"sector":"Tecnologia/TI","country":"Índia","first_seen":"2026-12-13"}
