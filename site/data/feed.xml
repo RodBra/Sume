@@ -253,6 +253,16 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-693. Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, when the reference sidecar was enabled with allowComposites: false, which is the default at the STRICT and SECURE security levels, the policy was enforced only where the + operator built a composite of stored references, not where a composite handle was resolved. Because resolve()…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Text Preprocessing for Red Teaming of Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.18946v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.18946v1</guid>
+      <pubDate>Fri, 11 Dec 2026 18:14:38 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Erion Çano, Ivan Habernal] The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical risks because of potential misuses. Jailbreak attacks based on prompt optimizations or encryption transformations are able to obfuscate the malicious intentions of the adversary queries and retrieve unsafe responses from the models, reaching high success rates. In this work, we perfor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Agenta: server-side request forgery (CVE-2026-150261)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150261</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150261</guid>
@@ -263,6 +273,28 @@
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. Agenta from 0.119.0 before 0.133.3 contains a server-side request forgery vulnerability in the LLM gateway Vertex AI authentication that validates service-account token_uri URLs only once. Authenticated workspace users can set token_uri to an allowed host that redirects or rebinds DNS to internal addresses, making the API server reach internal or cloud metadata services.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Argox: A Framework for Securing Large Language Models from Model Inversion Attacks</title>
+      <link>https://arxiv.org/abs/2612.18849v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.18849v1</guid>
+      <pubDate>Fri, 11 Dec 2026 17:09:46 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM08 Hidden Context Exposure</category>
+      <description>&lt;p&gt;[Mansi Krishnakant Modi, Robert Hortua Leal, Maryam Tanha et al.] Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely emphasized improving attack success, while practical defenses for deployed models remain limited. Existing mitigation approaches mai…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification</title>
+      <link>https://arxiv.org/abs/2612.18826v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.18826v1</guid>
+      <pubDate>Fri, 11 Dec 2026 16:59:15 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Bence Korpa, Gergely Zsolt Kovács, Richard A. Dubniczky] Phishing sites that impersonate a brand are often overlooked by traditional phishing detection. We present a pipeline that protects a single brand, from domain discovery to analyst review. A CatBoost classifier screens the domains of newly issued certificates in Certificate Transparency logs. Suspicious domains enter a watchlist that is re-crawled on a falloff…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Two paths in Pydantic AI converted data back into its file types by its shape (CVE-2026-149781)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149781</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149781</guid>
@@ -270,6 +302,16 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-843, CWE-918. Two paths in Pydantic AI converted data back into its file types by its shape. A mapping that a tool returned as data, that a CodeMode snippet built, or that an external answer to a deferred tool call carried, could come back as a file that the next model request downloads or references. A third party who controls such data could make the application download a URL on i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>No Words Needed: Automated Semantic Prompt Injection via Text-Free Images</title>
+      <link>https://arxiv.org/abs/2612.18611v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.18611v1</guid>
+      <pubDate>Fri, 11 Dec 2026 14:47:25 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Chih Yang, Jia-Hong Wang, Jiahao Peng et al.] Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it. We study what happens when the intent is depicted instead. Semantic Prompt Injection (SPI), an automated black-box attack, draws a malicious coding objective as a text-free procedural…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>Introducing Wiz Supply Chain Gateway</title>
@@ -441,45 +483,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Posted by Alan Coopersmith on Dec 10 https://projectzero.google/2026/12/ubiquitous-binary-zlib.html describes how they found CVE-2026-28920, an uninitialized memory disclosure in the inflate implementation in Apple&amp;#39;s fork of zlib, that works on Apple devices, including those with Memory Integrity Enforcement (MIE), using an LLM to generate test cases that are &amp;#34;syntactically valid but semantically invalid&amp;#34;. Apple fixe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Unpatched vulnerabilities in orjson</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1088</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1088</guid>
-      <pubDate>Fri, 11 Dec 2026 01:39:29 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Alan Coopersmith on Dec 10 https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/ discloses vulnerabilities found by Trail of Bits &amp;amp; OpenAI in the open source orjson Python module from https://github.com/ijl/orjson and their unsuccessful attempts to work with the maintainer to fix them. It states:&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MaxKB 2.10.2: server-side request forgery (CVE-2026-149973)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149973</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149973</guid>
-      <pubDate>Fri, 11 Dec 2026 00:17:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. MaxKB 2.10.2 before 2.10.9 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server fetch arbitrary URLs through the Gemini image-to-video model. Attackers can send an image_list item URL to a public chat whose image-to-video node uses it as first_frame_url, making the server send GET requests to internal or loopback addresses…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GPT-Load 2.0.0-beta.1: authorization bypass (CVE-2026-149964)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149964</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149964</guid>
-      <pubDate>Fri, 11 Dec 2026 00:17:16 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-639. GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on /v1/responses/{id} resource paths. Attackers holding a valid AccessKey sharing an upstream credential can send GET, DELETE, or cancel requests with another key&amp;#39;s response ID to read or remove private model output.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Researchers Trick Offensive AI Agents Into Playing Video Games</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games</guid>
-      <pubDate>Thu, 10 Dec 2026 21:43:49 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer, Help Net Security&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
