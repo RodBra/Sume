@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:26:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:16:08 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS</title>
+      <link>https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</guid>
+      <pubDate>Mon, 14 Dec 2026 13:16:08 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Threat actors compromised &amp;#34;zotero-mcp-server,&amp;#34; a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. &amp;#34;Zotero-mcp-server&amp;#34; is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States</title>
       <link>https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</link>
@@ -460,14 +469,6 @@
       <category>Comunidade</category>
       <category>LLM04 Supply Chain</category>
       <description>&lt;p&gt;Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform&amp;#39;s hosted app pages, linked to 1,559&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>UK ministers blame AI-assisted hackers for benefits system meltdown</title>
-      <link>https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605</link>
-      <guid isPermaLink="true">https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605</guid>
-      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Government orders three security reviews but offers no timeline for restoring online services&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

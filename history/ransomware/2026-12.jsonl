@@ -944,3 +944,4 @@
 {"id":"b19fb3f55fcd7b00","discovered":"2026-12-14T14:14:06Z","group":"akira","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-14"}
 {"id":"52904c1fbd2031d6","discovered":"2026-12-14T14:14:05Z","group":"akira","victim":null,"sector":"Energia/Utilities","country":"França","first_seen":"2026-12-14"}
 {"id":"f1e495d29012c21a","discovered":"2026-12-14T14:14:04Z","group":"akira","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-14"}
+{"id":"ffe21a070ca04eb3","discovered":"2026-12-14T15:14:43Z","group":"qilin","victim":null,"sector":"Mídia","country":null,"first_seen":"2026-12-14"}
