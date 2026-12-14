@@ -930,3 +930,6 @@
 {"id":"10d692c45a74d0b6","discovered":"2026-12-14T01:14:25Z","group":"alduin","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-14"}
 {"id":"eb4ae47cc50ec9d8","discovered":"2026-12-14T02:14:45Z","group":"space bears","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-14"}
 {"id":"c9ff90ab5b8acd8e","discovered":"2026-12-14T06:13:59Z","group":"hyflock","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-14"}
+{"id":"f5f8207c5e4a86c1","discovered":"2026-12-14T09:14:08Z","group":"nightspire","victim":null,"sector":null,"country":"Coreia do Sul","first_seen":"2026-12-14"}
+{"id":"bd93bacd44faa0cf","discovered":"2026-12-14T09:14:07Z","group":"nightspire","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
+{"id":"df39b79d6fa89049","discovered":"2026-12-14T09:14:06Z","group":"nightspire","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}

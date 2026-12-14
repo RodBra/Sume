@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:10:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:17:41 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A weakness has been identified in wassim249 fastapi-langgraph-agent-production-ready-template up to… (CVE-2026-150812)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150812</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150812</guid>
+      <pubDate>Mon, 14 Dec 2026 08:17:41 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-320, CWE-321. A weakness has been identified in wassim249 fastapi-langgraph-agent-production-ready-template up to 8acf495ad9c64a7cc8af95e06c0494e486ab91d2. This affects an unknown function of the file docker-compose.yml of the component JWT authentication. Executing a manipulation can lead to use of hard-coded cryptographic key . The attack may be performed from remote. The exploit h…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>LiteLLM raises $24.7 million to expand its enterprise AI platform</title>
       <link>https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/</link>
@@ -15,6 +24,16 @@
       <pubDate>Mon, 14 Dec 2026 08:10:25 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;LiteLLM has raised $24.7 million in Series A funding from investors including Kleiner Perkins, First Harmonic, Y Combinator, Calvin French-Owen and Shay Banon. The funding comes as LiteLLM looks to expand its role in enterprise AI infrastructure, helping platform teams manage increasingly complex AI ecosystems. LiteLLM CEO Krrish Dholakia said he and CTO Ishaan Jaffer started the project in 2023 with just 100 lines o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex</title>
+      <link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:57:25 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
     <item>
       <title>AiSOC: Open-source AI security operations center</title>
@@ -461,27 +480,6 @@
       <category>Red team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Yuhan Lyu, Lu Yu, Shuofeng Liu et al.] Text-to-image (T2I) models remain vulnerable to jailbreak attacks despite increasingly sophisticated safeguards. This persistence suggests that jailbreak sensitivity is likely to be inherently tied to the generative process shared across T2I models. Existing studies mainly focus on designing adversarial prompts and safeguard mechanisms, but the role of the generative process in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>$10 million+ losses more common at firms hit by both AI agent and identity incidents</title>
-      <link>https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/</guid>
-      <pubDate>Fri, 11 Dec 2026 05:30:59 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks. At 40.7% of organizations, an AI agent had already led to a security incident. More than half of respondents said their organizations depl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection</title>
-      <link>https://arxiv.org/abs/2612.17952v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.17952v1</guid>
-      <pubDate>Fri, 11 Dec 2026 04:13:24 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Ruofan Liu, Yun Lin, Jin Song Dong] Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and policy-based defenses fix the plan or the rules before any data is read, so they block the values and steps that data-depende…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
