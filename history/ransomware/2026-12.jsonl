@@ -933,3 +933,4 @@
 {"id":"f5f8207c5e4a86c1","discovered":"2026-12-14T09:14:08Z","group":"nightspire","victim":null,"sector":null,"country":"Coreia do Sul","first_seen":"2026-12-14"}
 {"id":"bd93bacd44faa0cf","discovered":"2026-12-14T09:14:07Z","group":"nightspire","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
 {"id":"df39b79d6fa89049","discovered":"2026-12-14T09:14:06Z","group":"nightspire","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
+{"id":"18b46f67a3b5959f","discovered":"2026-12-14T11:14:06Z","group":"azur group","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-14"}
