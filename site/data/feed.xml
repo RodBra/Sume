@@ -36,6 +36,17 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-863. MikroDash before 0.9.4 contains an incorrect authorization vulnerability in POST /api/settings that allows non-administrator users with system:settings permission to modify AI provider settings. Attackers can set aiBaseUrl to a controlled host and clear aiTlsPin, causing the next AI request to send the stored API key as a Bearer header.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Agentic offensive framework used in software supply chain attack affecting hundreds</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:45:07 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>A vulnerability was identified in vanna-ai vanna up to 2.0.2 (CVE-2026-151171)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151171</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151171</guid>
@@ -467,15 +478,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Bence Korpa, Gergely Zsolt Kovács, Richard A. Dubniczky] Phishing sites that impersonate a brand are often overlooked by traditional phishing detection. We present a pipeline that protects a single brand, from domain discovery to analyst review. A CatBoost classifier screens the domains of newly issued certificates in Certificate Transparency logs. Suspicious domains enter a watchlist that is re-crawled on a falloff…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Two paths in Pydantic AI converted data back into its file types by its shape (CVE-2026-149781)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149781</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149781</guid>
-      <pubDate>Fri, 11 Dec 2026 15:19:43 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-843, CWE-918. Two paths in Pydantic AI converted data back into its file types by its shape. A mapping that a tool returned as data, that a CodeMode snippet built, or that an external answer to a deferred tool call carried, could come back as a file that the next model request downloads or references. A third party who controls such data could make the application download a URL on i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
