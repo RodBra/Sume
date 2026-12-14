@@ -945,3 +945,7 @@
 {"id":"52904c1fbd2031d6","discovered":"2026-12-14T14:14:05Z","group":"akira","victim":null,"sector":"Energia/Utilities","country":"França","first_seen":"2026-12-14"}
 {"id":"f1e495d29012c21a","discovered":"2026-12-14T14:14:04Z","group":"akira","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-14"}
 {"id":"ffe21a070ca04eb3","discovered":"2026-12-14T15:14:43Z","group":"qilin","victim":null,"sector":"Mídia","country":null,"first_seen":"2026-12-14"}
+{"id":"2ca43e915c5ece45","discovered":"2026-12-14T16:15:22Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-14"}
+{"id":"7f7db8f7f77515f2","discovered":"2026-12-14T16:15:21Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-14"}
+{"id":"4f149976af732edf","discovered":"2026-12-14T16:15:20Z","group":"2027 dataleaks","victim":null,"sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-12-14"}
+{"id":"915dbcc1b3e13a85","discovered":"2026-12-14T16:15:19Z","group":"2027 dataleaks","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-14"}

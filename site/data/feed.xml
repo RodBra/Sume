@@ -5,9 +5,37 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:12:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:33:19 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Shai-Hulud Returns, This Time Targeting AI Agents</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents</guid>
+      <pubDate>Mon, 14 Dec 2026 15:33:19 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>vLLM: regex denial of service (ReDoS) (CVE-2026-151506)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151506</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151506</guid>
+      <pubDate>Mon, 14 Dec 2026 15:18:08 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-1333. vLLM from 0.26.0 before 0.34.0 contains a regular expression denial of service vulnerability in the sanitize_message() path-redaction regex used by the validation-error handler. Remote attackers can submit crafted invalid input that triggers excessive regex backtracking, synchronously consuming CPU and stalling the API worker.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>vLLM: denial of service (CVE-2026-151508)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151508</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151508</guid>
+      <pubDate>Mon, 14 Dec 2026 15:18:08 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-754. vLLM 0.17.1 before 0.34.0 contains a denial of service vulnerability in Model Runner V1 (MRV1) because the scheduler pads grammar-rejected speculative draft-token slots with -1 instead of removing them, and these values reach the worker draft and attention paths. Remote attackers can submit structured-output requests that crash the shared engine worker on the GPU, interrupting se…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches</title>
       <link>https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/</link>
@@ -450,35 +478,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) “A secret that never changes gives the attacker unlimited time; a system that reacts only after an alert gives the attacker a head start,” wrote Dr. Isuru Senarath, CEO of Cameron Digital…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass</title>
-      <link>https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</guid>
-      <pubDate>Fri, 11 Dec 2026 07:06:30 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Purple team</category>
-      <category>Infra: RCE</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. &amp;#34;As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Purple team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents</title>
-      <link>https://arxiv.org/abs/2612.18054v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.18054v1</guid>
-      <pubDate>Fri, 11 Dec 2026 06:54:00 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Xiangcheng Zhan, Zile Chen] Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports. However, achieving faithful data-bound artifact synthesis remains difficult because existing pipelines either copy raw tables through the token stream or execute unconstrained code in privileged containers. We propose RefCompiler,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Top MCP security resources — December 2026</title>
-      <link>https://adversa.ai/blog/top-mcp-security-resources-december-2026/</link>
-      <guid isPermaLink="true">https://adversa.ai/blog/top-mcp-security-resources-december-2026/</guid>
-      <pubDate>Fri, 11 Dec 2026 06:50:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;MCP security in December 2026: two official SDKs trust a malicious server&amp;#39;s token endpoint, MCP Inspector RCE, and rogue servers that capture tool calls.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
