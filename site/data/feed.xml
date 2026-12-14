@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:08:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:17:43 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A vulnerability was found in shy3130 tick-stock-panel up to 0.3.7 (CVE-2026-150777)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150777</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150777</guid>
+      <pubDate>Mon, 14 Dec 2026 01:17:43 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-74, CWE-94. A vulnerability was found in shy3130 tick-stock-panel up to 0.3.7. Affected by this issue is the function AIStrategyGenerator._validate_safety of the file backend/app/strategy/ai_generator.py of the component AI Strategy Module. The manipulation results in code injection. The attack may be performed from remote. The exploit has been made public and could be used. Upgradin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks</title>
       <link>https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291</link>
@@ -367,6 +377,17 @@
       <description>&lt;p&gt;Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks. At 40.7% of organizations, an AI agent had already led to a security incident. More than half of respondents said their organizations depl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection</title>
+      <link>https://arxiv.org/abs/2612.17952v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.17952v1</guid>
+      <pubDate>Fri, 11 Dec 2026 04:13:24 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Ruofan Liu, Yun Lin, Jin Song Dong] Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and policy-based defenses fix the plan or the rules before any data is read, so they block the values and steps that data-depende…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the… (CVE-2026-150030)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150030</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150030</guid>
@@ -459,25 +480,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-532. Braintrust is a platform and SDK for tracing, evaluating, and improving AI applications. From 0.2.0 until 0.28.0, Braintrust LiteLLM instrumentation through wrap_litellm(), patch_litellm(), or braintrust.auto_instrument() copies most keyword arguments passed directly to instrumented LiteLLM calls into LiteLLM span metadata. Credentials such as API keys, authorization headers, and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BackupOnce and writeIfChanged in cmd/deja/install.go create credentials-bearing agent configuration backups and new… (CVE-2026-85991)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85991</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-85991</guid>
-      <pubDate>Thu, 10 Dec 2026 20:21:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.7) · CWE-78, CWE-88, CWE-732. deja-vu is a local memory and search tool for coding-agent session histories. Prior to 0.13.0, backupOnce and writeIfChanged in cmd/deja/install.go create credentials-bearing agent configuration backups and new configuration files with mode 0644, allowing other local users on multi-user Unix systems to read secrets stored in MCP environment blocks. Separately, re…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>gptme before 0.39.0 contains an incomplete disallowed input check in the shell tool&#39;s auto-approval hook that lets… (CVE-2026-149833)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149833</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149833</guid>
-      <pubDate>Thu, 10 Dec 2026 20:21:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-184. gptme before 0.39.0 contains an incomplete disallowed input check in the shell tool&amp;#39;s auto-approval hook that lets attackers bypass confirmation via bash ${var@P} parameter transformations. Attackers using prompt injection can make the agent emit commands like echo &amp;#39;$(CMD)&amp;#39; &amp;amp;&amp;amp; echo &amp;#34;${_@P}&amp;#34; that pass the allowlist and run arbitrary commands as the gptme user.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
