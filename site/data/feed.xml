@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:26:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:12:50 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches</title>
+      <link>https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:12:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work. FORENSEEK writes and executes SQL queries, Python programs and statistical analyses against an organization’s security data, then checks the results. The platform helps investigators reconstruct how attackers got in, how long they stayed, which systems they reached and what they took. Detectin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS</title>
+      <link>https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</guid>
+      <pubDate>Mon, 14 Dec 2026 13:16:08 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Threat actors compromised &amp;#34;zotero-mcp-server,&amp;#34; a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. &amp;#34;Zotero-mcp-server&amp;#34; is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States</title>
       <link>https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</link>
@@ -461,24 +479,6 @@
       <category>Fontes primárias</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;MCP security in December 2026: two official SDKs trust a malicious server&amp;#39;s token endpoint, MCP Inspector RCE, and rogue servers that capture tool calls.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI cyberattacks are getting cheaper, and security spending has to change</title>
-      <link>https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/</guid>
-      <pubDate>Fri, 11 Dec 2026 06:30:39 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitability and business impact, and cut standing privileges. He also covers how CISOs can talk to boards about risk without hy…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Should organizations be required to maintain a human-controlled kill switch for AI agents?</title>
-      <link>https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report. Agents are overstepping their boundaries Forty-one percent of organizations run more than 1,000 agents in production. Eighty-one percent experienced an agent-related incident i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
