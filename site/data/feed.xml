@@ -5,9 +5,46 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:37:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:20:09 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A vulnerability was identified in vanna-ai vanna up to 2.0.2 (CVE-2026-151171)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151171</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151171</guid>
+      <pubDate>Mon, 14 Dec 2026 18:20:09 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-285, CWE-639. A vulnerability was identified in vanna-ai vanna up to 2.0.2. This impacts the function search_similar_usage of the file src/vanna/integrations/chromadb/agent_memory.py of the component Agent Memory. The manipulation leads to authorization bypass. The attack can be initiated remotely. The exploit is publicly available and might be used. This vulnerability only affects p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SGLang&#39;s RIFE interpolator currently runs torch.load with weights_only=False, enabling a malicious checkpoint… (CVE-2026-126021)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-126021</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-126021</guid>
+      <pubDate>Mon, 14 Dec 2026 18:19:43 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-306, CWE-502. SGLang&amp;#39;s RIFE interpolator currently runs torch.load with weights_only=False, enabling a malicious checkpoint serialized with torch.save to execute pickle payloads when frame_interpolation_model_path points to attacker-controlled content.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0… (CVE-2026-115487)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-115487</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-115487</guid>
+      <pubDate>Mon, 14 Dec 2026 18:19:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.5) · CWE-306, CWE-862. Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauthenticated remote attackers to execute privileged tools and modify downstream Google Cloud resources via tool-level Authorized() method overrides when UseClientOAuth is disabled.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days</title>
+      <link>https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results</guid>
+      <pubDate>Mon, 14 Dec 2026 18:17:37 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
       <link>https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</link>
@@ -441,43 +478,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;CISA recently warned of the threat to critical infrastructure from attackers’ use of malicious agentic-AI frameworks at machine speed. A key to protect themselves, according to a new OTCC report, is to move beyond prevention and rely on a proactive exposure management strategy to operationalize guidance from CISA, NIST, and other regulators and industry standards bodies. Key takeaways Attackers are already using AI t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Inside Pentera Apps: How an AI Agent Reasons Through an Attack</title>
-      <link>https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html</guid>
-      <pubDate>Fri, 11 Dec 2026 12:40:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Grafana Labs debuts AI models to investigate outages and catch silent agent failures</title>
-      <link>https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/</guid>
-      <pubDate>Fri, 11 Dec 2026 12:38:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team’s own infrastructure, and Grafana Gavel-1, a family of decision models that’s optimized to read AI agent conversations and judge whether the agent did what the user asked. Teams want agents to do more, and they want t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?</title>
-      <link>https://arxiv.org/abs/2612.18401v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.18401v1</guid>
-      <pubDate>Fri, 11 Dec 2026 12:05:07 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Haifeng Sun, Guojun Li] Tasks for large language model agents now range from single tool calls to workflows that combine local tools with remote services. A command-line interface (CLI) lets an agent work with local files, run shell commands, and use Git. The Model Context Protocol (MCP) can connect the same agent to email, calendars, and cloud storage. These interfaces rely on different access checks. The operating…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</title>
-      <link>https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</guid>
-      <pubDate>Fri, 11 Dec 2026 08:13:21 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM08 Hidden Context Exposure</category>
-      <description>&lt;p&gt;GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization&amp;#39;s own server and follows that link&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

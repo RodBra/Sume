@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:33:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:37:39 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
+      <link>https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:37:39 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;A lot of security advice boils down to checking who sent you something. This week, that wouldn&amp;#39;t have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Shai-Hulud Returns, This Time Targeting AI Agents</title>
       <link>https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents</link>
@@ -461,15 +470,6 @@
       <category>Red team</category>
       <category>LLM05 Data/Model Poisoning</category>
       <description>&lt;p&gt;Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Canada joins UK, European Commission, &#39;fesses up to being pwned by AI-enabled attackers</title>
-      <link>https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677</guid>
-      <pubDate>Tue, 01 Dec 2026 17:23:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
