@@ -46,6 +46,15 @@
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-352. Cross-Site Request Forgery (CSRF) vulnerability in Extend Themes Kubio AI Page Builder kubio allows Cross Site Request Forgery.This issue affects Kubio AI Page Builder: from n/a through 2.9.5.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
+      <link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</guid>
+      <pubDate>Sat, 12 Dec 2026 10:10:06 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</title>
       <link>https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/</link>
       <guid isPermaLink="true">https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/</guid>
@@ -471,16 +480,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-59, CWE-200. Gortex is a high-performance code-intelligence engine for AI agents and integrated development environments. Prior to 0.63.0, the repository file walk in internal/indexer/indexer.go admits a symlinked file whose target is outside the indexed repository because path-based language detection accepts the link name without verifying its resolved target. The search_text tool…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Crw-server applies crw_core::url_safety only to the caller-supplied URL before a request with renderJs:true enters the… (CVE-2026-87007)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-87007</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-87007</guid>
-      <pubDate>Thu, 10 Dec 2026 19:22:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-441, CWE-918. fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.30.0, crw-server applies crw_core::url_safety only to the caller-supplied URL before a request with renderJs:true enters the Chrome or LightPanda CDP rendering tiers in crates/crw-renderer/src/cdp.rs. The shared Page.navigate path then permits browser-fol…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
