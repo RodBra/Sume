@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:00:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:10:25 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>LiteLLM raises $24.7 million to expand its enterprise AI platform</title>
+      <link>https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:10:25 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;LiteLLM has raised $24.7 million in Series A funding from investors including Kleiner Perkins, First Harmonic, Y Combinator, Calvin French-Owen and Shay Banon. The funding comes as LiteLLM looks to expand its role in enterprise AI infrastructure, helping platform teams manage increasingly complex AI ecosystems. LiteLLM CEO Krrish Dholakia said he and CTO Ishaan Jaffer started the project in 2023 with just 100 lines o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AiSOC: Open-source AI security operations center</title>
       <link>https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/</link>
@@ -474,15 +482,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;[Ruofan Liu, Yun Lin, Jin Song Dong] Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and policy-based defenses fix the plan or the rules before any data is read, so they block the values and steps that data-depende…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the… (CVE-2026-150030)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150030</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150030</guid>
-      <pubDate>Fri, 11 Dec 2026 03:20:26 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-269, CWE-613. Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted such a token as long as it had not been revoked, and gave it administrator rights in the organization regardless of the role of the member who approved it. It did not check whether that member was still…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
