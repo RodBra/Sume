@@ -5,9 +5,112 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:36:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:19:27 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>BaaRai ARTEX: incorrect authorization (CVE-2026-151922)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151922</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151922</guid>
+      <pubDate>Mon, 14 Dec 2026 22:19:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-863. BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows intercept rules on deferred custom or MCP tools to be skipped because guard.applyIntercept matches only the ExecuteExtraTool wrapper name. Attackers, including via prompt injection, can invoke a restricted deferred tool through ExecuteExtraTool to run it without the operator&amp;#39;s configured deny or…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: incorrect authorization (CVE-2026-151925)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151925</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151925</guid>
+      <pubDate>Mon, 14 Dec 2026 22:19:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-863. BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows the planner agent to widen its own task scope by inserting company rows through add_task_scope. Attackers can use prompt injection to induce the planner into adding another company, exposing that company&amp;#39;s assets in list_assets and, when lesson injection is enabled, its lessons across engageme…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: authorization bypass (CVE-2026-151926)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151926</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151926</guid>
+      <pubDate>Mon, 14 Dec 2026 22:19:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-184. BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability because ExecuteExtraTool and Monitor tools are omitted from defaultEnabledTools and rule loading fails open. Prompt-injected agents can run MCP, deferred and Monitor tool calls, or any tool during rule or settings load failures, bypassing operator deny and approval rules.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX before 0.7.1 runs the agent command executor as root in the server&#39;s container and PID namespace, allowing… (CVE-2026-151927)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151927</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151927</guid>
+      <pubDate>Mon, 14 Dec 2026 22:19:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-250. BaaRai ARTEX before 0.7.1 runs the agent command executor as root in the server&amp;#39;s container and PID namespace, allowing agent shell code to read server secrets and signing keys. Attackers achieving shell execution through prompt injection can read /proc/ /environ and /app/keys to recover database credentials, LLM API keys, and JWT signing keys for console session forgery.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: indirect prompt injection (CVE-2026-151911)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151911</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151911</guid>
+      <pubDate>Mon, 14 Dec 2026 22:19:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.4) · CWE-250. BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows malicious scanned websites to execute shell commands by embedding instructions fetched via WebFetch. Attackers can run commands as uid 10001 in the panel container to read other engagements&amp;#39; credentials from world-readable transcripts and plant persistent hooks in the shared exec-home dir…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: server-side request forgery (CVE-2026-151913)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151913</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151913</guid>
+      <pubDate>Mon, 14 Dec 2026 22:19:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. BaaRai ARTEX before 0.7.1 contains a server-side request forgery vulnerability in the POST /api/llm/test endpoint, which lacks the modelURLGuard host validation applied to /api/llm/models. Authenticated administrators can supply a base_url pointing to loopback, private, or metadata addresses and read internal service responses returned in the reply or error fields.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: cross-site scripting (CVE-2026-151907)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151907</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151907</guid>
+      <pubDate>Mon, 14 Dec 2026 22:19:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM10 Improper Output Handling</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-79. BaaRai ARTEX before 0.7.2 renders untrusted Markdown in finding reports, task reports, and agent transcripts without URL restrictions, and its Content-Security-Policy lacks an img-src directive. An attacker-controlled target website can inject external Markdown image syntax via prompt injection or captured evidence, so an operator viewing the report in the web dashboard leaks cred…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM10 Improper Output Handling&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: information exposure (CVE-2026-151900)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151900</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151900</guid>
+      <pubDate>Mon, 14 Dec 2026 22:19:23 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-200. BaaRai ARTEX from 0.6.0 before 0.7.2 contains a sandbox bypass vulnerability in the panel target gate, which resolves every agent-written host name before any scope, pin, or approval check. Attackers using prompt injection can make the agent write host names encoding secrets, leaking workspace credentials and tokens via DNS queries to an attacker-controlled authoritative server.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: server-side request forgery (CVE-2026-151891)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151891</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151891</guid>
+      <pubDate>Mon, 14 Dec 2026 22:19:22 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. BaaRai ARTEX before 0.7.2 contains a server-side request forgery vulnerability that allows authenticated operators to bypass the model-URL guard by saving LLM profiles with internal base_url values. Agent task completions via providerForProfile and applyLLM POST to the unvalidated base_url with the stored API key, leaking credentials and reaching loopback, RFC1918, or cloud meta…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: server-side request forgery (CVE-2026-151886)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151886</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151886</guid>
+      <pubDate>Mon, 14 Dec 2026 22:19:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>Infra: SSRF</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. BaaRai ARTEX before 0.7.2 contains a server-side request forgery vulnerability in the Docker sandbox egress proxy, which never receives ARTEX_NEVER_CIDRS, letting wide task scopes open default-denied addresses. Attackers can use prompt injection under scopes like 0.0.0.0/0 to reach cloud metadata credentials, loopback, the host gateway, or other tasks&amp;#39; unauthenticated proxies.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hostile AI agents are like teenage boys – easily distracted by a video game</title>
       <link>https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535</link>
@@ -381,103 +484,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-639. MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace&amp;#39;s tag at another trace&amp;#39;s artifact location, causing get-trace-artifact to return that trace&amp;#39;s data an…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>53AIHub through 0.5.5 contains a missing authorization vulnerability that allows authenticated common users to call… (CVE-2026-150357)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150357</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150357</guid>
-      <pubDate>Fri, 11 Dec 2026 21:20:40 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-862. 53AIHub through 0.5.5 contains a missing authorization vulnerability that allows authenticated common users to call administrator-only tenant user-management endpoints under /api/users. Attackers can send PUT /api/users/batch/admin with their own user_id to become tenant administrator, read other users&amp;#39; AI conversations, or modify and delete tenant users.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Crypto-wizards beg OpenAI and Anthropic for access to latest super-models</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228</link>
-      <guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228</guid>
-      <pubDate>Fri, 11 Dec 2026 21:14:28 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nezha: time-of-check/time-of-use race (CVE-2026-150308)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150308</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150308</guid>
-      <pubDate>Fri, 11 Dec 2026 20:18:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-367. Nezha before 2.8.0 contains an insufficient session expiration vulnerability that allows attackers holding a stolen API token to execute requests after revocation by withholding request bodies. Attackers can open MCP or REST connections before a password change, then release bodies later to run tools/call actions like server.exec or REST writes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Homarr: cross-site request forgery (CVE-2026-72002)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-72002</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-72002</guid>
-      <pubDate>Fri, 11 Dec 2026 19:18:20 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-352. Homarr from 1.65.0 prior to 2.5.0 contains a cross-site request forgery vulnerability in the MCP OAuth authorization endpoint that allows unauthenticated attackers to obtain a persistent API key bound to a logged-in user. The GET /api/mcp/oauth/authorize handler issues an authorization code for any session cookie sent with the request, without a consent step or origin check, and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>mcp-shell-server provides an MCP server for allowlisted shell command execution with argument validation and audit… (CVE-2026-85735)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-85735</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-85735</guid>
-      <pubDate>Fri, 11 Dec 2026 18:24:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-78, CWE-88, CWE-184. mcp-shell-server provides an MCP server for allowlisted shell command execution with argument validation and audit logging. Prior to 1.1.2, the Git-specific policy in src/mcp_shell_server/command_validator.py rejects only selected execution-capable git -c configuration keys, allowing other keys such as core.fsmonitor and diff.external to launch external commands.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Enclave: When the reference sidecar was enabled with allowComposites: false, which is the default at the STRICT and… (CVE-2026-129313)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129313</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129313</guid>
-      <pubDate>Fri, 11 Dec 2026 18:22:28 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-693. Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, when the reference sidecar was enabled with allowComposites: false, which is the default at the STRICT and SECURE security levels, the policy was enforced only where the + operator built a composite of stored references, not where a composite handle was resolved. Because resolve()…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Text Preprocessing for Red Teaming of Large Language Models</title>
-      <link>https://arxiv.org/abs/2612.18946v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.18946v1</guid>
-      <pubDate>Fri, 11 Dec 2026 18:14:38 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Erion Çano, Ivan Habernal] The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical risks because of potential misuses. Jailbreak attacks based on prompt optimizations or encryption transformations are able to obfuscate the malicious intentions of the adversary queries and retrieve unsafe responses from the models, reaching high success rates. In this work, we perfor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Agenta: server-side request forgery (CVE-2026-150261)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150261</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150261</guid>
-      <pubDate>Fri, 11 Dec 2026 17:20:51 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. Agenta from 0.119.0 before 0.133.3 contains a server-side request forgery vulnerability in the LLM gateway Vertex AI authentication that validates service-account token_uri URLs only once. Authenticated workspace users can set token_uri to an allowed host that redirects or rebinds DNS to internal addresses, making the API server reach internal or cloud metadata services.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Argox: A Framework for Securing Large Language Models from Model Inversion Attacks</title>
-      <link>https://arxiv.org/abs/2612.18849v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.18849v1</guid>
-      <pubDate>Fri, 11 Dec 2026 17:09:46 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM08 Hidden Context Exposure</category>
-      <description>&lt;p&gt;[Mansi Krishnakant Modi, Robert Hortua Leal, Maryam Tanha et al.] Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely emphasized improving attack success, while practical defenses for deployed models remain limited. Existing mitigation approaches mai…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification</title>
-      <link>https://arxiv.org/abs/2612.18826v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.18826v1</guid>
-      <pubDate>Fri, 11 Dec 2026 16:59:15 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Bence Korpa, Gergely Zsolt Kovács, Richard A. Dubniczky] Phishing sites that impersonate a brand are often overlooked by traditional phishing detection. We present a pipeline that protects a single brand, from domain discovery to analyst review. A CatBoost classifier screens the domains of newly issued certificates in Certificate Transparency logs. Suspicious domains enter a watchlist that is re-crawled on a falloff…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

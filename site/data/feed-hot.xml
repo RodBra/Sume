@@ -5,9 +5,20 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:37:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:45:07 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Agentic offensive framework used in software supply chain attack affecting hundreds</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:45:07 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
       <link>https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</link>
@@ -460,16 +471,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fake 2FA and AI apps on Microsoft Store hide backdoors</title>
-      <link>https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:35:25 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
