@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:19:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:08:39 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks</title>
+      <link>https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291</guid>
+      <pubDate>Mon, 14 Dec 2026 01:08:39 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Cross-Site Request Forgery (CSRF) vulnerability in miniOrange Secure MCP Server for Claude, ChatGPT, Gemini and other… (CVE-2026-148796)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148796</link>
@@ -470,16 +478,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-184. gptme before 0.39.0 contains an incomplete disallowed input check in the shell tool&amp;#39;s auto-approval hook that lets attackers bypass confirmation via bash ${var@P} parameter transformations. Attackers using prompt injection can make the agent emit commands like echo &amp;#39;$(CMD)&amp;#39; &amp;amp;&amp;amp; echo &amp;#34;${_@P}&amp;#34; that pass the allowlist and run arbitrary commands as the gptme user.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gortex: information exposure (CVE-2026-87003)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-87003</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-87003</guid>
-      <pubDate>Thu, 10 Dec 2026 19:22:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-59, CWE-200. Gortex is a high-performance code-intelligence engine for AI agents and integrated development environments. Prior to 0.63.0, the repository file walk in internal/indexer/indexer.go admits a symlinked file whose target is outside the indexed repository because path-based language detection accepts the link name without verifying its resolved target. The search_text tool…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
