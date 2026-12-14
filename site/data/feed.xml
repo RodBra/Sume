@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:33:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:37:39 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
+      <link>https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:37:39 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;A lot of security advice boils down to checking who sent you something. This week, that wouldn&amp;#39;t have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Shai-Hulud Returns, This Time Targeting AI Agents</title>
       <link>https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents</link>
@@ -469,15 +478,6 @@
       <category>LLM03 Excessive Agency</category>
       <category>LLM08 Hidden Context Exposure</category>
       <description>&lt;p&gt;GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization&amp;#39;s own server and follows that link&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>VERIMORPH AI security framework aims to make stolen credentials worthless in minutes</title>
-      <link>https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/</guid>
-      <pubDate>Fri, 11 Dec 2026 07:30:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) “A secret that never changes gives the attacker unlimited time; a system that reacts only after an alert gives the attacker a head start,” wrote Dr. Isuru Senarath, CEO of Cameron Digital…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
