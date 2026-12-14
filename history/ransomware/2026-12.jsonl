@@ -975,3 +975,6 @@
 {"id":"171f80d8ee382a7e","discovered":"2026-12-14T20:16:09Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
 {"id":"50553db907647f32","discovered":"2026-12-14T20:16:08Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
 {"id":"b2f77f21525e12ac","discovered":"2026-12-14T20:15:43Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-14"}
+{"id":"19c73bd16e31bd74","discovered":"2026-12-14T21:15:14Z","group":"qilin","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-14"}
+{"id":"04439cd92bb16907","discovered":"2026-12-14T21:14:52Z","group":"iah647","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-14"}
+{"id":"7aa9354412f1717a","discovered":"2026-12-14T21:14:43Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-14"}

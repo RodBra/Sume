@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:18:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:36:27 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Hostile AI agents are like teenage boys – easily distracted by a video game</title>
+      <link>https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535</link>
+      <guid isPermaLink="true">https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535</guid>
+      <pubDate>Mon, 14 Dec 2026 20:36:27 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;The play&amp;#39;s the thing, wherein we&amp;#39;ll catch the model thinking&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability was identified in vllm-project vLLM up to 0.35.0 (CVE-2026-151245)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151245</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151245</guid>
+      <pubDate>Mon, 14 Dec 2026 20:18:46 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-189, CWE-190. A vulnerability was identified in vllm-project vLLM up to 0.35.0. This affects the function fused_moe_int8_impl of the file csrc/cpu/cpu_fused_moe_int8.cpp of the component CPU int8 MoE kernel. The manipulation leads to integer overflow. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The pull request to fix this issue…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>MikroDash: incorrect authorization (CVE-2026-151768)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151768</link>
@@ -458,25 +476,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-843, CWE-918. Two paths in Pydantic AI converted data back into its file types by its shape. A mapping that a tool returned as data, that a CodeMode snippet built, or that an external answer to a deferred tool call carried, could come back as a file that the next model request downloads or references. A third party who controls such data could make the application download a URL on i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>No Words Needed: Automated Semantic Prompt Injection via Text-Free Images</title>
-      <link>https://arxiv.org/abs/2612.18611v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.18611v1</guid>
-      <pubDate>Fri, 11 Dec 2026 14:47:25 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Chih Yang, Jia-Hong Wang, Jiahao Peng et al.] Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it. We study what happens when the intent is depicted instead. Semantic Prompt Injection (SPI), an automated black-box attack, draws a malicious coding objective as a text-free procedural…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Introducing Wiz Supply Chain Gateway</title>
-      <link>https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway</guid>
-      <pubDate>Fri, 11 Dec 2026 14:08:14 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;AI coding agents install open-source packages at machine speed, creating new supply chain risks. Learn how Wiz Supply Chain Gateway blocks malicious npm and PyPI packages at install time using your policies and Wiz threat intelligence.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
