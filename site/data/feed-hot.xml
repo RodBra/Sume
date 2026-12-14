@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:16:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:33:19 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Shai-Hulud Returns, This Time Targeting AI Agents</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents</guid>
+      <pubDate>Mon, 14 Dec 2026 15:33:19 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS</title>
       <link>https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</link>
@@ -460,15 +470,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures</title>
-      <link>https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</guid>
-      <pubDate>Tue, 01 Dec 2026 12:36:27 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform&amp;#39;s hosted app pages, linked to 1,559&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

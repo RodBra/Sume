@@ -949,3 +949,18 @@
 {"id":"7f7db8f7f77515f2","discovered":"2026-12-14T16:15:21Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-14"}
 {"id":"4f149976af732edf","discovered":"2026-12-14T16:15:20Z","group":"2027 dataleaks","victim":null,"sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-12-14"}
 {"id":"915dbcc1b3e13a85","discovered":"2026-12-14T16:15:19Z","group":"2027 dataleaks","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-14"}
+{"id":"c90bf69241b0556e","discovered":"2026-12-14T17:14:48Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-14"}
+{"id":"7ed855c4c5037ac8","discovered":"2026-12-14T17:14:19Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-14"}
+{"id":"5fdf00ebccd74fbb","discovered":"2026-12-14T17:14:18Z","group":"2027 dataleaks","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-14"}
+{"id":"6b9850d3a75001b0","discovered":"2026-12-14T17:14:17Z","group":"2027 dataleaks","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-14"}
+{"id":"49c85685ec3fc9f0","discovered":"2026-12-14T17:14:16Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-14"}
+{"id":"e16b3ef8dbfa76d7","discovered":"2026-12-14T16:49:29Z","group":"gargona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
+{"id":"e67f3bd7f4e51213","discovered":"2026-12-14T16:49:13Z","group":"gargona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
+{"id":"5fd6bc945ea466a9","discovered":"2026-12-14T16:48:55Z","group":"gargona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
+{"id":"ff74f93a8059ffa4","discovered":"2026-12-14T16:48:36Z","group":"gargona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
+{"id":"a8fe033b097e1f1a","discovered":"2026-12-14T16:48:16Z","group":"gargona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
+{"id":"f0e975d51d370d45","discovered":"2026-12-14T16:47:57Z","group":"gargona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
+{"id":"ee55156108f3c65f","discovered":"2026-12-14T16:47:40Z","group":"gargona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
+{"id":"bff11b9fd5302d1f","discovered":"2026-12-14T16:47:00Z","group":"gargona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
+{"id":"dab26f2a489de816","discovered":"2026-12-14T16:46:45Z","group":"gargona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
+{"id":"d45db7cc56e3b515","discovered":"2026-12-14T16:46:25Z","group":"gargona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-14"}
