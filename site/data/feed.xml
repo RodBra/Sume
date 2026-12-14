@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:17:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:00:23 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AiSOC: Open-source AI security operations center</title>
+      <link>https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:23 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. AiSOC takes in data from the security products an organization already runs and checks it against detection rules. It groups related alerts into incidents and hands each incident to an AI agent, which gathers co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Top GenAI security resources — December 2026</title>
+      <link>https://adversa.ai/blog/top-genai-security-resources-december-2026/</link>
+      <guid isPermaLink="true">https://adversa.ai/blog/top-genai-security-resources-december-2026/</guid>
+      <pubDate>Mon, 14 Dec 2026 06:50:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;20 GenAI security resources for December 2026: neuron level sleeper agents, canaries exposing breached inference providers, and a GPT-6.2 jailbreak regression.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A vulnerability was found in shy3130 tick-stock-panel up to 0.3.7 (CVE-2026-150777)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150777</link>
@@ -464,25 +483,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-269, CWE-613. Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted such a token as long as it had not been revoked, and gave it administrator rights in the organization regardless of the role of the member who approved it. It did not check whether that member was still…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application… (CVE-2026-123885)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-123885</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-123885</guid>
-      <pubDate>Fri, 11 Dec 2026 03:20:20 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It affects the live information feature in all environments (Eclipse, VS Code, Theia, Cursor) except the recently introduced extension for Claude Code. Affected versions: - Spring Tools for Eclipse: 5.4.1 and earlier - Sp…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-28920 found in apple-zlib with LLM-assisted fuzzing</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1089</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1089</guid>
-      <pubDate>Fri, 11 Dec 2026 01:56:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Alan Coopersmith on Dec 10 https://projectzero.google/2026/12/ubiquitous-binary-zlib.html describes how they found CVE-2026-28920, an uninitialized memory disclosure in the inflate implementation in Apple&amp;#39;s fork of zlib, that works on Apple devices, including those with Memory Integrity Enforcement (MIE), using an LLM to generate test cases that are &amp;#34;syntactically valid but semantically invalid&amp;#34;. Apple fixe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
