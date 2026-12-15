@@ -511,7 +511,27 @@
 
   // ------------------------------------------------------------ NEWSLETTER (primeira página de jornal)
   setupLanguageSwitcher();
-  var newsState = { edition: null, tag: null, group: null, team: null, q: '' };
+  var newsState = { edition: null, tag: null, group: null, team: null, q: '', unreadOnly: false };
+
+  // ---- Estado de leitura por aparelho (localStorage; sem login/servidor/CSP) ----
+  // Chave = link da matéria (URL estável). Tudo em try/catch: em aba privada / storage bloqueado
+  // a leitura pode falhar — degrada para "nada lido" e os toggles simplesmente não persistem.
+  var READ_KEY = 'sume.read.v1';
+  var readSet = (function () {
+    try {
+      var raw = JSON.parse(localStorage.getItem(READ_KEY) || '[]');
+      return new Set(Array.isArray(raw) ? raw : []);
+    } catch (e) { return new Set(); }
+  })();
+  function isRead(link) { return !!link && readSet.has(link); }
+  function saveRead() {
+    try { localStorage.setItem(READ_KEY, JSON.stringify(Array.from(readSet))); } catch (e) {}
+  }
+  function setRead(link, val) {
+    if (!link) return;
+    if (val) readSet.add(link); else readSet.delete(link);
+    saveRead();
+  }
   var vulnDeepCve = null;  // CVE do deep-link #vulnerabilidades/CVE-… (filtra + rola até o card)
   // visão rolante "Recentes": janela de 48h por data de publicação, à frente das edições datadas (08:00→08:00).
   // Resolve o "checo no meio do dia e a edição ainda está magra" sem desfazer as edições por data.
@@ -673,6 +693,7 @@
         if (newsState.team && it.team !== newsState.team) return false;
         if (newsState.tag && (it.tags || []).indexOf(newsState.tag) < 0) return false;
         if (newsState.atlas && (it.atlas || []).indexOf(newsState.atlas) < 0) return false;
+        if (newsState.unreadOnly && isRead(it.link)) return false;
         if (qq && (it.title + ' ' + it.summary + ' ' + it.source).toLowerCase().indexOf(qq) < 0) return false;
         return true;
       });
@@ -810,7 +831,20 @@
           TEAMS[k].replace(' team', ''), h('span', { class: 'n', text: String(teamCount[k]) })) : null;
       })) : null;
     var atlasNames = Object.keys(atlasCounts).sort(function (a, b) { return atlasCounts[b] - atlasCounts[a]; });
-    main.appendChild(h('div', { class: 'toolbar' }, search, teamFilter,
+    // filtro "só não lidas": aparece só quando o leitor já marcou alguma matéria (barra limpa p/ quem chega).
+    // alterna newsState.unreadOnly e re-renderiza só a lista (não rebuild a toolbar).
+    var readFilter = null;
+    if (readSet.size) {
+      var unreadBtn = h('button', { type: 'button', class: 'unread-toggle', 'aria-pressed': String(newsState.unreadOnly), title: t('filter_unread_aria') },
+        h('span', { text: t('filter_unread') }));
+      unreadBtn.addEventListener('click', function () {
+        newsState.unreadOnly = !newsState.unreadOnly;
+        unreadBtn.setAttribute('aria-pressed', String(newsState.unreadOnly));
+        renderList();
+      });
+      readFilter = h('div', { class: 'read-filter', role: 'group', 'aria-label': t('filter_unread_aria') }, unreadBtn);
+    }
+    main.appendChild(h('div', { class: 'toolbar' }, readFilter, search, teamFilter,
       tagNames.length ? h('div', { class: 'chips', role: 'group', 'aria-label': t('filter_by_owasp') }, tagNames.map(function (t) {
         return h('button', { type: 'button', class: 'chip', title: t, 'aria-pressed': String(newsState.tag === t),
           onclick: function () { newsState.tag = newsState.tag === t ? null : t; renderNewsletter(); } },
@@ -873,7 +907,7 @@
       if (more.length) listHost.appendChild(h('section', { class: 'more-news' },
         h('h2', { text: t('more_in_this_issue') }),
         h('ul', null, more.map(function (it) {
-          return h('li', null, h('span', { class: 'kick g-' + it.group }, groupShort(it.group, groups[it.group]), teamBadge(it)), link(it.link, it.title, 'more-title'),
+          return h('li', { class: isRead(it.link) ? 'is-read' : null }, h('span', { class: 'kick g-' + it.group }, groupShort(it.group, groups[it.group]), teamBadge(it)), link(it.link, it.title, 'more-title'),
             h('span', { class: 'muted small', text: ' — ' + it.source + (it._also.length ? ' +' + it._also.length + (it._also.length === 1 ? ' veículo' : ' veículos') : '') }));
         }))));
       tidyExpanders();
@@ -900,6 +934,18 @@
   function tagLabel(t) { var c = owaspCode(t); return c ? c + ' ' + shortTag(t) : shortTag(t); }
 
   function newsBlock(it, size, groups) {
+    // estado de leitura (localStorage): art/readBtn preenchidos abaixo; applyReadState atualiza em
+    // tempo real (sem re-render) a classe do card e o botão. Não auto-desmarca ao recolher.
+    var art, readBtn;
+    function applyReadState(val) {
+      setRead(it.link, val);
+      if (art) art.classList.toggle('is-read', val);
+      if (readBtn) {
+        readBtn.setAttribute('aria-pressed', String(val));
+        var rt = readBtn.querySelector('.read-txt');
+        if (rt) rt.textContent = val ? t('read_done') : t('mark_read');
+      }
+    }
     // arXiv: "[Autor A, Autor B et al.] resumo…" → autores na meta, resumo limpo
     var summary = it.summary || '', authors = null;
     var m = /^\[([^\]]{1,240})\]\s*/.exec(summary);
@@ -933,6 +979,7 @@
         expBtn.setAttribute('aria-expanded', String(open));
         expTxt.textContent = open ? 'Recolher resumo' : 'Ler resumo';
         expIcon.textContent = open ? '▴' : '▾';
+        if (open) applyReadState(true);   // ler o resumo marca como lida (ajuste manual no botão "Lido")
       }
       p.addEventListener('click', toggleSummary);
     }
@@ -964,9 +1011,23 @@
       h('span', { class: 'copy-txt', text: t('copy') })
     );
 
+    // botão "Lido" (ajuste manual do estado de leitura); só quando há link (chave estável)
+    readBtn = it.link ? h('button', {
+      type: 'button',
+      class: 'read-btn',
+      'aria-pressed': String(isRead(it.link)),
+      'aria-label': t('read_aria'),
+      onclick: function (e) { e.stopPropagation(); applyReadState(!isRead(it.link)); }
+    },
+      s('svg', { class: 'read-icon', viewBox: '0 0 16 16', width: '12', height: '12', 'aria-hidden': 'true', focusable: 'false' },
+        s('path', { fill: 'currentColor', d: 'M13.485 1.929a.75.75 0 0 1 .086 1.057l-6.5 7.75a.75.75 0 0 1-1.112.05l-3.25-3.25a.75.75 0 1 1 1.06-1.06l2.67 2.67 5.99-7.14a.75.75 0 0 1 1.056-.087z' })
+      ),
+      h('span', { class: 'read-txt', text: isRead(it.link) ? t('read_done') : t('mark_read') })
+    ) : null;
+
     var Tag = size === 'lead' ? 'h2' : 'h3';
     var media = MEDIA_SIZES[size] ? (newsImage(it) ? photo(it) : cover(it, groups)) : null;
-    return h('article', { class: 'block b-' + size + ' g-' + it.group + (media ? ' has-media' : '') },
+    art = h('article', { class: 'block b-' + size + ' g-' + it.group + (media ? ' has-media' : '') + (isRead(it.link) ? ' is-read' : '') },
       media,
       h('div', { class: 'block-body' },
         h('div', { class: 'kick' },
@@ -987,7 +1048,8 @@
           it._also && it._also.length ? h('span', { class: 'story-count', title: t('same_story'), text: (it._also.length + 1) + ' veículos' }) : null,
           authors ? h('span', { text: authors }) : null,
           it.published ? h('span', { text: fmtDate(it.published, { day: 'numeric', month: 'short' }) }) : null,
-          copyBtn)));
+          copyBtn, readBtn)));
+    return art;
   }
 
   // ------------------------------------------------------------ imagens e capas
