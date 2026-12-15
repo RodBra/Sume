@@ -5,9 +5,30 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:41:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:35:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</title>
+      <link>https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</guid>
+      <pubDate>Tue, 15 Dec 2026 12:35:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02 (CVE-2026-151994)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151994</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151994</guid>
+      <pubDate>Tue, 15 Dec 2026 12:20:22 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.9) · CWE-77, CWE-78. A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02. This issue affects some unknown processing of the file /usr/bin/httpd of the component flupl Upload Handler. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The exploit is now public and may be used.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
     <item>
       <title>OpenAI’s Skydive brings voice-driven computer control to ChatGPT</title>
       <link>https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/</link>
@@ -456,24 +477,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-352. Cross-Site Request Forgery (CSRF) vulnerability in miniOrange Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents miniorange-secure-mcp-server allows Cross Site Request Forgery.This issue affects Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents: from n/a before 1.5.13.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SGLang: missing authentication (CVE-2026-150648)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150648</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150648</guid>
-      <pubDate>Sat, 12 Dec 2026 17:19:23 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-306. SGLang 0.5.9 through 1.0.0 with the Mori disaggregation backend contains a missing authentication vulnerability in MoriKVManager&amp;#39;s bootstrap worker, which accepts REGISTER and TRANSFER messages from any peer. Network-adjacent attackers can read the ZMQ socket address from the bootstrap /route endpoint and send uncapped registration frames to exhaust prefill memory or forge transf…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mobile Apps Are on the Front Line of Financial Cybercrime</title>
-      <link>https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/</guid>
-      <pubDate>Sat, 12 Dec 2026 14:10:19 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
