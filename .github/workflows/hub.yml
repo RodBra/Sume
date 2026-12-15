@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -86,5 +86,23 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
-      - id: deployment
+      # deploy-pages falha de forma intermitente ao buscar os metadados do artefato na API do GitHub
+      # ("Fetching artifact metadata failed… re-run at a later time" / "No artifacts named github-pages").
+      # É flake de infra do GitHub (upload acima dá ✅; os dados já foram commitados). Retentamos até 3x
+      # com pausa curta — o padrão continue-on-error + if:outcome=='failure' retenta um step `uses:`.
+      - id: deploy1
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Pausa antes da 2ª tentativa de deploy
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 20
+      - id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Pausa antes da 3ª tentativa de deploy
+        if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        run: sleep 30
+      - id: deploy3
+        if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v5
