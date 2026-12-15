@@ -5,9 +5,35 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:35:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:27:17 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses</title>
+      <link>https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html</guid>
+      <pubDate>Tue, 15 Dec 2026 14:27:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RADCOM Neura automates network troubleshooting with packet-level analysis</title>
+      <link>https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/</guid>
+      <pubDate>Tue, 15 Dec 2026 14:24:40 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;RADCOM hasn announced that RADCOM Neura, its agentic AI suite for telecom operators, is introducing Automated End-to-End Root Cause Analysis (RCA), helping operators cut investigation time, turn a flood of alarms into one investigation per real issue, and give every engineer packet-level expertise once limited to a few specialists. Neura’s AI agents investigate network issues in progressive layers, from key performan…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In Eclipse Theia: The preference service does not enforce the declared scope of preferences when resolving values (CVE-2026-135219)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135219</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135219</guid>
+      <pubDate>Tue, 15 Dec 2026 14:18:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-15, CWE-693. In Eclipse Theia versions 1.65.0 up to but not including 1.78.0, the preference service does not enforce the declared scope of preferences when resolving values. The workspace trust preferences `security.workspace.trust.enabled` and `security.workspace.trust.trustedFolders` are meant to be user-scoped, but they are also read from the settings of the opened workspace (`.th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</title>
       <link>https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</link>
@@ -451,32 +477,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-74, CWE-94. A vulnerability was found in shy3130 tick-stock-panel up to 0.3.7. Affected by this issue is the function AIStrategyGenerator._validate_safety of the file backend/app/strategy/ai_generator.py of the component AI Strategy Module. The manipulation results in code injection. The attack may be performed from remote. The exploit has been made public and could be used. Upgradin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks</title>
-      <link>https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291</guid>
-      <pubDate>Mon, 14 Dec 2026 01:08:39 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Whadro: Weather-Uncertainty-Aware, Hotel-Anchored Dynamic Route Optimization for One-Day Tourist Itineraries</title>
-      <link>https://arxiv.org/abs/2612.21082v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.21082v1</guid>
-      <pubDate>Sun, 13 Dec 2026 19:15:40 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Santanam Wishal, Charlene Silver] We study one-day itinerary planning as a time-dependent orienteering problem with time windows that starts and ends at the traveler&amp;#39;s hotel, includes an optional mid-day hotel break that resets fatigue, and takes weather uncertainty from ensemble forecast scenarios. Attraction scores are discounted by a weather-sensitivity factor and aggregated as a convex mix of expected value and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cross-Site Request Forgery (CSRF) vulnerability in miniOrange Secure MCP Server for Claude, ChatGPT, Gemini and other… (CVE-2026-148796)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148796</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148796</guid>
-      <pubDate>Sun, 13 Dec 2026 10:19:01 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-352. Cross-Site Request Forgery (CSRF) vulnerability in miniOrange Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents miniorange-secure-mcp-server allows Cross Site Request Forgery.This issue affects Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents: from n/a before 1.5.13.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

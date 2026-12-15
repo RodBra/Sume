@@ -998,3 +998,6 @@
 {"id":"3277278b6c3e1158","discovered":"2026-12-15T13:15:15Z","group":"azur group","victim":null,"sector":"Financeiro","country":"Canadá","first_seen":"2026-12-15"}
 {"id":"2f2c4b4f12ea776e","discovered":"2026-12-15T14:15:56Z","group":"rhysida","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
 {"id":"dcec3c912d7c5b61","discovered":"2026-12-15T14:15:53Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-15"}
+{"id":"5b03dc18e959c5e2","discovered":"2026-12-15T15:15:37Z","group":"genesis","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-15"}
+{"id":"d36bcd40ecd3062f","discovered":"2026-12-15T15:15:36Z","group":"genesis","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"ec3fa9c2c5efeee8","discovered":"2026-12-15T15:15:35Z","group":"genesis","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-15"}
