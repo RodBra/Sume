@@ -387,6 +387,15 @@
       <description>&lt;p&gt;The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale</title>
+      <link>https://arxiv.org/abs/2612.19621v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.19621v1</guid>
+      <pubDate>Sat, 12 Dec 2026 04:05:49 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Fritz Lekschas, Emily Reif] AI agents that operate web apps can increase accessibility and productivity, but users should be able to take over at any point. Such human-AI parity is hard to achieve when agents act through a different path than the user, such as a backend MCP server. We argue that designing a web app around declarative reactive state makes parity straightforward: every state only needs to be reachable…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>CVE-2026-136121: Apache Velocity Engine: SecureUberspector lets templates read system properties</title>
       <link>https://seclists.org/oss-sec/2026/q4/1130</link>
       <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1130</guid>
@@ -474,16 +483,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Ainda sem nota CVSS · CWE-284. AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P IP access check treats an empty allowed_ips set, the default configuration, as allowing every source IP. The conditional membership check is skipped when the set is empty, allowing external peers thr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AbstractIntegratedModule: deserialization of untrusted data (CVE-2026-97386)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97386</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-97386</guid>
-      <pubDate>Fri, 11 Dec 2026 22:18:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-502. AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P socket receive path calls pickle.loads on untrusted peer data before _verify_signature checks the message signature. An attacker able to reach the socket can supply crafted pickle data that…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
