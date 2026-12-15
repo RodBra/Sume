@@ -1030,3 +1030,16 @@
 {"id":"aef0e9cb8178062d","discovered":"2026-12-15T17:16:03Z","group":"payload","victim":null,"sector":"Varejo/Consumo","country":"Holanda","first_seen":"2026-12-15"}
 {"id":"d2927c8d4cf37c30","discovered":"2026-12-15T17:16:00Z","group":"lockbit5","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-15"}
 {"id":"e0f3a6c5e2fd1c19","discovered":"2026-12-15T17:15:42Z","group":"inc ransom","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-15"}
+{"id":"fd9b3ae6ec2765b0","discovered":"2026-12-15T18:15:31Z","group":"scarlettgroup","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-15"}
+{"id":"40197707ad921aee","discovered":"2026-12-15T18:14:58Z","group":"brain cipher","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-15"}
+{"id":"83e92d53c4b45f74","discovered":"2026-12-15T18:14:57Z","group":"brain cipher","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-15"}
+{"id":"8ce3b1ccb48e0135","discovered":"2026-12-15T18:14:56Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"c2f4fad9989606c8","discovered":"2026-12-15T18:14:55Z","group":"brain cipher","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-15"}
+{"id":"7e63552c8b8a32ba","discovered":"2026-12-15T18:14:54Z","group":"brain cipher","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-15"}
+{"id":"3343b5bf2846f2e5","discovered":"2026-12-15T18:14:53Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"dbdd1ec590b842c1","discovered":"2026-12-15T18:14:52Z","group":"brain cipher","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-15"}
+{"id":"8cf3467f2f340446","discovered":"2026-12-15T18:14:51Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"13983385b9f12c7f","discovered":"2026-12-15T18:14:50Z","group":"brain cipher","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-15"}
+{"id":"7a7c4aeb5d355a2f","discovered":"2026-12-15T18:14:49Z","group":"brain cipher","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-15"}
+{"id":"7857f4baceba16db","discovered":"2026-12-15T18:14:48Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"0c0f9c2311af0baa","discovered":"2026-12-15T18:14:47Z","group":"brain cipher","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
