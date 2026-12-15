@@ -5,9 +5,36 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:00:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:00:42 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The critical need to update open-source security defenses</title>
+      <link>https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:42 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Today, nearly 85% of all enterprise software is open source, and that also means most software risk lies outside any single organization’s direct control. For years, expert-level skill and weeks of focused effort were needed to find a serious vulnerability in a project widely using open-source. Now today, AI technology scans open-source projects and can discover multiple vulnerabilities, including chained impacts, in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find</title>
+      <link>https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:23 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Vigilo is CERT-EU’s free open-source tool for testing your apps. You point a team of AI agents at an application you run, they try to break into it, and you get back a report on every problem they managed to prove. Vigilo works in two modes. In white-box mode you hand over the source code. A team of agents reads it, confirms each bug against a running copy of the application, and writes a fix, … More → The post Vigil…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FlowiseAI Flowise: missing authorization (CVE-2026-151542)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151542</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151542</guid>
+      <pubDate>Tue, 15 Dec 2026 06:20:35 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-862, CWE-863. A security flaw has been discovered in FlowiseAI Flowise up to 3.1.4. This impacts the function OrganizationService.updateOrganization of the file packages/server/src/enterprise/services/organization.service.ts of the component Enterprise Organization API. Performing a manipulation results in missing authorization. Remote exploitation of the attack is possible. The expl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI’s benefits in cybersecurity depend on your rank</title>
       <link>https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/</link>
@@ -222,6 +249,16 @@
       <description>&lt;p&gt;At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Benchmarking hosted and local System One models on regulated and sensitive text</title>
+      <link>https://arxiv.org/abs/2612.22646v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.22646v1</guid>
+      <pubDate>Mon, 14 Dec 2026 16:38:14 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Shaman Narayanasamy] System One models (SOMs) answer a question about a piece of text with a typed answer, such as yes or no, a class label and/or a probability, in a single call. Jev, a hosted SOM by TypeSafe, was released on 15 September 2026. Subsequently, open SOMs followed within weeks, as viable options for text from regulated domains, where data often may not leave the premises. The question is whether an ope…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
       <link>https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</guid>
@@ -257,6 +294,16 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-754. vLLM 0.17.1 before 0.34.0 contains a denial of service vulnerability in Model Runner V1 (MRV1) because the scheduler pads grammar-rejected speculative draft-token slots with -1 instead of removing them, and these values reach the worker draft and attention paths. Remote attackers can submit structured-output requests that crash the shared engine worker on the GPU, interrupting se…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gradient-Guided Smoothing for LLM Safety Defense</title>
+      <link>https://arxiv.org/abs/2612.22423v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.22423v1</guid>
+      <pubDate>Mon, 14 Dec 2026 15:04:34 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Yuxuan Gu, Xiaocheng Feng, Kun Zhu et al.] Large language models remain susceptible to jailbreak attacks, despite extensive safety alignment. Smoothing-based defense methods can leverage their intrinsic safety capabilities, but the efficacy relies on the brittleness of jailbreak attacks and degrades when jailbreak contexts exhibit larger semantic margins. We observe that successful attacks typically exploit low-prob…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches</title>
@@ -431,52 +478,6 @@
       <category>Comunidade</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, Help Net Security&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</title>
-      <link>https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/</guid>
-      <pubDate>Sat, 12 Dec 2026 10:06:50 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale</title>
-      <link>https://arxiv.org/abs/2612.19621v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.19621v1</guid>
-      <pubDate>Sat, 12 Dec 2026 04:05:49 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Fritz Lekschas, Emily Reif] AI agents that operate web apps can increase accessibility and productivity, but users should be able to take over at any point. Such human-AI parity is hard to achieve when agents act through a different path than the user, such as a backend MCP server. We argue that designing a web app around declarative reactive state makes parity straightforward: every state only needs to be reachable…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-136121: Apache Velocity Engine: SecureUberspector lets templates read system properties</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1130</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1130</guid>
-      <pubDate>Sat, 12 Dec 2026 03:59:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Claude Brisson on Dec 11 Severity: low Affected versions: - Apache Velocity Engine 1.5 before 2.5 Description: Incomplete list of disallowed inputs in the SecureUberspector of Apache Velocity Engine 1.5 through 2.4.1 allows a template author to read JVM system properties via Integer.getInteger(), Long.getLong() and Boolean.getBoolean(). Applications that let untrusted users write templates are exposed even…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/</link>
-      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/</guid>
-      <pubDate>Sat, 12 Dec 2026 03:20:24 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond patching: Protecting your business against AI-enabled attacks…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator (CVE-2026-150496)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150496</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150496</guid>
-      <pubDate>Sat, 12 Dec 2026 00:17:54 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-269. Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant resources without proper authorization, these inputs could expose credentials or gr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

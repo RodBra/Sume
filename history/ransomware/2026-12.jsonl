@@ -989,3 +989,6 @@
 {"id":"cdd244ed4fd03085","discovered":"2026-12-15T03:55:00Z","group":"emperador","victim":null,"sector":"Financeiro","country":"Itália","first_seen":"2026-12-15"}
 {"id":"ec0d00efdb6b507b","discovered":"2026-12-15T03:54:00Z","group":"emperador","victim":null,"sector":"Terceiro setor","country":"Itália","first_seen":"2026-12-15"}
 {"id":"5582168fc0eaa8d8","discovered":"2026-12-15T03:53:00Z","group":"emperador","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-15"}
+{"id":"80b860162c6c9081","discovered":"2026-12-15T07:15:11Z","group":"osiris2026","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-15"}
+{"id":"f4877d77905ce6eb","discovered":"2026-12-15T07:15:10Z","group":"osiris2026","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-15"}
+{"id":"ad495df4234503b8","discovered":"2026-12-15T07:15:09Z","group":"osiris2026","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
