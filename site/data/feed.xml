@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:00:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:06:47 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Apple 27.3 updates expand Siri AI’s reach into personal data</title>
+      <link>https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/</guid>
+      <pubDate>Tue, 15 Dec 2026 10:06:47 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Apple has released its 27.3 software updates, expanding Siri AI’s ability to work with personal information across apps and introducing new device security options. The updates also fix vulnerabilities that could allow malicious apps to bypass privacy restrictions and access sensitive data. Siri AI can now perform more complex tasks across Apple apps, including Calendar, Messages, Mail, Safari, Photos, Notes, Maps, W…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The critical need to update open-source security defenses</title>
       <link>https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/</link>
@@ -469,15 +478,6 @@
       <category>LLM03 Excessive Agency</category>
       <category>LLM07 Misinformation</category>
       <description>&lt;p&gt;[Jie-Jing Shao, Xiao-Wen Yang, Tao Han et al.] Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out under hallucination, prompt injection, or jailbreaks. We argue that formal verification can serve as the foundation of…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM07 Misinformation&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
-      <link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</guid>
-      <pubDate>Sat, 12 Dec 2026 10:10:06 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, Help Net Security&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

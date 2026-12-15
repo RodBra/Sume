@@ -992,3 +992,5 @@
 {"id":"80b860162c6c9081","discovered":"2026-12-15T07:15:11Z","group":"osiris2026","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-15"}
 {"id":"f4877d77905ce6eb","discovered":"2026-12-15T07:15:10Z","group":"osiris2026","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-15"}
 {"id":"ad495df4234503b8","discovered":"2026-12-15T07:15:09Z","group":"osiris2026","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"31e80ea03b9c8d65","discovered":"2026-12-15T10:15:38Z","group":"takahashi","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"0265e8d5c2e1dc2f","discovered":"2026-12-15T10:15:37Z","group":"takahashi","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-15"}
