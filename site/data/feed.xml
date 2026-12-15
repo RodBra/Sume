@@ -5,9 +5,26 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:40:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:00:29 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI’s benefits in cybersecurity depend on your rank</title>
+      <link>https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:29 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Nearly a third of cybersecurity professionals expect budget cuts and restrictions on hiring, promotions and pay raises over the next 12 months, according to ISC2’s 2026 Cybersecurity Workforce Study. The study surveyed 17,332 cybersecurity professionals and decision-makers worldwide. Staffing cuts raise concerns about breach risk 71% of respondents believe that cutting cybersecurity staff significantly increases the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Half of GitHub’s popular new hacking tools are built to use or break AI</title>
+      <link>https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/</guid>
+      <pubDate>Tue, 15 Dec 2026 05:30:40 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Hack The Box researchers analyzed 6,055 cybersecurity research publications from 646 sources and found that supply chain compromise was the most studied attack technique in the first 10 months of 2026, followed by phishing. Exploitation of public-facing applications was the fastest-growing research topic, accounting for 22.8% of offensive security research in October, up from 8.8% in the first half of the year, accor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help</title>
       <link>https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management</link>
@@ -460,26 +477,6 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-269. Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant resources without proper authorization, these inputs could expose credentials or gr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NetBird: An unprivileged local user can cause the root-privileged desktop client daemon to read arbitrary files through… (CVE-2026-149154)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149154</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149154</guid>
-      <pubDate>Fri, 11 Dec 2026 23:17:50 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-73. NetBird is a zero-trust networking platform that connects people, machines, and AI agents across any network. From 0.75.0 until 0.76.1, an unprivileged local user can cause the root-privileged desktop client daemon to read arbitrary files through the interaction of RegisterUILog and DebugBundle. The daemon control socket, exposed as /var/run/netbird.sock on Unix-like systems, acc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NextCRM is open-source customer relationship management (CRM) software (CVE-2026-102347)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102347</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-102347</guid>
-      <pubDate>Fri, 11 Dec 2026 23:17:48 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-639, CWE-862, CWE-863. NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, MCP project tools in lib/mcp/tools/projects.ts incorrectly use the read-like userBoardWhere() predicate, including sharedWith, to authorize board writes, and omit parent board or task authorization for several section, task, comment, and document-link operations. A low-privi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
