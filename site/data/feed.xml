@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:26:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:00:03 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</guid>
+      <pubDate>Tue, 15 Dec 2026 20:00:03 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
       <link>https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</link>
@@ -470,15 +480,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A weakness has been identified in wassim249 fastapi-langgraph-agent-production-ready-template up to… (CVE-2026-150812)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150812</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150812</guid>
-      <pubDate>Mon, 14 Dec 2026 08:17:41 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-320, CWE-321. A weakness has been identified in wassim249 fastapi-langgraph-agent-production-ready-template up to 8acf495ad9c64a7cc8af95e06c0494e486ab91d2. This affects an unknown function of the file docker-compose.yml of the component JWT authentication. Executing a manipulation can lead to use of hard-coded cryptographic key . The attack may be performed from remote. The exploit h…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
