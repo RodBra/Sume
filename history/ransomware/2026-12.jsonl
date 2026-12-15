@@ -1055,3 +1055,8 @@
 {"id":"5642d39fe10672f1","discovered":"2026-12-15T19:14:47Z","group":"brain cipher","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-15"}
 {"id":"b102c6378cb7031a","discovered":"2026-12-15T19:14:46Z","group":"brain cipher","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-15"}
 {"id":"5fd1a377853a9af9","discovered":"2026-12-15T20:15:24Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"17edb3fc4baa7922","discovered":"2026-12-15T21:15:43Z","group":"spirals","victim":null,"sector":"Mídia","country":null,"first_seen":"2026-12-15"}
+{"id":"f79afed0c2a80996","discovered":"2026-12-15T21:15:39Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"6625b8e7ee209bf6","discovered":"2026-12-15T21:15:38Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"d38bcaee048e213a","discovered":"2026-12-15T21:15:37Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"0f22e01ed8105be0","discovered":"2026-12-15T21:15:15Z","group":"gorgona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}

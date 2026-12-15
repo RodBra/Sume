@@ -5,9 +5,47 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:00:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:28:03 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>unixODBC 2.3.15pre Heap-Based Buffer Overread in unixODBC Cursor Library</title>
+      <link>https://seclists.org/fulldisclosure/2026/Dec/34</link>
+      <guid isPermaLink="true">https://seclists.org/fulldisclosure/2026/Dec/34</guid>
+      <pubDate>Tue, 15 Dec 2026 20:28:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Posted by Ron E on Dec 15 *Description* The information system contains a heap-based buffer overread vulnerability within the unixODBC Cursor Library due to improper handling of SQL NULL values during row retrieval. The *fetch_row()* function performs string-copy operations without adequately validating the contents and termination of the source buffer. When processing NULL database values, the function may read beyo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Full Disclosure&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS before 1.10.3 (CVE-2026-150479)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150479</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150479</guid>
+      <pubDate>Tue, 15 Dec 2026 20:21:09 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-522, CWE-918. Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS before 1.10.3. This might allow an authenticated remote user with super administrator permissions to obtain the LiteLLM proxy administrative key via a crafted proxy address. The actor might also be able to make the application send requests to internal network locations. Before 1.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>context-mode: incorrect authorization (CVE-2026-150232)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150232</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150232</guid>
+      <pubDate>Tue, 15 Dec 2026 20:21:06 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-863. context-mode before 2.0.0 contains an incorrect authorization vulnerability in the command deny policy enforcement of its MCP server that allows untrusted input steering the AI agent to execute shell commands blocked by the user&amp;#39;s permissions.deny rules. The ctx_execute, ctx_execute_file and ctx_batch_execute tools match deny rules with anchored regular expressions against the ra…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>context-mode: untrusted search path (CVE-2026-150231)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150231</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150231</guid>
+      <pubDate>Tue, 15 Dec 2026 20:21:05 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-426. context-mode before 2.0.0 contains an untrusted search path vulnerability in its code execution runtime that allows a malicious repository to supply the interpreter used by the ctx_execute family of MCP tools. The runtime stores interpreter names such as python3, sh, node or ruby unqualified and spawns them with the working directory set to the project the developer opened, so on…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</title>
       <link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</link>
@@ -443,43 +481,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-754. vLLM 0.17.1 before 0.34.0 contains a denial of service vulnerability in Model Runner V1 (MRV1) because the scheduler pads grammar-rejected speculative draft-token slots with -1 instead of removing them, and these values reach the worker draft and attention paths. Remote attackers can submit structured-output requests that crash the shared engine worker on the GPU, interrupting se…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gradient-Guided Smoothing for LLM Safety Defense</title>
-      <link>https://arxiv.org/abs/2612.22423v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.22423v1</guid>
-      <pubDate>Mon, 14 Dec 2026 15:04:34 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Yuxuan Gu, Xiaocheng Feng, Kun Zhu et al.] Large language models remain susceptible to jailbreak attacks, despite extensive safety alignment. Smoothing-based defense methods can leverage their intrinsic safety capabilities, but the efficacy relies on the brittleness of jailbreak attacks and degrades when jailbreak contexts exhibit larger semantic margins. We observe that successful attacks typically exploit low-prob…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches</title>
-      <link>https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/</guid>
-      <pubDate>Mon, 14 Dec 2026 14:12:50 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work. FORENSEEK writes and executes SQL queries, Python programs and statistical analyses against an organization’s security data, then checks the results. The platform helps investigators reconstruct how attackers got in, how long they stayed, which systems they reached and what they took. Detectin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS</title>
-      <link>https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</guid>
-      <pubDate>Mon, 14 Dec 2026 13:16:08 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Threat actors compromised &amp;#34;zotero-mcp-server,&amp;#34; a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. &amp;#34;Zotero-mcp-server&amp;#34; is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States</title>
-      <link>https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</guid>
-      <pubDate>Mon, 14 Dec 2026 09:26:25 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
