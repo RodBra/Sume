@@ -57,6 +57,15 @@
       <description>&lt;p&gt;Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/</guid>
+      <pubDate>Tue, 15 Dec 2026 19:15:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
       <link>https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</link>
       <guid isPermaLink="true">https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</guid>
@@ -472,15 +481,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-1333. vLLM from 0.26.0 before 0.34.0 contains a regular expression denial of service vulnerability in the sanitize_message() path-redaction regex used by the validation-error handler. Remote attackers can submit crafted invalid input that triggers excessive regex backtracking, synchronously consuming CPU and stalling the API worker.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>vLLM: denial of service (CVE-2026-151508)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151508</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151508</guid>
-      <pubDate>Mon, 14 Dec 2026 15:18:08 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-754. vLLM 0.17.1 before 0.34.0 contains a denial of service vulnerability in Model Runner V1 (MRV1) because the scheduler pads grammar-rejected speculative draft-token slots with -1 instead of removing them, and these values reach the worker draft and attention paths. Remote attackers can submit structured-output requests that crash the shared engine worker on the GPU, interrupting se…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1060,3 +1060,4 @@
 {"id":"6625b8e7ee209bf6","discovered":"2026-12-15T21:15:38Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
 {"id":"d38bcaee048e213a","discovered":"2026-12-15T21:15:37Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
 {"id":"0f22e01ed8105be0","discovered":"2026-12-15T21:15:15Z","group":"gorgona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"437989330d09223d","discovered":"2026-12-15T22:15:06Z","group":"inc ransom","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-15"}
