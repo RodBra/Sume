@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:27:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>How GitHub Copilot Fusion can save energy on coding agent tasks</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;In a new analysis with Microsoft&amp;#39;s AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Security Lab&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses</title>
       <link>https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html</link>
@@ -467,16 +475,6 @@
       <category>Pesquisa</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Qinrun Dai, Chien-Wei Huang, Ruitong Liu et al.] Domain scientists increasingly use large language model (LLM) agents on High Performance Computing (HPC) systems to automate research tasks under their own accounts, yet the security implications remain unclear. Prior agent-security studies focus on prompt injection, which does not fit a typical HPC threat model. Existing HPC security frameworks rely on coarse-grained…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was found in shy3130 tick-stock-panel up to 0.3.7 (CVE-2026-150777)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150777</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150777</guid>
-      <pubDate>Mon, 14 Dec 2026 01:17:43 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-74, CWE-94. A vulnerability was found in shy3130 tick-stock-panel up to 0.3.7. Affected by this issue is the function AIStrategyGenerator._validate_safety of the file backend/app/strategy/ai_generator.py of the component AI Strategy Module. The manipulation results in code injection. The attack may be performed from remote. The exploit has been made public and could be used. Upgradin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
