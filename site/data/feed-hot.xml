@@ -81,7 +81,16 @@
       <pubDate>Sat, 12 Dec 2026 10:10:06 +0000</pubDate>
       <category>Comunidade</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, Help Net Security&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:34:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Should organizations be required to maintain a human-controlled kill switch for AI agents?</title>
@@ -110,7 +119,7 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that its BIG-IP APM and AI Guardrails are under attack, and Palo Alto are trying to exploit an improper signature validation in PAN-OS. FortiManager targeted CVE-2026-…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · Infra: Auth bypass&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+      <description>&lt;p&gt;NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that its BIG-IP APM and AI Guardrails are under attack, and Palo Alto are trying to exploit an improper signature validation in PAN-OS. FortiManager targeted CVE-2026-…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
       <title>ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix</title>
@@ -462,15 +471,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI pentest tool used to breach ISP’s Linux servers, steal customer data</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</guid>
-      <pubDate>Wed, 02 Dec 2026 19:30:57 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

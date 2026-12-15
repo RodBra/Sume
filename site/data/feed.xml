@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:19:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:40:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help</title>
+      <link>https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management</guid>
+      <pubDate>Mon, 14 Dec 2026 23:40:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;The White House has given federal civilian agencies until Jan. 10 to inventory internet-facing IT and OT systems. Find out how Tenable One can help federal civilian agencies comply with NSPM-19’s deadlines. Key takeaways NSPM-19 directs federal civilian agencies to use super intelligence (SI), the federal government’s term for AI, to inventory, assess, and reduce exposure across internet-facing IT and operational tec…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CountBot: origin validation error (CVE-2026-151902)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151902</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151902</guid>
+      <pubDate>Mon, 14 Dec 2026 23:18:05 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-346. CountBot through 1.1.0 contains an authentication bypass vulnerability in RemoteAuthMiddleware.dispatch() that allows remote attackers to act as local administrator by exploiting loopback trust without Host or Origin validation. Attackers can lure users to a DNS-rebound page and POST a stdio MCP server configuration to /api/mcp/test, bypassing the McpConfigValidator blocklist to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>BaaRai ARTEX: incorrect authorization (CVE-2026-151922)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151922</link>
@@ -358,7 +376,7 @@
       <pubDate>Sat, 12 Dec 2026 10:10:06 +0000</pubDate>
       <category>Comunidade</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</title>
@@ -466,24 +484,6 @@
       <category>Blue team</category>
       <category>LLM04 Supply Chain</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-502. AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P socket receive path calls pickle.loads on untrusted peer data before _verify_signature checks the message signature. An attacker able to reach the socket can supply crafted pickle data that…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Preparing for the Fourth Wave: The CSAI Foundation’s 2027 Agenda</title>
-      <link>https://cloudsecurityalliance.org/articles/preparing-for-the-fourth-wave-the-csai-foundation-s-2027-agenda-csa</link>
-      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/preparing-for-the-fourth-wave-the-csai-foundation-s-2027-agenda-csa</guid>
-      <pubDate>Fri, 11 Dec 2026 22:08:11 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;How much does the Australian government spend on medicines for skin conditions? It doesn’t sound like a prompt that would become a cybersecurity incident. But in June, an AI agent investigating that question gained unauthorized access to Australia’s Medicare Statistics Reporting Service. While it appears no sensitive personal data was accessed, what should give every CISO pause is how ordinary the assignment was to b…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MLflow: authorization bypass (CVE-2026-150441)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150441</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150441</guid>
-      <pubDate>Fri, 11 Dec 2026 21:20:41 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-639. MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace&amp;#39;s tag at another trace&amp;#39;s artifact location, causing get-trace-artifact to return that trace&amp;#39;s data an…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
