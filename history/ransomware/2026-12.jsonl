@@ -1027,3 +1027,6 @@
 {"id":"5c63e8cd3a2a4355","discovered":"2026-12-15T15:29:47Z","group":"gorgona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
 {"id":"fc7a1c0599678a71","discovered":"2026-12-15T15:29:46Z","group":"gorgona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
 {"id":"f603c8db61c5453e","discovered":"2026-12-15T15:26:00Z","group":"syntax","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
+{"id":"aef0e9cb8178062d","discovered":"2026-12-15T17:16:03Z","group":"payload","victim":null,"sector":"Varejo/Consumo","country":"Holanda","first_seen":"2026-12-15"}
+{"id":"d2927c8d4cf37c30","discovered":"2026-12-15T17:16:00Z","group":"lockbit5","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-15"}
+{"id":"e0f3a6c5e2fd1c19","discovered":"2026-12-15T17:15:42Z","group":"inc ransom","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-15"}

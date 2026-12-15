@@ -5,9 +5,59 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:19:01 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Schmitech ORBIT: missing authentication (CVE-2026-152635)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152635</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152635</guid>
+      <pubDate>Tue, 15 Dec 2026 16:19:01 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. Schmitech ORBIT before 2.23.2 contains a missing authentication vulnerability in the /ws/voice/{adapter_name} WebSocket endpoint that allows unauthenticated attackers to open voice sessions without an API key. Attackers can omit the api_key query parameter to consume paid OpenAI Realtime or Gemini Live quota, invoke retrieval tools, and write into other tenants&amp;#39; conversations vi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Schmitech ORBIT: improper privilege management (CVE-2026-152636)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152636</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152636</guid>
+      <pubDate>Tue, 15 Dec 2026 16:19:01 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-269. Schmitech ORBIT through 2.23.2 contains a privilege escalation vulnerability that allows authenticated non-admin operator users to execute commands on the server host. Operators can register a stdio MCP server via POST /admin/mcp/servers with chosen command, args and env, or load arbitrary adapter classes, to run code and access users, sessions and audit logs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pangolin: server-side request forgery (CVE-2026-152628)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152628</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152628</guid>
+      <pubDate>Tue, 15 Dec 2026 16:18:59 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-918. Pangolin before 1.27.2 contains a server-side request forgery vulnerability that allows organization administrators to expose internal listeners through Traefik by creating local sites. Attackers can create an organization, target internal ports to reach the unauthenticated traefik-config route, and steal other organizations&amp;#39; routing data and AI gateway trust tokens.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AudioMuse-AI 3.7.0: server-side request forgery (CVE-2026-152623)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152623</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152623</guid>
+      <pubDate>Tue, 15 Dec 2026 16:18:58 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. AudioMuse-AI 3.7.0 before 3.8.1 contains a server-side request forgery vulnerability that allows authenticated users to send server-side POST requests via the ollama_server_url parameter. Attackers can append /api/generate to a query string in chatPlaylist requests to bypass validate_ai_config() and reach loopback or private network services.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>D-Link AQUILA PRO AI: command injection (CVE-2026-152164)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152164</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152164</guid>
+      <pubDate>Tue, 15 Dec 2026 16:18:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-77, CWE-78. A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument filename results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
     <item>
       <title>How GitHub Copilot Fusion can save energy on coding agent tasks</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
@@ -429,52 +479,6 @@
       <pubDate>Mon, 14 Dec 2026 08:10:25 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;LiteLLM has raised $24.7 million in Series A funding from investors including Kleiner Perkins, First Harmonic, Y Combinator, Calvin French-Owen and Shay Banon. The funding comes as LiteLLM looks to expand its role in enterprise AI infrastructure, helping platform teams manage increasingly complex AI ecosystems. LiteLLM CEO Krrish Dholakia said he and CTO Ishaan Jaffer started the project in 2023 with just 100 lines o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex</title>
-      <link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</guid>
-      <pubDate>Mon, 14 Dec 2026 07:57:25 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AiSOC: Open-source AI security operations center</title>
-      <link>https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/</guid>
-      <pubDate>Mon, 14 Dec 2026 07:00:23 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. AiSOC takes in data from the security products an organization already runs and checks it against detection rules. It groups related alerts into incidents and hands each incident to an AI agent, which gathers co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Top GenAI security resources — December 2026</title>
-      <link>https://adversa.ai/blog/top-genai-security-resources-december-2026/</link>
-      <guid isPermaLink="true">https://adversa.ai/blog/top-genai-security-resources-december-2026/</guid>
-      <pubDate>Mon, 14 Dec 2026 06:50:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;20 GenAI security resources for December 2026: neuron level sleeper agents, canaries exposing breached inference providers, and a GPT-6.2 jailbreak regression.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution</title>
-      <link>https://arxiv.org/abs/2612.21382v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.21382v1</guid>
-      <pubDate>Mon, 14 Dec 2026 02:52:52 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Abhijeet Apsunde, Prasad Wali, Paul Son et al.] AIRun is a production data-access server exposing observability capabilities for eBay&amp;#39;s messaging infrastructure through the Model Context Protocol (MCP), used by an existing LLM-based incident investigation agent operated by on-call engineers. We report six months of production experience building and operating AIRun. Deployment exposed recurring agent-specific failur…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Be Careful What LLM Agents Automate in HPC Scientific Workflows</title>
-      <link>https://arxiv.org/abs/2612.21307v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.21307v1</guid>
-      <pubDate>Mon, 14 Dec 2026 01:35:30 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Qinrun Dai, Chien-Wei Huang, Ruitong Liu et al.] Domain scientists increasingly use large language model (LLM) agents on High Performance Computing (HPC) systems to automate research tasks under their own accounts, yet the security implications remain unclear. Prior agent-security studies focus on prompt injection, which does not fit a typical HPC threat model. Existing HPC security frameworks rely on coarse-grained…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
