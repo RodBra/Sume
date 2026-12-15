@@ -634,9 +634,10 @@
   // (resumo diário + alertas de quente). URL vazia → estado "em breve".
   function renderSignup() {
     var url = safeUrl(SUBSCRIBE_URL);
-    var action = url
-      ? h('a', { class: 'subscribe-cta', href: url, target: '_blank', rel: 'noopener noreferrer', text: t('subscribe_cta') })
-      : h('span', { class: 'subscribe-soon muted', text: t('subscribe_soon') });
+    // sem URL real de inscrição: não renderiza nada (e-mail ainda não lançado — sem anúncio "em breve").
+    // Quando SUBSCRIBE_URL for preenchido, a seção aparece sozinha com o CTA real.
+    if (!url) return null;
+    var action = h('a', { class: 'subscribe-cta', href: url, target: '_blank', rel: 'noopener noreferrer', text: t('subscribe_cta') });
     return h('section', { class: 'subscribe', 'aria-label': t('subscribe_title') },
       h('div', { class: 'subscribe-body' },
         h('h2', { class: 'subscribe-title', text: t('subscribe_title') }),
@@ -809,7 +810,8 @@
       h('h1', { text: 'Sumé Security HUB — ' + t('security_in_ai') }),
       sections.length ? h('nav', { class: 'sections', 'aria-label': t('sections') }, h('span', { class: 'muted', text: t('sections') }), sections) : null));
 
-    main.appendChild(renderSignup());
+    var signup = renderSignup();
+    if (signup) main.appendChild(signup);
 
     // informativo: o que é cada caderno (reaproveita details.more + .muted .small, sem CSS novo)
     var presentGroups = Object.keys(groups).filter(function (g) { return items.some(function (it) { return it.group === g; }); });
