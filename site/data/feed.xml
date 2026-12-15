@@ -370,6 +370,18 @@
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-352. Cross-Site Request Forgery (CSRF) vulnerability in Extend Themes Kubio AI Page Builder kubio allows Cross Site Request Forgery.This issue affects Kubio AI Page Builder: from n/a through 2.9.5.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AI Agent Governance with Formal Verification</title>
+      <link>https://arxiv.org/abs/2612.19882v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.19882v1</guid>
+      <pubDate>Sat, 12 Dec 2026 11:43:30 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM07 Misinformation</category>
+      <description>&lt;p&gt;[Jie-Jing Shao, Xiao-Wen Yang, Tao Han et al.] Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out under hallucination, prompt injection, or jailbreaks. We argue that formal verification can serve as the foundation of…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM07 Misinformation&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
       <link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</guid>
@@ -474,15 +486,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Ainda sem nota CVSS · CWE-668. AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P socket listener binds to 0.0.0.0 without IP restrictions at the bind level, exposing the listener on every network interface rather than restricting network reachability. This exposure is distinct fr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AbstractIntegratedModule: improper access control (CVE-2026-97385)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97385</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-97385</guid>
-      <pubDate>Fri, 11 Dec 2026 22:18:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-284. AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P IP access check treats an empty allowed_ips set, the default configuration, as allowing every source IP. The conditional membership check is skipped when the set is empty, allowing external peers thr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
