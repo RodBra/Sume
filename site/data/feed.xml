@@ -315,6 +315,23 @@
       <description>&lt;p&gt;20 GenAI security resources for December 2026: neuron level sleeper agents, canaries exposing breached inference providers, and a GPT-6.2 jailbreak regression.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution</title>
+      <link>https://arxiv.org/abs/2612.21382v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.21382v1</guid>
+      <pubDate>Mon, 14 Dec 2026 02:52:52 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Abhijeet Apsunde, Prasad Wali, Paul Son et al.] AIRun is a production data-access server exposing observability capabilities for eBay&amp;#39;s messaging infrastructure through the Model Context Protocol (MCP), used by an existing LLM-based incident investigation agent operated by on-call engineers. We report six months of production experience building and operating AIRun. Deployment exposed recurring agent-specific failur…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Be Careful What LLM Agents Automate in HPC Scientific Workflows</title>
+      <link>https://arxiv.org/abs/2612.21307v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.21307v1</guid>
+      <pubDate>Mon, 14 Dec 2026 01:35:30 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Qinrun Dai, Chien-Wei Huang, Ruitong Liu et al.] Domain scientists increasingly use large language model (LLM) agents on High Performance Computing (HPC) systems to automate research tasks under their own accounts, yet the security implications remain unclear. Prior agent-security studies focus on prompt injection, which does not fit a typical HPC threat model. Existing HPC security frameworks rely on coarse-grained…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>A vulnerability was found in shy3130 tick-stock-panel up to 0.3.7 (CVE-2026-150777)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150777</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150777</guid>
@@ -331,6 +348,14 @@
       <pubDate>Mon, 14 Dec 2026 01:08:39 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Whadro: Weather-Uncertainty-Aware, Hotel-Anchored Dynamic Route Optimization for One-Day Tourist Itineraries</title>
+      <link>https://arxiv.org/abs/2612.21082v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.21082v1</guid>
+      <pubDate>Sun, 13 Dec 2026 19:15:40 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Santanam Wishal, Charlene Silver] We study one-day itinerary planning as a time-dependent orienteering problem with time windows that starts and ends at the traveler&amp;#39;s hotel, includes an optional mid-day hotel break that resets fatigue, and takes weather uncertainty from ensemble forecast scenarios. Attraction scores are discounted by a weather-sensitivity factor and aggregated as a convex mix of expected value and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
     </item>
     <item>
       <title>Cross-Site Request Forgery (CSRF) vulnerability in miniOrange Secure MCP Server for Claude, ChatGPT, Gemini and other… (CVE-2026-148796)</title>
@@ -455,37 +480,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-639, CWE-862, CWE-863. NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, MCP project tools in lib/mcp/tools/projects.ts incorrectly use the read-like userBoardWhere() predicate, including sharedWith, to authorize board writes, and omit parent board or task authorization for several section, task, comment, and document-link operations. A low-privi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Crw-server applies API-key authentication only to the API router, leaving POST /admin/breakers/reset, GET /metrics, and… (CVE-2026-102288)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102288</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-102288</guid>
-      <pubDate>Fri, 11 Dec 2026 23:17:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: RCE</category>
-      <category>Infra: SSRF</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-306, CWE-942. fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.26.1, crw-server applies API-key authentication only to the API router, leaving POST /admin/breakers/reset, GET /metrics, and GET /metrics/renderer-breakers on the unauthenticated base router even when API keys are configured. An unauthenticated caller ca…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: RCE · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AbstractIntegratedModule: sensitive data in logs (CVE-2026-97383)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97383</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-97383</guid>
-      <pubDate>Fri, 11 Dec 2026 22:18:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.7) · CWE-532. AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P authentication path writes a valid authentication token in plaintext to both stdout and the log file when the affected production authentication scenarios occur. An attacker with access to ei…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The AbstractIntegratedModule P2P socket listener binds to 0.0.0.0 without IP restrictions at the bind level, exposing… (CVE-2026-97384)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97384</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-97384</guid>
-      <pubDate>Fri, 11 Dec 2026 22:18:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-668. AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P socket listener binds to 0.0.0.0 without IP restrictions at the bind level, exposing the listener on every network interface rather than restricting network reachability. This exposure is distinct fr…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
