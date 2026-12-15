@@ -5,9 +5,55 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:28:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:20:16 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>mcp-atlassian: JQL/CQL injection (CVE-2026-152976)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152976</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152976</guid>
+      <pubDate>Tue, 15 Dec 2026 22:20:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-943. mcp-atlassian from 0.22.0 before 0.24.1 contains a JQL/CQL injection vulnerability that allows MCP server users to bypass the JIRA_PROJECTS_FILTER and CONFLUENCE_SPACES_FILTER allowlists by injecting unbalanced parentheses. Attackers can supply jql, cql, or project_key values containing &amp;#39;) OR (&amp;#39; to escape the allowlist wrapper and read Jira issues or Confluence pages from restric…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mcp-atlassian: path traversal (CVE-2026-152977)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152977</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152977</guid>
+      <pubDate>Tue, 15 Dec 2026 22:20:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-22. mcp-atlassian before 0.24.1 contains a path traversal vulnerability in the jira_remove_issue_link MCP tool because the caller-supplied link_id is used as a URL path component without validating that it is numeric. Callers with write mode access can supply a value such as ../issue/PROJ-1 so the DELETE request is normalized to the Jira issue endpoint, deleting issues the backing Jir…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mcp-atlassian from 0.23.1 before 0.24.1 contains an authentication bypass in UserTokenMiddleware, which only gates… (CVE-2026-152951)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152951</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152951</guid>
+      <pubDate>Tue, 15 Dec 2026 22:20:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-288. mcp-atlassian from 0.23.1 before 0.24.1 contains an authentication bypass in UserTokenMiddleware, which only gates exact GET /sse and POST /messages requests while the message endpoint accepts any HTTP method and sub-path. Unauthenticated attackers holding a session ID can send MCP messages, such as tools/list, via PUT, PATCH, DELETE, GET, or OPTIONS /messages/ or sub-paths like…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mcp-atlassian: incorrect authorization (CVE-2026-152948)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152948</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152948</guid>
+      <pubDate>Tue, 15 Dec 2026 22:20:09 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-863. mcp-atlassian before 0.24.5 does not consistently enforce the JIRA_PROJECTS_FILTER, CONFLUENCE_SPACES_FILTER and JIRA_INTERNAL_ONLY_PROJECTS allowlists, because empty project, issue, space or content arguments skip the check and several outputs and lookups are left unfiltered. An MCP client can supply empty scoped arguments, or use issue changelogs, rendered Confluence comments,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta… (CVE-2026-135413)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135413</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135413</guid>
+      <pubDate>Tue, 15 Dec 2026 22:19:40 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.9). An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log fields (such as the User-Agent header) to be processed by a connected Large Language Model (LLM) without demarcated content boundaries. When an administrator executes queries retrieving these log fields, the connected LLM or MCP client may process embedded text…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>unixODBC 2.3.15pre Heap-Based Buffer Overread in unixODBC Cursor Library</title>
       <link>https://seclists.org/fulldisclosure/2026/Dec/34</link>
@@ -405,7 +451,7 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
+      <description>&lt;p&gt;Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
     </item>
     <item>
       <title>A vulnerability was identified in vanna-ai vanna up to 2.0.2 (CVE-2026-151171)</title>
@@ -435,52 +481,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.5) · CWE-306, CWE-862. Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauthenticated remote attackers to execute privileged tools and modify downstream Google Cloud resources via tool-level Authorized() method overrides when UseClientOAuth is disabled.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days</title>
-      <link>https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results</guid>
-      <pubDate>Mon, 14 Dec 2026 18:17:37 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Benchmarking hosted and local System One models on regulated and sensitive text</title>
-      <link>https://arxiv.org/abs/2612.22646v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.22646v1</guid>
-      <pubDate>Mon, 14 Dec 2026 16:38:14 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Shaman Narayanasamy] System One models (SOMs) answer a question about a piece of text with a typed answer, such as yes or no, a class label and/or a probability, in a single call. Jev, a hosted SOM by TypeSafe, was released on 15 September 2026. Subsequently, open SOMs followed within weeks, as viable options for text from regulated domains, where data often may not leave the premises. The question is whether an ope…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
-      <link>https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:37:39 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;A lot of security advice boils down to checking who sent you something. This week, that wouldn&amp;#39;t have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Shai-Hulud Returns, This Time Targeting AI Agents</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents</guid>
-      <pubDate>Mon, 14 Dec 2026 15:33:19 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>vLLM: regex denial of service (ReDoS) (CVE-2026-151506)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151506</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151506</guid>
-      <pubDate>Mon, 14 Dec 2026 15:18:08 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-1333. vLLM from 0.26.0 before 0.34.0 contains a regular expression denial of service vulnerability in the sanitize_message() path-redaction regex used by the validation-error handler. Remote attackers can submit crafted invalid input that triggers excessive regex backtracking, synchronously consuming CPU and stalling the API worker.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
