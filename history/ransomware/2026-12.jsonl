@@ -1062,3 +1062,4 @@
 {"id":"0f22e01ed8105be0","discovered":"2026-12-15T21:15:15Z","group":"gorgona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-15"}
 {"id":"437989330d09223d","discovered":"2026-12-15T22:15:06Z","group":"inc ransom","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-15"}
 {"id":"31c79b0c0e533eb1","discovered":"2026-12-15T23:15:04Z","group":"inc ransom","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-15"}
+{"id":"c36bb26b19b54559","discovered":"2026-12-16T00:14:57Z","group":"aoqin leaks","victim":null,"sector":"Financeiro","country":"Espanha","first_seen":"2026-12-16"}
