@@ -1202,3 +1202,4 @@
 {"id":"8e871b052e461f8b","discovered":"2026-12-16T19:14:56Z","group":"anubis","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
 {"id":"03f2d1532b08ecf9","discovered":"2026-12-16T19:14:55Z","group":"anubis","victim":null,"sector":null,"country":null,"first_seen":"2026-12-16"}
 {"id":"b768523b5a6dae37","discovered":"2026-12-16T20:15:10Z","group":"play","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-16"}
+{"id":"b117c1e25e52d002","discovered":"2026-12-16T21:15:30Z","group":"rhysida","victim":null,"sector":"Financeiro","country":"Brasil","first_seen":"2026-12-16"}
