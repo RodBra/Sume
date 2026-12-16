@@ -1069,3 +1069,4 @@
 {"id":"0e4b944db7198015","discovered":"2026-12-16T02:15:00Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-16"}
 {"id":"68233c1f95160212","discovered":"2026-12-16T02:14:59Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-16"}
 {"id":"8504359aac477e0c","discovered":"2026-12-16T01:20:51Z","group":"anubis","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
+{"id":"ec1f8008bc4d647e","discovered":"2026-12-16T03:15:20Z","group":"wallstreet","victim":null,"sector":"Jurídico","country":"EUA","first_seen":"2026-12-16"}

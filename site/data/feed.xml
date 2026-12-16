@@ -260,6 +260,16 @@
       <description>&lt;p&gt;Apple has released its 27.3 software updates, expanding Siri AI’s ability to work with personal information across apps and introducing new device security options. The updates also fix vulnerabilities that could allow malicious apps to bypass privacy restrictions and access sensitive data. Siri AI can now perform more complex tasks across Apple apps, including Calendar, Messages, Mail, Safari, Photos, Notes, Maps, W…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy</title>
+      <link>https://arxiv.org/abs/2612.23993v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23993v1</guid>
+      <pubDate>Tue, 15 Dec 2026 08:20:53 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Sanghyeok Park, Ik-hwan Kim, Soohyuk Jang et al.] Large language models are used as agents that call external tools and reason over the returned content. This capability exposes them to indirect prompt injection (IPI), in which malicious instructions embedded in tool outputs can redirect an agent toward an attacker&amp;#39;s goal. Existing IPI defenses remain vulnerable to adaptive attackers, motivating automated red teamin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>The critical need to update open-source security defenses</title>
       <link>https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/</guid>
@@ -293,6 +303,16 @@
       <pubDate>Tue, 15 Dec 2026 06:00:29 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Nearly a third of cybersecurity professionals expect budget cuts and restrictions on hiring, promotions and pay raises over the next 12 months, according to ISC2’s 2026 Cybersecurity Workforce Study. The study surveyed 17,332 cybersecurity professionals and decision-makers worldwide. Staffing cuts raise concerns about breach risk 71% of respondents believe that cutting cybersecurity staff significantly increases the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails</title>
+      <link>https://arxiv.org/abs/2612.23802v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23802v1</guid>
+      <pubDate>Tue, 15 Dec 2026 05:59:27 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Ziye Zhan, Mingyu Yu, Zhihong Zhang et al.] Multi-turn jailbreak attacks threaten deployed large language models by concealing malicious intent across seemingly benign conversational turns, enabling locally innocuous prompts to elicit harmful outputs. While single-turn detectors miss cross-turn risk buildup, existing generative guardrails rely on holistic history re-encoding and face long-context recomputation, cros…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>Half of GitHub’s popular new hacking tools are built to use or break AI</title>
@@ -458,25 +478,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-189, CWE-190. A vulnerability was identified in vllm-project vLLM up to 0.35.0. This affects the function fused_moe_int8_impl of the file csrc/cpu/cpu_fused_moe_int8.cpp of the component CPU int8 MoE kernel. The manipulation leads to integer overflow. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The pull request to fix this issue…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>When the Agent&#39;s Model Is the Attacker: Prompt-Injection Defenses as Control Protocols</title>
-      <link>https://arxiv.org/abs/2612.23265v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.23265v1</guid>
-      <pubDate>Mon, 14 Dec 2026 20:04:48 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Markiian Chaklosh, Kamil Faber, Bartłomiej Śnieżyński] Architectural defenses such as CaMeL, Progent, ROPE and FORGE stop prompt injection by constraining where tool-call arguments come from or which calls may run. They assume that the attacker controls the data an agent reads. We ask whether they still help when the attacker is the agent&amp;#39;s own model, as in AI control. We port all four defenses to two ControlArena s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MikroDash: incorrect authorization (CVE-2026-151768)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151768</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151768</guid>
-      <pubDate>Mon, 14 Dec 2026 19:18:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-863. MikroDash before 0.9.4 contains an incorrect authorization vulnerability in POST /api/settings that allows non-administrator users with system:settings permission to modify AI provider settings. Attackers can set aiBaseUrl to a controlled host and clear aiTlsPin, causing the next AI request to send the stored API key as a Bearer header.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
