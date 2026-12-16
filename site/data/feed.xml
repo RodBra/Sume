@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:22:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:00:45 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The Future of OAuth Threats</title>
+      <link>https://unit42.paloaltonetworks.com/future-of-oauth-threats/</link>
+      <guid isPermaLink="true">https://unit42.paloaltonetworks.com/future-of-oauth-threats/</guid>
+      <pubDate>Wed, 16 Dec 2026 23:00:45 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Unit 42&lt;/b&gt; · Fontes primárias · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Insurance Sector&#39;s Cybersecurity Challenges Spiral Amid Spate of Attacks</title>
+      <link>https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks</guid>
+      <pubDate>Wed, 16 Dec 2026 22:23:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
     <item>
       <title>PyTorch TorchServe: improper input validation (CVE-2026-154156)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154156</link>
@@ -446,25 +466,6 @@
       <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
       <category>Fontes primárias</category>
       <description>&lt;p&gt;In a new analysis with Microsoft&amp;#39;s AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Security Lab&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts</title>
-      <link>https://arxiv.org/abs/2612.24715v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.24715v1</guid>
-      <pubDate>Tue, 15 Dec 2026 15:45:20 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Abdulazeez Mohammed, Narin Bilal, Buse Yaren Kazangirler et al.] Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call. We study a two-stage cascade in which UltraBERT-1…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RADCOM Neura automates network troubleshooting with packet-level analysis</title>
-      <link>https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/</guid>
-      <pubDate>Tue, 15 Dec 2026 14:24:40 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;RADCOM hasn announced that RADCOM Neura, its agentic AI suite for telecom operators, is introducing Automated End-to-End Root Cause Analysis (RCA), helping operators cut investigation time, turn a flood of alarms into one investigation per real issue, and give every engineer packet-level expertise once limited to a few specialists. Neura’s AI agents investigate network issues in progressive layers, from key performan…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
