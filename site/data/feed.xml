@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:27:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:00:17 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Unapproved AI commands wipe directories, drop databases and overwrite shared code</title>
+      <link>https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the monitored enterprise endpoints, performing tasks ranging from software installation and file management to cloud administrat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>OpenAI floats a technique that makes exploits become more effective as they run</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880</link>
@@ -119,6 +128,15 @@
       <category>Fontes primárias</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning</title>
+      <link>https://arxiv.org/abs/2612.25035v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25035v1</guid>
+      <pubDate>Tue, 15 Dec 2026 18:18:34 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Luca Zhou, Alessandro Zirilli, Donato Crisostomi et al.] Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model&amp;#39;s responses. In this paper, we show that some visual concepts can be removed directly in the vision encoder, making them m…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
@@ -458,26 +476,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>LLM10 Improper Output Handling</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-79. BaaRai ARTEX before 0.7.2 renders untrusted Markdown in finding reports, task reports, and agent transcripts without URL restrictions, and its Content-Security-Policy lacks an img-src directive. An attacker-controlled target website can inject external Markdown image syntax via prompt injection or captured evidence, so an operator viewing the report in the web dashboard leaks cred…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM10 Improper Output Handling&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX: information exposure (CVE-2026-151900)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151900</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151900</guid>
-      <pubDate>Mon, 14 Dec 2026 22:19:23 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-200. BaaRai ARTEX from 0.6.0 before 0.7.2 contains a sandbox bypass vulnerability in the panel target gate, which resolves every agent-written host name before any scope, pin, or approval check. Attackers using prompt injection can make the agent write host names encoding secrets, leaking workspace credentials and tokens via DNS queries to an attacker-controlled authoritative server.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX: server-side request forgery (CVE-2026-151891)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151891</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151891</guid>
-      <pubDate>Mon, 14 Dec 2026 22:19:22 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. BaaRai ARTEX before 0.7.2 contains a server-side request forgery vulnerability that allows authenticated operators to bypass the model-URL guard by saving LLM profiles with internal base_url values. Agent task completions via providerForProfile and applyLLM POST to the unvalidated base_url with the stored API key, leaking credentials and reaching loopback, RFC1918, or cloud meta…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
