@@ -1196,3 +1196,8 @@
 {"id":"dc32a21563da65dc","discovered":"2026-12-16T17:58:48Z","group":"memory hole","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-16"}
 {"id":"9d9fe3709c40d84c","discovered":"2026-12-16T17:57:57Z","group":"memory hole","victim":null,"sector":"Tecnologia/TI","country":"Índia","first_seen":"2026-12-16"}
 {"id":"4dbe728c5f5b4c71","discovered":"2026-12-16T17:57:16Z","group":"memory hole","victim":null,"sector":"Financeiro","country":"Bélgica","first_seen":"2026-12-16"}
+{"id":"c1fca1de32680595","discovered":"2026-12-16T19:15:32Z","group":"whitearmor","victim":null,"sector":"Financeiro","country":"França","first_seen":"2026-12-16"}
+{"id":"3ce7be238c295071","discovered":"2026-12-16T19:15:28Z","group":"pear","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-16"}
+{"id":"2f750e2aa97f4714","discovered":"2026-12-16T19:15:26Z","group":"payoutsking","victim":null,"sector":null,"country":null,"first_seen":"2026-12-16"}
+{"id":"8e871b052e461f8b","discovered":"2026-12-16T19:14:56Z","group":"anubis","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
+{"id":"03f2d1532b08ecf9","discovered":"2026-12-16T19:14:55Z","group":"anubis","victim":null,"sector":null,"country":null,"first_seen":"2026-12-16"}
