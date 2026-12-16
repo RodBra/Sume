@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:00:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:11:43 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails</title>
+      <link>https://www.helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails/</guid>
+      <pubDate>Wed, 16 Dec 2026 08:11:43 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Artificial intelligence is changing how software gets built. AI coding agents can now write code, install software, execute commands, and modify applications with increasingly limited human intervention. Tasks that once required years of engineering experience can now be completed through natural language instructions and automated workflows. But as development accelerates, cybersecurity is facing a growing challenge…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Three things a CISO should do when an AI agent goes live in 30 days</title>
+      <link>https://www.helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs/</guid>
+      <pubDate>Wed, 16 Dec 2026 07:30:24 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM08 Hidden Context Exposure</category>
+      <description>&lt;p&gt;Greg Frank, Chief Scientist of Mace AI, explains what security leaders should do before an AI agent goes live. He starts with three steps: list everything the agent can reach, put limits outside the system prompt, and log every tool call where the agent can’t touch it. Frank describes a test where an agent refused a request in its reply but had already run the command. He also covers how blocks should respond to agen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
+    </item>
     <item>
       <title>0security: Open-source AI security agents</title>
       <link>https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/</link>
@@ -450,25 +470,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-863. BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows intercept rules on deferred custom or MCP tools to be skipped because guard.applyIntercept matches only the ExecuteExtraTool wrapper name. Attackers, including via prompt injection, can invoke a restricted deferred tool through ExecuteExtraTool to run it without the operator&amp;#39;s configured deny or…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX: incorrect authorization (CVE-2026-151925)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151925</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151925</guid>
-      <pubDate>Mon, 14 Dec 2026 22:19:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-863. BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows the planner agent to widen its own task scope by inserting company rows through add_task_scope. Attackers can use prompt injection to induce the planner into adding another company, exposing that company&amp;#39;s assets in list_assets and, when lesson injection is enabled, its lessons across engageme…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX: authorization bypass (CVE-2026-151926)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151926</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151926</guid>
-      <pubDate>Mon, 14 Dec 2026 22:19:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-184. BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability because ExecuteExtraTool and Monitor tools are omitted from defaultEnabledTools and rule loading fails open. Prompt-injected agents can run MCP, deferred and Monitor tool calls, or any tool during rule or settings load failures, bypassing operator deny and approval rules.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
