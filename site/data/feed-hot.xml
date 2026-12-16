@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:00:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:00:17 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Unapproved AI commands wipe directories, drop databases and overwrite shared code</title>
+      <link>https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the monitored enterprise endpoints, performing tasks ranging from software installation and file management to cloud administrat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</title>
       <link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</link>
@@ -464,15 +473,6 @@
       <pubDate>Wed, 02 Dec 2026 21:57:23 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>It only took 13 minutes for miscreants with AI agents to compromise an ISP&#39;s servers</title>
-      <link>https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087</guid>
-      <pubDate>Wed, 02 Dec 2026 21:28:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;And seven other orgs likely fell victim to similar attacks, too&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

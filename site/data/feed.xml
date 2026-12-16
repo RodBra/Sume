@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:00:47 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>How to secure employee-built AI apps without banning them</title>
+      <link>https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:47 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software developer. People across the company used it, and it connected to almost every company data source. It had no threat model, security assessment, or penetration test. Crumbaugh says banning employee-built apps is the wrong lesson.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LiteLLM provided by Berri AI contains an improper access control vulnerability that allows an authenticated attacker to… (CVE-2026-149240)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149240</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149240</guid>
+      <pubDate>Wed, 16 Dec 2026 05:18:51 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-639. LiteLLM provided by Berri AI contains an improper access control vulnerability that allows an authenticated attacker to obtain information related to other tenants that they are not authorized to access.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Unapproved AI commands wipe directories, drop databases and overwrite shared code</title>
       <link>https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/</link>
@@ -455,27 +473,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>LLM09 Vector/Embedding</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.4) · CWE-250. BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows malicious scanned websites to execute shell commands by embedding instructions fetched via WebFetch. Attackers can run commands as uid 10001 in the panel container to read other engagements&amp;#39; credentials from world-readable transcripts and plant persistent hooks in the shared exec-home dir…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX: server-side request forgery (CVE-2026-151913)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151913</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151913</guid>
-      <pubDate>Mon, 14 Dec 2026 22:19:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. BaaRai ARTEX before 0.7.1 contains a server-side request forgery vulnerability in the POST /api/llm/test endpoint, which lacks the modelURLGuard host validation applied to /api/llm/models. Authenticated administrators can supply a base_url pointing to loopback, private, or metadata addresses and read internal service responses returned in the reply or error fields.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX: cross-site scripting (CVE-2026-151907)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151907</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151907</guid>
-      <pubDate>Mon, 14 Dec 2026 22:19:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM10 Improper Output Handling</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-79. BaaRai ARTEX before 0.7.2 renders untrusted Markdown in finding reports, task reports, and agent transcripts without URL restrictions, and its Content-Security-Policy lacks an img-src directive. An attacker-controlled target website can inject external Markdown image syntax via prompt injection or captured evidence, so an operator viewing the report in the web dashboard leaks cred…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM10 Improper Output Handling&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
