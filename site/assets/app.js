@@ -534,13 +534,30 @@
       return new Set(Array.isArray(raw) ? raw : []);
     } catch (e) { return new Set(); }
   })();
+  // carimbo de quando cada matéria foi marcada (p/ as estatísticas "hoje / 7 dias" do painel "Minha leitura").
+  // Paralelo ao readSet (que continua sendo a verdade de "está lida"): itens do v1 sem carimbo contam no total,
+  // mas não em hoje/semana — honesto, não inventamos data. Mapa { link: epochMs }.
+  var READLOG_KEY = 'sume.readlog.v1';
+  var readLog = (function () {
+    try {
+      var raw = JSON.parse(localStorage.getItem(READLOG_KEY) || '{}');
+      return (raw && typeof raw === 'object' && !Array.isArray(raw)) ? raw : {};
+    } catch (e) { return {}; }
+  })();
+  function saveReadLog() { try { localStorage.setItem(READLOG_KEY, JSON.stringify(readLog)); } catch (e) {} }
   function isRead(link) { return !!link && readSet.has(link); }
   function saveRead() {
     try { localStorage.setItem(READ_KEY, JSON.stringify(Array.from(readSet))); } catch (e) {}
   }
   function setRead(link, val) {
     if (!link) return;
-    if (val) readSet.add(link); else readSet.delete(link);
+    if (val) {
+      readSet.add(link);
+      if (!readLog[link]) { readLog[link] = Date.now(); saveReadLog(); }
+    } else {
+      readSet.delete(link);
+      if (readLog[link]) { delete readLog[link]; saveReadLog(); }
+    }
     saveRead();
   }
   var vulnDeepCve = null;  // CVE do deep-link #vulnerabilidades/CVE-… (filtra + rola até o card)
@@ -659,6 +676,110 @@
       h('div', { class: 'subscribe-action' },
         action,
         h('p', { class: 'subscribe-note small muted', text: t('subscribe_note') })));
+  }
+
+  // Painel "Minha leitura" (camada de leitura v2): estatísticas de consumo por aparelho (localStorage)
+  // + texto pronto p/ compartilhar no LinkedIn. Recolhido por padrão; só aparece depois que o leitor
+  // marcou alguma matéria. Totais vêm do histórico local (readSet/readLog); os recortes por caderno/
+  // time/risco e os destaques usam só as lidas que ainda estão no feed atual (NEWS.items) — algumas
+  // lidas antigas podem já ter saído do arquivo. Nada é enviado: tudo é derivado do que está no aparelho.
+  function renderReadingPanel(allItems, groups) {
+    if (!readSet.size) return null;
+    var total = readSet.size;
+    var now = Date.now();
+    var startToday = new Date(); startToday.setHours(0, 0, 0, 0);
+    var todayMs = startToday.getTime(), weekMs = now - 7 * 864e5;
+    var today = 0, week = 0;
+    for (var lk in readLog) {
+      var ts = readLog[lk];
+      if (typeof ts !== 'number') continue;
+      if (ts >= todayMs) today++;
+      if (ts >= weekMs) week++;
+    }
+
+    // lookup link → item do feed atual
+    var byLink = {};
+    (allItems || []).forEach(function (it) { if (it.link) byLink[it.link] = it; });
+    var readItems = [];
+    readSet.forEach(function (link) { if (byLink[link]) readItems.push(byLink[link]); });
+
+    var byGroup = {}, byTeam = {}, byRisk = {};
+    readItems.forEach(function (it) {
+      if (it.group) byGroup[it.group] = (byGroup[it.group] || 0) + 1;
+      if (TEAMS[it.team]) byTeam[it.team] = (byTeam[it.team] || 0) + 1;
+      (it.tags || []).forEach(function (tg) { if (owaspCode(tg)) { var nm = shortTag(tg); byRisk[nm] = (byRisk[nm] || 0) + 1; } });
+    });
+    function topKey(obj) { var best = null, n = -1; for (var k in obj) { if (obj[k] > n) { n = obj[k]; best = k; } } return best; }
+    var topGroup = topKey(byGroup), topRisk = topKey(byRisk);
+    function sortedPairs(obj, lbl) {
+      return Object.keys(obj).sort(function (a, b) { return obj[b] - obj[a]; }).map(function (k) { return lbl(k) + ' ' + obj[k]; });
+    }
+
+    // texto p/ LinkedIn, montado de fragmentos i18n (sem prosa de LLM; números reais do histórico local)
+    function shareText() {
+      var lines = [];
+      lines.push(week > 0
+        ? t('rp_li_week').replace('{n}', String(week))
+        : t('rp_li_total').replace('{n}', String(total)));
+      if (topGroup) {
+        var focus = t('rp_li_focus').replace('{c}', groupShort(topGroup, groups && groups[topGroup]));
+        if (topRisk) focus += ' ' + t('rp_li_risk').replace('{r}', topRisk);
+        lines.push(focus);
+      }
+      // destaques: as 3 lidas mais recentes que ainda estão no feed (desempate por pontuação editorial)
+      var highlights = readItems.slice().sort(function (a, b) {
+        var ta = readLog[a.link] || 0, tb = readLog[b.link] || 0;
+        return tb - ta || newsScore(b) - newsScore(a);
+      }).slice(0, 3);
+      if (highlights.length) {
+        lines.push('');
+        lines.push(t('rp_li_highlights'));
+        highlights.forEach(function (it) { lines.push('• ' + it.title); });
+      }
+      lines.push('');
+      lines.push(t('rp_li_tags'));
+      return lines.join('\n');
+    }
+
+    var summary = h('summary', null,
+      h('span', { text: t('rp_title') }),
+      h('span', { class: 'rp-count', text: ' · ' + total + ' ' + (total === 1 ? t('rp_item_one') : t('rp_item_many')) }));
+
+    var tiles = h('div', { class: 'rp-stats' },
+      h('div', { class: 'rp-tile' }, h('div', { class: 'rp-num', text: String(total) }), h('div', { class: 'rp-lbl', text: t('rp_total') })),
+      h('div', { class: 'rp-tile' }, h('div', { class: 'rp-num', text: String(week) }), h('div', { class: 'rp-lbl', text: t('rp_week') })),
+      h('div', { class: 'rp-tile' }, h('div', { class: 'rp-num', text: String(today) }), h('div', { class: 'rp-lbl', text: t('rp_today') })));
+
+    var breaks = [];
+    if (Object.keys(byGroup).length) breaks.push(h('p', { class: 'rp-break' }, h('b', { text: t('rp_by_caderno') }), sortedPairs(byGroup, function (g) { return groupShort(g, groups && groups[g]); }).join(' · ')));
+    if (Object.keys(byTeam).length) breaks.push(h('p', { class: 'rp-break' }, h('b', { text: t('rp_by_team') }), sortedPairs(byTeam, function (k) { return TEAMS[k].replace(' team', ''); }).join(' · ')));
+    if (topRisk) breaks.push(h('p', { class: 'rp-break' }, h('b', { text: t('rp_top_risk') }), topRisk + ' (' + byRisk[topRisk] + ')'));
+
+    var textArea = h('textarea', { class: 'rp-share-text', readonly: 'readonly', rows: '7', 'aria-label': t('rp_share_title') });
+    textArea.value = shareText();
+    var copyBtn = h('button', { type: 'button', class: 'copy-btn', title: t('rp_copy'), 'aria-label': t('rp_copy') },
+      h('span', { class: 'copy-txt', text: t('rp_copy') }));
+    copyBtn.addEventListener('click', function () {
+      copyText(textArea.value, function () {
+        copyBtn.classList.add('copied');
+        var txt = copyBtn.querySelector('.copy-txt');
+        if (txt) txt.textContent = t('rp_copied');
+        setTimeout(function () { copyBtn.classList.remove('copied'); if (txt) txt.textContent = t('rp_copy'); }, 2000);
+      });
+    });
+
+    var share = h('div', { class: 'rp-share' },
+      h('h3', { text: t('rp_share_title') }),
+      h('p', { class: 'rp-hint', text: t('rp_share_hint') }),
+      textArea,
+      h('div', { class: 'rp-share-actions' }, copyBtn));
+
+    var body = h('div', { class: 'rp-body' }, tiles);
+    breaks.forEach(function (b) { body.appendChild(b); });
+    body.appendChild(share);
+    body.appendChild(h('p', { class: 'rp-note', text: t('rp_note') }));
+
+    return h('details', { class: 'reading-panel' }, summary, body);
   }
 
   function renderNewsletter() {
@@ -820,6 +941,9 @@
         ((isRecent || newsState.edition === editions[0]) && NEWS && NEWS.generated) ? h('span', { class: 'ed-fresh', title: fmtDate(NEWS.generated, { dateStyle: 'long', timeStyle: 'short' }), text: t('updated_label') + ' ' + ago(NEWS.generated) }) : null),
       h('h1', { text: 'Sumé Security HUB — ' + t('security_in_ai') }),
       sections.length ? h('nav', { class: 'sections', 'aria-label': t('sections') }, h('span', { class: 'muted', text: t('sections') }), sections) : null));
+
+    var readingPanel = renderReadingPanel(NEWS.items, groups);
+    if (readingPanel) main.appendChild(readingPanel);
 
     var signup = renderSignup();
     if (signup) main.appendChild(signup);
