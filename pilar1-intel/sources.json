@@ -218,8 +218,17 @@
     "days": 7,
     "maxPerRun": 40
   },
+  "translate": {
+    "_comment": "Tradução do RESUMO (recorte) de cada notícia p/ PT-BR e ES por IA (sume translate, internal/translate): o site é PT/EN/ES mas o recorte vem da fonte em inglês; o card mostra a tradução no idioma ativo (en fica no original). Cache em state/translate.json → site/data/translate.js. Como o texto do modelo É publicado, passa por saneamento (sem HTML/URL, texto plano) e o conteúdo é tratado como não confiável (LLM01). endpoint/model vazios herdam do rank; o provedor/modelo real vem do bloco 'ai' (Workers AI na nuvem). 'maxPerRun' é o teto de CHAMADAS por execução (cada item = até 2: PT e ES) — mantido baixo p/ o consumo diário de neurons ficar sob a franquia grátis (backfill com ritmo limitado, custo ~US$ 0; subir p/ encher mais rápido ao custo de alguns centavos). 'days':0 = todo o arquivo. Itens mais novos primeiro.",
+    "enabled": true,
+    "endpoint": "",
+    "model": "",
+    "langs": ["pt", "es"],
+    "days": 0,
+    "maxPerRun": 10
+  },
   "ai": {
-    "_comment": "Provedor de modelo do rank/why. 'cloudflare' (Workers AI) destrava rank/why na nuvem (Actions não tem GPU/Ollama) e SÓ ativa quando env CF_ACCOUNT_ID + CF_AI_TOKEN (secret) estão presentes; caso contrário cai no Ollama local (em dev) ou pula (no Actions sem o secret), como antes. O token nunca fica em arquivo. Trocar o modelo aqui é 1 linha.",
+    "_comment": "Provedor de modelo do rank/why/translate. 'cloudflare' (Workers AI) destrava rank/why/translate na nuvem (Actions não tem GPU/Ollama) e SÓ ativa quando env CF_ACCOUNT_ID + CF_AI_TOKEN (secret) estão presentes; caso contrário cai no Ollama local (em dev) ou pula (no Actions sem o secret), como antes. O token nunca fica em arquivo. Trocar o modelo aqui é 1 linha.",
     "provider": "cloudflare",
     "cloudflare": { "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast" }
   }

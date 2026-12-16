@@ -97,6 +97,16 @@ type Rank struct {
 	MaxPerRun int    `json:"maxPerRun"`
 }
 
+// Translate é o bloco "translate" (tradução do resumo p/ PT/ES pela IA, internal/translate).
+type Translate struct {
+	Enabled   *bool    `json:"enabled"`
+	Endpoint  string   `json:"endpoint"`
+	Model     string   `json:"model"`
+	Langs     []string `json:"langs"`
+	Days      int      `json:"days"`
+	MaxPerRun int      `json:"maxPerRun"`
+}
+
 // AI escolhe o provedor de modelo de rank/why. Provider "cloudflare" só ativa de fato quando
 // as credenciais (env CF_ACCOUNT_ID/CF_AI_TOKEN) e o modelo estão presentes; senão cai no Ollama local.
 type AI struct {
@@ -118,7 +128,8 @@ type Sources struct {
 	Feed         *Feed        `json:"feed"`
 	Rank         *Rank        `json:"rank"`
 	Why          *Rank        `json:"why"` // "por que importa" PT-BR por modelo local (internal/why); mesmo shape do rank
-	AI           *AI          `json:"ai"`  // provedor de rank/why (ollama local ou Cloudflare Workers AI na nuvem)
+	Translate    *Translate   `json:"translate"` // tradução do resumo p/ PT/ES (internal/translate)
+	AI           *AI          `json:"ai"`        // provedor de rank/why/translate (ollama local ou Cloudflare Workers AI na nuvem)
 }
 
 // LoadSources lê e valida o arquivo.

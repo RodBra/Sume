@@ -9,6 +9,17 @@
   var RANK = (window.HUB_RANK && window.HUB_RANK.scores) || {};
   // "por que importa" PT-BR por modelo local (internal/why → data/why.js); ausente = card só com o resumo da fonte
   var WHY = (window.HUB_WHY && window.HUB_WHY.notes) || {};
+  // tradução do resumo p/ PT/ES (internal/translate → data/translate.js); TR[link] = {pt, es}; en fica no original
+  var TR = (window.HUB_TRANSLATE && window.HUB_TRANSLATE.notes) || {};
+  // resumo no idioma ativo: PT/ES traduzido pela IA quando existe; en (e tradução ausente) fica no original
+  function trSummary(link, original) {
+    var m = link && TR[link];
+    if (m) {
+      if (currentLanguage === 'pt-BR' && m.pt) return m.pt;
+      if (currentLanguage === 'es' && m.es) return m.es;
+    }
+    return original;
+  }
   var THR  = window.HUB_THREATS || null;
   var REF  = window.HUB_OWASP || null;   // referência OWASP LLM (internal/owaspref → data/owasp.js)
   var ATLAS = window.HUB_ATLAS || null;  // referência MITRE ATLAS (internal/atlasref → data/atlas.js)
@@ -956,6 +967,7 @@
       var first = m[1].split(',')[0].replace(/\s+et al\.?$/, '').trim();
       authors = first + (/,|et al/.test(m[1]) ? ' et al.' : '');
     }
+    summary = trSummary(it.link, summary);   // PT/ES: usa a tradução da IA quando existe (en fica no original)
     var p = summary ? h('p', { class: 'summary', title: t('click_expand') }, summary) : null;
     // voz PT-BR do card: "por que importa" gerado por IA local; só aparece quando existe frase para o link
     var whyTxt = (it.link && WHY[it.link]) || '';
