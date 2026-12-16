@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:46:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents</title>
+      <link>https://www.wiz.io/blog/break-the-identity-chain</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/break-the-identity-chain</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What’s new with Workflows: Governed AI Remediation, Deeper Context, and Full Run Visibility</title>
+      <link>https://www.wiz.io/blog/wiz-workflows-security-automation</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/wiz-workflows-security-automation</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;How new remediation templates, Atlassian MCP context, Action Templates, and end-to-end Run History help security teams match the pace of AI-driven threats and rapid development&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Aurascape extends security policies to shadow AI and autonomous agents</title>
       <link>https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/</link>
@@ -140,6 +158,14 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Meet &amp;#39;dynamic weird machine programming&amp;#39;&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Resets PQC Timeline, Moves Trust Roots Up</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots</guid>
+      <pubDate>Tue, 15 Dec 2026 22:23:42 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
       <title>mcp-atlassian: JQL/CQL injection (CVE-2026-152976)</title>
@@ -441,32 +467,6 @@
       <category>Comunidade</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Today, nearly 85% of all enterprise software is open source, and that also means most software risk lies outside any single organization’s direct control. For years, expert-level skill and weeks of focused effort were needed to find a serious vulnerability in a project widely using open-source. Now today, AI technology scans open-source projects and can discover multiple vulnerabilities, including chained impacts, in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find</title>
-      <link>https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/</guid>
-      <pubDate>Tue, 15 Dec 2026 06:30:23 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Vigilo is CERT-EU’s free open-source tool for testing your apps. You point a team of AI agents at an application you run, they try to break into it, and you get back a report on every problem they managed to prove. Vigilo works in two modes. In white-box mode you hand over the source code. A team of agents reads it, confirms each bug against a running copy of the application, and writes a fix, … More → The post Vigil…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FlowiseAI Flowise: missing authorization (CVE-2026-151542)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151542</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151542</guid>
-      <pubDate>Tue, 15 Dec 2026 06:20:35 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-862, CWE-863. A security flaw has been discovered in FlowiseAI Flowise up to 3.1.4. This impacts the function OrganizationService.updateOrganization of the file packages/server/src/enterprise/services/organization.service.ts of the component Enterprise Organization API. Performing a manipulation results in missing authorization. Remote exploitation of the attack is possible. The expl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI’s benefits in cybersecurity depend on your rank</title>
-      <link>https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:29 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Nearly a third of cybersecurity professionals expect budget cuts and restrictions on hiring, promotions and pay raises over the next 12 months, according to ISC2’s 2026 Cybersecurity Workforce Study. The study surveyed 17,332 cybersecurity professionals and decision-makers worldwide. Staffing cuts raise concerns about breach risk 71% of respondents believe that cutting cybersecurity staff significantly increases the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
