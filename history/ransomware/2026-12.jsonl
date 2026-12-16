@@ -1130,3 +1130,25 @@
 {"id":"bbea9af72abd4955","discovered":"2026-12-16T16:14:38Z","group":"2027 dataleaks","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-16"}
 {"id":"c0a31941ff994616","discovered":"2026-12-16T16:14:37Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":"Reino Unido","first_seen":"2026-12-16"}
 {"id":"bd3293fbfdd6c653","discovered":"2026-12-16T16:14:36Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
+{"id":"e3a4b53d73df8b1c","discovered":"2026-12-16T17:16:27Z","group":"n0n","victim":null,"sector":"Mídia","country":"EUA","first_seen":"2026-12-16"}
+{"id":"1839dc78790de6ae","discovered":"2026-12-16T17:16:25Z","group":"n0n","victim":null,"sector":"Mídia","country":"EUA","first_seen":"2026-12-16"}
+{"id":"34b4290958453e92","discovered":"2026-12-16T17:16:24Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-16"}
+{"id":"c6f06687c8e92a05","discovered":"2026-12-16T17:16:23Z","group":"n0n","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-16"}
+{"id":"6886119ba80aa8ae","discovered":"2026-12-16T17:16:22Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-16"}
+{"id":"d13374486b5dc7d8","discovered":"2026-12-16T17:16:21Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-16"}
+{"id":"30a85001aea059c4","discovered":"2026-12-16T17:16:20Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-16"}
+{"id":"38b9b6316f8deda5","discovered":"2026-12-16T17:16:19Z","group":"n0n","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-16"}
+{"id":"2bd587a5d928ed8c","discovered":"2026-12-16T17:16:18Z","group":"n0n","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-16"}
+{"id":"47b2fe2ebe321c94","discovered":"2026-12-16T17:16:17Z","group":"n0n","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-16"}
+{"id":"03389e8202370b05","discovered":"2026-12-16T17:15:58Z","group":"inc ransom","victim":null,"sector":"Construção","country":"Austrália","first_seen":"2026-12-16"}
+{"id":"e5b21e2a7d8f0b63","discovered":"2026-12-16T17:15:49Z","group":"2027 dataleaks","victim":null,"sector":"Jurídico","country":"Reino Unido","first_seen":"2026-12-16"}
+{"id":"76327544c6c3c41a","discovered":"2026-12-16T17:15:48Z","group":"2027 dataleaks","victim":null,"sector":"Jurídico","country":"Reino Unido","first_seen":"2026-12-16"}
+{"id":"02d927eebefa4105","discovered":"2026-12-16T17:15:47Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
+{"id":"94038623c51256bc","discovered":"2026-12-16T17:15:46Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-16"}
+{"id":"bde4d31fe83a25ff","discovered":"2026-12-16T17:15:45Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-16"}
+{"id":"fc5444b223454d15","discovered":"2026-12-16T17:15:44Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-16"}
+{"id":"751804d210b7c2d7","discovered":"2026-12-16T17:15:43Z","group":"2027 dataleaks","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-16"}
+{"id":"4d6c21bd907375b6","discovered":"2026-12-16T17:15:42Z","group":"2027 dataleaks","victim":null,"sector":"Jurídico","country":"Reino Unido","first_seen":"2026-12-16"}
+{"id":"94686e6472b49276","discovered":"2026-12-16T17:15:41Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":"Austrália","first_seen":"2026-12-16"}
+{"id":"267438f68307223d","discovered":"2026-12-16T17:15:40Z","group":"2027 dataleaks","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-16"}
+{"id":"da143794cc463750","discovered":"2026-12-16T17:15:39Z","group":"2027 dataleaks","victim":null,"sector":"Serviços empresariais","country":"EUA","first_seen":"2026-12-16"}

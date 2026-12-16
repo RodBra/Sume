@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:17:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills</title>
+      <link>https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVIDIA Technical Blog&lt;/b&gt; · Fontes primárias · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model</title>
+      <link>https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:03 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>An Argument Injection and Server-Side Request Forgery (SSRF) vulnerability in the command execution tools in Google… (CVE-2026-115499)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-115499</link>
@@ -450,24 +468,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Hanchi Sun, Jun Jia, Xincheng Wang et al.] In recent years, advances in diffusion-based generative models have introduced significant content safety risks. However, existing defense approaches consistently sacrifice at least one of three critical dimensions: defensive effectiveness, benign semantic fidelity, and practical deployability. To mitigate this problem, this paper proposes Jailbreak Vaccine, a lightweight,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02 (CVE-2026-151994)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151994</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151994</guid>
-      <pubDate>Tue, 15 Dec 2026 12:20:22 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.9) · CWE-77, CWE-78. A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02. This issue affects some unknown processing of the file /usr/bin/httpd of the component flupl Upload Handler. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The exploit is now public and may be used.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI’s Skydive brings voice-driven computer control to ChatGPT</title>
-      <link>https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/</guid>
-      <pubDate>Tue, 15 Dec 2026 11:41:15 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time. How Skydive works First-time users can activate Skydive by clicking its icon in the bottom-left corner of the ChatGPT desktop app. Subsequent sessions can be started by clicking the Skydive icon in ChatGPT or the Dock, or by using a keyboard shortcut. Source: OpenAI…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
