@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:34:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:35:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Airbus&#39;s all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379</link>
+      <guid isPermaLink="true">https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379</guid>
+      <pubDate>Wed, 16 Dec 2026 09:35:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Allstate blames service disruptions on AI-driven cyberattacks</title>
       <link>https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/</link>
@@ -459,14 +467,6 @@
       <category>Comunidade</category>
       <category>LLM04 Supply Chain</category>
       <description>&lt;p&gt;Hack The Box researchers analyzed 6,055 cybersecurity research publications from 646 sources and found that supply chain compromise was the most studied attack technique in the first 10 months of 2026, followed by phishing. Exploitation of public-facing applications was the fastest-growing research topic, accounting for 22.8% of offensive security research in October, up from 8.8% in the first half of the year, accor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design</title>
-      <link>https://arxiv.org/abs/2612.23474v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.23474v1</guid>
-      <pubDate>Tue, 15 Dec 2026 00:04:37 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Amir Behbahanian, Kyungjin Moon] Language-model agents can now drive engineering software, but they often stop short of a finished design, repeat failed steps or need a person to close the loop. We built Pallas14, an environment in which an agent drives five engineering programs (KiCad, ngspice, FreeCAD, Elmer and openEMS) through the Model Context Protocol, and tested two ideas. The first is experience kept with ea…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

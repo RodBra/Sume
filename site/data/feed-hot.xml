@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:34:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Allstate blames service disruptions on AI-driven cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:34:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on &amp;#34;artificial intelligence-driven cyberattacks.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Unapproved AI commands wipe directories, drop databases and overwrite shared code</title>
       <link>https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/</link>
@@ -465,14 +473,6 @@
       <category>LLM05 Data/Model Poisoning</category>
       <category>LLM09 Vector/Embedding</category>
       <description>&lt;p&gt;[Mukesh Mani Tripathi, Damodar Dhital, Himal Aryal] Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We introduce a threat model spanning user input, ret…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM05 Data/Model Poisoning · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats</title>
-      <link>https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats</guid>
-      <pubDate>Wed, 02 Dec 2026 21:57:23 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

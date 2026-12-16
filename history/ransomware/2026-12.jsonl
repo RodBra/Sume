@@ -1085,3 +1085,5 @@
 {"id":"7135352eae97818a","discovered":"2026-12-16T09:15:01Z","group":"aurora","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-16"}
 {"id":"c77d0095e8371d52","discovered":"2026-12-16T10:15:50Z","group":"aurora","victim":null,"sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-16"}
 {"id":"7d31e5949b793ef4","discovered":"2026-12-16T10:15:49Z","group":"aurora","victim":null,"sector":"Financeiro","country":"Espanha","first_seen":"2026-12-16"}
+{"id":"c3271251c96cb217","discovered":"2026-12-16T11:16:35Z","group":"qilin","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
+{"id":"186974845138ecf3","discovered":"2026-12-16T11:16:06Z","group":"2027 dataleaks","victim":null,"sector":null,"country":"Espanha","first_seen":"2026-12-16"}
