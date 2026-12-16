@@ -1121,3 +1121,12 @@
 {"id":"5aad4598c0cd1832","discovered":"2026-12-16T15:14:39Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
 {"id":"32e98d9d352476de","discovered":"2026-12-16T15:14:38Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":"Nova Zelândia","first_seen":"2026-12-16"}
 {"id":"5a528e526dbb6678","discovered":"2026-12-16T15:14:37Z","group":"2027 dataleaks","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-16"}
+{"id":"b12e498bd02d6d05","discovered":"2026-12-16T16:15:16Z","group":"tempest","victim":null,"sector":"Tecnologia/TI","country":"Grécia","first_seen":"2026-12-16"}
+{"id":"36d706fcc316ae9b","discovered":"2026-12-16T16:15:15Z","group":"tempest","victim":null,"sector":"Energia/Utilities","country":"Holanda","first_seen":"2026-12-16"}
+{"id":"a539d10d8e4b37f7","discovered":"2026-12-16T16:15:14Z","group":"tempest","victim":null,"sector":"Agro","country":null,"first_seen":"2026-12-16"}
+{"id":"791812bf72c6c5dc","discovered":"2026-12-16T16:14:41Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-16"}
+{"id":"f8ba6ef0baf6a285","discovered":"2026-12-16T16:14:40Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":"Finlândia","first_seen":"2026-12-16"}
+{"id":"63ce60e01b3175f7","discovered":"2026-12-16T16:14:39Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":"Reino Unido","first_seen":"2026-12-16"}
+{"id":"bbea9af72abd4955","discovered":"2026-12-16T16:14:38Z","group":"2027 dataleaks","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-16"}
+{"id":"c0a31941ff994616","discovered":"2026-12-16T16:14:37Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":"Reino Unido","first_seen":"2026-12-16"}
+{"id":"bd3293fbfdd6c653","discovered":"2026-12-16T16:14:36Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}

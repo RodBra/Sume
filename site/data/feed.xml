@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:46:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:17:55 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>An Argument Injection and Server-Side Request Forgery (SSRF) vulnerability in the command execution tools in Google… (CVE-2026-115499)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-115499</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-115499</guid>
+      <pubDate>Wed, 16 Dec 2026 15:17:55 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-88, CWE-918. An Argument Injection and Server-Side Request Forgery (SSRF) vulnerability in the command execution tools in Google Cloud Google Cloud CLI remote MCP server versions prior to 2026-10-09 on Google Cloud Platform allows an authenticated remote attacker to access internal endpoints and execute arbitrary code inside the execution sandbox using disallowed command-line flags.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Privacy Is Hard. NIST Updates Framework to Make It Easier</title>
       <link>https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help</link>
@@ -458,15 +468,6 @@
       <pubDate>Tue, 15 Dec 2026 11:41:15 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time. How Skydive works First-time users can activate Skydive by clicking its icon in the bottom-left corner of the ChatGPT desktop app. Subsequent sessions can be started by clicking the Skydive icon in ChatGPT or the Dock, or by using a keyboard shortcut. Source: OpenAI…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands</title>
-      <link>https://thehackernews.com/2026/12/citizen-developer-security-why-every.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/citizen-developer-security-why-every.html</guid>
-      <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
