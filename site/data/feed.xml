@@ -187,6 +187,16 @@
       <description>&lt;p&gt;In a new analysis with Microsoft&amp;#39;s AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Security Lab&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts</title>
+      <link>https://arxiv.org/abs/2612.24715v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24715v1</guid>
+      <pubDate>Tue, 15 Dec 2026 15:45:20 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Abdulazeez Mohammed, Narin Bilal, Buse Yaren Kazangirler et al.] Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call. We study a two-stage cascade in which UltraBERT-1…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses</title>
       <link>https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html</guid>
@@ -213,6 +223,25 @@
       <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-15, CWE-693. In Eclipse Theia versions 1.65.0 up to but not including 1.78.0, the preference service does not enforce the declared scope of preferences when resolving values. The workspace trust preferences `security.workspace.trust.enabled` and `security.workspace.trust.trustedFolders` are meant to be user-scoped, but they are also read from the settings of the opened workspace (`.th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM</title>
+      <link>https://arxiv.org/abs/2612.24427v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24427v1</guid>
+      <pubDate>Tue, 15 Dec 2026 13:03:38 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Carlota de la Vega-Soriano, Irene Gosálvez-White, Roberto Magán-Carrión et al.] Interpreting packet captures involves manually selecting protocol views, inspecting fields, and correlating packets, a process that becomes increasingly impractical as alert volumes grow. We present an on-premises agentic pipeline that translates natural-language analysis intents into actionable insights, grounded in auditable packet-lev…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ClosurePlan: Executable and Least-Privilege Action-Space Compilation for Multi-Step Tool Planning via AND-OR Precondition Closure</title>
+      <link>https://arxiv.org/abs/2612.24421v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24421v1</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:50 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;[Guanqiao Chen, Qian Lin, Guanxu Yu et al.] Foundation-model agents plan over tool catalogs far larger than their context, so a pre-planning step must decide which actions the planner may use. Today this step ranks tools by relevance, like document retrieval, and breaks two planning invariants: a plan fails when one transitive prerequisite, such as an authentication call, is left out, and destructive operators are ex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</title>
       <link>https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</guid>
@@ -222,6 +251,16 @@
       <category>LLM03 Excessive Agency</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Jailbreak Vaccine: A Semantically Preserving Internal Defense Against Harmful Content Generated by Diffusion Models</title>
+      <link>https://arxiv.org/abs/2612.24374v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24374v1</guid>
+      <pubDate>Tue, 15 Dec 2026 12:26:07 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Hanchi Sun, Jun Jia, Xincheng Wang et al.] In recent years, advances in diffusion-based generative models have introduced significant content safety risks. However, existing defense approaches consistently sacrifice at least one of three critical dimensions: defensive effectiveness, benign semantic fidelity, and practical deployability. To mitigate this problem, this paper proposes Jailbreak Vaccine, a lightweight,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02 (CVE-2026-151994)</title>
@@ -439,45 +478,6 @@
       <category>Blue team</category>
       <category>Infra: SSRF</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. BaaRai ARTEX before 0.7.2 contains a server-side request forgery vulnerability that allows authenticated operators to bypass the model-URL guard by saving LLM profiles with internal base_url values. Agent task completions via providerForProfile and applyLLM POST to the unvalidated base_url with the stored API key, leaking credentials and reaching loopback, RFC1918, or cloud meta…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX: server-side request forgery (CVE-2026-151886)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151886</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151886</guid>
-      <pubDate>Mon, 14 Dec 2026 22:19:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>Infra: SSRF</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. BaaRai ARTEX before 0.7.2 contains a server-side request forgery vulnerability in the Docker sandbox egress proxy, which never receives ARTEX_NEVER_CIDRS, letting wide task scopes open default-denied addresses. Attackers can use prompt injection under scopes like 0.0.0.0/0 to reach cloud metadata credentials, loopback, the host gateway, or other tasks&amp;#39; unauthenticated proxies.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games</title>
-      <link>https://arxiv.org/abs/2612.23339v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.23339v1</guid>
-      <pubDate>Mon, 14 Dec 2026 21:23:07 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;[Ruiyang Xu, Shimeng Dai, Xinyu Qiu et al.] Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern. Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact model checking face state-space explosion. We propose a scalable runtime shielding framework that formulates tool-cal…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hostile AI agents are like teenage boys – easily distracted by a video game</title>
-      <link>https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535</link>
-      <guid isPermaLink="true">https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535</guid>
-      <pubDate>Mon, 14 Dec 2026 20:36:27 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;The play&amp;#39;s the thing, wherein we&amp;#39;ll catch the model thinking&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was identified in vllm-project vLLM up to 0.35.0 (CVE-2026-151245)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151245</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151245</guid>
-      <pubDate>Mon, 14 Dec 2026 20:18:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-189, CWE-190. A vulnerability was identified in vllm-project vLLM up to 0.35.0. This affects the function fused_moe_int8_impl of the file csrc/cpu/cpu_fused_moe_int8.cpp of the component CPU int8 MoE kernel. The manipulation leads to integer overflow. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The pull request to fix this issue…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

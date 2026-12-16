@@ -1070,3 +1070,11 @@
 {"id":"68233c1f95160212","discovered":"2026-12-16T02:14:59Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-16"}
 {"id":"8504359aac477e0c","discovered":"2026-12-16T01:20:51Z","group":"anubis","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
 {"id":"ec1f8008bc4d647e","discovered":"2026-12-16T03:15:20Z","group":"wallstreet","victim":null,"sector":"Jurídico","country":"EUA","first_seen":"2026-12-16"}
+{"id":"fe94bbe706662130","discovered":"2026-12-16T04:12:34Z","group":"tempest","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-16"}
+{"id":"f96223897c827ed9","discovered":"2026-12-16T04:12:00Z","group":"tempest","victim":null,"sector":"Saúde","country":"Dinamarca","first_seen":"2026-12-16"}
+{"id":"0bf44db6da03711f","discovered":"2026-12-16T04:11:24Z","group":"tempest","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
+{"id":"9f0aece97610d644","discovered":"2026-12-16T04:10:56Z","group":"tempest","victim":null,"sector":"Mídia","country":null,"first_seen":"2026-12-16"}
+{"id":"f71eaa25b7e08dd3","discovered":"2026-12-16T04:10:20Z","group":"tempest","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
+{"id":"0006a52a80eb4f58","discovered":"2026-12-16T04:09:46Z","group":"tempest","victim":null,"sector":"Educação","country":"EUA","first_seen":"2026-12-16"}
+{"id":"52ddfaeb855a2a2a","discovered":"2026-12-16T04:09:10Z","group":"tempest","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-16"}
+{"id":"b655c78c97180b2e","discovered":"2026-12-16T04:08:29Z","group":"tempest","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-16"}
