@@ -1083,3 +1083,5 @@
 {"id":"5a6ecbeb1859be39","discovered":"2026-12-16T07:15:12Z","group":"everstake","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
 {"id":"3efb314b094c9b41","discovered":"2026-12-16T08:15:10Z","group":"gorgona","victim":null,"sector":null,"country":null,"first_seen":"2026-12-16"}
 {"id":"7135352eae97818a","discovered":"2026-12-16T09:15:01Z","group":"aurora","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-16"}
+{"id":"c77d0095e8371d52","discovered":"2026-12-16T10:15:50Z","group":"aurora","victim":null,"sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-16"}
+{"id":"7d31e5949b793ef4","discovered":"2026-12-16T10:15:49Z","group":"aurora","victim":null,"sector":"Financeiro","country":"Espanha","first_seen":"2026-12-16"}

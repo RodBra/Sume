@@ -5,9 +5,26 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:08:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:34:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Allstate blames service disruptions on AI-driven cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:34:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on &amp;#34;artificial intelligence-driven cyberattacks.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MarkdownWidget strips the control bytes of the text it renders, so that the text can&#39;t send escape sequences to the… (CVE-2026-151803)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151803</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151803</guid>
+      <pubDate>Wed, 16 Dec 2026 09:18:01 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-150. MarkdownWidget strips the control bytes of the text it renders, so that the text can&amp;#39;t send escape sequences to the terminal. But the CommonMark parser decodes HTML entities after that, and the decoded text was written as it is. An entity like � then wrote an ESC byte to the terminal. This works in plain text, headings, emphasis, lists, quotes, table cells, link texts and image…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Askeal Starter brings AI and curated OSINT to security teams</title>
       <link>https://www.helpnetsecurity.com/2026/12/16/askeal-starter/</link>
@@ -450,24 +467,6 @@
       <pubDate>Tue, 15 Dec 2026 00:04:37 +0000</pubDate>
       <category>Pesquisa</category>
       <description>&lt;p&gt;[Amir Behbahanian, Kyungjin Moon] Language-model agents can now drive engineering software, but they often stop short of a finished design, repeat failed steps or need a person to close the loop. We built Pallas14, an environment in which an agent drives five engineering programs (KiCad, ngspice, FreeCAD, Elmer and openEMS) through the Model Context Protocol, and tested two ideas. The first is experience kept with ea…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help</title>
-      <link>https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management</guid>
-      <pubDate>Mon, 14 Dec 2026 23:40:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;The White House has given federal civilian agencies until Jan. 10 to inventory internet-facing IT and OT systems. Find out how Tenable One can help federal civilian agencies comply with NSPM-19’s deadlines. Key takeaways NSPM-19 directs federal civilian agencies to use super intelligence (SI), the federal government’s term for AI, to inventory, assess, and reduce exposure across internet-facing IT and operational tec…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CountBot: origin validation error (CVE-2026-151902)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151902</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151902</guid>
-      <pubDate>Mon, 14 Dec 2026 23:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-346. CountBot through 1.1.0 contains an authentication bypass vulnerability in RemoteAuthMiddleware.dispatch() that allows remote attackers to act as local administrator by exploiting loopback trust without Host or Origin validation. Attackers can lure users to a DNS-rebound page and POST a stdio MCP server configuration to /api/mcp/test, bypassing the McpConfigValidator blocklist to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
