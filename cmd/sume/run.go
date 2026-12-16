@@ -61,6 +61,7 @@ func cmdRun(args []string) error {
 	skipNews := fs.Bool("skip-news", false, "pula a newsletter")
 	skipRank := fs.Bool("skip-rank", false, "pula a nota de destaque pelo modelo local")
 	skipWhy := fs.Bool("skip-why", false, "pula a frase 'por que importa' PT-BR pelo modelo local")
+	skipTranslate := fs.Bool("skip-translate", false, "pula a tradução do resumo p/ PT/ES")
 	skipThreats := fs.Bool("skip-threats", false, "pula os grupos de ameaça")
 	skipHistory := fs.Bool("skip-history", false, "pula o histórico")
 	logPath := fs.String("log", "", "também grava a saída neste arquivo (sobrescreve) — usado pela tarefa agendada")
@@ -94,6 +95,10 @@ func cmdRun(args []string) error {
 	}
 	// "por que importa" PT-BR por IA local (mesmo modelo/GPU do rank; sem Ollama se pula sozinha)
 	if !*skipWhy && !r.step("why", "why", "-config", filepath.Join(h, "sources.json"), "-state", filepath.Join(h, "state"), "-site", s) {
+		ok = false
+	}
+	// tradução do resumo p/ PT/ES (mesmo provedor do rank/why; sem provedor se pula sozinha)
+	if !*skipTranslate && !r.step("translate", "translate", "-config", filepath.Join(h, "sources.json"), "-state", filepath.Join(h, "state"), "-site", s) {
 		ok = false
 	}
 	if !*skipThreats && !r.step("threats", "threats", "-config", filepath.Join(h, "threats.json"), "-state", filepath.Join(h, "state"), "-site", s) {

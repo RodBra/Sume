@@ -30,6 +30,7 @@ import (
 	"github.com/RodBra/Sume/internal/text"
 	"github.com/RodBra/Sume/internal/threats"
 	"github.com/RodBra/Sume/internal/toolsdb"
+	"github.com/RodBra/Sume/internal/translate"
 	"github.com/RodBra/Sume/internal/trends"
 	"github.com/RodBra/Sume/internal/underground"
 	"github.com/RodBra/Sume/internal/vulndb"
@@ -58,6 +59,11 @@ func main() {
 		}
 	case "why":
 		if err := cmdWhy(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "erro:", err)
+			os.Exit(1)
+		}
+	case "translate":
+		if err := cmdTranslate(os.Args[2:]); err != nil {
 			fmt.Fprintln(os.Stderr, "erro:", err)
 			os.Exit(1)
 		}
@@ -115,6 +121,7 @@ func usage() {
 	fmt.Fprintln(os.Stderr, "uso: sume news [-config pilar1-intel/sources.json] [-digests dir] [-state dir] [-site dir] [-lookback 7] [-dry-run -out arquivo.json]")
 	fmt.Fprintln(os.Stderr, "     sume rank [-config pilar1-intel/sources.json] [-state dir] [-site dir] [-model nome] [-max 40]")
 	fmt.Fprintln(os.Stderr, "     sume why [-config pilar1-intel/sources.json] [-state dir] [-site dir] [-model nome] [-max 40]")
+	fmt.Fprintln(os.Stderr, "     sume translate [-config pilar1-intel/sources.json] [-state dir] [-site dir] [-model nome] [-max 10]")
 	fmt.Fprintln(os.Stderr, "     sume threats [-config pilar1-intel/threats.json] [-state dir] [-site dir] [-refresh-attack] [-posts-file arquivo.json]")
 	fmt.Fprintln(os.Stderr, "     sume history [-state dir] [-site dir] [-history dir] [-threats-config pilar1-intel/threats.json]")
 	fmt.Fprintln(os.Stderr, "     sume owasp [-site dir] [-history dir]")
@@ -507,6 +514,62 @@ func cmdWhy(args []string) error {
 	}
 	fmt.Printf("Por que importa (%s): %d gerada(s), %d falha(s), %d pendente(s), %d no site · %.1fs\n",
 		o.Model, sum.Written, sum.Failed, sum.Pending, sum.Total, sum.Elapsed.Seconds())
+	for _, e := range sum.Examples {
+		fmt.Println("  " + e)
+	}
+	return nil
+}
+
+func cmdTranslate(args []string) error {
+	fs := flag.NewFlagSet("translate", flag.ExitOnError)
+	cfgPath := fs.String("config", filepath.Join("pilar1-intel", "sources.json"), "sources.json (bloco translate, cai no rank)")
+	state := fs.String("state", filepath.Join("pilar1-intel", "state"), "pasta de estado (news-archive.json, translate.json)")
+	site := fs.String("site", "site", "pasta do site (grava data/translate.js)")
+	model := fs.String("model", "", "modelo do Ollama (padrão: translate.model ou rank.model)")
+	max := fs.Int("max", 0, "teto de CHAMADAS por execução (padrão: translate.maxPerRun)")
+	fs.Parse(args)
+	cfg, err := config.LoadSources(*cfgPath)
+	if err != nil {
+		return err
+	}
+	tc := cfg.Translate
+	if tc == nil || (tc.Enabled != nil && !*tc.Enabled) {
+		fmt.Println("Tradução do resumo (PT/ES): desligada (sources.json → translate)")
+		return nil
+	}
+	o := translate.Options{StateDir: *state, SiteDir: *site, Endpoint: tc.Endpoint, Model: tc.Model, Langs: tc.Langs, Days: tc.Days, MaxPerRun: tc.MaxPerRun, Now: time.Now()}
+	if cfg.Rank != nil { // herda do rank o que o bloco translate deixar vazio (mesmo modelo/endpoint, uma GPU só)
+		if o.Model == "" {
+			o.Model = cfg.Rank.Model
+		}
+		if o.Endpoint == "" {
+			o.Endpoint = cfg.Rank.Endpoint
+		}
+	}
+	if o.Endpoint == "" {
+		o.Endpoint = "http://127.0.0.1:11434"
+	}
+	if provider, cfModel, cfAccount, cfToken := resolveAI(cfg); provider == "cloudflare" {
+		o.Provider, o.Model, o.CFAccount, o.CFToken = "cloudflare", cfModel, cfAccount, cfToken
+	}
+	if *model != "" {
+		o.Model = *model
+	}
+	if *max > 0 {
+		o.MaxPerRun = *max
+	}
+	sum, err := translate.Run(context.Background(), o)
+	if err != nil {
+		return err
+	}
+	if sum.Skipped != "" {
+		fmt.Printf("Tradução do resumo (%s): pulada — %s · %d pendente(s)\n", o.Model, sum.Skipped, sum.Pending)
+	}
+	fmt.Printf("Tradução do resumo (%s): %d gerada(s), %d falha(s), %d par(es) pendente(s), %d item(ns) no site · %.1fs\n",
+		o.Model, sum.Written, sum.Failed, sum.Pending, sum.Total, sum.Elapsed.Seconds())
+	if sum.FirstErr != "" {
+		fmt.Printf("  1ª falha: %s\n", sum.FirstErr)
+	}
 	for _, e := range sum.Examples {
 		fmt.Println("  " + e)
 	}
