@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:11:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:08:17 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Askeal Starter brings AI and curated OSINT to security teams</title>
+      <link>https://www.helpnetsecurity.com/2026/12/16/askeal-starter/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/askeal-starter/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:08:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;As artificial intelligence becomes increasingly integrated into the daily workflows of IT and cybersecurity professionals, the relevance, technical accuracy and traceability of its outputs remain critical. In cybersecurity, understanding the origin of information is essential to making informed operational decisions. To address this challenge, Askeal has developed a platform that combines artificial intelligence with…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails</title>
       <link>https://www.helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails/</link>
@@ -460,16 +468,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-346. CountBot through 1.1.0 contains an authentication bypass vulnerability in RemoteAuthMiddleware.dispatch() that allows remote attackers to act as local administrator by exploiting loopback trust without Host or Origin validation. Attackers can lure users to a DNS-rebound page and POST a stdio MCP server configuration to /api/mcp/test, bypassing the McpConfigValidator blocklist to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX: incorrect authorization (CVE-2026-151922)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151922</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151922</guid>
-      <pubDate>Mon, 14 Dec 2026 22:19:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-863. BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows intercept rules on deferred custom or MCP tools to be skipped because guard.applyIntercept matches only the ExecuteExtraTool wrapper name. Attackers, including via prompt injection, can invoke a restricted deferred tool through ExecuteExtraTool to run it without the operator&amp;#39;s configured deny or…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
