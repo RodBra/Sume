@@ -5,9 +5,26 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:00:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:00:57 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>0security: Open-source AI security agents</title>
+      <link>https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:57 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them. Before you read a scan report, learn two of its labels. “Confirmed” sounds final, but it only means the agent, which is a large language model, looked at the bug and decided it was real. “Verified” means 0security tested it. The tool ran a check, in a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>One in ten chats with Google’s AI is about work, and your security team may not know</title>
+      <link>https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:30:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Google sorted 60 million interactions with its AI tools by the kind of task people brought to them, and some of those tasks came straight from the office. People worked on contract paperwork, financial data and software, using products that sit outside Google’s enterprise accounts. Companies that approved one AI tool and assume their staff stick to it are the ones exposed. When an employee pastes a contract into a pe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>How to secure employee-built AI apps without banning them</title>
       <link>https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/</link>
@@ -452,27 +469,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-184. BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability because ExecuteExtraTool and Monitor tools are omitted from defaultEnabledTools and rule loading fails open. Prompt-injected agents can run MCP, deferred and Monitor tool calls, or any tool during rule or settings load failures, bypassing operator deny and approval rules.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX before 0.7.1 runs the agent command executor as root in the server&#39;s container and PID namespace, allowing… (CVE-2026-151927)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151927</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151927</guid>
-      <pubDate>Mon, 14 Dec 2026 22:19:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-250. BaaRai ARTEX before 0.7.1 runs the agent command executor as root in the server&amp;#39;s container and PID namespace, allowing agent shell code to read server secrets and signing keys. Attackers achieving shell execution through prompt injection can read /proc/ /environ and /app/keys to recover database credentials, LLM API keys, and JWT signing keys for console session forgery.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX: indirect prompt injection (CVE-2026-151911)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151911</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151911</guid>
-      <pubDate>Mon, 14 Dec 2026 22:19:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.4) · CWE-250. BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows malicious scanned websites to execute shell commands by embedding instructions fetched via WebFetch. Attackers can run commands as uid 10001 in the panel container to read other engagements&amp;#39; credentials from world-readable transcripts and plant persistent hooks in the shared exec-home dir…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM09 Vector/Embedding&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

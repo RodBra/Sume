@@ -1079,3 +1079,5 @@
 {"id":"52ddfaeb855a2a2a","discovered":"2026-12-16T04:09:10Z","group":"tempest","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-16"}
 {"id":"b655c78c97180b2e","discovered":"2026-12-16T04:08:29Z","group":"tempest","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-16"}
 {"id":"93731cf5a416e149","discovered":"2026-12-16T06:14:42Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-16"}
+{"id":"276841a81c0faa5a","discovered":"2026-12-16T07:15:37Z","group":"rhysida","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
+{"id":"5a6ecbeb1859be39","discovered":"2026-12-16T07:15:12Z","group":"everstake","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
