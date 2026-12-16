@@ -5,9 +5,36 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:35:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:46:15 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Aurascape extends security policies to shadow AI and autonomous agents</title>
+      <link>https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/</guid>
+      <pubDate>Wed, 16 Dec 2026 11:46:15 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Aurascape has unveiled the Zero Bypass AI Security Platform, built so that no user or AI agent can evade enterprise AI security policy. The platform secures the AI applications and agents enterprises use and build. The company also announced $55 million in Series B funding co-led by new investor Seligman Ventures and existing investor Mayfield, with continued participation from Menlo Ventures, Celesta and CrossPoint…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>HarborMind launches self-hosted platform to trace attack paths to sensitive data</title>
+      <link>https://www.helpnetsecurity.com/2026/12/16/harbormind-private-console/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/harbormind-private-console/</guid>
+      <pubDate>Wed, 16 Dec 2026 11:36:03 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;HarborMind has announced the release of its patent-pending Private Console and Neural Fleet. Together they let security teams find their sensitive data, see who has access to it, and trace the attack paths that lead to it, across AWS, Azure, Microsoft 365, GitHub and Google Workspace. Every component runs inside the customer’s own environment, so no vendor ever holds a map of the routes to their most sensitive data.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Airia automates routine AI assessments and flags overdue reviews</title>
+      <link>https://www.helpnetsecurity.com/2026/12/16/airia-governance-action-center/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/airia-governance-action-center/</guid>
+      <pubDate>Wed, 16 Dec 2026 11:26:25 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Airia has launched its Governance Action Center, a single inbox that ranks outstanding governance items by risk, explains why they require attention, and identifies the steps to resolve them. Teams address their most pressing risks first while automating routine assessments. AI inventories are growing faster than governance teams can review them. Teams must register AI assets, assess risks, assign ownership, and meet…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Airbus&#39;s all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive</title>
       <link>https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379</link>
@@ -303,14 +330,6 @@
       <description>&lt;p&gt;[Abdulazeez Mohammed, Narin Bilal, Buse Yaren Kazangirler et al.] Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call. We study a two-stage cascade in which UltraBERT-1…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses</title>
-      <link>https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html</guid>
-      <pubDate>Tue, 15 Dec 2026 14:27:17 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>RADCOM Neura automates network troubleshooting with packet-level analysis</title>
       <link>https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/</guid>
@@ -402,7 +421,7 @@
       <pubDate>Tue, 15 Dec 2026 10:06:47 +0000</pubDate>
       <category>Comunidade</category>
       <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Apple has released its 27.3 software updates, expanding Siri AI’s ability to work with personal information across apps and introducing new device security options. The updates also fix vulnerabilities that could allow malicious apps to bypass privacy restrictions and access sensitive data. Siri AI can now perform more complex tasks across Apple apps, including Calendar, Messages, Mail, Safari, Photos, Notes, Maps, W…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+      <description>&lt;p&gt;Apple has released its 27.3 software updates, expanding Siri AI’s ability to work with personal information across apps and introducing new device security options. The updates also fix vulnerabilities that could allow malicious apps to bypass privacy restrictions and access sensitive data. Siri AI can now perform more complex tasks across Apple apps, including Calendar, Messages, Mail, Safari, Photos, Notes, Maps, W…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy</title>
@@ -448,25 +467,6 @@
       <pubDate>Tue, 15 Dec 2026 06:00:29 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Nearly a third of cybersecurity professionals expect budget cuts and restrictions on hiring, promotions and pay raises over the next 12 months, according to ISC2’s 2026 Cybersecurity Workforce Study. The study surveyed 17,332 cybersecurity professionals and decision-makers worldwide. Staffing cuts raise concerns about breach risk 71% of respondents believe that cutting cybersecurity staff significantly increases the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails</title>
-      <link>https://arxiv.org/abs/2612.23802v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.23802v1</guid>
-      <pubDate>Tue, 15 Dec 2026 05:59:27 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Ziye Zhan, Mingyu Yu, Zhihong Zhang et al.] Multi-turn jailbreak attacks threaten deployed large language models by concealing malicious intent across seemingly benign conversational turns, enabling locally innocuous prompts to elicit harmful outputs. While single-turn detectors miss cross-turn risk buildup, existing generative guardrails rely on holistic history re-encoding and face long-context recomputation, cros…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Half of GitHub’s popular new hacking tools are built to use or break AI</title>
-      <link>https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/</guid>
-      <pubDate>Tue, 15 Dec 2026 05:30:40 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Hack The Box researchers analyzed 6,055 cybersecurity research publications from 646 sources and found that supply chain compromise was the most studied attack technique in the first 10 months of 2026, followed by phishing. Exploitation of public-facing applications was the fastest-growing research topic, accounting for 22.8% of offensive security research in October, up from 8.8% in the first half of the year, accor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
