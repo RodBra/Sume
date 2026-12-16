@@ -304,6 +304,14 @@
       <description>&lt;p&gt;Hack The Box researchers analyzed 6,055 cybersecurity research publications from 646 sources and found that supply chain compromise was the most studied attack technique in the first 10 months of 2026, followed by phishing. Exploitation of public-facing applications was the fastest-growing research topic, accounting for 22.8% of offensive security research in October, up from 8.8% in the first half of the year, accor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
     <item>
+      <title>LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design</title>
+      <link>https://arxiv.org/abs/2612.23474v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23474v1</guid>
+      <pubDate>Tue, 15 Dec 2026 00:04:37 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Amir Behbahanian, Kyungjin Moon] Language-model agents can now drive engineering software, but they often stop short of a finished design, repeat failed steps or need a person to close the loop. We built Pallas14, an environment in which an agent drives five engineering programs (KiCad, ngspice, FreeCAD, Elmer and openEMS) through the Model Context Protocol, and tested two ideas. The first is experience kept with ea…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help</title>
       <link>https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management</link>
       <guid isPermaLink="true">https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management</guid>
@@ -425,6 +433,15 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. BaaRai ARTEX before 0.7.2 contains a server-side request forgery vulnerability in the Docker sandbox egress proxy, which never receives ARTEX_NEVER_CIDRS, letting wide task scopes open default-denied addresses. Attackers can use prompt injection under scopes like 0.0.0.0/0 to reach cloud metadata credentials, loopback, the host gateway, or other tasks&amp;#39; unauthenticated proxies.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games</title>
+      <link>https://arxiv.org/abs/2612.23339v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23339v1</guid>
+      <pubDate>Mon, 14 Dec 2026 21:23:07 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;[Ruiyang Xu, Shimeng Dai, Xinyu Qiu et al.] Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern. Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact model checking face state-space explosion. We propose a scalable runtime shielding framework that formulates tool-cal…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Hostile AI agents are like teenage boys – easily distracted by a video game</title>
       <link>https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535</link>
       <guid isPermaLink="true">https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535</guid>
@@ -443,6 +460,16 @@
       <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-189, CWE-190. A vulnerability was identified in vllm-project vLLM up to 0.35.0. This affects the function fused_moe_int8_impl of the file csrc/cpu/cpu_fused_moe_int8.cpp of the component CPU int8 MoE kernel. The manipulation leads to integer overflow. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The pull request to fix this issue…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>When the Agent&#39;s Model Is the Attacker: Prompt-Injection Defenses as Control Protocols</title>
+      <link>https://arxiv.org/abs/2612.23265v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23265v1</guid>
+      <pubDate>Mon, 14 Dec 2026 20:04:48 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Markiian Chaklosh, Kamil Faber, Bartłomiej Śnieżyński] Architectural defenses such as CaMeL, Progent, ROPE and FORGE stop prompt injection by constraining where tool-call arguments come from or which calls may run. They assume that the attacker controls the data an agent reads. We ask whether they still help when the attacker is the agent&amp;#39;s own model, as in AI control. We port all four defenses to two ControlArena s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>MikroDash: incorrect authorization (CVE-2026-151768)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151768</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151768</guid>
@@ -450,36 +477,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-863. MikroDash before 0.9.4 contains an incorrect authorization vulnerability in POST /api/settings that allows non-administrator users with system:settings permission to modify AI provider settings. Attackers can set aiBaseUrl to a controlled host and clear aiTlsPin, causing the next AI request to send the stored API key as a Bearer header.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Agentic offensive framework used in software supply chain attack affecting hundreds</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/</link>
-      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/</guid>
-      <pubDate>Mon, 14 Dec 2026 18:45:07 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was identified in vanna-ai vanna up to 2.0.2 (CVE-2026-151171)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151171</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151171</guid>
-      <pubDate>Mon, 14 Dec 2026 18:20:09 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-285, CWE-639. A vulnerability was identified in vanna-ai vanna up to 2.0.2. This impacts the function search_similar_usage of the file src/vanna/integrations/chromadb/agent_memory.py of the component Agent Memory. The manipulation leads to authorization bypass. The attack can be initiated remotely. The exploit is publicly available and might be used. This vulnerability only affects p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SGLang&#39;s RIFE interpolator currently runs torch.load with weights_only=False, enabling a malicious checkpoint… (CVE-2026-126021)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-126021</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-126021</guid>
-      <pubDate>Mon, 14 Dec 2026 18:19:43 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-306, CWE-502. SGLang&amp;#39;s RIFE interpolator currently runs torch.load with weights_only=False, enabling a malicious checkpoint serialized with torch.save to execute pickle payloads when frame_interpolation_model_path points to attacker-controlled content.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

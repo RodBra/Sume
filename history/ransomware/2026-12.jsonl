@@ -1064,3 +1064,8 @@
 {"id":"31c79b0c0e533eb1","discovered":"2026-12-15T23:15:04Z","group":"inc ransom","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-15"}
 {"id":"c36bb26b19b54559","discovered":"2026-12-16T00:14:57Z","group":"aoqin leaks","victim":null,"sector":"Financeiro","country":"Espanha","first_seen":"2026-12-16"}
 {"id":"adeb82921c069788","discovered":"2026-12-16T00:21:42Z","group":"anubis","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
+{"id":"87115616f88ba70d","discovered":"2026-12-16T02:15:02Z","group":"vortex","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-16"}
+{"id":"df86c3254accd05d","discovered":"2026-12-16T02:15:01Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-16"}
+{"id":"0e4b944db7198015","discovered":"2026-12-16T02:15:00Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-16"}
+{"id":"68233c1f95160212","discovered":"2026-12-16T02:14:59Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-16"}
+{"id":"8504359aac477e0c","discovered":"2026-12-16T01:20:51Z","group":"anubis","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
