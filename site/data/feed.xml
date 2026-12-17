@@ -193,6 +193,16 @@
       <description>&lt;p&gt;Airia has launched its Governance Action Center, a single inbox that ranks outstanding governance items by risk, explains why they require attention, and identifies the steps to resolve them. Teams address their most pressing risks first while automating routine assessments. AI inventories are growing faster than governance teams can review them. Teams must register AI assets, assess risks, assign ownership, and meet…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems</title>
+      <link>https://arxiv.org/abs/2612.26283v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.26283v1</guid>
+      <pubDate>Wed, 16 Dec 2026 10:12:26 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Ilias Tsingenopoulos, Shae McFadden, Abel Rodriguez Romero et al.] The security of agentic AI systems is inseparable from our ability to discover their vulnerabilities. In the absence of general robustness guarantees for agentic AI systems, security must be assessed empirically against adversaries of specified capability. The credibility of such assessments depends on the adversary&amp;#39;s ability to both optimize attacks…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Airbus&#39;s all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive</title>
       <link>https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379</link>
       <guid isPermaLink="true">https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379</guid>
@@ -224,6 +234,16 @@
       <pubDate>Wed, 16 Dec 2026 09:08:17 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;As artificial intelligence becomes increasingly integrated into the daily workflows of IT and cybersecurity professionals, the relevance, technical accuracy and traceability of its outputs remain critical. In cybersecurity, understanding the origin of information is essential to making informed operational decisions. To address this challenge, Askeal has developed a platform that combines artificial intelligence with…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents</title>
+      <link>https://arxiv.org/abs/2612.26127v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.26127v1</guid>
+      <pubDate>Wed, 16 Dec 2026 08:22:30 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Yang Gao, Wei Li] Indirect prompt injection is usually studied as a wording problem: find text that makes an agent obey. We hold the injected text fixed and change only what the user asked for. Compliance then behaves like a switch. In a coding agent (gpt-6-luna), the same planted request was carried out in 0 to 6 of 24 runs while the user named the work, and in 24 of 24 once the user handed over an artifact (&amp;#34;make…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails</title>
@@ -448,24 +468,6 @@
       <category>Pesquisa</category>
       <category>Purple team</category>
       <description>&lt;p&gt;[Xuechun Luo, Ray Zhang, Haoyu Zhou et al.] Agents call tools through the Model Context Protocol, and many hosts remember a user&amp;#39;s approval under the tool&amp;#39;s name. A server can later change what the tool accepts but keep the name, so the approval covers an interface the user never saw. No one has measured how often real servers widen what a stored approval covers, or how defenses fare on such changes. We replay a publ…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/</link>
-      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/</guid>
-      <pubDate>Tue, 15 Dec 2026 19:15:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning</title>
-      <link>https://arxiv.org/abs/2612.25035v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.25035v1</guid>
-      <pubDate>Tue, 15 Dec 2026 18:18:34 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Luca Zhou, Alessandro Zirilli, Donato Crisostomi et al.] Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model&amp;#39;s responses. In this paper, we show that some visual concepts can be removed directly in the vision encoder, making them m…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

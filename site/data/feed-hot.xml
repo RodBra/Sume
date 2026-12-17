@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:34:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:34:34 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>US Justice Department confirms cyberattack amid AI hacking wave</title>
+      <link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</guid>
+      <pubDate>Thu, 17 Dec 2026 01:34:34 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Allstate blames service disruptions on AI-driven cyberattacks</title>
       <link>https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/</link>
@@ -462,14 +470,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cryptominers Masquerading as AI Models on Hugging Face</title>
-      <link>https://www.knostic.ai/blog/cryptominers-masquerading-as-ai-models-on-hugging-face</link>
-      <guid isPermaLink="true">https://www.knostic.ai/blog/cryptominers-masquerading-as-ai-models-on-hugging-face</guid>
-      <pubDate>Thu, 03 Dec 2026 15:52:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Inside one Hugging Face model repository, files named qwen-7b and kimi-k3 turned out to be Linux cryptominers. Executive summary vikoatoka/lumiaser is a public Hugging Face model repository with no model card and no configuration. We reviewed it at commit e7ed2c6e682d6cb64afa930d66eec538284c6c33 . We analyzed seven artifacts: six extensionless Linux executables and one mining dataset, neb-datasets.bin . Four of the e…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
