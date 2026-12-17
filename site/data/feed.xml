@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:18:59 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>SonicJs-Org SonicJS: cross-site scripting (CVE-2026-154873)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154873</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154873</guid>
+      <pubDate>Thu, 17 Dec 2026 16:18:59 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-79, CWE-94. A weakness has been identified in SonicJs-Org SonicJS up to 3.0.1. The impacted element is an unknown function of the file admin-content-list.template.ts of the component AI Search Plugin. This manipulation of the argument Query causes cross site scripting. The attack can be initiated remotely. The exploit has been made available to the public and could be used for attack…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>@agent-infra/mcp-server-filesystem through 1.2.29, an MCP filesystem server in the archived ByteDance UI-TARS-desktop… (CVE-2026-150238)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150238</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150238</guid>
+      <pubDate>Thu, 17 Dec 2026 16:18:32 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.9) · CWE-22. @agent-infra/mcp-server-filesystem through 1.2.29, an MCP filesystem server in the archived ByteDance UI-TARS-desktop project, contains a path traversal vulnerability in validatePath() that allows MCP clients, including AI agents acting on a chat prompt, to read files outside the configured allowed directories through the read_file tool. The allowed-directory check compares the n…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Nineteen Fake Qwen Models on ModelScope Try to Root the Machine That Loads Them</title>
       <link>https://www.knostic.ai/blog/fake-qwen-models-modelscope-mqtt-backdoor</link>
@@ -448,24 +467,6 @@
       <pubDate>Wed, 16 Dec 2026 06:30:10 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Google sorted 60 million interactions with its AI tools by the kind of task people brought to them, and some of those tasks came straight from the office. People worked on contract paperwork, financial data and software, using products that sit outside Google’s enterprise accounts. Companies that approved one AI tool and assume their staff stick to it are the ones exposed. When an employee pastes a contract into a pe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How to secure employee-built AI apps without banning them</title>
-      <link>https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:47 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software developer. People across the company used it, and it connected to almost every company data source. It had no threat model, security assessment, or penetration test. Crumbaugh says banning employee-built apps is the wrong lesson.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LiteLLM provided by Berri AI contains an improper access control vulnerability that allows an authenticated attacker to… (CVE-2026-149240)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149240</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149240</guid>
-      <pubDate>Wed, 16 Dec 2026 05:18:51 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-639. LiteLLM provided by Berri AI contains an improper access control vulnerability that allows an authenticated attacker to obtain information related to other tenants that they are not authorized to access.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

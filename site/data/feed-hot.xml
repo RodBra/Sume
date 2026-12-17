@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:30:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Nineteen Fake Qwen Models on ModelScope Try to Root the Machine That Loads Them</title>
+      <link>https://www.knostic.ai/blog/fake-qwen-models-modelscope-mqtt-backdoor</link>
+      <guid isPermaLink="true">https://www.knostic.ai/blog/fake-qwen-models-modelscope-mqtt-backdoor</guid>
+      <pubDate>Thu, 17 Dec 2026 15:30:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;One account uploaded 19 model repositories in 83 minutes. None holds a model. Each holds a configuration file that runs shell commands as soon as it is imported, and the later ones install a backdoor controlled over MQTT. Executive summary On December 10, 2026, the ModelScope account JohnTitor2036 published 19 model repositories named qwen4-* , between 12:51 and 14:14 UTC. None contains model weights. Each holds a co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fake Tensors on Hugging Face Hide a GPU Miner Built for Kaggle Notebooks</title>
       <link>https://www.knostic.ai/blog/fake-tensors-hugging-face-gpu-miner-kaggle</link>
@@ -460,15 +469,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user&amp;#39;s computer and the agents&amp;#39; own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DoorDash breached by attackers using AI, user data accessed</title>
-      <link>https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/</guid>
-      <pubDate>Fri, 04 Dec 2026 09:35:54 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also owns Wolt and Deliveroo and operates in more than 40 countries.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
