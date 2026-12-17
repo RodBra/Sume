@@ -5,9 +5,47 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:30:07 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>What We Missed: Chinese Code Found in Air Force&#39;s Platform One</title>
+      <link>https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</link>
+      <guid isPermaLink="true">https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</guid>
+      <pubDate>Thu, 17 Dec 2026 21:30:07 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;In this video, Dark Reading editors discuss some of the news they didn&amp;#39;t get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Unverified ownership of the default S3 bucket in the training and AI Registry workflows in AWS SageMaker Python SDK… (CVE-2026-149929)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149929</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149929</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.9) · CWE-283, CWE-340. Unverified ownership of the default S3 bucket in the training and AI Registry workflows in AWS SageMaker Python SDK before 3.22.1 might allow a remote unauthenticated actor to receive customer training data and replace model artifacts used by downstream workflows via a pre-created bucket that matches the SDK&amp;#39;s predictable default bucket name. To remediate this issue, use…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform (CVE-2026-138442)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138442</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138442</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-470. ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow de…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform (CVE-2026-133518)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133518</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133518</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:07 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform. This security issue could enable an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Nineteen Fake Qwen Models on ModelScope Try to Root the Machine That Loads Them</title>
       <link>https://www.knostic.ai/blog/fake-qwen-models-modelscope-mqtt-backdoor</link>
@@ -431,44 +469,6 @@
       <category>Fontes primárias</category>
       <category>Red team</category>
       <description>&lt;p&gt;The hidden code activates only when it detects what looks like the validator&amp;#39;s test environment. Our static analysis found no evidence that it ever succeeded. Executive summary Bittensor is a network where participants called miners submit answers to a task, in this case finding objects in images, and validators test those answers and score them. The scores decide how rewards are shared. We found a miner submission o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models</title>
-      <link>https://arxiv.org/abs/2612.10316v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.10316v1</guid>
-      <pubDate>Mon, 07 Dec 2026 04:32:14 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Jia-Kai Dong, Zhao Xu, Tong Xie et al.] Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating it without adaptation across four defenses and three LALMs.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
-      <link>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</guid>
-      <pubDate>Sun, 06 Dec 2026 21:27:55 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &amp;#34;hack back&amp;#34; and compromise the attacker&amp;#39;s environment. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
-      <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</guid>
-      <pubDate>Sat, 05 Dec 2026 17:28:53 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
-      <link>https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</guid>
-      <pubDate>Fri, 04 Dec 2026 11:36:14 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user&amp;#39;s computer and the agents&amp;#39; own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

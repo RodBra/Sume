@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:02:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:28:50 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Inception joins the ARTEX hacking party</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534</link>
+      <guid isPermaLink="true">https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534</guid>
+      <pubDate>Thu, 17 Dec 2026 22:28:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Unit 42 spotted the extortionists using the AI framework to target orgs&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Spyware maker vibe coded a zero-click exploit in WeChat</title>
       <link>https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501</link>
@@ -471,16 +479,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-287. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to bypass authentication and gain administrative access due to improper authentication in the automatic login endpoint. An attacker could obtain administrator session tokens without providing valid credentials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: OS command injection (CVE-2026-132158)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132158</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132158</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-78. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an OS command.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

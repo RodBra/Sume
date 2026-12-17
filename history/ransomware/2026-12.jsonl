@@ -1364,3 +1364,10 @@
 {"id":"10ed37fb721deec4","discovered":"2026-12-17T21:04:50Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
 {"id":"863e4ac66ea846f2","discovered":"2026-12-17T21:04:49Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
 {"id":"96d33a58ecaf39b9","discovered":"2026-12-17T21:04:21Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"3e03ae713ab28517","discovered":"2026-12-17T23:13:18Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"f9892b94563f4858","discovered":"2026-12-17T23:13:17Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"4e878a6feee54bd2","discovered":"2026-12-17T23:13:15Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"bb3d6145cbb0f42c","discovered":"2026-12-17T20:13:00Z","group":"emperador","victim":null,"sector":"Construção","country":"EUA","first_seen":"2026-12-17"}
+{"id":"c66338323e1ca2da","discovered":"2026-12-17T20:13:00Z","group":"emperador","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-17"}
+{"id":"dd3e581d582321e5","discovered":"2026-12-17T20:13:00Z","group":"emperador","victim":null,"sector":"Varejo/Consumo","country":"Israel","first_seen":"2026-12-17"}
+{"id":"743cf2cb10671bfc","discovered":"2026-12-17T20:12:00Z","group":"emperador","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-17"}
