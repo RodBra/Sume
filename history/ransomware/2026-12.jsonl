@@ -1227,3 +1227,4 @@
 {"id":"ef9a7e22b88e8536","discovered":"2026-12-16T22:14:43Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":"Reino Unido","first_seen":"2026-12-16"}
 {"id":"05eeea6ec6f8a289","discovered":"2026-12-16T22:14:41Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-16"}
 {"id":"269f02a38c9c0639","discovered":"2026-12-16T22:14:40Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
+{"id":"f524d685f8481726","discovered":"2026-12-17T01:15:31Z","group":"termite","victim":null,"sector":"Agro","country":null,"first_seen":"2026-12-17"}
