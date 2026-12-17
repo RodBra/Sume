@@ -5,9 +5,105 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:31:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:06:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>OpenAI&#39;s GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements</title>
+      <link>https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387</guid>
+      <pubDate>Thu, 17 Dec 2026 21:06:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Thumb movements spill secrets while shredded Epstein documents pieced back together&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CVE-2026-154815: Apache IoTDB MCP Server: IoTDB MCP Server strict read-only mode still lets SELECT ... INTO write data</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1232</link>
+      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1232</guid>
+      <pubDate>Thu, 17 Dec 2026 20:51:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Posted by Haonan Hou on Dec 17 Severity: moderate Affected versions: - Apache IoTDB MCP Server 0.3.0 before 0.4.0 Description: Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade to version 0.4.0, which fixes the issue. Credit: Sanghyun Park (finder) References: https://iotdb.apache.org https://www.cve.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tapflow @tapflowio/android-agent versions prior to 0.35.0 contain an OS command injection vulnerability in the Android… (CVE-2026-150240)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150240</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150240</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:15 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-78. Tapflow @tapflowio/android-agent versions prior to 0.35.0 contain an OS command injection vulnerability in the Android agent&amp;#39;s adb wrapper. Values received from the relay, including the bundleId of an app:clear-state action and the url of an open-url action, are validated only as generic strings and placed unquoted after adb shell in AdbWrapper.ts (pm clear and am start -d). adb…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Unverified ownership of the default S3 bucket in the training and AI Registry workflows in AWS SageMaker Python SDK… (CVE-2026-149929)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149929</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149929</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.9) · CWE-283, CWE-340. Unverified ownership of the default S3 bucket in the training and AI Registry workflows in AWS SageMaker Python SDK before 3.22.1 might allow a remote unauthenticated actor to receive customer training data and replace model artifacts used by downstream workflows via a pre-created bucket that matches the SDK&amp;#39;s predictable default bucket name. To remediate this issue, use…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Engineering AI Hub 1.0.0 could allow a remote authenticated attacker to inject forged log entries due to improper… (CVE-2026-148256)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148256</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148256</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-117. IBM Engineering AI Hub 1.0.0 could allow a remote authenticated attacker to inject forged log entries due to improper output neutralization for logs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Engineering AI Hub: error-message information exposure (CVE-2026-148257)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148257</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148257</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-209. IBM Engineering AI Hub 1.0.0 could allow a remote authenticated attacker to obtain sensitive information due to generation of error messages containing sensitive information.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Engineering AI Hub: sensitive data in logs (CVE-2026-148258)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148258</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148258</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 3.3) · CWE-532. IBM Engineering AI Hub 1.0.0 could allow a local attacker to obtain sensitive information due to insertion of sensitive information into log files.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform (CVE-2026-138442)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138442</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138442</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-470. ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow de…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform (CVE-2026-133518)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133518</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133518</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:07 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform. This security issue could enable an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceNow has addressed a cross-site scripting security issue that was identified in the ServiceNow AI Platform (CVE-2026-129922)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129922</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129922</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-79. ServiceNow has addressed a cross-site scripting security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user, in certain circumstances, to cause script content to execute in the browser of another user who visits an affected page. ServiceNow deployed an update to hosted instances and provided the update to our partners and self-…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Defending Against a New Generation of AI-Powered Attacks</title>
       <link>https://www.wiz.io/blog/defending-against-ai-powered-attacks</link>
@@ -388,100 +484,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker to execute arbitrary code due to improper enforcement of security restrictions in the webhook endpoint. By leveraging a flow containing a malicious custom component, an attacker could execute code, access sensitive information, and modify flow configurations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: code injection (CVE-2026-128863)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128863</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128863</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:02 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: server-side request forgery (CVE-2026-128873)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128873</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128873</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:02 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-918. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper authentication (CVE-2026-129791)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129791</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129791</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:02 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-287. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a low privileged attacker to bypass authentication due to improper validation of trusted identity tokens. An attacker with network access to the backend could supply a forged unsigned token and impersonate a valid user, resulting in unauthorized access to data, execution of actions using the victim&amp;#39;s credentials, and potential adm…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: OS command injection (CVE-2026-131649)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131649</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131649</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:02 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-78. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker with access to file upload and server configuration endpoints to exploit a parser differential between input validation routines and the command execution shell. By uploading a file with a crafted filename and registering command parameters with specific arguments and relative paths, an attacker could bypass command ex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper access control (CVE-2026-127059)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127059</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-127059</guid>
-      <pubDate>Thu, 17 Dec 2026 18:17:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to improper access control.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper access control (CVE-2026-127062)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127062</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-127062</guid>
-      <pubDate>Thu, 17 Dec 2026 18:17:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to cause a denial of service due to improper access control.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards</title>
-      <link>https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners</guid>
-      <pubDate>Thu, 17 Dec 2026 17:30:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Discover how the winning open-source AI agents, skills, and MCP servers of the inaugural Agentic Cyber Awards can help your team codify security expertise, empower AI to reason across your security data, and orchestrate multi-step agentic workflows end-to-end. Key takeaways The Agentic Cyber Awards celebrate the security pros building open-source AI tools. The inaugural awards recognize four open-source AI builds, on…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SonicJs-Org SonicJS: cross-site scripting (CVE-2026-154873)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154873</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154873</guid>
-      <pubDate>Thu, 17 Dec 2026 16:18:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-79, CWE-94. A weakness has been identified in SonicJs-Org SonicJS up to 3.0.1. The impacted element is an unknown function of the file admin-content-list.template.ts of the component AI Search Plugin. This manipulation of the argument Query causes cross site scripting. The attack can be initiated remotely. The exploit has been made available to the public and could be used for attack…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>@agent-infra/mcp-server-filesystem through 1.2.29, an MCP filesystem server in the archived ByteDance UI-TARS-desktop… (CVE-2026-150238)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150238</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150238</guid>
-      <pubDate>Thu, 17 Dec 2026 16:18:32 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.9) · CWE-22. @agent-infra/mcp-server-filesystem through 1.2.29, an MCP filesystem server in the archived ByteDance UI-TARS-desktop project, contains a path traversal vulnerability in validatePath() that allows MCP clients, including AI agents acting on a chat prompt, to read files outside the configured allowed directories through the read_file tool. The allowed-directory check compares the n…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nineteen Fake Qwen Models on ModelScope Try to Root the Machine That Loads Them</title>
-      <link>https://www.knostic.ai/blog/fake-qwen-models-modelscope-mqtt-backdoor</link>
-      <guid isPermaLink="true">https://www.knostic.ai/blog/fake-qwen-models-modelscope-mqtt-backdoor</guid>
-      <pubDate>Thu, 17 Dec 2026 15:30:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;One account uploaded 19 model repositories in 83 minutes. None holds a model. Each holds a configuration file that runs shell commands as soon as it is imported, and the later ones install a backdoor controlled over MQTT. Executive summary On December 10, 2026, the ModelScope account JohnTitor2036 published 19 model repositories named qwen4-* , between 12:51 and 14:14 UTC. None contains model weights. Each holds a co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

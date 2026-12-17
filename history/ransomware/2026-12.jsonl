@@ -1357,3 +1357,10 @@
 {"id":"b8f00aa1dbe911cd","discovered":"2026-12-17T18:13:03Z","group":"lockbit5","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
 {"id":"6f242889da982b8e","discovered":"2026-12-17T18:12:38Z","group":"aoqin leaks","victim":null,"sector":"Educação","country":"EUA","first_seen":"2026-12-17"}
 {"id":"a6d0040247cfa258","discovered":"2026-12-17T20:02:32Z","group":"netrunner","victim":null,"sector":null,"country":"Índia","first_seen":"2026-12-17"}
+{"id":"e502a826aae4a384","discovered":"2026-12-17T21:04:54Z","group":"qilin","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-17"}
+{"id":"8d8a7e110c2fcc18","discovered":"2026-12-17T21:04:53Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-17"}
+{"id":"a0748c7ed112d4e2","discovered":"2026-12-17T21:04:52Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"f7e697b3d25a3973","discovered":"2026-12-17T21:04:51Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"10ed37fb721deec4","discovered":"2026-12-17T21:04:50Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"863e4ac66ea846f2","discovered":"2026-12-17T21:04:49Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"96d33a58ecaf39b9","discovered":"2026-12-17T21:04:21Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
