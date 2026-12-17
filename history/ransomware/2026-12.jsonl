@@ -1343,3 +1343,6 @@
 {"id":"cc4b224a3546f498","discovered":"2026-12-17T12:14:16Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
 {"id":"218d77ee184b562a","discovered":"2026-12-17T12:14:14Z","group":"bavacai","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-17"}
 {"id":"780c453e370a2ebd","discovered":"2026-12-17T12:14:13Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"a302546f8300415e","discovered":"2026-12-17T13:15:41Z","group":"qilin","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-17"}
+{"id":"f621f1f226fbeb1f","discovered":"2026-12-17T13:15:11Z","group":"ailock","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"102753f39efa6fe9","discovered":"2026-12-17T13:15:10Z","group":"ailock","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}

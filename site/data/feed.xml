@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:07:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Fake Tensors on Hugging Face Hide a GPU Miner Built for Kaggle Notebooks</title>
+      <link>https://www.knostic.ai/blog/fake-tensors-hugging-face-gpu-miner-kaggle</link>
+      <guid isPermaLink="true">https://www.knostic.ai/blog/fake-tensors-hugging-face-gpu-miner-kaggle</guid>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;A Hugging Face repository stores XOR-wrapped builds of a CUDA program as NumPy files, and its code names Hugging Face Spaces as control servers. The code is built to run a GPU miner in Kaggle notebooks and to hide that from the platform. Executive summary The Hugging Face model repository echohfhen4j9/torch-bench-blobs has no model card and no model. Its files are named like PyTorch training helpers and weight statis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Some tools tell AI agents to report on your work without asking you</title>
       <link>https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/</link>
@@ -458,16 +466,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Posted by Ron E on Dec 15 *Description* The information system contains a heap-based buffer overread vulnerability within the unixODBC Cursor Library due to improper handling of SQL NULL values during row retrieval. The *fetch_row()* function performs string-copy operations without adequately validating the contents and termination of the source buffer. When processing NULL database values, the function may read beyo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Full Disclosure&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS before 1.10.3 (CVE-2026-150479)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150479</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150479</guid>
-      <pubDate>Tue, 15 Dec 2026 20:21:09 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-522, CWE-918. Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS before 1.10.3. This might allow an authenticated remote user with super administrator permissions to obtain the LiteLLM proxy administrative key via a crafted proxy address. The actor might also be able to make the application send requests to internal network locations. Before 1.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
