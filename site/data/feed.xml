@@ -5,9 +5,26 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:00:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:34:34 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>US Justice Department confirms cyberattack amid AI hacking wave</title>
+      <link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</guid>
+      <pubDate>Thu, 17 Dec 2026 01:34:34 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability was detected in langgenius dify up to 1.21.0 (CVE-2026-154420)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154420</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154420</guid>
+      <pubDate>Thu, 17 Dec 2026 01:19:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-285, CWE-863. A vulnerability was detected in langgenius dify up to 1.21.0. The affected element is the function check_workspace_member_invite_permission in the library api/libs/workspace_permission.py of the component Workspace Member Invitation Authorization. Performing a manipulation results in incorrect authorization. The attack can be initiated remotely. The pull request to fix…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Future of OAuth Threats</title>
       <link>https://unit42.paloaltonetworks.com/future-of-oauth-threats/</link>
@@ -282,6 +299,26 @@
       <description>&lt;p&gt;Meet &amp;#39;dynamic weird machine programming&amp;#39;&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: GitHub Security Lab&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents</title>
+      <link>https://arxiv.org/abs/2612.25601v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25601v1</guid>
+      <pubDate>Tue, 15 Dec 2026 23:10:28 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Saloni Garg, Amit Sagtani] Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count. The scenario set, scoring rule, and run conditions are rarely pinned, so results cannot be compared or re-run. We present AgentOrdeal, a benchmark specified before it is implemented. Specification 1.0 defines a fixed battery of 91 security scenarios in six categories, a determi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SafeServe: Securing LLM Agents via Introspective Serving</title>
+      <link>https://arxiv.org/abs/2612.25579v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25579v1</guid>
+      <pubDate>Tue, 15 Dec 2026 22:33:56 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Yibo Zhao, Yunze Zhao, Nengneng Yu et al.] LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indirect prompt injection reliably and efficiently. Inside the model, however, activations already carry signs of suspicious instructions and early resistance before long contexts and multi-turn reasoning override that resistance and reframe an i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>IBM Resets PQC Timeline, Moves Trust Roots Up</title>
       <link>https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots</link>
       <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots</guid>
@@ -336,6 +373,26 @@
       <description>&lt;p&gt;Severidade média (CVSS 5.9). An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log fields (such as the User-Agent header) to be processed by a connected Large Language Model (LLM) without demarcated content boundaries. When an administrator executes queries retrieving these log fields, the connected LLM or MCP client may process embedded text…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation</title>
+      <link>https://arxiv.org/abs/2612.25475v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25475v1</guid>
+      <pubDate>Tue, 15 Dec 2026 20:56:45 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Jonas Vinson, Jack Ji, Erfan Pirmorad] Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We propose an LLM-driven red-teaming framework for cyber fraud defense that takes a proactive approach: Red and Blue LLM agents alternate in a synthetic account-takeover environment, updating persistent strategy…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security</title>
+      <link>https://arxiv.org/abs/2612.25451v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25451v1</guid>
+      <pubDate>Tue, 15 Dec 2026 20:33:29 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Nathan Libman, Mahmood Sharif] Language-model agents act on web pages, emails, and files that may contain indirect prompt injections: instructions planted to redirect agents toward an attacker&amp;#39;s goals. We propose ATTRACK, a defence measuring how strongly untrusted content influences each proposed tool call. Its influence test deletes untrusted content and scores the same call again, blocking calls whose log-probabil…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>unixODBC 2.3.15pre Heap-Based Buffer Overread in unixODBC Cursor Library</title>
       <link>https://seclists.org/fulldisclosure/2026/Dec/34</link>
       <guid isPermaLink="true">https://seclists.org/fulldisclosure/2026/Dec/34</guid>
@@ -384,6 +441,15 @@
       <description>&lt;p&gt;Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
     <item>
+      <title>The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol</title>
+      <link>https://arxiv.org/abs/2612.25397v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25397v1</guid>
+      <pubDate>Tue, 15 Dec 2026 19:37:56 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <description>&lt;p&gt;[Xuechun Luo, Ray Zhang, Haoyu Zhou et al.] Agents call tools through the Model Context Protocol, and many hosts remember a user&amp;#39;s approval under the tool&amp;#39;s name. A server can later change what the tool accepts but keep the name, so the approval covers an interface the user never saw. No one has measured how often real servers widen what a stored approval covers, or how defenses fare on such changes. We replay a publ…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</title>
       <link>https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/</link>
       <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/</guid>
@@ -400,72 +466,6 @@
       <category>Pesquisa</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Luca Zhou, Alessandro Zirilli, Donato Crisostomi et al.] Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model&amp;#39;s responses. In this paper, we show that some visual concepts can be removed directly in the vision encoder, making them m…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
-      <link>https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</guid>
-      <pubDate>Tue, 15 Dec 2026 17:26:33 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Schmitech ORBIT: missing authentication (CVE-2026-152635)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152635</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152635</guid>
-      <pubDate>Tue, 15 Dec 2026 16:19:01 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. Schmitech ORBIT before 2.23.2 contains a missing authentication vulnerability in the /ws/voice/{adapter_name} WebSocket endpoint that allows unauthenticated attackers to open voice sessions without an API key. Attackers can omit the api_key query parameter to consume paid OpenAI Realtime or Gemini Live quota, invoke retrieval tools, and write into other tenants&amp;#39; conversations vi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Schmitech ORBIT: improper privilege management (CVE-2026-152636)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152636</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152636</guid>
-      <pubDate>Tue, 15 Dec 2026 16:19:01 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-269. Schmitech ORBIT through 2.23.2 contains a privilege escalation vulnerability that allows authenticated non-admin operator users to execute commands on the server host. Operators can register a stdio MCP server via POST /admin/mcp/servers with chosen command, args and env, or load arbitrary adapter classes, to run code and access users, sessions and audit logs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pangolin: server-side request forgery (CVE-2026-152628)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152628</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152628</guid>
-      <pubDate>Tue, 15 Dec 2026 16:18:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-918. Pangolin before 1.27.2 contains a server-side request forgery vulnerability that allows organization administrators to expose internal listeners through Traefik by creating local sites. Attackers can create an organization, target internal ports to reach the unauthenticated traefik-config route, and steal other organizations&amp;#39; routing data and AI gateway trust tokens.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AudioMuse-AI 3.7.0: server-side request forgery (CVE-2026-152623)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152623</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152623</guid>
-      <pubDate>Tue, 15 Dec 2026 16:18:58 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. AudioMuse-AI 3.7.0 before 3.8.1 contains a server-side request forgery vulnerability that allows authenticated users to send server-side POST requests via the ollama_server_url parameter. Attackers can append /api/generate to a query string in chatPlaylist requests to bypass validate_ai_config() and reach loopback or private network services.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>D-Link AQUILA PRO AI: command injection (CVE-2026-152164)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152164</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152164</guid>
-      <pubDate>Tue, 15 Dec 2026 16:18:57 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-77, CWE-78. A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument filename results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How GitHub Copilot Fusion can save energy on coding agent tasks</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;In a new analysis with Microsoft&amp;#39;s AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Security Lab&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

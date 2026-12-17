@@ -1228,3 +1228,6 @@
 {"id":"05eeea6ec6f8a289","discovered":"2026-12-16T22:14:41Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-16"}
 {"id":"269f02a38c9c0639","discovered":"2026-12-16T22:14:40Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-16"}
 {"id":"f524d685f8481726","discovered":"2026-12-17T01:15:31Z","group":"termite","victim":null,"sector":"Agro","country":null,"first_seen":"2026-12-17"}
+{"id":"10e5e169b073e512","discovered":"2026-12-17T02:14:50Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"2830f931f47798d5","discovered":"2026-12-17T02:14:49Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"dcbe69ba9df1ffe0","discovered":"2026-12-17T02:14:25Z","group":"genesis","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-17"}
