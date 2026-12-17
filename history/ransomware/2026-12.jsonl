@@ -1260,3 +1260,4 @@
 {"id":"a1d5cdea3797379f","discovered":"2026-12-17T09:14:49Z","group":"n0n","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-17"}
 {"id":"b7dac422fe8b6084","discovered":"2026-12-17T09:14:48Z","group":"n0n","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-17"}
 {"id":"50683b4d994c3583","discovered":"2026-12-17T09:14:47Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":"Canadá","first_seen":"2026-12-17"}
+{"id":"70ff53294c953046","discovered":"2026-12-17T10:14:59Z","group":"pear","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-17"}
