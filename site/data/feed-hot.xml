@@ -86,6 +86,16 @@
       <description>&lt;p&gt;Threat actors compromised &amp;#34;zotero-mcp-server,&amp;#34; a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. &amp;#34;Zotero-mcp-server&amp;#34; is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers</title>
+      <link>https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:18:45 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infrastructure pointing to compromised US government servers. From cryptominers to ransomware Acronis has counted at least eig…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States</title>
       <link>https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</link>
       <guid isPermaLink="true">https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</guid>
@@ -119,7 +129,7 @@
       <pubDate>Sat, 12 Dec 2026 10:10:06 +0000</pubDate>
       <category>Comunidade</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)</title>
@@ -460,19 +470,6 @@
       <pubDate>Thu, 03 Dec 2026 15:52:00 +0000</pubDate>
       <category>Fontes primárias</category>
       <description>&lt;p&gt;Inside one Hugging Face model repository, files named qwen-7b and kimi-k3 turned out to be Linux cryptominers. Executive summary vikoatoka/lumiaser is a public Hugging Face model repository with no model card and no configuration. We reviewed it at commit e7ed2c6e682d6cb64afa930d66eec538284c6c33 . We analyzed seven artifacts: six extensionless Linux executables and one mining dataset, neb-datasets.bin . Four of the e…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies</title>
-      <link>https://arxiv.org/abs/2612.04847v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.04847v1</guid>
-      <pubDate>Thu, 03 Dec 2026 02:31:05 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;[Mukesh Mani Tripathi, Damodar Dhital, Himal Aryal] Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We introduce a threat model spanning user input, ret…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM05 Data/Model Poisoning · LLM09 Vector/Embedding&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
