@@ -1348,3 +1348,6 @@
 {"id":"102753f39efa6fe9","discovered":"2026-12-17T13:15:10Z","group":"ailock","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
 {"id":"afdb47a500709878","discovered":"2026-12-17T14:14:35Z","group":"syntax","victim":null,"sector":"Varejo/Consumo","country":"Suíça","first_seen":"2026-12-17"}
 {"id":"fb6f8345ce7cf78a","discovered":"2026-12-17T15:15:17Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-17"}
+{"id":"b64bebf90ea49283","discovered":"2026-12-17T16:15:49Z","group":"n0n","victim":null,"sector":"Financeiro","country":"Itália","first_seen":"2026-12-17"}
+{"id":"c78979d6ef86dc2d","discovered":"2026-12-17T16:15:47Z","group":"morpheus","victim":null,"sector":"Mídia","country":"EUA","first_seen":"2026-12-17"}
+{"id":"e55ee00ad8e43ef2","discovered":"2026-12-17T16:15:23Z","group":"booba team","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-17"}
