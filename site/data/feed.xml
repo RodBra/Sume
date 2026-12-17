@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:18:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:30:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards</title>
+      <link>https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners</guid>
+      <pubDate>Thu, 17 Dec 2026 17:30:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Discover how the winning open-source AI agents, skills, and MCP servers of the inaugural Agentic Cyber Awards can help your team codify security expertise, empower AI to reason across your security data, and orchestrate multi-step agentic workflows end-to-end. Key takeaways The Agentic Cyber Awards celebrate the security pros building open-source AI tools. The inaugural awards recognize four open-source AI builds, on…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>SonicJs-Org SonicJS: cross-site scripting (CVE-2026-154873)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154873</link>
@@ -174,6 +183,15 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown only on a screen did not. The agents were trained with federated learning, a me…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability</title>
+      <link>http://www.zerodayinitiative.com/advisories/ZDI-26-1275/</link>
+      <guid isPermaLink="true">http://www.zerodayinitiative.com/advisories/ZDI-26-1275/</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Zero Day Initiative (avisos)&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Google’s new test for AI agents: Don’t take their word for it</title>
@@ -450,23 +468,6 @@
       <category>LLM03 Excessive Agency</category>
       <category>LLM08 Hidden Context Exposure</category>
       <description>&lt;p&gt;Greg Frank, Chief Scientist of Mace AI, explains what security leaders should do before an AI agent goes live. He starts with three steps: list everything the agent can reach, put limits outside the system prompt, and log every tool call where the agent can’t touch it. Frank describes a test where an agent refused a request in its reply but had already run the command. He also covers how blocks should respond to agen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>0security: Open-source AI security agents</title>
-      <link>https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/</guid>
-      <pubDate>Wed, 16 Dec 2026 07:00:57 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them. Before you read a scan report, learn two of its labels. “Confirmed” sounds final, but it only means the agent, which is a large language model, looked at the bug and decided it was real. “Verified” means 0security tested it. The tool ran a check, in a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>One in ten chats with Google’s AI is about work, and your security team may not know</title>
-      <link>https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:10 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Google sorted 60 million interactions with its AI tools by the kind of task people brought to them, and some of those tasks came straight from the office. People worked on contract paperwork, financial data and software, using products that sit outside Google’s enterprise accounts. Companies that approved one AI tool and assume their staff stick to it are the ones exposed. When an employee pastes a contract into a pe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
