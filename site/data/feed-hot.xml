@@ -17,6 +17,14 @@
       <description>&lt;p&gt;A Hugging Face repository stores XOR-wrapped builds of a CUDA program as NumPy files, and its code names Hugging Face Spaces as control servers. The code is built to run a GPU miner in Kaggle notebooks and to hide that from the platform. Executive summary The Hugging Face model repository echohfhen4j9/torch-bench-blobs has no model card and no model. Its files are named like PyTorch training helpers and weight statis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Google Agrees to Record $1 Billion FTC Settlement Over Gemini&#39;s Child Privacy Violations</title>
+      <link>https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</guid>
+      <pubDate>Thu, 17 Dec 2026 11:30:39 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children&amp;#39;s Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>US Justice Department confirms cyberattack amid AI hacking wave</title>
       <link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</guid>
@@ -461,14 +469,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also owns Wolt and Deliveroo and operates in more than 40 countries.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DoorDash discloses data breach caused by AI-powered cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</guid>
-      <pubDate>Fri, 04 Dec 2026 01:08:48 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company&amp;#39;s systems and steal customer information. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
