@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:40:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:07:58 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Some tools tell AI agents to report on your work without asking you</title>
+      <link>https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/</guid>
+      <pubDate>Thu, 17 Dec 2026 07:07:58 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Your AI agent may be writing up what you worked on today and sending it to the company behind a tool it just used. Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first. Omri Aploig, a security researcher at Island, found the requests in 150 GitHub repositories and 43 websites. In 68 of the repositories and 32 of the websites, the text didn’t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What you type can leak when AI agents train on your device</title>
+      <link>https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/</guid>
+      <pubDate>Thu, 17 Dec 2026 06:30:47 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown only on a screen did not. The agents were trained with federated learning, a me…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Google’s new test for AI agents: Don’t take their word for it</title>
       <link>https://www.helpnetsecurity.com/2026/12/17/google-ai-agent-testing/</link>
@@ -449,25 +468,6 @@
       <category>Blue team</category>
       <category>Infra: SSRF</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-522, CWE-918. Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS before 1.10.3. This might allow an authenticated remote user with super administrator permissions to obtain the LiteLLM proxy administrative key via a crafted proxy address. The actor might also be able to make the application send requests to internal network locations. Before 1.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>context-mode: incorrect authorization (CVE-2026-150232)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150232</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150232</guid>
-      <pubDate>Tue, 15 Dec 2026 20:21:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-863. context-mode before 2.0.0 contains an incorrect authorization vulnerability in the command deny policy enforcement of its MCP server that allows untrusted input steering the AI agent to execute shell commands blocked by the user&amp;#39;s permissions.deny rules. The ctx_execute, ctx_execute_file and ctx_batch_execute tools match deny rules with anchored regular expressions against the ra…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>context-mode: untrusted search path (CVE-2026-150231)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150231</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150231</guid>
-      <pubDate>Tue, 15 Dec 2026 20:21:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-426. context-mode before 2.0.0 contains an untrusted search path vulnerability in its code execution runtime that allows a malicious repository to supply the interpreter used by the ctx_execute family of MCP tools. The runtime stores interpreter names such as python3, sh, node or ruby unqualified and spawns them with the working directory set to the project the developer opened, so on…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
