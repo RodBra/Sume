@@ -145,7 +145,7 @@
       <guid isPermaLink="true">https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz</guid>
       <pubDate>Wed, 16 Dec 2026 16:00:03 +0000</pubDate>
       <category>Fontes primárias</category>
-      <description>&lt;p&gt;How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+      <description>&lt;p&gt;How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>An Argument Injection and Server-Side Request Forgery (SSRF) vulnerability in the command execution tools in Google… (CVE-2026-115499)</title>
