@@ -1236,3 +1236,4 @@
 {"id":"0d9eac369961f371","discovered":"2026-12-17T06:14:04Z","group":"endzone","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-17"}
 {"id":"3b219ecbbdb0325c","discovered":"2026-12-17T06:14:03Z","group":"endzone","victim":null,"sector":"Indústria","country":"Austrália","first_seen":"2026-12-17"}
 {"id":"19d20bac9df381fa","discovered":"2026-12-17T07:14:59Z","group":"sanguis","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"31f5b2d3e796bd70","discovered":"2026-12-17T08:14:34Z","group":"leakeddata","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-17"}
