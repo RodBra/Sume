@@ -1346,3 +1346,4 @@
 {"id":"a302546f8300415e","discovered":"2026-12-17T13:15:41Z","group":"qilin","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-17"}
 {"id":"f621f1f226fbeb1f","discovered":"2026-12-17T13:15:11Z","group":"ailock","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
 {"id":"102753f39efa6fe9","discovered":"2026-12-17T13:15:10Z","group":"ailock","victim":null,"sector":null,"country":null,"first_seen":"2026-12-17"}
+{"id":"afdb47a500709878","discovered":"2026-12-17T14:14:35Z","group":"syntax","victim":null,"sector":"Varejo/Consumo","country":"Suíça","first_seen":"2026-12-17"}

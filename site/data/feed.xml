@@ -5,9 +5,35 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:00:05 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Rein Security partners with E2B to bring runtime protection to sandboxed AI agents</title>
+      <link>https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:05 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent security. Approval at deployment, however, settles only part of the risk. The harder question is what tha…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Your data, your models, your terms: Tenable’s commitment to AI sovereignty</title>
+      <link>https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Mistral AI is now an additional model for use in Tenable Hexa AI. You can choose the AI behind your exposure analysis and stay within your approved providers. The agents and workflows stay the same when you switch. Here is why Tenable treats model independence as part of AI sovereignty. Key takeaways Tenable is committed to enabling AI sovereignty. Customers decide which models analyze their exposure data, where that…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Grok Build deny rules don&#39;t hold in CI/CD: an old shell trick runs the blocked commands</title>
+      <link>https://adversa.ai/blog/grok-build-cursor-cli-deny-rules-bypass/</link>
+      <guid isPermaLink="true">https://adversa.ai/blog/grok-build-cursor-cli-deny-rules-bypass/</guid>
+      <pubDate>Thu, 17 Dec 2026 13:50:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;xAI recommends deny rules as the hard limit for unattended Grok Build and Cursor CLI runs in CI/CD. An attacker can run denied commands anyway.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fake Tensors on Hugging Face Hide a GPU Miner Built for Kaggle Notebooks</title>
       <link>https://www.knostic.ai/blog/fake-tensors-hugging-face-gpu-miner-kaggle</link>
@@ -15,6 +41,23 @@
       <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
       <category>Fontes primárias</category>
       <description>&lt;p&gt;A Hugging Face repository stores XOR-wrapped builds of a CUDA program as NumPy files, and its code names Hugging Face Spaces as control servers. The code is built to run a GPU miner in Kaggle notebooks and to hide that from the platform. Executive summary The Hugging Face model repository echohfhen4j9/torch-bench-blobs has no model card and no model. Its files are named like PyTorch training helpers and weight statis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title>
+      <link>https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:40:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google Agrees to Record $1 Billion FTC Settlement Over Gemini&#39;s Child Privacy Violations</title>
+      <link>https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</guid>
+      <pubDate>Thu, 17 Dec 2026 11:30:39 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children&amp;#39;s Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
       <title>Some tools tell AI agents to report on your work without asking you</title>
@@ -419,53 +462,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-288. mcp-atlassian from 0.23.1 before 0.24.1 contains an authentication bypass in UserTokenMiddleware, which only gates exact GET /sse and POST /messages requests while the message endpoint accepts any HTTP method and sub-path. Unauthenticated attackers holding a session ID can send MCP messages, such as tools/list, via PUT, PATCH, DELETE, GET, or OPTIONS /messages/ or sub-paths like…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>mcp-atlassian: incorrect authorization (CVE-2026-152948)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152948</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152948</guid>
-      <pubDate>Tue, 15 Dec 2026 22:20:09 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-863. mcp-atlassian before 0.24.5 does not consistently enforce the JIRA_PROJECTS_FILTER, CONFLUENCE_SPACES_FILTER and JIRA_INTERNAL_ONLY_PROJECTS allowlists, because empty project, issue, space or content arguments skip the check and several outputs and lookups are left unfiltered. An MCP client can supply empty scoped arguments, or use issue changelogs, rendered Confluence comments,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta… (CVE-2026-135413)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135413</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135413</guid>
-      <pubDate>Tue, 15 Dec 2026 22:19:40 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.9). An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log fields (such as the User-Agent header) to be processed by a connected Large Language Model (LLM) without demarcated content boundaries. When an administrator executes queries retrieving these log fields, the connected LLM or MCP client may process embedded text…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation</title>
-      <link>https://arxiv.org/abs/2612.25475v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.25475v1</guid>
-      <pubDate>Tue, 15 Dec 2026 20:56:45 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Jonas Vinson, Jack Ji, Erfan Pirmorad] Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We propose an LLM-driven red-teaming framework for cyber fraud defense that takes a proactive approach: Red and Blue LLM agents alternate in a synthetic account-takeover environment, updating persistent strategy…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security</title>
-      <link>https://arxiv.org/abs/2612.25451v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.25451v1</guid>
-      <pubDate>Tue, 15 Dec 2026 20:33:29 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Nathan Libman, Mahmood Sharif] Language-model agents act on web pages, emails, and files that may contain indirect prompt injections: instructions planted to redirect agents toward an attacker&amp;#39;s goals. We propose ATTRACK, a defence measuring how strongly untrusted content influences each proposed tool call. Its influence test deletes untrusted content and scores the same call again, blocking calls whose log-probabil…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>unixODBC 2.3.15pre Heap-Based Buffer Overread in unixODBC Cursor Library</title>
-      <link>https://seclists.org/fulldisclosure/2026/Dec/34</link>
-      <guid isPermaLink="true">https://seclists.org/fulldisclosure/2026/Dec/34</guid>
-      <pubDate>Tue, 15 Dec 2026 20:28:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Ron E on Dec 15 *Description* The information system contains a heap-based buffer overread vulnerability within the unixODBC Cursor Library due to improper handling of SQL NULL values during row retrieval. The *fetch_row()* function performs string-copy operations without adequately validating the contents and termination of the source buffer. When processing NULL database values, the function may read beyo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Full Disclosure&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

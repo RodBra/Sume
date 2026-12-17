@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:34:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Fake Tensors on Hugging Face Hide a GPU Miner Built for Kaggle Notebooks</title>
+      <link>https://www.knostic.ai/blog/fake-tensors-hugging-face-gpu-miner-kaggle</link>
+      <guid isPermaLink="true">https://www.knostic.ai/blog/fake-tensors-hugging-face-gpu-miner-kaggle</guid>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;A Hugging Face repository stores XOR-wrapped builds of a CUDA program as NumPy files, and its code names Hugging Face Spaces as control servers. The code is built to run a GPU miner in Kaggle notebooks and to hide that from the platform. Executive summary The Hugging Face model repository echohfhen4j9/torch-bench-blobs has no model card and no model. Its files are named like PyTorch training helpers and weight statis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>US Justice Department confirms cyberattack amid AI hacking wave</title>
       <link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
@@ -461,15 +469,6 @@
       <pubDate>Fri, 04 Dec 2026 01:08:48 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company&amp;#39;s systems and steal customer information. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
-      <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</guid>
-      <pubDate>Thu, 03 Dec 2026 17:04:49 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
