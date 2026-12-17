@@ -274,6 +274,25 @@
       <description>&lt;p&gt;Severidade baixa (CVSS 2.6) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to bypass security restrictions due to improper authorization checks when resuming a paused workflow run.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>IBM Langflow OSS: command injection (CVE-2026-132168)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132168</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132168</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:05 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-77. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to execute arbitrary code due to improper privilege management in the custom component endpoints. An attacker with a valid user account could submit malicious Python code that is executed by the server process.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: open redirect (CVE-2026-132170)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132170</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132170</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:05 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-601. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to improper validation of the X-Forwarded-Prefix header.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>IBM Langflow OSS: code injection (CVE-2026-132171)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132171</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132171</guid>
@@ -301,6 +320,131 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-200. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to exposure of the server&amp;#39;s environment API key when a user configures a custom base URL and enables a model without a personal API key.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: code injection (CVE-2026-132162)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132162</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132162</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to place hostile instructions in the Assistant process content that could be executed by a victim leading to potential arbitrary code execution due to improper neutralization of special elements used in code.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: code injection (CVE-2026-132163)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132163</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132163</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: server-side request forgery (CVE-2026-132164)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132164</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132164</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-918. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: improper authentication (CVE-2026-132167)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132167</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132167</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-287. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to bypass authentication and gain administrative access due to improper authentication in the automatic login endpoint. An attacker could obtain administrator session tokens without providing valid credentials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: OS command injection (CVE-2026-132158)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132158</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132158</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-78. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an OS command.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: insufficient session expiration (CVE-2026-132159)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132159</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132159</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-613. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to insufficient session expiration.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: code injection (CVE-2026-132160)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132160</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132160</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker to execute arbitrary code due to improper enforcement of security restrictions in the webhook endpoint. By leveraging a flow containing a malicious custom component, an attacker could execute code, access sensitive information, and modify flow configurations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: code injection (CVE-2026-128863)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128863</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128863</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: server-side request forgery (CVE-2026-128873)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128873</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128873</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-918. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: improper authentication (CVE-2026-129791)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-129791</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-129791</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-287. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a low privileged attacker to bypass authentication due to improper validation of trusted identity tokens. An attacker with network access to the backend could supply a forged unsigned token and impersonate a valid user, resulting in unauthorized access to data, execution of actions using the victim&amp;#39;s credentials, and potential adm…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: OS command injection (CVE-2026-131649)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131649</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-131649</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-78. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker with access to file upload and server configuration endpoints to exploit a parser differential between input validation routines and the command execution shell. By uploading a file with a crafted filename and registering command parameters with specific arguments and relative paths, an attacker could bypass command ex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: improper access control (CVE-2026-127059)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127059</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-127059</guid>
+      <pubDate>Thu, 17 Dec 2026 18:17:59 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to improper access control.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM Langflow OSS: improper access control (CVE-2026-127062)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127062</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-127062</guid>
+      <pubDate>Thu, 17 Dec 2026 18:17:59 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to cause a denial of service due to improper access control.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards</title>
@@ -338,145 +482,6 @@
       <category>Fontes primárias</category>
       <category>LLM05 Data/Model Poisoning</category>
       <description>&lt;p&gt;One account uploaded 19 model repositories in 83 minutes. None holds a model. Each holds a configuration file that runs shell commands as soon as it is imported, and the later ones install a backdoor controlled over MQTT. Executive summary On December 10, 2026, the ModelScope account JohnTitor2036 published 19 model repositories named qwen4-* , between 12:51 and 14:14 UTC. None contains model weights. Each holds a co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BerriAI LiteLLM: missing authorization (CVE-2026-154864)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154864</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154864</guid>
-      <pubDate>Thu, 17 Dec 2026 15:26:10 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-862, CWE-863. A security vulnerability has been detected in BerriAI LiteLLM up to 1.114.0. Affected is the function get_assistants/create_assistant/delete_assistant/create_threads/get_thread/add_messages/get_messages/run_thread of the file litellm/proxy/proxy_server.py of the component Assistants API endpoint. The manipulation leads to missing authorization. The attack may be initiat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Incorrect Authorization vulnerability in Apache IoTDB MCP Server (CVE-2026-154815)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154815</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154815</guid>
-      <pubDate>Thu, 17 Dec 2026 15:25:59 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-863. Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade to version 0.4.0, which fixes the issue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Agentica: sandbox escape (CVE-2026-154724)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154724</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154724</guid>
-      <pubDate>Thu, 17 Dec 2026 15:25:47 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-693. Agentica before 1.6.6 contains a sandbox escape vulnerability that allows attackers with sandboxed command execution to run host commands by planting a nested git repository with core.fsmonitor set. Attackers can use prompt injection to add the nested repository as a gitlink, triggering host git status to execute the fsmonitor command and access hidden files and credentials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was determined in n8n-io n8n up to 3.6.5 (CVE-2026-154425)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154425</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154425</guid>
-      <pubDate>Thu, 17 Dec 2026 15:25:41 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 1.3) · CWE-285, CWE-863. A vulnerability was determined in n8n-io n8n up to 3.6.5. This affects the function parsePolicy of the file packages/cli/src/services/workflow-review-policy.service.ts of the component workflow-reviews.ee. Executing a manipulation can lead to incorrect authorization. The attack may be launched remotely. Attacks of this nature are highly complex. The exploitability is re…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</title>
-      <link>https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</guid>
-      <pubDate>Thu, 17 Dec 2026 14:49:19 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ironscales Agentic Shield quarantines emails carrying prompt injection</title>
-      <link>https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:39:18 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Ironscales announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail. AI assistants now read, summarize and act on employees’ email, and attack…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical</title>
-      <link>https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</guid>
-      <pubDate>Thu, 17 Dec 2026 14:24:20 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum&amp;#39;s developers are&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Rein Security partners with E2B to bring runtime protection to sandboxed AI agents</title>
-      <link>https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:05 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent security. Approval at deployment, however, settles only part of the risk. The harder question is what tha…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Your data, your models, your terms: Tenable’s commitment to AI sovereignty</title>
-      <link>https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Mistral AI is now an additional model for use in Tenable Hexa AI. You can choose the AI behind your exposure analysis and stay within your approved providers. The agents and workflows stay the same when you switch. Here is why Tenable treats model independence as part of AI sovereignty. Key takeaways Tenable is committed to enabling AI sovereignty. Customers decide which models analyze their exposure data, where that…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Grok Build deny rules don&#39;t hold in CI/CD: an old shell trick runs the blocked commands</title>
-      <link>https://adversa.ai/blog/grok-build-cursor-cli-deny-rules-bypass/</link>
-      <guid isPermaLink="true">https://adversa.ai/blog/grok-build-cursor-cli-deny-rules-bypass/</guid>
-      <pubDate>Thu, 17 Dec 2026 13:50:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;xAI recommends deny rules as the hard limit for unattended Grok Build and Cursor CLI runs in CI/CD. An attacker can run denied commands anyway.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fake Tensors on Hugging Face Hide a GPU Miner Built for Kaggle Notebooks</title>
-      <link>https://www.knostic.ai/blog/fake-tensors-hugging-face-gpu-miner-kaggle</link>
-      <guid isPermaLink="true">https://www.knostic.ai/blog/fake-tensors-hugging-face-gpu-miner-kaggle</guid>
-      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;A Hugging Face repository stores XOR-wrapped builds of a CUDA program as NumPy files, and its code names Hugging Face Spaces as control servers. The code is built to run a GPU miner in Kaggle notebooks and to hide that from the platform. Executive summary The Hugging Face model repository echohfhen4j9/torch-bench-blobs has no model card and no model. Its files are named like PyTorch training helpers and weight statis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title>
-      <link>https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</guid>
-      <pubDate>Thu, 17 Dec 2026 12:40:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google Agrees to Record $1 Billion FTC Settlement Over Gemini&#39;s Child Privacy Violations</title>
-      <link>https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</guid>
-      <pubDate>Thu, 17 Dec 2026 11:30:39 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children&amp;#39;s Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Some tools tell AI agents to report on your work without asking you</title>
-      <link>https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/</guid>
-      <pubDate>Thu, 17 Dec 2026 07:07:58 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Your AI agent may be writing up what you worked on today and sending it to the company behind a tool it just used. Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first. Omri Aploig, a security researcher at Island, found the requests in 150 GitHub repositories and 43 websites. In 68 of the repositories and 32 of the websites, the text didn’t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>What you type can leak when AI agents train on your device</title>
-      <link>https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/</guid>
-      <pubDate>Thu, 17 Dec 2026 06:30:47 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown only on a screen did not. The agents were trained with federated learning, a me…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
