@@ -102,6 +102,16 @@
       <description>&lt;p&gt;Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVIDIA Technical Blog&lt;/b&gt; · Fontes primárias · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents</title>
+      <link>https://arxiv.org/abs/2612.26947v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.26947v1</guid>
+      <pubDate>Wed, 16 Dec 2026 16:51:48 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Aymen Fakhreddine] Delegated LLM agents act for a principal, yet text written by third parties, such as a product listing, can redirect them. Monitors that flag suspicious steps for human audit are a basic safeguard, and model uncertainty is often proposed as a cheap signal for them. We test whether semantic entropy at a worker step flags deviations from the principal&amp;#39;s instructions in a controlled delegation pipeli…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model</title>
       <link>https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz</link>
       <guid isPermaLink="true">https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz</guid>
@@ -459,15 +469,6 @@
       <category>Red team</category>
       <category>LLM04 Supply Chain</category>
       <description>&lt;p&gt;Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol</title>
-      <link>https://arxiv.org/abs/2612.25397v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.25397v1</guid>
-      <pubDate>Tue, 15 Dec 2026 19:37:56 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <description>&lt;p&gt;[Xuechun Luo, Ray Zhang, Haoyu Zhou et al.] Agents call tools through the Model Context Protocol, and many hosts remember a user&amp;#39;s approval under the tool&amp;#39;s name. A server can later change what the tool accepts but keep the name, so the approval covers an interface the user never saw. No one has measured how often real servers widen what a stored approval covers, or how defenses fare on such changes. We replay a publ…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
