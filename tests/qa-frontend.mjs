@@ -126,6 +126,8 @@ try {
   b = await openBrowser();
   await b.go('#newsletter', 'newsletter');
   await check(b, 'newsletter renderizou blocos', `document.querySelectorAll('#view-newsletter .block').length > 5 || document.querySelectorAll('#view-newsletter .block').length`);
+  await check(b, 'tempo de leitura no masthead (~N min)', `/~\\s*\\d+\\s*min/.test(document.querySelector('#view-newsletter .ed-read')?.textContent || '')`);
+  await check(b, 'tempo de leitura recalcula ao filtrar (menor no caderno)', `(() => { const read = () => { const m = (document.querySelector('#view-newsletter .ed-read')?.textContent || '').match(/\\d+/); return m ? +m[0] : null; }; const full = read(); const btn = document.querySelector('#view-newsletter .section-link'); if (!btn) return 'sem caderno'; btn.click(); const filtered = read(); const on = [...document.querySelectorAll('#view-newsletter .section-link')].find(x => x.getAttribute('aria-pressed') === 'true'); on && on.click(); return (full > 0 && filtered > 0 && filtered <= full) || { full, filtered }; })()`);
   await check(b, 'só a view newsletter visível', `!document.getElementById('view-newsletter').hidden && document.getElementById('view-ameacas').hidden && document.getElementById('view-fontes').hidden`);
   await check(b, 'aba ativa = Newsletter', `document.querySelector('.tabs a[aria-current="page"]')?.dataset.view === 'newsletter'`);
   // SEO/OG: meta tags no <head> (crawler lê o HTML estático; rota em hash não é vista por crawler)

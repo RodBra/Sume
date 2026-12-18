@@ -683,6 +683,13 @@
   // marcou alguma matéria. Totais vêm do histórico local (readSet/readLog); os recortes por caderno/
   // time/risco e os destaques usam só as lidas que ainda estão no feed atual (NEWS.items) — algumas
   // lidas antigas podem já ter saído do arquivo. Nada é enviado: tudo é derivado do que está no aparelho.
+  // Tempo de leitura do conteúdo mostrado no Sumé (título + resumo, ~200 palavras/min).
+  // Não é o tempo do artigo externo completo — o site só tem o resumo; é o tempo de consumir o digest.
+  var READ_WPM = 200;
+  function wordCount(s) { return (String(s || '').trim().match(/\S+/g) || []).length; }
+  function itemReadSec(it) { return (wordCount(it.title) + wordCount(it.summary)) / READ_WPM * 60; }
+  function readMinutes(items) { var s = 0; for (var i = 0; i < items.length; i++) s += itemReadSec(items[i]); return Math.max(1, Math.round(s / 60)); }
+
   function renderReadingPanel(allItems, groups) {
     if (!readSet.size) return null;
     var total = readSet.size;
@@ -745,10 +752,14 @@
       h('span', { text: t('rp_title') }),
       h('span', { class: 'rp-count', text: ' · ' + total + ' ' + (total === 1 ? t('rp_item_one') : t('rp_item_many')) }));
 
-    var tiles = h('div', { class: 'rp-stats' },
+    var tileList = [
       h('div', { class: 'rp-tile' }, h('div', { class: 'rp-num', text: String(total) }), h('div', { class: 'rp-lbl', text: t('rp_total') })),
       h('div', { class: 'rp-tile' }, h('div', { class: 'rp-num', text: String(week) }), h('div', { class: 'rp-lbl', text: t('rp_week') })),
-      h('div', { class: 'rp-tile' }, h('div', { class: 'rp-num', text: String(today) }), h('div', { class: 'rp-lbl', text: t('rp_today') })));
+      h('div', { class: 'rp-tile' }, h('div', { class: 'rp-num', text: String(today) }), h('div', { class: 'rp-lbl', text: t('rp_today') }))
+    ];
+    // tempo lido: só das lidas ainda no feed (temos o resumo delas) — mesma base do recorte acima
+    if (readItems.length) tileList.push(h('div', { class: 'rp-tile' }, h('div', { class: 'rp-num', text: '~' + readMinutes(readItems) }), h('div', { class: 'rp-lbl', text: t('rp_time') })));
+    var tiles = h('div', { class: 'rp-stats' }, tileList);
 
     var breaks = [];
     if (Object.keys(byGroup).length) breaks.push(h('p', { class: 'rp-break' }, h('b', { text: t('rp_by_caderno') }), sortedPairs(byGroup, function (g) { return groupShort(g, groups && groups[g]); }).join(' · ')));
@@ -930,6 +941,9 @@
 
     main.appendChild(edNavBar);
 
+    // tempo de leitura da visão atual (recalculado pelo renderList a cada filtro)
+    var readTimeEl = h('span', { class: 'ed-read' });
+
     main.appendChild(h('header', { class: 'masthead' },
       h('div', { class: 'edline' },
         isRecent
@@ -937,6 +951,7 @@
           : h('span', { class: 'ed-no', text: t('no_edition') + (editions.length - editions.indexOf(newsState.edition)) }),
         h('span', { text: isRecent ? t('recent_window') : fmtEdition(newsState.edition) }),
         h('span', { text: items.length + (items.length === 1 ? ' notícia' : ' notícias') }),
+        readTimeEl,
         // frescor da coleta: na visão Recentes e na edição datada mais recente
         ((isRecent || newsState.edition === editions[0]) && NEWS && NEWS.generated) ? h('span', { class: 'ed-fresh', title: fmtDate(NEWS.generated, { dateStyle: 'long', timeStyle: 'short' }), text: t('updated_label') + ' ' + ago(NEWS.generated) }) : null),
       h('h1', { text: 'Sumé Security HUB — ' + t('security_in_ai') }),
@@ -1028,6 +1043,8 @@
         grouped.push(o);
       });
       list = grouped;
+      // tempo de leitura da visão filtrada (blocos; "também em" não conta); some em visão vazia
+      readTimeEl.textContent = list.length ? t('read_time').replace('{n}', String(readMinutes(list))) : '';
       listHost.textContent = '';
       if (!list.length) { listHost.appendChild(h('div', { class: 'card empty', text: items.length ? 'Nenhuma notícia com esse filtro.' : 'Nada novo nesta edição.' })); return; }
 
