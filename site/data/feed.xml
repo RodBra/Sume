@@ -230,6 +230,17 @@
       <description>&lt;p&gt;AI-powered attacks are moving from initial access to impact in minutes. Learn what this shift changes for defenders and the practical steps teams can take to prevent and respond to these threats with Wiz.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Negotiation-Based Attacks on Language Model Agents</title>
+      <link>https://arxiv.org/abs/2612.29325v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29325v1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:25:04 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;[Abhimanyu Hans, Octavian Suciu, Kassem Fawaz et al.] LLM agents increasingly act on users&amp;#39; behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. T…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Photofield 0.25.0: improper input validation (CVE-2026-155162)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155162</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155162</guid>
@@ -465,16 +476,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper authentication (CVE-2026-132193)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132193</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132193</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-287. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions under certain conditions due to missing authentication on webhook endpoints. An attacker could trigger flows using the privileges and stored credentials of the flow owner.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
