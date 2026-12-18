@@ -1522,3 +1522,5 @@
 {"id":"35ada7f56380fdca","discovered":"2026-12-18T21:18:17Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
 {"id":"96d6fc9a70a16573","discovered":"2026-12-18T21:18:16Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
 {"id":"e96ffffe5f5f4f58","discovered":"2026-12-18T21:18:15Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
+{"id":"44cffd3aff828381","discovered":"2026-12-18T22:18:10Z","group":"tempest","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-18"}
+{"id":"8c7012fae3bfd88d","discovered":"2026-12-18T22:17:41Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
