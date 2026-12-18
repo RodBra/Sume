@@ -98,6 +98,18 @@ try {
     record('feed RSS servido como rss+xml, com itens', (r.ok && /rss\+xml/.test(r.headers.get('content-type')) && /^<\?xml[^>]*\?>\s*<rss version="2.0"/.test(x) && n > 0 && !/<script/i.test(x)) || { status: r.status, type: r.headers.get('content-type'), n });
   }
 
+  // ============================================================ 0b. SEO/OG: arquivos servidos
+  {
+    const img = await fetch(BASE + 'assets/og-image.png');
+    record('imagem OG (og-image.png) servida como PNG', (img.ok && /image\/png/.test(img.headers.get('content-type'))) || { status: img.status, type: img.headers.get('content-type') });
+    const rob = await fetch(BASE + 'robots.txt');
+    const robtxt = rob.ok ? await rob.text() : '';
+    record('robots.txt servido e aponta o sitemap', (rob.ok && /Sitemap:\s*https:\/\/rodbra\.github\.io\/Sume\/sitemap\.xml/.test(robtxt)) || { status: rob.status });
+    const sm = await fetch(BASE + 'sitemap.xml');
+    const smtxt = sm.ok ? await sm.text() : '';
+    record('sitemap.xml servido, válido, com a home', (sm.ok && /<urlset/.test(smtxt) && /<loc>https:\/\/rodbra\.github\.io\/Sume\/<\/loc>/.test(smtxt)) || { status: sm.status });
+  }
+
   // ============================================================ 1. tema (perfil limpo, sistema claro)
   b = await openBrowser();
   await b.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'light' }] });
@@ -116,6 +128,12 @@ try {
   await check(b, 'newsletter renderizou blocos', `document.querySelectorAll('#view-newsletter .block').length > 5 || document.querySelectorAll('#view-newsletter .block').length`);
   await check(b, 'só a view newsletter visível', `!document.getElementById('view-newsletter').hidden && document.getElementById('view-ameacas').hidden && document.getElementById('view-fontes').hidden`);
   await check(b, 'aba ativa = Newsletter', `document.querySelector('.tabs a[aria-current="page"]')?.dataset.view === 'newsletter'`);
+  // SEO/OG: meta tags no <head> (crawler lê o HTML estático; rota em hash não é vista por crawler)
+  await check(b, 'canonical absoluto + theme-color', `(() => { const c = document.querySelector('link[rel=canonical]')?.href; const tc = document.querySelector('meta[name=theme-color]')?.content; return (c === 'https://rodbra.github.io/Sume/' && !!tc) || { c, tc }; })()`);
+  await check(b, 'Open Graph completo (title/desc/url/image absolutos)', `(() => { const g = p => document.querySelector('meta[property="og:' + p + '"]')?.content || ''; const img = g('image'); return (g('title') && g('description') && g('url').startsWith('https://') && /^https:\\/\\/rodbra\\.github\\.io\\/Sume\\/assets\\/og-image\\.png/.test(img) && g('type') === 'website') || { t: g('title'), u: g('url'), img }; })()`);
+  await check(b, 'Twitter Card summary_large_image com imagem', `(() => { const g = n => document.querySelector('meta[name="twitter:' + n + '"]')?.content || ''; return (g('card') === 'summary_large_image' && g('title') && /^https:\\/\\//.test(g('image'))) || { card: g('card'), img: g('image') }; })()`);
+  await check(b, 'JSON-LD válido com Organization + WebSite', `(() => { const el = document.querySelector('script[type="application/ld+json"]'); if (!el) return 'sem ld+json'; let d; try { d = JSON.parse(el.textContent); } catch (e) { return 'JSON inválido: ' + e.message; } const types = (d['@graph'] || []).map(x => x['@type']); return (types.includes('Organization') && types.includes('WebSite')) || types; })()`);
+  await check(b, 'título da aba muda por rota', `(() => { const home = document.title; location.hash = '#sobre'; return new Promise(r => setTimeout(() => { const sobre = document.title; location.hash = '#newsletter'; setTimeout(() => r((home !== sobre && /Sum[eé] Security HUB/.test(home) && /Sobre/.test(sobre)) || { home, sobre }), 50); }, 50)); })()`);
   // imagem OK se carregou OU se tem fallback remoto https configurado — site/data/img é gitignorado (CI/Pages),
   // então toda foto cai no remoto; CDN de terceiro indisponível é ambiental, não defeito do código do site.
   await check(b, 'imagens carregaram (ou têm fallback https)', `(async () => { const imgs = [...document.querySelectorAll('#view-newsletter img')]; imgs.forEach(i => i.scrollIntoView()); await Promise.all(imgs.map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; setTimeout(r, 4000); }))); const bad = imgs.filter(i => !i.naturalWidth && !(i.getAttribute('src') || '').startsWith('https://')).map(i => i.getAttribute('src')); return bad.length === 0 ? true : bad; })()`);
