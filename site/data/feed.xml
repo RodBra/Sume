@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:18:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:18:03 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Instatic: missing authorization (CVE-2026-155806)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155806</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155806</guid>
+      <pubDate>Fri, 18 Dec 2026 19:18:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-862. Instatic before 1.0.0 contains a missing authorization vulnerability in the site bundle export endpoint, where handleExportRoute() in server/handlers/cms/export.ts checks only the data.export capability and row ownership and loads every data table without applying the canReadTable() system-table check that the data-row API and the AI/MCP read tools enforce. An authenticated user…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>In JetBrains DataGrip: server-side request forgery (CVE-2026-154229)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154229</link>
@@ -466,15 +475,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code (&amp;#39;code injection&amp;#39;) related to the use of standard library functions that resolve names to live modules.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper access control (CVE-2026-136645)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136645</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136645</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:09 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to bypass security restrictions due to improper authorization.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
