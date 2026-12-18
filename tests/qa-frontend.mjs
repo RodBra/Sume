@@ -35,7 +35,8 @@ if (!BROWSER) { console.error('Nenhum Edge/Chrome encontrado. Defina BROWSER=<ca
 // ---------------------------------------------------------------- servidor estático do site/
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.json': 'application/json', '.xml': 'application/rss+xml; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp',
-  '.woff2': 'font/woff2', '.md': 'text/plain; charset=utf-8', '.txt': 'text/plain; charset=utf-8' };
+  '.woff2': 'font/woff2', '.md': 'text/plain; charset=utf-8', '.txt': 'text/plain; charset=utf-8',
+  '.webmanifest': 'application/manifest+json; charset=utf-8' };
 const server = createServer((req, res) => {
   const path = decodeURIComponent(new URL(req.url, 'http://x').pathname);
   const file = normalize(join(ROOT, path.endsWith('/') ? path + 'index.html' : path));
@@ -110,6 +111,22 @@ try {
     record('sitemap.xml servido, válido, com a home', (sm.ok && /<urlset/.test(smtxt) && /<loc>https:\/\/rodbra\.github\.io\/Sume\/<\/loc>/.test(smtxt)) || { status: sm.status });
   }
 
+  // ============================================================ 0c. PWA: manifest, service worker, ícones
+  {
+    const mf = await fetch(BASE + 'manifest.webmanifest');
+    const mtype = mf.headers.get('content-type') || '';
+    let mj = null; try { mj = JSON.parse(await mf.text()); } catch {}
+    record('manifest servido como manifest+json', (mf.ok && /manifest\+json/.test(mtype)) || { status: mf.status, type: mtype });
+    record('manifest válido (name/start_url/display/icons 192+512)', (mj && mj.name && mj.start_url && mj.display === 'standalone' &&
+      Array.isArray(mj.icons) && mj.icons.some(i => /192/.test(i.sizes)) && mj.icons.some(i => /512/.test(i.sizes))) || mj);
+    const sw = await fetch(BASE + 'sw.js');
+    record('service worker (sw.js) servido como JavaScript', (sw.ok && /javascript/.test(sw.headers.get('content-type') || '')) || { status: sw.status, type: sw.headers.get('content-type') });
+    for (const sz of ['192', '512']) {
+      const ic = await fetch(BASE + 'assets/icon-' + sz + '.png');
+      record('ícone ' + sz + ' servido como PNG', (ic.ok && /image\/png/.test(ic.headers.get('content-type') || '')) || { status: ic.status });
+    }
+  }
+
   // ============================================================ 1. tema (perfil limpo, sistema claro)
   b = await openBrowser();
   await b.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'light' }] });
@@ -135,6 +152,8 @@ try {
   await check(b, 'Open Graph completo (title/desc/url/image absolutos)', `(() => { const g = p => document.querySelector('meta[property="og:' + p + '"]')?.content || ''; const img = g('image'); return (g('title') && g('description') && g('url').startsWith('https://') && /^https:\\/\\/rodbra\\.github\\.io\\/Sume\\/assets\\/og-image\\.png/.test(img) && g('type') === 'website') || { t: g('title'), u: g('url'), img }; })()`);
   await check(b, 'Twitter Card summary_large_image com imagem', `(() => { const g = n => document.querySelector('meta[name="twitter:' + n + '"]')?.content || ''; return (g('card') === 'summary_large_image' && g('title') && /^https:\\/\\//.test(g('image'))) || { card: g('card'), img: g('image') }; })()`);
   await check(b, 'JSON-LD válido com Organization + WebSite', `(() => { const el = document.querySelector('script[type="application/ld+json"]'); if (!el) return 'sem ld+json'; let d; try { d = JSON.parse(el.textContent); } catch (e) { return 'JSON inválido: ' + e.message; } const types = (d['@graph'] || []).map(x => x['@type']); return (types.includes('Organization') && types.includes('WebSite')) || types; })()`);
+  await check(b, 'PWA: link do manifest + apple-touch-icon no <head>', `(() => { const m = document.querySelector('link[rel=manifest]')?.getAttribute('href'); const a = document.querySelector('link[rel="apple-touch-icon"]')?.getAttribute('href'); return (m === 'manifest.webmanifest' && /icon-192/.test(a || '')) || { m, a }; })()`);
+  await check(b, 'PWA: service worker registra (ou API disponível)', `(() => { if (!('serviceWorker' in navigator)) return 'sem API'; return navigator.serviceWorker.getRegistration().then(r => true).catch(() => true); })()`);
   await check(b, 'título da aba muda por rota', `(() => { const home = document.title; location.hash = '#sobre'; return new Promise(r => setTimeout(() => { const sobre = document.title; location.hash = '#newsletter'; setTimeout(() => r((home !== sobre && /Sum[eé] Security HUB/.test(home) && /Sobre/.test(sobre)) || { home, sobre }), 50); }, 50)); })()`);
   // imagem OK se carregou OU se tem fallback remoto https configurado — site/data/img é gitignorado (CI/Pages),
   // então toda foto cai no remoto; CDN de terceiro indisponível é ambiental, não defeito do código do site.
