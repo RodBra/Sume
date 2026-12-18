@@ -393,13 +393,16 @@
     });
   }
 
-  function sparkline(series) {
+  function sparkline(series, stretch) {
     var w = 104, ht = 26, n = series.length, max = Math.max.apply(null, series.concat([1]));
     var pts = series.map(function (v, i) { return [(i / Math.max(n - 1, 1)) * (w - 2) + 1, ht - 2 - (v / max) * (ht - 4)]; });
     var d = pts.map(function (p, i) { return (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join(' ');
-    var svg = s('svg', { class: 'spark', viewBox: '0 0 ' + w + ' ' + ht, 'aria-hidden': 'true' });
+    // stretch: a svg preenche a largura da coluna (preserveAspectRatio none); traço fica fino via vector-effect
+    var attrs = { class: 'spark', viewBox: '0 0 ' + w + ' ' + ht, 'aria-hidden': 'true' };
+    if (stretch) attrs.preserveAspectRatio = 'none';
+    var svg = s('svg', attrs);
     svg.appendChild(s('path', { class: 'area', d: d + ' L' + (w - 1) + ' ' + ht + ' L1 ' + ht + ' Z' }));
-    svg.appendChild(s('path', { class: 'line', d: d }));
+    svg.appendChild(s('path', { class: 'line', d: d, 'vector-effect': 'non-scaling-stroke' }));
     return svg;
   }
 
@@ -3218,20 +3221,94 @@
 
   function trendRows(rows) {
     if (!rows || !rows.length) return h('p', { class: 'muted small', text: t('no_data') });
-    return h('ul', { class: 'trend-rows' }, rows.map(function (r) {
+    return h('ul', { class: 'trend-rows' }, rows.map(function (r, i) {
       var d = trendDelta(r.count, r.prev);
       return h('li', null,
+        h('span', { class: 'tr-rank', text: String(i + 1) }),
         h('span', { class: 'tr-name', text: r.name }),
-        h('span', { class: 'tr-spark' }, r.spark && r.spark.length ? sparkline(r.spark) : document.createTextNode('')),
+        h('span', { class: 'tr-spark' }, r.spark && r.spark.length ? sparkline(r.spark, true) : document.createTextNode('')),
         h('span', { class: 'tr-count', text: nf(r.count) }),
         h('span', { class: 'tr-delta ' + d.cls, text: d.text }));
     }));
   }
 
-  function trendsSection(title, sub, nodes) {
-    var kids = [h('h2', { class: 'trends-h2', text: title })];
-    if (sub) kids.push(h('p', { class: 'trends-sub muted small', text: sub }));
-    return h('section', { class: 'trends-sec' }, kids.concat(nodes.filter(Boolean)));
+  // cartão de seção da aba Tendências: cabeçalho (título + sub + "valor atual" opcional) + corpo
+  function trendsCard(title, sub, nowNode, body) {
+    var head = h('div', { class: 'trends-card-head' },
+      h('div', { class: 'tcard-heading' },
+        h('h2', { class: 'trends-h2', text: title }),
+        sub ? h('p', { class: 'trends-sub muted small', text: sub }) : null),
+      nowNode || null);
+    var kids = [head];
+    (Array.isArray(body) ? body : [body]).forEach(function (n) { if (n) kids.push(n); });
+    return h('section', { class: 'trends-card' }, kids);
+  }
+
+  // "valor atual" (última semana) em destaque no canto do cabeçalho do cartão
+  function trendsNow(val, label) {
+    return h('div', { class: 'tcard-now' },
+      h('span', { class: 'tcard-now-val', text: String(val) }),
+      h('span', { class: 'tcard-now-label', text: label }));
+  }
+
+  // maior movimento da janela: quem mais acelerou (%), ou força nova, ou líder por volume
+  function topMover(groups) {
+    if (!groups || !groups.length) return null;
+    var up = null, nw = null;
+    groups.forEach(function (g) {
+      if (g.prev > 0) { var p = (g.count - g.prev) / g.prev; if (p > 0 && (!up || p > up.p)) up = { name: g.name, p: p }; }
+      else if (g.count > 0) { if (!nw || g.count > nw.count) nw = g; }
+    });
+    if (up) return { name: up.name, kind: 'up', pct: Math.round(up.p * 100) };
+    if (nw) return { name: nw.name, kind: 'new' };
+    return { name: groups[0].name, kind: 'top' };
+  }
+
+  function kpiTile(val, label, subNode) {
+    return h('div', { class: 'tkpi' },
+      h('div', { class: 'tkpi-val', text: String(val), title: String(val) }),
+      h('div', { class: 'tkpi-label', text: label }),
+      subNode || null);
+  }
+
+  // tira de KPIs âncora no topo da aba (números grandes). Cada tile é condicionado aos dados.
+  function trendsKpis(R, N) {
+    var tiles = [];
+    // 1) volume de ransomware + ritmo das 4 vs 4 semanas
+    var wk = (R.weekly || []).map(function (w) { return w.count; });
+    if (R.totalPosts) {
+      var sub = null;
+      if (wk.length > 4) {
+        var a = sumLast(wk, 4), b = sumLast(wk.slice(0, wk.length - 4), 4), d = trendDelta(a, b);
+        sub = h('span', { class: 'tkpi-sub ' + d.cls, text: d.text + ' · ' + t('trends_kpi_window') });
+      }
+      tiles.push(kpiTile(nf(R.totalPosts), t('trends_kpi_rw_label'), sub));
+    }
+    // 2) grupo em movimento
+    var mv = topMover(R.groups);
+    if (mv) {
+      var lbl = mv.kind === 'up' ? t('trends_kpi_group_up') : (mv.kind === 'new' ? t('trends_kpi_group_new') : t('trends_kpi_group_top'));
+      var gsub = mv.kind === 'up' ? h('span', { class: 'tkpi-sub up', text: '▲ +' + mv.pct + '%' }) : null;
+      tiles.push(kpiTile(mv.name, lbl, gsub));
+    }
+    // 3) risco OWASP nº 1 na cobertura
+    var ow = (N.owasp || [])[0];
+    if (ow) tiles.push(kpiTile(ow.name, t('trends_kpi_owasp_label'),
+      h('span', { class: 'tkpi-sub', text: t('trends_kpi_owasp_sub').replace('{n}', nf(ow.count)) })));
+    // 4) viés da cobertura de IA (Blue/Red/Purple)
+    var red = 0, blue = 0, purple = 0;
+    (N.weekly || []).forEach(function (w) { red += w.red; blue += w.blue; purple += w.purple; });
+    var tot = red + blue + purple;
+    if (tot) {
+      var share, team, teamKey;
+      if (blue >= red && blue >= purple) { share = Math.round(blue / tot * 100); team = 'Blue'; teamKey = 'trends_kpi_cov_blue'; }
+      else if (red >= purple) { share = Math.round(red / tot * 100); team = 'Red'; teamKey = 'trends_kpi_cov_red'; }
+      else { share = Math.round(purple / tot * 100); team = 'Purple'; teamKey = 'trends_kpi_cov_purple'; }
+      tiles.push(kpiTile(share + '% ' + team, t('trends_kpi_cov_label'),
+        h('span', { class: 'tkpi-sub', text: t(teamKey) })));
+    }
+    if (!tiles.length) return null;
+    return h('div', { class: 'trends-kpis' }, tiles);
   }
 
   function renderTrends() {
@@ -3245,59 +3322,49 @@
       h('h1', { class: 'trends-title', text: t('nav_trends') }),
       h('p', { class: 'trends-lead', text: t('trends_lead') })));
 
+    // ---- Tira de KPIs âncora (números grandes no topo)
+    var kpis = trendsKpis(R, N);
+    if (kpis) main.appendChild(kpis);
+
     // ---- "Leitura do Sumé": síntese editorial que cruza as séries (voz própria)
     var pano = trendsPanorama(R, N);
     if (pano) main.appendChild(pano);
 
-    // ---- Ransomware (série longa)
+    // ---- Ransomware (série longa) — cartão com valor atual + variação na capa
     var wk = R.weekly || [], vol = wk.map(function (w) { return w.count; }), lab = wk.map(function (w) { return fmtWk(w.week); });
-    var a = sumLast(vol, 4), b = sumLast(vol.slice(0, vol.length - 4), 4);
-    var sign = a >= b ? '+' : '', vp = b ? Math.round((a - b) / b * 100) : 0;
-    var volInsight = t('trends_vol_insight').replace('{a}', nf(a)).replace('{sign}', sign).replace('{pct}', vp).replace('{b}', nf(b));
-
-    main.appendChild(trendsSection(
+    if (vol.length) main.appendChild(trendsCard(
       t('trends_rw_title'),
       t('trends_rw_sub').replace('{n}', nf(R.totalPosts || 0)).replace('{since}', R.since || '—'),
-      [ vol.length ? bigSpark(vol, lab, t('trends_posts_unit')) : null,
-        vol.length > 4 ? h('p', { class: 'trends-insight', text: volInsight }) : null ]));
+      trendsNow(nf(vol[vol.length - 1]), t('trends_now')),
+      bigSpark(vol, lab, t('trends_posts_unit'))));
 
-    // grupos em movimento
-    var groups = R.groups || [], gInsight = groupsInsight(groups);
-    main.appendChild(trendsSection(
+    // ---- Grupos em movimento — cartão ranque (ranque · nome · spark · contagem · Δ)
+    var groups = R.groups || [];
+    if (groups.length) main.appendChild(trendsCard(
       t('trends_groups_title'),
       t('trends_window_note').replace(/\{d\}/g, R.windowDays || 30),
-      [ gInsight ? h('p', { class: 'trends-insight', text: gInsight }) : null, trendRows(groups) ]));
+      null, trendRows(groups)));
 
-    // setores + países
+    // ---- Setores + países — cartões lado a lado
     main.appendChild(h('div', { class: 'trends-cols' },
-      h('section', { class: 'trends-sec' }, h('h2', { class: 'trends-h2', text: t('trends_sectors_title') }), miniBars(R.sectors, null, t('trends_posts_unit'))),
-      h('section', { class: 'trends-sec' }, h('h2', { class: 'trends-h2', text: t('trends_countries_title') }), miniBars(R.countries, null, t('trends_posts_unit')))));
+      trendsCard(t('trends_sectors_title'), null, null, miniBars(R.sectors, null, t('trends_posts_unit'))),
+      trendsCard(t('trends_countries_title'), null, null, miniBars(R.countries, null, t('trends_posts_unit')))));
 
-    // ---- Notícias (série jovem)
+    // ---- Notícias (série jovem) — cartão com valor atual; mantém a divisão Blue/Red/Purple como legenda
     var nwk = N.weekly || [], nvol = nwk.map(function (w) { return w.total; }), nlab = nwk.map(function (w) { return fmtWk(w.week); });
     var red = 0, blue = 0, purple = 0;
     nwk.forEach(function (w) { red += w.red; blue += w.blue; purple += w.purple; });
-    main.appendChild(trendsSection(
+    if (nvol.length) main.appendChild(trendsCard(
       t('trends_news_title'),
       t('trends_news_sub').replace('{since}', N.since || '—'),
-      [ nvol.length ? bigSpark(nvol, nlab, t('trends_items_unit')) : null,
+      trendsNow(nf(nvol[nvol.length - 1]), t('trends_now')),
+      [ bigSpark(nvol, nlab, t('trends_items_unit')),
         (red + blue + purple) ? h('p', { class: 'trends-insight', text: t('trends_news_insight').replace('{blue}', nf(blue)).replace('{red}', nf(red)).replace('{purple}', nf(purple)) }) : null ]));
-    main.appendChild(trendsSection(t('trends_owasp_title'), null, [miniBars(N.owasp, null, t('trends_items_unit'))]));
+
+    // ---- Riscos OWASP — cartão
+    main.appendChild(trendsCard(t('trends_owasp_title'), null, null, miniBars(N.owasp, null, t('trends_items_unit'))));
 
     view.appendChild(main);
-  }
-
-  // frase sobre o grupo que mais acelerou (ou que surgiu novo na janela)
-  function groupsInsight(groups) {
-    if (!groups || !groups.length) return '';
-    var bestUp = null, bestNew = null;
-    groups.forEach(function (g) {
-      if (g.prev > 0) { var p = (g.count - g.prev) / g.prev; if (!bestUp || p > bestUp.p) bestUp = { name: g.name, p: p }; }
-      else if (g.count > 0) { if (!bestNew || g.count > bestNew.count) bestNew = g; }
-    });
-    if (bestUp && bestUp.p > 0) return t('trends_groups_insight_up').replace('{name}', bestUp.name).replace('{pct}', Math.round(bestUp.p * 100));
-    if (bestNew) return t('trends_groups_insight_new').replace('{name}', bestNew.name);
-    return '';
   }
 
   // "Leitura do Sumé": síntese editorial determinística montada dos mesmos números

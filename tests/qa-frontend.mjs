@@ -205,7 +205,9 @@ try {
   record(`link direto #ameacas/${slug} abre o grupo`, (await b.ev(OPEN_GROUPS)).join() === want || await b.ev(OPEN_GROUPS));
 
   await b.go('#tendencias', 'tendencias');
-  await check(b, 'tendências: seções, gráfico e grupos', `(document.querySelectorAll('#view-tendencias .trends-sec').length >= 3 && document.querySelector('#view-tendencias .big-spark') !== null && document.querySelectorAll('#view-tendencias .trend-rows li').length > 0) || {sec: document.querySelectorAll('#view-tendencias .trends-sec').length, spark: !!document.querySelector('#view-tendencias .big-spark'), rows: document.querySelectorAll('#view-tendencias .trend-rows li').length}`);
+  await check(b, 'tendências: cartões, gráfico e grupos', `(document.querySelectorAll('#view-tendencias .trends-card').length >= 4 && document.querySelector('#view-tendencias .big-spark') !== null && document.querySelectorAll('#view-tendencias .trend-rows li').length > 0) || {cards: document.querySelectorAll('#view-tendencias .trends-card').length, spark: !!document.querySelector('#view-tendencias .big-spark'), rows: document.querySelectorAll('#view-tendencias .trend-rows li').length}`);
+  await check(b, 'tendências: tira de KPIs âncora', `(document.querySelectorAll('#view-tendencias .trends-kpis .tkpi').length >= 3 && document.querySelector('#view-tendencias .tkpi .tkpi-val').textContent.trim().length > 0) || {tiles: document.querySelectorAll('#view-tendencias .trends-kpis .tkpi').length}`);
+  await check(b, 'tendências: "valor atual" no cartão de gráfico', `document.querySelectorAll('#view-tendencias .tcard-now-val').length >= 2 || document.querySelectorAll('#view-tendencias .tcard-now-val').length`);
   await check(b, 'tendências: minibars (setores/países/OWASP)', `document.querySelectorAll('#view-tendencias .minibars').length >= 3 || document.querySelectorAll('#view-tendencias .minibars').length`);
 
   await b.go('#fontes', 'fontes');

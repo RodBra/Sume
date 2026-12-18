@@ -1,7 +1,7 @@
 /* trends.css — aba "Tendências" (#view-tendencias): séries temporais do history/.
-   Reusa os gráficos globais (.big-spark, .spark, .minibars); aqui só o layout e a
-   "voz" (frases de análise). Disciplina de dataviz do projeto: barras neutras,
-   acento só como cor de dado; a direção da variação vem da seta, não de verde/vermelho. */
+   Reusa os gráficos globais (.big-spark, .spark, .minibars); aqui o layout de dashboard
+   (tira de KPIs + cartões) e a "voz" (frases de análise). Disciplina de dataviz do projeto:
+   barras neutras, acento só como cor de dado; a direção da variação vem da seta, não da cor. */
 
 #view-tendencias .trends-head {
   margin-bottom: 10px;
@@ -18,15 +18,54 @@
   margin: 6px 0 0;
 }
 
-/* "Leitura do Sumé": card da síntese editorial (voz própria), no topo da aba.
-   Superfície suave + filete de acento no topo p/ ler como destaque, não como seção. */
-#view-tendencias .trends-pano {
+/* ---- tira de KPIs âncora (números grandes) -------------------------------- */
+#view-tendencias .trends-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
   margin-top: 18px;
+}
+#view-tendencias .tkpi {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  min-width: 0;
+}
+#view-tendencias .tkpi-val {
+  font-family: var(--display);
+  font-size: 1.5rem;
+  letter-spacing: -.02em;
+  line-height: 1.15;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#view-tendencias .tkpi-label {
+  color: var(--muted);
+  font-size: .82rem;
+  margin-top: 4px;
+}
+#view-tendencias .tkpi-sub {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: .82rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-2);
+}
+#view-tendencias .tkpi-sub.up { color: var(--ink); font-weight: 600; } /* acelerando: só peso, sem cor semântica */
+#view-tendencias .tkpi-sub.down,
+#view-tendencias .tkpi-sub.flat { color: var(--muted); }
+
+/* ---- "Leitura do Sumé": card da síntese editorial (voz própria) ----------- */
+#view-tendencias .trends-pano {
+  margin-top: 16px;
   padding: 18px 20px;
   background: var(--surface-2);
   border: 1px solid var(--border);
   border-top: 3px solid var(--accent);
-  border-radius: 8px;
+  border-radius: 10px;
 }
 #view-tendencias .trends-pano-title {
   font-family: var(--display);
@@ -45,45 +84,85 @@
   margin: 10px 0 0;
 }
 
-#view-tendencias .trends-sec {
-  margin-top: 34px;
+/* ---- cartões de seção (gráfico / ranque / barras) ------------------------- */
+#view-tendencias .trends-card {
+  margin-top: 16px;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
 }
-#view-tendencias .trends-h2 {
+#view-tendencias .trends-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+#view-tendencias .trends-card .trends-h2 {
   font-family: var(--display);
   font-size: 1.12rem;
   letter-spacing: -.01em;
-  margin: 0 0 4px;
-  padding-bottom: 6px;
-  border-bottom: 1px solid var(--border);
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
+#view-tendencias .tcard-heading .trends-sub {
+  margin: 4px 0 0;
+}
+/* "valor atual" (última semana) em destaque no canto do cabeçalho */
+#view-tendencias .tcard-now {
+  flex: none;
+  text-align: right;
+  line-height: 1.1;
+}
+#view-tendencias .tcard-now-val {
+  display: block;
+  font-family: var(--display);
+  font-size: 1.5rem;
+  letter-spacing: -.02em;
+  color: var(--ink);
+}
+#view-tendencias .tcard-now-label {
+  display: block;
+  color: var(--muted);
+  font-size: .78rem;
+  margin-top: 2px;
+}
+
 #view-tendencias .trends-sub {
   margin: 0 0 12px;
 }
 
-/* frase de análise ("voz"): fillet de acento, como o "por que importa" dos cards */
+/* frase de análise ("voz"): filete de acento, como o "por que importa" dos cards */
 #view-tendencias .trends-insight {
   border-left: 3px solid var(--accent);
   padding: 2px 0 2px 12px;
-  margin: 12px 0;
+  margin: 14px 0 2px;
   color: var(--ink);
   font-size: .98rem;
   line-height: 1.5;
 }
 
-/* grupos em movimento: nome · sparkline · contagem · variação */
+/* ---- grupos em movimento: ranque · nome · spark (preenche o meio) · contagem · Δ */
 #view-tendencias .trend-rows {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 8px;
+  gap: 10px;
 }
 #view-tendencias .trend-rows li {
   display: grid;
-  grid-template-columns: 1fr 110px 56px 78px;
+  grid-template-columns: 22px minmax(84px, 1.3fr) 2fr 54px 76px;
   gap: 12px;
   align-items: center;
   font-size: .9rem;
+}
+#view-tendencias .tr-rank {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-size: .82rem;
+  color: var(--muted);
 }
 #view-tendencias .tr-name {
   font-weight: 600;
@@ -91,7 +170,15 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-#view-tendencias .tr-spark { display: flex; }
+#view-tendencias .tr-spark {
+  display: block;
+  min-width: 0;
+}
+#view-tendencias .tr-spark .spark {
+  display: block;
+  width: 100%;
+  height: 30px;
+}
 #view-tendencias .tr-count {
   text-align: right;
   font-variant-numeric: tabular-nums;
@@ -107,16 +194,27 @@
 #view-tendencias .tr-delta.down,
 #view-tendencias .tr-delta.flat { color: var(--muted); }
 
-/* setores + países lado a lado */
+/* ---- setores + países lado a lado (cartões) ------------------------------- */
 #view-tendencias .trends-cols {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 28px;
-  margin-top: 34px;
+  gap: 16px;
+  margin-top: 16px;
+}
+#view-tendencias .trends-cols .trends-card {
+  margin-top: 0;
 }
 
+@media (max-width: 860px) {
+  #view-tendencias .trends-kpis { grid-template-columns: repeat(2, 1fr); }
+}
 @media (max-width: 680px) {
-  #view-tendencias .trends-cols { grid-template-columns: 1fr; gap: 10px; }
-  #view-tendencias .trend-rows li { grid-template-columns: 1fr 56px 68px; }
+  #view-tendencias .trends-cols { grid-template-columns: 1fr; gap: 12px; }
+  #view-tendencias .trend-rows li { grid-template-columns: 20px 1fr 48px 66px; }
   #view-tendencias .tr-spark { display: none; }
+  #view-tendencias .trends-card-head { gap: 12px; }
+  #view-tendencias .tcard-now-val { font-size: 1.3rem; }
+}
+@media (max-width: 460px) {
+  #view-tendencias .trends-kpis { grid-template-columns: 1fr 1fr; }
 }
