@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:17:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:21:43 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
+      <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</guid>
+      <pubDate>Fri, 18 Dec 2026 05:21:43 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. &amp;#34;&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Prism Coder provides persistent session memory for AI coding agents (CVE-2026-97392)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97392</link>
@@ -467,15 +477,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-200. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to an exposure of sensitive information to an unauthorized actor.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: code injection (CVE-2026-132178)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132178</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132178</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
