@@ -319,6 +319,30 @@ main { padding-bottom: 40px; min-height: 70vh; }
   border-radius: 50%;
   background: var(--accent);
 }
+/* progresso da edição: "Lidas N/M · X%" sob a linha da edição; barra via CSSOM (CSP ok) */
+.ed-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 2px;
+  max-width: 420px;
+  font-size: .8rem;
+  color: var(--muted);
+}
+.ep-label { font-weight: 600; flex: none; }
+.ep-track {
+  position: relative;
+  flex: 1;
+  min-width: 80px;
+  height: 6px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.ep-bar { display: block; height: 100%; background: var(--accent); border-radius: 999px; transition: width .2s ease; }
+.ep-count { flex: none; font-variant-numeric: tabular-nums; }
+
 .masthead h1 {
   font-size: clamp(2rem, 4.2vw, 3.1rem);
   letter-spacing: -.035em;

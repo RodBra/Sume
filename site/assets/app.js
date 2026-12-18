@@ -572,6 +572,9 @@
     if (val) saveSet.add(link); else saveSet.delete(link);
     try { localStorage.setItem(SAVE_KEY, JSON.stringify(Array.from(saveSet))); } catch (e) {}
   }
+  // gancho chamado quando uma matéria muda de lida/não-lida: a Newsletter registra aqui o
+  // recálculo ao vivo da barra "progresso da edição" (sem re-render). No-op nas outras views.
+  var readChangeHook = null;
   var vulnDeepCve = null;  // CVE do deep-link #vulnerabilidades/CVE-… (filtra + rola até o card)
   // visão rolante "Recentes": janela de 48h por data de publicação, à frente das edições datadas (08:00→08:00).
   // Resolve o "checo no meio do dia e a edição ainda está magra" sem desfazer as edições por data.
@@ -996,6 +999,23 @@
     // tempo de leitura da visão atual (recalculado pelo renderList a cada filtro)
     var readTimeEl = h('span', { class: 'ed-read' });
 
+    // progresso da edição: "Lidas N/M · X%" — aparece após a 1ª matéria marcada (como o painel/filtro),
+    // recalculado pelo renderList (filtros) e ao vivo via readChangeHook (marcar lido no card).
+    var currentList = [];
+    var progressEl = readSet.size ? h('div', { class: 'ed-progress' }) : null;
+    function updateEditionProgress() {
+      if (!progressEl) return;
+      var tot = currentList.length, rd = 0;
+      for (var i = 0; i < tot; i++) if (isRead(currentList[i].link)) rd++;
+      progressEl.textContent = '';
+      if (!tot) return;
+      var pct = Math.round(rd / tot * 100);
+      progressEl.appendChild(h('span', { class: 'ep-label', text: t('ed_progress') }));
+      progressEl.appendChild(h('span', { class: 'ep-track', 'aria-hidden': 'true' }, h('span', { class: 'ep-bar', style: 'width:' + pct + '%' })));
+      progressEl.appendChild(h('span', { class: 'ep-count', text: rd + '/' + tot + ' · ' + pct + '%' }));
+    }
+    readChangeHook = updateEditionProgress;
+
     main.appendChild(h('header', { class: 'masthead' },
       h('div', { class: 'edline' },
         isRecent
@@ -1006,6 +1026,7 @@
         readTimeEl,
         // frescor da coleta: na visão Recentes e na edição datada mais recente
         ((isRecent || newsState.edition === editions[0]) && NEWS && NEWS.generated) ? h('span', { class: 'ed-fresh', title: fmtDate(NEWS.generated, { dateStyle: 'long', timeStyle: 'short' }), text: t('updated_label') + ' ' + ago(NEWS.generated) }) : null),
+      progressEl,
       h('h1', { text: 'Sumé Security HUB — ' + t('security_in_ai') }),
       sections.length ? h('nav', { class: 'sections', 'aria-label': t('sections') }, h('span', { class: 'muted', text: t('sections') }), sections) : null));
 
@@ -1111,6 +1132,7 @@
       list = grouped;
       // tempo de leitura da visão filtrada (blocos; "também em" não conta); some em visão vazia
       readTimeEl.textContent = list.length ? t('read_time').replace('{n}', String(readMinutes(list))) : '';
+      currentList = list; updateEditionProgress();   // progresso da edição reflete a visão filtrada
       listHost.textContent = '';
       if (!list.length) { listHost.appendChild(h('div', { class: 'card empty', text: items.length ? 'Nenhuma notícia com esse filtro.' : 'Nada novo nesta edição.' })); return; }
 
@@ -1165,6 +1187,7 @@
         var rt = readBtn.querySelector('.read-txt');
         if (rt) rt.textContent = val ? t('read_done') : t('mark_read');
       }
+      if (readChangeHook) readChangeHook();   // barra "progresso da edição" ao vivo
     }
     // "Ler depois": marca/desmarca em tempo real (sem re-render); não toca no estado de leitura
     function applySaveState(val) {
