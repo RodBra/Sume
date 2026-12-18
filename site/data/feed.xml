@@ -5,9 +5,36 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:49:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:18:42 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>An Execution with Unnecessary Privileges vulnerability in custom training jobs in Google Cloud Vertex AI prior to… (CVE-2026-137925)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137925</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137925</guid>
+      <pubDate>Fri, 18 Dec 2026 12:18:42 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.4) · CWE-250. An Execution with Unnecessary Privileges vulnerability in custom training jobs in Google Cloud Vertex AI prior to 2026-11-09 on Google Cloud allows an authenticated attacker permitted to create custom jobs to obtain the project&amp;#39;s Vertex AI Service Agent credentials and act with elevated service agent permissions using misconfigured Google-provided training container images. Th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</title>
+      <link>https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html</guid>
+      <pubDate>Fri, 18 Dec 2026 12:02:23 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project&amp;#39;s maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company&amp;#39;s applications and its AI model providers, holding the keys for those&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to Prove Your AI Guardrails Stop Real Attacks</title>
+      <link>https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html</guid>
+      <pubDate>Fri, 18 Dec 2026 11:25:19 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven&amp;#39;t progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fiorano AI Shield detects malicious requests before they reach critical business systems</title>
       <link>https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/</link>
@@ -449,34 +476,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation (&amp;#39;Code Injection&amp;#39;) related to the loading of native libraries via the Kafka client configuration.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: code injection (CVE-2026-136636)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136636</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136636</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:08 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in a code injection, resulting from an incomplete blocklist in the code security scanner.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS 1.0.0 through 1.13.2 does not invalidate a session after a logout which could allow an authenticated… (CVE-2026-133425)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133425</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133425</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:07 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.8). IBM Langflow OSS 1.0.0 through 1.13.2 does not invalidate a session after a logout which could allow an authenticated user to impersonate another user on the system.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: incorrect authorization (CVE-2026-134532)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134532</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-134532</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:07 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-863. IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to execute arbitrary code due to improper authorization.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
