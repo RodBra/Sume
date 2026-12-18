@@ -370,6 +370,14 @@
       <description>&lt;p&gt;AI-powered attacks are moving from initial access to impact in minutes. Learn what this shift changes for defenders and the practical steps teams can take to prevent and respond to these threats with Wiz.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AI-Assisted Cryptanalysis and What It Means for PQC and FHE</title>
+      <link>https://cloudsecurityalliance.org/articles/ai-assisted-cryptanalysis-and-what-it-means-for-pqc-and-fhe-csa</link>
+      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-assisted-cryptanalysis-and-what-it-means-for-pqc-and-fhe-csa</guid>
+      <pubDate>Thu, 17 Dec 2026 18:29:18 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;What happenedFully Homomorphic Encryption (FHE) enables computation on encrypted data without exposing the underlying plaintext to the computing party. As organisations adopt such technologies, the resilience of their underlying cryptographic assumptions becomes an important consideration in privacy engineering and governance.Anthropic recently revealed two pieces of AI assisted research in cryptography. The first of…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Negotiation-Based Attacks on Language Model Agents</title>
       <link>https://arxiv.org/abs/2612.29325v1</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.29325v1</guid>
@@ -465,16 +473,6 @@
       <category>LLM02 Sensitive Info Disclosure</category>
       <category>Infra: SSRF</category>
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-918. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: code injection (CVE-2026-137608)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137608</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-137608</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:10 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code (&amp;#39;code injection&amp;#39;) related to the use of standard library functions that resolve names to live modules.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
