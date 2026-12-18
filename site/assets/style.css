@@ -937,6 +937,40 @@ button.chip.chip-atlas[aria-pressed="true"]::before {
 }
 .read-icon { display: block; flex: none; }
 
+/* botão "Ler depois" (favoritar): mesma pílula do "Lido"; bookmark contornado → preenchido quando salvo */
+.save-btn {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  gap: 4px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font-size: .73rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all .15s ease;
+  line-height: 1.2;
+}
+.save-btn:hover {
+  background: var(--surface-2);
+  color: var(--ink);
+  border-color: color-mix(in srgb, var(--border) 80%, transparent);
+}
+.save-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.save-btn[aria-pressed="true"] {
+  color: var(--accent-ink);
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+.save-icon { display: block; flex: none; }
+.save-btn .save-icon path { fill: none; stroke: currentColor; stroke-width: 1.4; }
+.save-btn[aria-pressed="true"] .save-icon path { fill: currentColor; stroke: none; }
+
 /* card lido: título rebaixado ao tom "muted" (AA mantido) + mídia esmaecida; nada some, volta no hover */
 .block.is-read .block-title a { color: var(--muted); }
 .block.is-read .media { opacity: .6; transition: opacity .15s ease; }
@@ -1020,6 +1054,30 @@ button.chip.chip-atlas[aria-pressed="true"]::before {
 .rp-tile .rp-lbl { font-size: .8rem; color: var(--muted); margin-top: 2px; }
 .rp-break { margin: 8px 0; font-size: .9rem; color: var(--ink); }
 .rp-break b { color: var(--muted); font-weight: 600; margin-right: 6px; }
+
+/* filtro "Salvas" na toolbar: ícone + contagem (reusa a pílula .unread-toggle) */
+.saved-toggle .save-icon { margin-right: 4px; }
+.saved-toggle .n { margin-left: 5px; font-weight: 700; opacity: .85; }
+
+/* histórico detalhado no painel "Minha leitura": lidas por dia, recolhido por padrão */
+.rp-history { margin: 12px 0 2px; border-top: 1px dashed var(--border); padding-top: 12px; }
+.rp-history > summary {
+  cursor: pointer; list-style: none; font-family: var(--display); font-weight: 600;
+  font-size: .95rem; color: var(--ink); display: inline-flex; align-items: center; gap: 4px;
+}
+.rp-history > summary::-webkit-details-marker { display: none; }
+.rp-history > summary::after { content: "\25BE"; color: var(--muted); font-size: .72em; transition: transform .15s ease; }
+.rp-history[open] > summary::after { transform: rotate(180deg); }
+.rp-history > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.rp-hist-body { margin-top: 8px; }
+.rp-hist-group { margin: 10px 0; }
+.rp-hist-day { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-family: var(--display); margin-bottom: 5px; }
+.rp-hist-body ul { list-style: none; margin: 0; padding: 0; }
+.rp-hist-body li { font-size: .85rem; line-height: 1.5; padding: 2px 0; display: flex; gap: 8px; flex-wrap: wrap; align-items: baseline; }
+.rp-hist-when { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .78rem; flex: none; min-width: 44px; }
+.rp-hist-title { color: var(--ink); }
+.rp-hist-title:hover { color: var(--accent-ink); text-decoration: underline; }
+.rp-hist-src { color: var(--muted); font-size: .8rem; }
 .rp-share { margin-top: 14px; border-top: 1px dashed var(--border); padding-top: 12px; }
 .rp-share h3 { margin: 0 0 4px; font-size: .95rem; font-family: var(--display); }
 .rp-share .rp-hint { font-size: .8rem; color: var(--muted); margin: 0 0 8px; }

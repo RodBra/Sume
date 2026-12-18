@@ -522,7 +522,7 @@
 
   // ------------------------------------------------------------ NEWSLETTER (primeira página de jornal)
   setupLanguageSwitcher();
-  var newsState = { edition: null, tag: null, group: null, team: null, q: '', unreadOnly: false };
+  var newsState = { edition: null, tag: null, group: null, team: null, q: '', unreadOnly: false, savedOnly: false };
 
   // ---- Estado de leitura por aparelho (localStorage; sem login/servidor/CSP) ----
   // Chave = link da matéria (URL estável). Tudo em try/catch: em aba privada / storage bloqueado
@@ -559,6 +559,18 @@
       if (readLog[link]) { delete readLog[link]; saveReadLog(); }
     }
     saveRead();
+  }
+  // ---- "Ler depois" / favoritos (localStorage; mesma base, independente do estado de leitura) ----
+  var SAVE_KEY = 'sume.save.v1';
+  var saveSet = (function () {
+    try { var raw = JSON.parse(localStorage.getItem(SAVE_KEY) || '[]'); return new Set(Array.isArray(raw) ? raw : []); }
+    catch (e) { return new Set(); }
+  })();
+  function isSaved(link) { return !!link && saveSet.has(link); }
+  function setSaved(link, val) {
+    if (!link) return;
+    if (val) saveSet.add(link); else saveSet.delete(link);
+    try { localStorage.setItem(SAVE_KEY, JSON.stringify(Array.from(saveSet))); } catch (e) {}
   }
   var vulnDeepCve = null;  // CVE do deep-link #vulnerabilidades/CVE-… (filtra + rola até o card)
   // visão rolante "Recentes": janela de 48h por data de publicação, à frente das edições datadas (08:00→08:00).
@@ -766,6 +778,43 @@
     if (Object.keys(byTeam).length) breaks.push(h('p', { class: 'rp-break' }, h('b', { text: t('rp_by_team') }), sortedPairs(byTeam, function (k) { return TEAMS[k].replace(' team', ''); }).join(' · ')));
     if (topRisk) breaks.push(h('p', { class: 'rp-break' }, h('b', { text: t('rp_top_risk') }), topRisk + ' (' + byRisk[topRisk] + ')'));
 
+    // "Ler depois": contagem total de matérias salvas (a fila se vê pelo filtro "Salvas" na toolbar)
+    var savedLine = saveSet.size ? h('p', { class: 'rp-break' }, h('b', { text: t('rp_saved') }), String(saveSet.size)) : null;
+
+    // Histórico detalhado: lidas (ainda no feed, com carimbo) agrupadas por dia, mais recentes primeiro.
+    var histItems = readItems.filter(function (it) { return readLog[it.link]; })
+      .sort(function (a, b) { return readLog[b.link] - readLog[a.link]; });
+    var histEl = null;
+    if (histItems.length) {
+      var gToday = [], gWeek = [], gBefore = [];
+      histItems.forEach(function (it) {
+        var ts = readLog[it.link];
+        if (ts >= todayMs) gToday.push(it); else if (ts >= weekMs) gWeek.push(it); else gBefore.push(it);
+      });
+      var HMAX = 40;
+      function histWhen(ts, bucket) {
+        try {
+          return bucket === 'today'
+            ? new Date(ts).toLocaleTimeString(currentLanguage, { hour: '2-digit', minute: '2-digit' })
+            : new Date(ts).toLocaleDateString(currentLanguage, { day: '2-digit', month: 'short' });
+        } catch (e) { return ''; }
+      }
+      function histGroup(label, arr, bucket) {
+        return arr.length ? h('div', { class: 'rp-hist-group' },
+          h('div', { class: 'rp-hist-day', text: label + ' (' + arr.length + ')' }),
+          h('ul', null, arr.slice(0, HMAX).map(function (it) {
+            return h('li', null,
+              h('span', { class: 'rp-hist-when', text: histWhen(readLog[it.link], bucket) }),
+              link(it.link, it.title, 'rp-hist-title'),
+              h('span', { class: 'rp-hist-src', text: ' — ' + it.source }));
+          }))) : null;
+      }
+      var hgroups = [histGroup(t('rp_hist_today'), gToday, 'today'), histGroup(t('rp_hist_week'), gWeek, 'week'), histGroup(t('rp_hist_before'), gBefore, 'before')].filter(Boolean);
+      histEl = h('details', { class: 'rp-history' },
+        h('summary', null, h('span', { text: t('rp_history') }), h('span', { class: 'rp-count', text: ' · ' + histItems.length })),
+        h('div', { class: 'rp-hist-body' }, hgroups));
+    }
+
     var textArea = h('textarea', { class: 'rp-share-text', readonly: 'readonly', rows: '7', 'aria-label': t('rp_share_title') });
     textArea.value = shareText();
     var copyBtn = h('button', { type: 'button', class: 'copy-btn', title: t('rp_copy'), 'aria-label': t('rp_copy') },
@@ -787,6 +836,8 @@
 
     var body = h('div', { class: 'rp-body' }, tiles);
     breaks.forEach(function (b) { body.appendChild(b); });
+    if (savedLine) body.appendChild(savedLine);
+    if (histEl) body.appendChild(histEl);
     body.appendChild(share);
     body.appendChild(h('p', { class: 'rp-note', text: t('rp_note') }));
 
@@ -838,6 +889,7 @@
         if (newsState.tag && (it.tags || []).indexOf(newsState.tag) < 0) return false;
         if (newsState.atlas && (it.atlas || []).indexOf(newsState.atlas) < 0) return false;
         if (newsState.unreadOnly && isRead(it.link)) return false;
+        if (newsState.savedOnly && !isSaved(it.link)) return false;
         if (qq && (it.title + ' ' + it.summary + ' ' + it.source).toLowerCase().indexOf(qq) < 0) return false;
         return true;
       });
@@ -996,7 +1048,21 @@
       });
       readFilter = h('div', { class: 'read-filter', role: 'group', 'aria-label': t('filter_unread_aria') }, unreadBtn);
     }
-    main.appendChild(h('div', { class: 'toolbar' }, readFilter, search, teamFilter,
+    // filtro "só salvas" (ler depois): aparece só quando há matérias salvas; mostra a contagem total.
+    var savedFilter = null;
+    if (saveSet.size) {
+      var savedBtn = h('button', { type: 'button', class: 'unread-toggle saved-toggle', 'aria-pressed': String(newsState.savedOnly), title: t('filter_saved_aria') },
+        s('svg', { class: 'save-icon', viewBox: '0 0 16 16', width: '11', height: '11', 'aria-hidden': 'true', focusable: 'false' },
+          s('path', { fill: 'currentColor', d: 'M4 1a1 1 0 0 0-1 1v12.5a.5.5 0 0 0 .77.42L8 12.4l4.23 2.52a.5.5 0 0 0 .77-.42V2a1 1 0 0 0-1-1H4z' })),
+        h('span', { text: t('filter_saved') }), h('span', { class: 'n', text: String(saveSet.size) }));
+      savedBtn.addEventListener('click', function () {
+        newsState.savedOnly = !newsState.savedOnly;
+        savedBtn.setAttribute('aria-pressed', String(newsState.savedOnly));
+        renderList();
+      });
+      savedFilter = h('div', { class: 'read-filter saved-filter', role: 'group', 'aria-label': t('filter_saved_aria') }, savedBtn);
+    }
+    main.appendChild(h('div', { class: 'toolbar' }, readFilter, savedFilter, search, teamFilter,
       tagNames.length ? h('div', { class: 'chips', role: 'group', 'aria-label': t('filter_by_owasp') }, tagNames.map(function (t) {
         return h('button', { type: 'button', class: 'chip', title: t, 'aria-pressed': String(newsState.tag === t),
           onclick: function () { newsState.tag = newsState.tag === t ? null : t; renderNewsletter(); } },
@@ -1090,7 +1156,7 @@
   function newsBlock(it, size, groups) {
     // estado de leitura (localStorage): art/readBtn preenchidos abaixo; applyReadState atualiza em
     // tempo real (sem re-render) a classe do card e o botão. Não auto-desmarca ao recolher.
-    var art, readBtn;
+    var art, readBtn, saveBtn;
     function applyReadState(val) {
       setRead(it.link, val);
       if (art) art.classList.toggle('is-read', val);
@@ -1098,6 +1164,16 @@
         readBtn.setAttribute('aria-pressed', String(val));
         var rt = readBtn.querySelector('.read-txt');
         if (rt) rt.textContent = val ? t('read_done') : t('mark_read');
+      }
+    }
+    // "Ler depois": marca/desmarca em tempo real (sem re-render); não toca no estado de leitura
+    function applySaveState(val) {
+      setSaved(it.link, val);
+      if (art) art.classList.toggle('is-saved', val);
+      if (saveBtn) {
+        saveBtn.setAttribute('aria-pressed', String(val));
+        var st = saveBtn.querySelector('.save-txt');
+        if (st) st.textContent = val ? t('saved') : t('save_later');
       }
     }
     // arXiv: "[Autor A, Autor B et al.] resumo…" → autores na meta, resumo limpo
@@ -1180,9 +1256,23 @@
       h('span', { class: 'read-txt', text: isRead(it.link) ? t('read_done') : t('mark_read') })
     ) : null;
 
+    // botão "Ler depois" (favoritar); só quando há link (chave estável)
+    saveBtn = it.link ? h('button', {
+      type: 'button',
+      class: 'save-btn',
+      'aria-pressed': String(isSaved(it.link)),
+      'aria-label': t('save_aria'),
+      onclick: function (e) { e.stopPropagation(); applySaveState(!isSaved(it.link)); }
+    },
+      s('svg', { class: 'save-icon', viewBox: '0 0 16 16', width: '12', height: '12', 'aria-hidden': 'true', focusable: 'false' },
+        s('path', { fill: 'currentColor', d: 'M4 1a1 1 0 0 0-1 1v12.5a.5.5 0 0 0 .77.42L8 12.4l4.23 2.52a.5.5 0 0 0 .77-.42V2a1 1 0 0 0-1-1H4z' })
+      ),
+      h('span', { class: 'save-txt', text: isSaved(it.link) ? t('saved') : t('save_later') })
+    ) : null;
+
     var Tag = size === 'lead' ? 'h2' : 'h3';
     var media = MEDIA_SIZES[size] ? (newsImage(it) ? photo(it) : cover(it, groups)) : null;
-    art = h('article', { class: 'block b-' + size + ' g-' + it.group + (media ? ' has-media' : '') + (isRead(it.link) ? ' is-read' : '') },
+    art = h('article', { class: 'block b-' + size + ' g-' + it.group + (media ? ' has-media' : '') + (isRead(it.link) ? ' is-read' : '') + (isSaved(it.link) ? ' is-saved' : '') },
       media,
       h('div', { class: 'block-body' },
         h('div', { class: 'kick' },
@@ -1203,7 +1293,7 @@
           it._also && it._also.length ? h('span', { class: 'story-count', title: t('same_story'), text: (it._also.length + 1) + ' veículos' }) : null,
           authors ? h('span', { text: authors }) : null,
           it.published ? h('span', { text: fmtDate(it.published, { day: 'numeric', month: 'short' }) }) : null,
-          copyBtn, readBtn)));
+          copyBtn, saveBtn, readBtn)));
     return art;
   }
 
