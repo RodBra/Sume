@@ -1457,3 +1457,4 @@
 {"id":"151823755d078661","discovered":"2026-12-18T08:10:24Z","group":"inc ransom","victim":null,"sector":"Saúde","country":"Bélgica","first_seen":"2026-12-18"}
 {"id":"b4196db6972a69f6","discovered":"2026-12-18T08:10:19Z","group":"climax","victim":null,"sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-12-18"}
 {"id":"09d28fd25a5681ec","discovered":"2026-12-18T08:10:18Z","group":"climax","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
+{"id":"dc28e345cefcfe56","discovered":"2026-12-18T10:05:28Z","group":"wallstreet","victim":null,"sector":null,"country":"Canadá","first_seen":"2026-12-18"}
