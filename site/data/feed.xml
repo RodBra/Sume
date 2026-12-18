@@ -5,9 +5,48 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:17:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:49:58 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Fiorano AI Shield detects malicious requests before they reach critical business systems</title>
+      <link>https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/</guid>
+      <pubDate>Fri, 18 Dec 2026 10:49:58 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications. Enterprises are adopting agentic digital transformation faster than they can secure it. Prompt injection, jailbreaks, data leakage and suspicious logins now sit alongside traditional application risks that most existing cybersecurity products are not…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Purple team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NIST wants forensic labs’ deepfake findings to stand up in court</title>
+      <link>https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/</guid>
+      <pubDate>Fri, 18 Dec 2026 10:01:21 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of digital evidence. Through its Guardians of Forensic Evidence initiative, the agency aims to develop an evaluation framework and best practices for identifying manipulated images, videos and audio recordings. Addressing dee…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Upwind positions itself for the next phase of AI security as the market consolidates</title>
+      <link>https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:50:34 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology’s rapid development? While established technology companies are acquiring specialized vendors to strengthen their AI security capabilities, Upwind is pursuing a different strategy: building AI security into its existing cloud sec…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
+      <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</guid>
+      <pubDate>Fri, 18 Dec 2026 05:21:43 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. &amp;#34;&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Prism Coder provides persistent session memory for AI coding agents (CVE-2026-97392)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97392</link>
@@ -230,6 +269,17 @@
       <description>&lt;p&gt;AI-powered attacks are moving from initial access to impact in minutes. Learn what this shift changes for defenders and the practical steps teams can take to prevent and respond to these threats with Wiz.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Negotiation-Based Attacks on Language Model Agents</title>
+      <link>https://arxiv.org/abs/2612.29325v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29325v1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:25:04 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;[Abhimanyu Hans, Octavian Suciu, Kassem Fawaz et al.] LLM agents increasingly act on users&amp;#39; behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. T…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Photofield 0.25.0: improper input validation (CVE-2026-155162)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155162</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155162</guid>
@@ -427,54 +477,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-863. IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to execute arbitrary code due to improper authorization.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper authentication (CVE-2026-135900)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135900</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-135900</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:07 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.4) · CWE-287. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to bypass security restrictions due to improper authentication.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: insufficiently protected credentials (CVE-2026-136176)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136176</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136176</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:07 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-522. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to insufficiently protected credentials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: information exposure (CVE-2026-136203)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136203</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136203</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:07 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-200. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to an exposure of sensitive information to an unauthorized actor.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: code injection (CVE-2026-132178)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132178</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132178</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper authentication (CVE-2026-132193)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132193</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132193</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-287. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions under certain conditions due to missing authentication on webhook endpoints. An attacker could trigger flows using the privileges and stored credentials of the flow owner.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
