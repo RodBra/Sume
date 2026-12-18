@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:17:52 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Prism Coder provides persistent session memory for AI coding agents (CVE-2026-97392)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97392</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-97392</guid>
+      <pubDate>Fri, 18 Dec 2026 01:17:52 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.4) · CWE-306. Prism Coder provides persistent session memory for AI coding agents. Prior to version 19.2.5, the HTTP bridge forwards network requests to the internal MCP gateway without authentication. A remote caller who can reach the bridge can read persistent project context and modify stored project memory that future AI sessions use. Version 19.2.5 is listed as patched.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>How AI Enables Proactive Prevention: Introducing &#39;Frontier Virtual Patching&#39;</title>
       <link>https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061</link>
@@ -466,15 +475,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-287. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions under certain conditions due to missing authentication on webhook endpoints. An attacker could trigger flows using the privileges and stored credentials of the flow owner.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper access control (CVE-2026-132195)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132195</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132195</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.6) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to bypass security restrictions due to improper authorization checks when resuming a paused workflow run.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
