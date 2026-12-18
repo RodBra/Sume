@@ -1381,3 +1381,5 @@
 {"id":"f0e95ff29f1c4b62","discovered":"2026-12-18T01:12:09Z","group":"bavacai","victim":null,"sector":null,"country":"Brasil","first_seen":"2026-12-18"}
 {"id":"b03b161829600b4b","discovered":"2026-12-18T01:12:08Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
 {"id":"0ea223f515782b5a","discovered":"2026-12-18T02:08:19Z","group":"hyflock","victim":null,"sector":"Governo","country":"Espanha","first_seen":"2026-12-18"}
+{"id":"ed0b09f24137ec49","discovered":"2026-12-18T03:12:16Z","group":"soul","victim":null,"sector":"Indústria","country":"Filipinas","first_seen":"2026-12-18"}
+{"id":"b4aad16cb08e554e","discovered":"2026-12-18T03:11:46Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
