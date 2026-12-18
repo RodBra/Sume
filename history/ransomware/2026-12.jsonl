@@ -1469,3 +1469,5 @@
 {"id":"b8b96d7e5fd9c157","discovered":"2026-12-18T18:18:50Z","group":"ransomhouse","victim":null,"sector":"Saúde","country":"China","first_seen":"2026-12-18"}
 {"id":"71000810f34a9093","discovered":"2026-12-18T18:18:49Z","group":"ransomhouse","victim":null,"sector":null,"country":"Alemanha","first_seen":"2026-12-18"}
 {"id":"4c6b6a326d83af15","discovered":"2026-12-18T19:17:55Z","group":"alduin","victim":null,"sector":null,"country":"Polônia","first_seen":"2026-12-18"}
+{"id":"b2eee62b03f6d358","discovered":"2026-12-18T20:19:26Z","group":"rhysida","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-18"}
+{"id":"d1ea2b9c454aa4b9","discovered":"2026-12-18T20:19:25Z","group":"rhysida","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-18"}
