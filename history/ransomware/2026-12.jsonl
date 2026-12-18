@@ -1452,3 +1452,8 @@
 {"id":"3dcfa721b6b8e5fd","discovered":"2026-12-18T07:04:17Z","group":"bavacai","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-18"}
 {"id":"81223799599297f4","discovered":"2026-12-18T07:04:17Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
 {"id":"2304506d3b9b528b","discovered":"2026-12-18T07:04:15Z","group":"bavacai","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-18"}
+{"id":"073b7c3bd5cd0101","discovered":"2026-12-18T08:10:49Z","group":"rhysida","victim":null,"sector":"Jurídico","country":"Brasil","first_seen":"2026-12-18"}
+{"id":"f5ec878bef9fed4d","discovered":"2026-12-18T08:10:26Z","group":"inc ransom","victim":null,"sector":null,"country":"Alemanha","first_seen":"2026-12-18"}
+{"id":"151823755d078661","discovered":"2026-12-18T08:10:24Z","group":"inc ransom","victim":null,"sector":"Saúde","country":"Bélgica","first_seen":"2026-12-18"}
+{"id":"b4196db6972a69f6","discovered":"2026-12-18T08:10:19Z","group":"climax","victim":null,"sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-12-18"}
+{"id":"09d28fd25a5681ec","discovered":"2026-12-18T08:10:18Z","group":"climax","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
