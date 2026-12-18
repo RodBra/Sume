@@ -3400,3 +3400,11 @@
   document.getElementById('footGen').textContent = gens.length ? 'Dados atualizados em ' + fmtDate(gens[gens.length - 1], { dateStyle: 'long', timeStyle: 'short' }) + '.' : '';
   route();
 })();
+
+// PWA: registra o service worker (offline + instalável). Escopo do próprio caminho (/Sume/).
+// Falha de registro (ex.: contexto não-seguro) é silenciosa — o site funciona igual sem SW.
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
