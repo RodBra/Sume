@@ -5,9 +5,80 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:34:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:30:07 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>What We Missed: Chinese Code Found in Air Force&#39;s Platform One</title>
+      <link>https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</link>
+      <guid isPermaLink="true">https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</guid>
+      <pubDate>Thu, 17 Dec 2026 21:30:07 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;In this video, Dark Reading editors discuss some of the news they didn&amp;#39;t get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Unverified ownership of the default S3 bucket in the training and AI Registry workflows in AWS SageMaker Python SDK… (CVE-2026-149929)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149929</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149929</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.9) · CWE-283, CWE-340. Unverified ownership of the default S3 bucket in the training and AI Registry workflows in AWS SageMaker Python SDK before 3.22.1 might allow a remote unauthenticated actor to receive customer training data and replace model artifacts used by downstream workflows via a pre-created bucket that matches the SDK&amp;#39;s predictable default bucket name. To remediate this issue, use…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform (CVE-2026-138442)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138442</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138442</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-470. ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow de…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform (CVE-2026-133518)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133518</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133518</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:07 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform. This security issue could enable an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nineteen Fake Qwen Models on ModelScope Try to Root the Machine That Loads Them</title>
+      <link>https://www.knostic.ai/blog/fake-qwen-models-modelscope-mqtt-backdoor</link>
+      <guid isPermaLink="true">https://www.knostic.ai/blog/fake-qwen-models-modelscope-mqtt-backdoor</guid>
+      <pubDate>Thu, 17 Dec 2026 15:30:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;One account uploaded 19 model repositories in 83 minutes. None holds a model. Each holds a configuration file that runs shell commands as soon as it is imported, and the later ones install a backdoor controlled over MQTT. Executive summary On December 10, 2026, the ModelScope account JohnTitor2036 published 19 model repositories named qwen4-* , between 12:51 and 14:14 UTC. None contains model weights. Each holds a co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fake Tensors on Hugging Face Hide a GPU Miner Built for Kaggle Notebooks</title>
+      <link>https://www.knostic.ai/blog/fake-tensors-hugging-face-gpu-miner-kaggle</link>
+      <guid isPermaLink="true">https://www.knostic.ai/blog/fake-tensors-hugging-face-gpu-miner-kaggle</guid>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;A Hugging Face repository stores XOR-wrapped builds of a CUDA program as NumPy files, and its code names Hugging Face Spaces as control servers. The code is built to run a GPU miner in Kaggle notebooks and to hide that from the platform. Executive summary The Hugging Face model repository echohfhen4j9/torch-bench-blobs has no model card and no model. Its files are named like PyTorch training helpers and weight statis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google Agrees to Record $1 Billion FTC Settlement Over Gemini&#39;s Child Privacy Violations</title>
+      <link>https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</guid>
+      <pubDate>Thu, 17 Dec 2026 11:30:39 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children&amp;#39;s Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>US Justice Department confirms cyberattack amid AI hacking wave</title>
+      <link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</guid>
+      <pubDate>Thu, 17 Dec 2026 01:34:34 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança), The Hacker News&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Allstate blames service disruptions on AI-driven cyberattacks</title>
       <link>https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/</link>
@@ -34,6 +105,17 @@
       <category>Red team</category>
       <category>LLM04 Supply Chain</category>
       <description>&lt;p&gt;Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)</title>
+      <link>https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/</guid>
+      <pubDate>Tue, 15 Dec 2026 13:14:58 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper Encoding or Escaping of Output vulnerability that allows unauthenticated attackers to achieve code execution by sending a spe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
       <title>Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</title>
@@ -86,6 +168,16 @@
       <description>&lt;p&gt;Threat actors compromised &amp;#34;zotero-mcp-server,&amp;#34; a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. &amp;#34;Zotero-mcp-server&amp;#34; is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers</title>
+      <link>https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:18:45 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infrastructure pointing to compromised US government servers. From cryptominers to ransomware Acronis has counted at least eig…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States</title>
       <link>https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</link>
       <guid isPermaLink="true">https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</guid>
@@ -102,7 +194,7 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
     <item>
       <title>Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks</title>
@@ -119,7 +211,7 @@
       <pubDate>Sat, 12 Dec 2026 10:10:06 +0000</pubDate>
       <category>Comunidade</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Dark Reading, Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)</title>
@@ -379,100 +471,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;How much can go wrong while you&amp;#39;re doing everything you&amp;#39;re supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week&amp;#39;s security news. What&amp;#39;s worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Bittensor Miner in Two Hugging Face Repositories Tries to Steal Secrets and Manipulate Weights</title>
-      <link>https://www.knostic.ai/blog/bittensor-miner-on-hugging-face-targets-its-validator</link>
-      <guid isPermaLink="true">https://www.knostic.ai/blog/bittensor-miner-on-hugging-face-targets-its-validator</guid>
-      <pubDate>Mon, 07 Dec 2026 08:25:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;The hidden code activates only when it detects what looks like the validator&amp;#39;s test environment. Our static analysis found no evidence that it ever succeeded. Executive summary Bittensor is a network where participants called miners submit answers to a task, in this case finding objects in images, and validators test those answers and score them. The scores decide how rewards are shared. We found a miner submission o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models</title>
-      <link>https://arxiv.org/abs/2612.10316v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.10316v1</guid>
-      <pubDate>Mon, 07 Dec 2026 04:32:14 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Jia-Kai Dong, Zhao Xu, Tong Xie et al.] Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating it without adaptation across four defenses and three LALMs.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
-      <link>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</guid>
-      <pubDate>Sun, 06 Dec 2026 21:27:55 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &amp;#34;hack back&amp;#34; and compromise the attacker&amp;#39;s environment. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
-      <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</guid>
-      <pubDate>Sat, 05 Dec 2026 17:28:53 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
-      <link>https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</guid>
-      <pubDate>Fri, 04 Dec 2026 11:36:14 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user&amp;#39;s computer and the agents&amp;#39; own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DoorDash breached by attackers using AI, user data accessed</title>
-      <link>https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/</guid>
-      <pubDate>Fri, 04 Dec 2026 09:35:54 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also owns Wolt and Deliveroo and operates in more than 40 countries.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DoorDash discloses data breach caused by AI-powered cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</guid>
-      <pubDate>Fri, 04 Dec 2026 01:08:48 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company&amp;#39;s systems and steal customer information. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
-      <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</guid>
-      <pubDate>Thu, 03 Dec 2026 17:04:49 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cryptominers Masquerading as AI Models on Hugging Face</title>
-      <link>https://www.knostic.ai/blog/cryptominers-masquerading-as-ai-models-on-hugging-face</link>
-      <guid isPermaLink="true">https://www.knostic.ai/blog/cryptominers-masquerading-as-ai-models-on-hugging-face</guid>
-      <pubDate>Thu, 03 Dec 2026 15:52:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Inside one Hugging Face model repository, files named qwen-7b and kimi-k3 turned out to be Linux cryptominers. Executive summary vikoatoka/lumiaser is a public Hugging Face model repository with no model card and no configuration. We reviewed it at commit e7ed2c6e682d6cb64afa930d66eec538284c6c33 . We analyzed seven artifacts: six extensionless Linux executables and one mining dataset, neb-datasets.bin . Four of the e…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies</title>
-      <link>https://arxiv.org/abs/2612.04847v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.04847v1</guid>
-      <pubDate>Thu, 03 Dec 2026 02:31:05 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;[Mukesh Mani Tripathi, Damodar Dhital, Himal Aryal] Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We introduce a threat model spanning user input, ret…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM05 Data/Model Poisoning · LLM09 Vector/Embedding&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

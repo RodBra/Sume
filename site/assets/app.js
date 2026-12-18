@@ -3286,10 +3286,18 @@
         if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }, 100);
     }
+    setDocTitle(v);           // título da aba por rota (histórico/favoritos; crawler usa o <title> estático)
     navMenuClose();           // fecha o menu hambúrguer ao navegar
     mFilterOpen = false;      // novo view começa com o painel de filtros recolhido
     if (typeof setupFilterCollapse === 'function') setupFilterCollapse();
     hideTip();
+  }
+
+  // Título por rota: home mantém o título descritivo (SEO); demais abas = "Seção · Sumé Security HUB"
+  var TITLE_KEY = { ameacas: 'nav_threats', tendencias: 'nav_trends', referencia: 'nav_reference', vulnerabilidades: 'nav_vulns', ferramentas: 'nav_tools', fontes: 'nav_sources', sobre: 'nav_about' };
+  function setDocTitle(v) {
+    var home = 'Sumé Security HUB — ' + t('home_title_tag');
+    document.title = (v === 'newsletter' || !TITLE_KEY[v]) ? home : (t(TITLE_KEY[v]) + ' · Sumé Security HUB');
   }
   window.addEventListener('hashchange', route);
 
