@@ -32,7 +32,21 @@
   padding: 14px 16px;
   min-width: 0;
 }
+/* tile clicável: reset de botão + afordância de que salta para a seção */
+#view-tendencias button.tkpi {
+  font: inherit;
+  text-align: left;
+  width: 100%;
+  display: block;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: border-color .15s, background-color .15s;
+}
+#view-tendencias button.tkpi:hover { border-color: var(--accent); }
+#view-tendencias button.tkpi:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 #view-tendencias .tkpi-val {
+  display: block;
   font-family: var(--display);
   font-size: 1.5rem;
   letter-spacing: -.02em;
@@ -43,6 +57,7 @@
   white-space: nowrap;
 }
 #view-tendencias .tkpi-label {
+  display: block;
   color: var(--muted);
   font-size: .82rem;
   margin-top: 4px;
@@ -67,9 +82,19 @@
   border-top: 3px solid var(--accent);
   border-radius: 10px;
 }
+/* kicker editorial: distingue a síntese ("voz") dos cartões de dado acima */
+#view-tendencias .trends-pano-kicker {
+  display: block;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+  margin: 0 0 6px;
+}
 #view-tendencias .trends-pano-title {
   font-family: var(--display);
-  font-size: 1.05rem;
+  font-size: 1.15rem;
   letter-spacing: -.01em;
   margin: 0 0 8px;
 }

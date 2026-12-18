@@ -3233,7 +3233,7 @@
   }
 
   // cartão de seção da aba Tendências: cabeçalho (título + sub + "valor atual" opcional) + corpo
-  function trendsCard(title, sub, nowNode, body) {
+  function trendsCard(title, sub, nowNode, body, id) {
     var head = h('div', { class: 'trends-card-head' },
       h('div', { class: 'tcard-heading' },
         h('h2', { class: 'trends-h2', text: title }),
@@ -3241,7 +3241,9 @@
       nowNode || null);
     var kids = [head];
     (Array.isArray(body) ? body : [body]).forEach(function (n) { if (n) kids.push(n); });
-    return h('section', { class: 'trends-card' }, kids);
+    var attrs = { class: 'trends-card' };
+    if (id) attrs.id = id;
+    return h('section', attrs, kids);
   }
 
   // "valor atual" (última semana) em destaque no canto do cabeçalho do cartão
@@ -3264,11 +3266,17 @@
     return { name: groups[0].name, kind: 'top' };
   }
 
-  function kpiTile(val, label, subNode) {
-    return h('div', { class: 'tkpi' },
-      h('div', { class: 'tkpi-val', text: String(val), title: String(val) }),
-      h('div', { class: 'tkpi-label', text: label }),
-      subNode || null);
+  // tile de KPI. Com targetId, vira botão que rola até a seção correspondente
+  // (scrollIntoView, sem mexer no hash — o roteador trataria o fragmento como view).
+  // Conteúdo só em <span> p/ o <button> conter apenas conteúdo de frase (HTML válido).
+  function kpiTile(val, label, subNode, targetId) {
+    var inner = [
+      h('span', { class: 'tkpi-val', text: String(val), title: String(val) }),
+      h('span', { class: 'tkpi-label', text: label }),
+      subNode || null];
+    if (targetId) return h('button', { type: 'button', class: 'tkpi tkpi-link',
+      onclick: function () { var el = document.getElementById(targetId); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }, inner);
+    return h('div', { class: 'tkpi' }, inner);
   }
 
   // tira de KPIs âncora no topo da aba (números grandes). Cada tile é condicionado aos dados.
@@ -3282,19 +3290,19 @@
         var a = sumLast(wk, 4), b = sumLast(wk.slice(0, wk.length - 4), 4), d = trendDelta(a, b);
         sub = h('span', { class: 'tkpi-sub ' + d.cls, text: d.text + ' · ' + t('trends_kpi_window') });
       }
-      tiles.push(kpiTile(nf(R.totalPosts), t('trends_kpi_rw_label'), sub));
+      tiles.push(kpiTile(nf(R.totalPosts), t('trends_kpi_rw_label'), sub, 'trends-sec-rw'));
     }
     // 2) grupo em movimento
     var mv = topMover(R.groups);
     if (mv) {
       var lbl = mv.kind === 'up' ? t('trends_kpi_group_up') : (mv.kind === 'new' ? t('trends_kpi_group_new') : t('trends_kpi_group_top'));
       var gsub = mv.kind === 'up' ? h('span', { class: 'tkpi-sub up', text: '▲ +' + mv.pct + '%' }) : null;
-      tiles.push(kpiTile(mv.name, lbl, gsub));
+      tiles.push(kpiTile(mv.name, lbl, gsub, 'trends-sec-groups'));
     }
     // 3) risco OWASP nº 1 na cobertura
     var ow = (N.owasp || [])[0];
     if (ow) tiles.push(kpiTile(ow.name, t('trends_kpi_owasp_label'),
-      h('span', { class: 'tkpi-sub', text: t('trends_kpi_owasp_sub').replace('{n}', nf(ow.count)) })));
+      h('span', { class: 'tkpi-sub', text: t('trends_kpi_owasp_sub').replace('{n}', nf(ow.count)) }), 'trends-sec-owasp'));
     // 4) viés da cobertura de IA (Blue/Red/Purple)
     var red = 0, blue = 0, purple = 0;
     (N.weekly || []).forEach(function (w) { red += w.red; blue += w.blue; purple += w.purple; });
@@ -3305,7 +3313,7 @@
       else if (red >= purple) { share = Math.round(red / tot * 100); team = 'Red'; teamKey = 'trends_kpi_cov_red'; }
       else { share = Math.round(purple / tot * 100); team = 'Purple'; teamKey = 'trends_kpi_cov_purple'; }
       tiles.push(kpiTile(share + '% ' + team, t('trends_kpi_cov_label'),
-        h('span', { class: 'tkpi-sub', text: t(teamKey) })));
+        h('span', { class: 'tkpi-sub', text: t(teamKey) }), 'trends-sec-news'));
     }
     if (!tiles.length) return null;
     return h('div', { class: 'trends-kpis' }, tiles);
@@ -3336,14 +3344,14 @@
       t('trends_rw_title'),
       t('trends_rw_sub').replace('{n}', nf(R.totalPosts || 0)).replace('{since}', R.since || '—'),
       trendsNow(nf(vol[vol.length - 1]), t('trends_now')),
-      bigSpark(vol, lab, t('trends_posts_unit'))));
+      bigSpark(vol, lab, t('trends_posts_unit')), 'trends-sec-rw'));
 
     // ---- Grupos em movimento — cartão ranque (ranque · nome · spark · contagem · Δ)
     var groups = R.groups || [];
     if (groups.length) main.appendChild(trendsCard(
       t('trends_groups_title'),
       t('trends_window_note').replace(/\{d\}/g, R.windowDays || 30),
-      null, trendRows(groups)));
+      null, trendRows(groups), 'trends-sec-groups'));
 
     // ---- Setores + países — cartões lado a lado
     main.appendChild(h('div', { class: 'trends-cols' },
@@ -3359,10 +3367,11 @@
       t('trends_news_sub').replace('{since}', N.since || '—'),
       trendsNow(nf(nvol[nvol.length - 1]), t('trends_now')),
       [ bigSpark(nvol, nlab, t('trends_items_unit')),
-        (red + blue + purple) ? h('p', { class: 'trends-insight', text: t('trends_news_insight').replace('{blue}', nf(blue)).replace('{red}', nf(red)).replace('{purple}', nf(purple)) }) : null ]));
+        (red + blue + purple) ? h('p', { class: 'trends-insight', text: t('trends_news_insight').replace('{blue}', nf(blue)).replace('{red}', nf(red)).replace('{purple}', nf(purple)) }) : null ],
+      'trends-sec-news'));
 
     // ---- Riscos OWASP — cartão
-    main.appendChild(trendsCard(t('trends_owasp_title'), null, null, miniBars(N.owasp, null, t('trends_items_unit'))));
+    main.appendChild(trendsCard(t('trends_owasp_title'), null, null, miniBars(N.owasp, null, t('trends_items_unit')), 'trends-sec-owasp'));
 
     view.appendChild(main);
   }
@@ -3409,6 +3418,7 @@
 
     if (say.length < 2) return null; // só o ritmo do ransomware não é "síntese"
     return h('section', { class: 'trends-pano' },
+      h('span', { class: 'trends-pano-kicker', text: t('trends_pano_kicker') }),
       h('h2', { class: 'trends-pano-title', text: t('trends_pano_title') }),
       h('p', { class: 'trends-pano-body', text: say.join(' ') }),
       h('p', { class: 'trends-pano-sub muted small', text: t('trends_pano_sub') }));
