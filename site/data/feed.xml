@@ -5,9 +5,36 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:17:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:18:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>In JetBrains DataGrip: server-side request forgery (CVE-2026-154229)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154229</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154229</guid>
+      <pubDate>Fri, 18 Dec 2026 17:18:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.1) · CWE-918. In JetBrains DataGrip before 2026.3.2 stored database credentials could be sent to another host via the MCP connection editing tool&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration (CVE-2026-152690)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152690</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152690</guid>
+      <pubDate>Fri, 18 Dec 2026 17:18:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-829. In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In JetBrains IntelliJ Platform: 2026.2.7, 2026.3.2 code execution was possible in untrusted projects via MCP server… (CVE-2026-152692)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152692</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152692</guid>
+      <pubDate>Fri, 18 Dec 2026 17:18:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-749. In JetBrains IntelliJ Platform before 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in untrusted projects via MCP server debugger tools&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>HCL AppScan MCP VSCode Extension is affected by a Vulnerable and Outdated Components vulnerability due to its use of… (CVE-2026-103143)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-103143</link>
@@ -448,35 +475,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to bypass security restrictions due to improper authorization.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper access control (CVE-2026-136646)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136646</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136646</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:09 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access control.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper access control (CVE-2026-136659)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136659</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136659</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:09 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 3.1) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to bypass security restrictions due to improper authorization.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: insufficiently protected credentials (CVE-2026-136661)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136661</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136661</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:09 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-522. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to insufficiently protecting credentials from being sent to an unintended destination.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
