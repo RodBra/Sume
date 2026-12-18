@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>How AI Enables Proactive Prevention: Introducing &#39;Frontier Virtual Patching&#39;</title>
+      <link>https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061</guid>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;SPONSORED EXPLAINER: Closing the dual exposure window&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Secure hybrid clouds and AI workloads with next-gen software firewalls</title>
       <link>https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072</link>
@@ -466,15 +475,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 2.6) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to bypass security restrictions due to improper authorization checks when resuming a paused workflow run.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: command injection (CVE-2026-132168)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132168</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132168</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-77. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to execute arbitrary code due to improper privilege management in the custom component endpoints. An attacker with a valid user account could submit malicious Python code that is executed by the server process.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

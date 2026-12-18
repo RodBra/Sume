@@ -1373,3 +1373,10 @@
 {"id":"743cf2cb10671bfc","discovered":"2026-12-17T20:12:00Z","group":"emperador","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-17"}
 {"id":"edb462b2b2b0c95c","discovered":"2026-12-18T00:07:08Z","group":"nightspire","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
 {"id":"b57089bcc4d78d3b","discovered":"2026-12-17T23:17:16Z","group":"takeover","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
+{"id":"6a97f6587c74cde8","discovered":"2026-12-18T01:12:39Z","group":"nightspire","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-18"}
+{"id":"c1712601b4e1c891","discovered":"2026-12-18T01:12:38Z","group":"nightspire","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-18"}
+{"id":"fde684906697d3d3","discovered":"2026-12-18T01:12:37Z","group":"nightspire","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
+{"id":"2a646d3c3fa56a77","discovered":"2026-12-18T01:12:36Z","group":"nightspire","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
+{"id":"d461df8479981710","discovered":"2026-12-18T01:12:34Z","group":"nightspire","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
+{"id":"f0e95ff29f1c4b62","discovered":"2026-12-18T01:12:09Z","group":"bavacai","victim":null,"sector":null,"country":"Brasil","first_seen":"2026-12-18"}
+{"id":"b03b161829600b4b","discovered":"2026-12-18T01:12:08Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
