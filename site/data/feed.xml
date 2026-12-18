@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:18:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:00:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Chatbots Are Your Frontline and Your Biggest Risk</title>
+      <link>https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
     <item>
       <title>MemPalace: missing authentication (CVE-2026-155676)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155676</link>
@@ -468,15 +477,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper access control.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: code injection (CVE-2026-136205)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136205</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-136205</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:08 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
