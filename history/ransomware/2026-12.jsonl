@@ -1466,3 +1466,5 @@
 {"id":"34dbdae481ecdb9d","discovered":"2026-12-18T11:14:32Z","group":"bavacai","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-18"}
 {"id":"2bda359f758fb1c4","discovered":"2026-12-18T11:14:31Z","group":"bavacai","victim":null,"sector":"Indústria","country":"Japão","first_seen":"2026-12-18"}
 {"id":"4942ba1deb357d74","discovered":"2026-12-18T17:19:26Z","group":"shiba","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-18"}
+{"id":"b8b96d7e5fd9c157","discovered":"2026-12-18T18:18:50Z","group":"ransomhouse","victim":null,"sector":"Saúde","country":"China","first_seen":"2026-12-18"}
+{"id":"71000810f34a9093","discovered":"2026-12-18T18:18:49Z","group":"ransomhouse","victim":null,"sector":null,"country":"Alemanha","first_seen":"2026-12-18"}
