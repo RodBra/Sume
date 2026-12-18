@@ -1371,3 +1371,5 @@
 {"id":"c66338323e1ca2da","discovered":"2026-12-17T20:13:00Z","group":"emperador","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-17"}
 {"id":"dd3e581d582321e5","discovered":"2026-12-17T20:13:00Z","group":"emperador","victim":null,"sector":"Varejo/Consumo","country":"Israel","first_seen":"2026-12-17"}
 {"id":"743cf2cb10671bfc","discovered":"2026-12-17T20:12:00Z","group":"emperador","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-17"}
+{"id":"edb462b2b2b0c95c","discovered":"2026-12-18T00:07:08Z","group":"nightspire","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}
+{"id":"b57089bcc4d78d3b","discovered":"2026-12-17T23:17:16Z","group":"takeover","victim":null,"sector":null,"country":null,"first_seen":"2026-12-18"}

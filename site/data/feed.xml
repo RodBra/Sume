@@ -5,9 +5,82 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:28:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:01:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Secure hybrid clouds and AI workloads with next-gen software firewalls</title>
+      <link>https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072</guid>
+      <pubDate>Fri, 18 Dec 2026 00:01:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;SPONSORED EXPLAINER: More threats, unified protection&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
+      <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</guid>
+      <pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Security Lab&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ComfyUI-Apt_Preset: code injection (CVE-2026-155365)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155365</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155365</guid>
+      <pubDate>Thu, 17 Dec 2026 23:21:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-95. ComfyUI-Apt_Preset before 9.2.11 contains an eval injection vulnerability in the math_calculate node, which passes the custom preset expression to eval() in NodeBasic/C_math.py. Attackers can distribute a crafted workflow whose expression reaches object.__subclasses__() to execute Python code with ComfyUI process privileges when victims queue it.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Prowler: missing authorization (CVE-2026-155368)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155368</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155368</guid>
+      <pubDate>Thu, 17 Dec 2026 23:21:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-862. Prowler 5.8.0 through 5.55.0 contains a missing authorization vulnerability in Lighthouse AI viewsets that declare no required_permissions, allowing any authenticated tenant member access. Attackers with minimal roles can request lighthouse-configurations or lighthouse/providers fields to obtain decrypted LLM API keys and Bedrock AWS keys, or repoint provider base_url to attacker…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose… (CVE-2026-125457)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125457</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125457</guid>
+      <pubDate>Thu, 17 Dec 2026 23:19:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-200. Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improper neutralization of special elements used in a command (&#39;command injection&#39;) in M365 Copilot allows an… (CVE-2026-124132)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-124132</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-124132</guid>
+      <pubDate>Thu, 17 Dec 2026 23:19:08 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-77. Improper neutralization of special elements used in a command (&amp;#39;command injection&amp;#39;) in M365 Copilot allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information… (CVE-2026-124115)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-124115</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-124115</guid>
+      <pubDate>Thu, 17 Dec 2026 23:19:06 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-138. Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network. (CVE-2026-116716)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-116716</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-116716</guid>
+      <pubDate>Thu, 17 Dec 2026 23:18:22 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-862. Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Inception joins the ARTEX hacking party</title>
       <link>https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534</link>
@@ -402,83 +475,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-77. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to execute arbitrary code due to improper privilege management in the custom component endpoints. An attacker with a valid user account could submit malicious Python code that is executed by the server process.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: open redirect (CVE-2026-132170)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132170</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132170</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-601. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to improper validation of the X-Forwarded-Prefix header.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: code injection (CVE-2026-132171)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132171</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132171</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code (&amp;#39;code injection&amp;#39;), resulting from an AST sandbox bypass.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper access control (CVE-2026-132173)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132173</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132173</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 3.1) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to modify stored data due to improper authorization.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: information exposure (CVE-2026-132174)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132174</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132174</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-200. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to exposure of the server&amp;#39;s environment API key when a user configures a custom base URL and enables a model without a personal API key.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: code injection (CVE-2026-132162)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132162</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132162</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to place hostile instructions in the Assistant process content that could be executed by a victim leading to potential arbitrary code execution due to improper neutralization of special elements used in code.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: code injection (CVE-2026-132163)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132163</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132163</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-94. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: server-side request forgery (CVE-2026-132164)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132164</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132164</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-918. IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper authentication (CVE-2026-132167)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-132167</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-132167</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-287. IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to bypass authentication and gain administrative access due to improper authentication in the automatic login endpoint. An attacker could obtain administrator session tokens without providing valid credentials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
