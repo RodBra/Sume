@@ -9,6 +9,14 @@
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
     <item>
+      <title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
+      <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI&amp;#39;s Codex and Anthropic&amp;#39;s Claude Code repositories, among dozens of other projects. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>GitHub &#39;fixes&#39; in OpenAI Codex, Claude Code bug reports push malware</title>
       <link>https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</guid>
@@ -460,15 +468,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-79. ServiceStack.AI.Chat 10.1.0 through 10.6.0 contains a stored cross-site scripting vulnerability that allows authenticated low-privileged users to replace the shared agent avatar via POST /agents/avatar with SVG files. Attackers can upload SVGs containing script, served from GET /agents/avatar without sandboxing CSP or nosniff headers, executing in other users&amp;#39; and administrators&amp;#39;…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: uncontrolled resource consumption (CVE-2026-141292)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-141292</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-141292</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:26 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-400. IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote attacker to cause a denial of service due to uncontrolled resource consumption.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
