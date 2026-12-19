@@ -1564,3 +1564,4 @@
 {"id":"393970a15af66220","discovered":"2026-12-19T10:18:27Z","group":"bavacai","victim":null,"sector":null,"country":"Itália","first_seen":"2026-12-19"}
 {"id":"b69be0aff293bebf","discovered":"2026-12-19T10:18:26Z","group":"bavacai","victim":null,"sector":"Terceiro setor","country":"África do Sul","first_seen":"2026-12-19"}
 {"id":"2dac831558d73534","discovered":"2026-12-19T10:18:25Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":"Israel","first_seen":"2026-12-19"}
+{"id":"f9f0882c29a4f883","discovered":"2026-12-19T11:18:13Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
