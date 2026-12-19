@@ -1570,3 +1570,4 @@
 {"id":"3f8156501aa22526","discovered":"2026-12-19T12:19:08Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
 {"id":"8fd907c08d578e18","discovered":"2026-12-19T12:19:07Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
 {"id":"2960fab9112764cd","discovered":"2026-12-19T12:19:06Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"ab70ed3e4a069fea","discovered":"2026-12-19T13:18:52Z","group":"barracuda","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-19"}
