@@ -1547,3 +1547,20 @@
 {"id":"8b5296f842ba9429","discovered":"2026-12-19T09:19:07Z","group":"bavacai","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-19"}
 {"id":"d53ab8d49ec50857","discovered":"2026-12-19T09:19:06Z","group":"bavacai","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-19"}
 {"id":"73deff9764ce594d","discovered":"2026-12-19T09:19:05Z","group":"bavacai","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-19"}
+{"id":"cb0f28e68a122c7e","discovered":"2026-12-19T10:18:42Z","group":"black nevas","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"d23935712cf8689c","discovered":"2026-12-19T10:18:41Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"a2828b1d921a5fff","discovered":"2026-12-19T10:18:40Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"5e2119d9b9b89918","discovered":"2026-12-19T10:18:39Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-19"}
+{"id":"2011e6cc33ff295f","discovered":"2026-12-19T10:18:38Z","group":"bavacai","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-19"}
+{"id":"2fee5d99109266e9","discovered":"2026-12-19T10:18:37Z","group":"bavacai","victim":null,"sector":null,"country":"Reino Unido","first_seen":"2026-12-19"}
+{"id":"fc79ab7ff3bff923","discovered":"2026-12-19T10:18:36Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-19"}
+{"id":"b6748cd41c9eac09","discovered":"2026-12-19T10:18:35Z","group":"bavacai","victim":null,"sector":null,"country":"Espanha","first_seen":"2026-12-19"}
+{"id":"f4c5b49fb392b44c","discovered":"2026-12-19T10:18:34Z","group":"bavacai","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-19"}
+{"id":"ef3063abda32c6e6","discovered":"2026-12-19T10:18:33Z","group":"bavacai","victim":null,"sector":null,"country":"Bulgária","first_seen":"2026-12-19"}
+{"id":"bfbdbf63831b4f3f","discovered":"2026-12-19T10:18:32Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"b95bbab18962de88","discovered":"2026-12-19T10:18:30Z","group":"bavacai","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-19"}
+{"id":"9922595f5915e7cf","discovered":"2026-12-19T10:18:29Z","group":"bavacai","victim":null,"sector":"Indústria","country":"Marrocos","first_seen":"2026-12-19"}
+{"id":"6438a8eed185e280","discovered":"2026-12-19T10:18:28Z","group":"bavacai","victim":null,"sector":null,"country":"Brasil","first_seen":"2026-12-19"}
+{"id":"393970a15af66220","discovered":"2026-12-19T10:18:27Z","group":"bavacai","victim":null,"sector":null,"country":"Itália","first_seen":"2026-12-19"}
+{"id":"b69be0aff293bebf","discovered":"2026-12-19T10:18:26Z","group":"bavacai","victim":null,"sector":"Terceiro setor","country":"África do Sul","first_seen":"2026-12-19"}
+{"id":"2dac831558d73534","discovered":"2026-12-19T10:18:25Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":"Israel","first_seen":"2026-12-19"}
