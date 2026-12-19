@@ -5,9 +5,25 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:36:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:26:32 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
+      <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI&amp;#39;s Codex and Anthropic&amp;#39;s Claude Code repositories, among dozens of other projects. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GitHub &#39;fixes&#39; in OpenAI Codex, Claude Code bug reports push malware</title>
+      <link>https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI&amp;#39;s Codex and Anthropic&amp;#39;s Claude Code repositories, among dozens of other projects. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hackers Hit 2 Polish Energy Companies, Cause Disruption</title>
       <link>https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</link>
@@ -15,14 +31,6 @@
       <pubDate>Fri, 18 Dec 2026 21:36:22 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Governments are warning that major attacks on critical infrastructure targets like Poland&amp;#39;s will grow more and more common in the AI era.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft</title>
-      <link>https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/</guid>
-      <pubDate>Fri, 18 Dec 2026 14:36:17 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &amp;amp; Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
       <title>What We Missed: Chinese Code Found in Air Force&#39;s Platform One</title>
@@ -461,16 +469,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>LLM07 Misinformation</category>
       <description>&lt;p&gt;[Hemanth HM] Production data extraction and workflow routing pipelines rely on autoregressive LLMs constrained to emit JSON token by token, causing four structural failure modes: per-token latency and output-token billing on multi-field documents, forged values under indirect prompt injection, uncalibrated hallucinations instead of abstention on missing fields, and option-order bias across candidate labels. We presen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM07 Misinformation&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents</title>
-      <link>https://arxiv.org/abs/2612.12436v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.12436v1</guid>
-      <pubDate>Tue, 08 Dec 2026 03:56:07 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Qiang Yu, Chuanyi Liu] Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost of a marked drop in task completion. We propose SRGuard, which derives the verdict on each tool call through guided step-by-step reasoning…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

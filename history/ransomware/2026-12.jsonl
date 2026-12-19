@@ -1571,3 +1571,6 @@
 {"id":"8fd907c08d578e18","discovered":"2026-12-19T12:19:07Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
 {"id":"2960fab9112764cd","discovered":"2026-12-19T12:19:06Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
 {"id":"ab70ed3e4a069fea","discovered":"2026-12-19T13:18:52Z","group":"barracuda","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-19"}
+{"id":"866dcc4defaca6be","discovered":"2026-12-19T15:20:33Z","group":"ven0m","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"ef4140241d26c1d6","discovered":"2026-12-19T15:20:29Z","group":"ransomhouse","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"e324d5675a0dc214","discovered":"2026-12-19T15:20:28Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-19"}
