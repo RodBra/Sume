@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:36:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:57:04 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Five Fake Meta Muse Apps on Apple&#39;s App Store Hijack Facebook Accounts Despite 2FA</title>
+      <link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</guid>
+      <pubDate>Sat, 19 Dec 2026 06:57:04 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users&amp;#39; interests and shopping preferences with Facebook and Instagram. &amp;#34;This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,&amp;#34; the social media giant said. The company has described Interests as&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hackers Hit 2 Polish Energy Companies, Cause Disruption</title>
       <link>https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</link>
@@ -460,16 +469,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-400. IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote attacker to cause a denial of service due to uncontrolled resource consumption.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Langflow OSS: improper access control (CVE-2026-140345)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140345</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-140345</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-284. IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access control.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
