@@ -17,6 +17,14 @@
       <description>&lt;p&gt;Governments are warning that major attacks on critical infrastructure targets like Poland&amp;#39;s will grow more and more common in the AI era.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft</title>
+      <link>https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:36:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &amp;amp; Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>What We Missed: Chinese Code Found in Air Force&#39;s Platform One</title>
       <link>https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</link>
       <guid isPermaLink="true">https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</guid>
@@ -105,6 +113,17 @@
       <description>&lt;p&gt;AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the monitored enterprise endpoints, performing tasks ranging from software installation and file management to cloud administrat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain</title>
+      <link>https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain</guid>
+      <pubDate>Tue, 15 Dec 2026 22:06:45 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</title>
       <link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</guid>
@@ -145,7 +164,7 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
+      <description>&lt;p&gt;Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
     <item>
       <title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
@@ -452,24 +471,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Qiang Yu, Chuanyi Liu] Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost of a marked drop in task completion. We propose SRGuard, which derives the verdict on each tool call through guided step-by-step reasoning…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Korea’s national AI datacenter cracked through an insecure Nvidia driver</title>
-      <link>https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</guid>
-      <pubDate>Tue, 08 Dec 2026 01:44:54 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Hypervisor breached, and guest VMs started to do odd things at NHN Cloud&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</title>
-      <link>https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</guid>
-      <pubDate>Mon, 07 Dec 2026 17:50:04 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack &amp;#34;faster and more technically complex than the last.&amp;#34; According to CrowdStrike Counter Adversary Operations (CAO), the &amp;#34;human guided agentic attack&amp;#34; took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
