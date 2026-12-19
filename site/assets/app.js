@@ -2196,6 +2196,19 @@
 
   // ------------------------------------------------------------ roteamento
   // ------------------------------------------------------------ REFERÊNCIA OWASP
+  var IDX_MONTHS = {
+    'pt-BR': ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'],
+    'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+    'es': ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
+  };
+  function indexMonth(iso) {
+    var d = iso ? new Date(iso) : new Date();
+    if (isNaN(d.getTime())) d = new Date();
+    var arr = IDX_MONTHS[currentLanguage] || IDX_MONTHS['pt-BR'];
+    var m = arr[d.getMonth()], y = d.getFullYear();
+    return currentLanguage === 'en' ? (m + ' ' + y) : (m + ' de ' + y);
+  }
+
   function renderReference() {
     var view = document.getElementById('view-referencia');
     view.textContent = '';
@@ -2212,11 +2225,25 @@
 
     var topPct = total > 0 && topRisk ? Math.round((topRisk.count / total) * 100) : 0;
 
+    // Líderes das 3 taxonomias (manchete citável do Índice)
+    var atlasLead = null, atlasTotal = 0;
+    if (ATLAS && ATLAS.techniques) {
+      ATLAS.techniques.forEach(function (tq) { atlasTotal += tq.count; if (!atlasLead || tq.count > atlasLead.count) atlasLead = tq; });
+    }
+    var atlasLeadPct = atlasTotal > 0 && atlasLead ? Math.round((atlasLead.count / atlasTotal) * 100) : 0;
+    var infraLead = null, infraTotal = 0;
+    if (INFRA && INFRA.classes) {
+      INFRA.classes.forEach(function (cl) { infraTotal += cl.count; if (!infraLead || cl.count > infraLead.count) infraLead = cl; });
+    }
+    var infraLeadPct = infraTotal > 0 && infraLead ? Math.round((infraLead.count / infraTotal) * 100) : 0;
+    var idxMonth = indexMonth(REF.generated);
+
     // 1. Enquadramento autoral e Metodologia
     var hero = h('header', { class: 'ref-hero' },
-      h('span', { class: 'ref-badge-top', text: t('ref_badge_top') }),
-      h('h1', { text: t('ref_title') }),
-      h('p', { class: 'ref-lead', text: t('ref_intro') }),
+      h('span', { class: 'ref-badge-top', text: t('index_badge') }),
+      h('h1', { text: t('index_title') }),
+      h('p', { class: 'ref-edition', text: t('index_edition').replace('{m}', idxMonth) + ' · ' + t('index_incidents').replace('{n}', nf(total)) + (REF.generated ? ' · ' + t('updated_label') + ' ' + ago(REF.generated) : '') }),
+      h('p', { class: 'ref-lead', text: t('index_lead') }),
       h('section', { class: 'ref-method-card', 'aria-label': t('ref_methodology_label') },
         h('div', { class: 'ref-method-head' },
           h('h2', { class: 'ref-method-title', text: t('ref_methodology_label') }),
@@ -2227,6 +2254,39 @@
         ),
         h('p', { class: 'ref-method-desc', text: t('ref_methodology_text') })
       )
+    );
+
+    // 1.5. Manchete citável do Índice: líderes das 3 taxonomias + botão "citar"
+    function idxTri(labelKey, val, meta) {
+      return h('div', { class: 'ih-stat' },
+        h('span', { class: 'ih-stat-label', text: t(labelKey) }),
+        h('span', { class: 'ih-stat-val', text: val, title: val }),
+        h('span', { class: 'ih-stat-meta', text: meta }));
+    }
+    var idxCiteTxt = h('span', { class: 'ih-cite-txt', text: t('index_cite') });
+    var idxCiteBtn = h('button', {
+      type: 'button', class: 'ih-cite', 'aria-label': t('index_cite_aria'),
+      onclick: function () {
+        var url = location.origin + location.pathname + '#referencia';
+        var today = new Date().toISOString().slice(0, 10);
+        var owC = topRisk ? (topRisk.name + ' (' + topRisk.code + ', ' + topPct + '%)') : '—';
+        var atC = atlasLead ? (atlasLead.name + ' (' + atlasLead.id + ', ' + atlasLeadPct + '%)') : '—';
+        var inC = infraLead ? (infraLead.short + ' (' + infraLeadPct + '%)') : '—';
+        var cit = t('index_citation').replace('{m}', idxMonth).replace('{ow}', owC).replace('{at}', atC).replace('{in}', inC).replace('{n}', nf(total)).replace('{url}', url).replace('{d}', today);
+        copyText(cit, function () {
+          idxCiteBtn.classList.add('copied');
+          idxCiteTxt.textContent = t('index_cite_copied');
+          setTimeout(function () { idxCiteBtn.classList.remove('copied'); idxCiteTxt.textContent = t('index_cite'); }, 2200);
+        });
+      }
+    }, idxCiteTxt);
+    var indexHeadline = h('section', { class: 'index-headline', 'aria-label': t('index_title') },
+      h('div', { class: 'ih-trio' },
+        idxTri('index_tri_owasp', topRisk ? topRisk.name : '—', topRisk ? (topRisk.code + ' · ' + topPct + '% ' + t('index_tri_share')) : ''),
+        atlasLead ? idxTri('index_tri_atlas', atlasLead.name, atlasLead.id + ' · ' + atlasLeadPct + '% ' + t('index_tri_share')) : null,
+        infraLead ? idxTri('index_tri_infra', infraLead.short, infraLead.name + ' · ' + infraLeadPct + '% ' + t('index_tri_share')) : null
+      ),
+      idxCiteBtn
     );
 
     // 2. Tira editorial de análise (KPIs)
@@ -2707,6 +2767,7 @@
     }
 
     view.appendChild(hero);
+    view.appendChild(indexHeadline);
     view.appendChild(kpis);
     if (layerNav) view.appendChild(layerNav);
     view.appendChild(analysis);
