@@ -1565,3 +1565,8 @@
 {"id":"b69be0aff293bebf","discovered":"2026-12-19T10:18:26Z","group":"bavacai","victim":null,"sector":"Terceiro setor","country":"África do Sul","first_seen":"2026-12-19"}
 {"id":"2dac831558d73534","discovered":"2026-12-19T10:18:25Z","group":"bavacai","victim":null,"sector":"Varejo/Consumo","country":"Israel","first_seen":"2026-12-19"}
 {"id":"f9f0882c29a4f883","discovered":"2026-12-19T11:18:13Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"2e801475665b49c8","discovered":"2026-12-19T12:19:10Z","group":"metaencryptor","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-19"}
+{"id":"e21c2a584177d4b4","discovered":"2026-12-19T12:19:09Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"3f8156501aa22526","discovered":"2026-12-19T12:19:08Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"8fd907c08d578e18","discovered":"2026-12-19T12:19:07Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"2960fab9112764cd","discovered":"2026-12-19T12:19:06Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
