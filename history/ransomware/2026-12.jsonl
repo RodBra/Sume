@@ -1574,3 +1574,16 @@
 {"id":"866dcc4defaca6be","discovered":"2026-12-19T15:20:33Z","group":"ven0m","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
 {"id":"ef4140241d26c1d6","discovered":"2026-12-19T15:20:29Z","group":"ransomhouse","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
 {"id":"e324d5675a0dc214","discovered":"2026-12-19T15:20:28Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-19"}
+{"id":"e62739b738b1b685","discovered":"2026-12-19T23:11:30Z","group":"ven0m","victim":null,"sector":"Mídia","country":"Suíça","first_seen":"2026-12-19"}
+{"id":"4183f99ec4001d4b","discovered":"2026-12-19T23:11:28Z","group":"ven0m","victim":null,"sector":"Logística","country":"Suíça","first_seen":"2026-12-19"}
+{"id":"a16b21c91b9fec65","discovered":"2026-12-19T23:11:27Z","group":"ven0m","victim":null,"sector":null,"country":"Suíça","first_seen":"2026-12-19"}
+{"id":"fe3d77239ec722d1","discovered":"2026-12-19T23:11:26Z","group":"ven0m","victim":null,"sector":"Governo","country":"Suíça","first_seen":"2026-12-19"}
+{"id":"cde7706a9a658a78","discovered":"2026-12-19T23:11:25Z","group":"ven0m","victim":null,"sector":"Governo","country":"Suíça","first_seen":"2026-12-19"}
+{"id":"6ee74af79396be64","discovered":"2026-12-19T23:11:24Z","group":"ven0m","victim":null,"sector":"Governo","country":"Suíça","first_seen":"2026-12-19"}
+{"id":"39ac3b5821d13015","discovered":"2026-12-19T23:11:22Z","group":"sanguis","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"271735b5e204dffc","discovered":"2026-12-19T23:11:21Z","group":"sanguis","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"c6dd798af7079068","discovered":"2026-12-19T23:11:20Z","group":"sanguis","victim":null,"sector":null,"country":null,"first_seen":"2026-12-19"}
+{"id":"053e4c86236fb00b","discovered":"2026-12-19T23:11:17Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-19"}
+{"id":"0ea0ff867a41793a","discovered":"2026-12-19T23:10:49Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-19"}
+{"id":"9aa0b7ba8d02a5ee","discovered":"2026-12-19T23:10:47Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-19"}
+{"id":"3459f3ccd12193cb","discovered":"2026-12-19T23:10:46Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-19"}
