@@ -815,7 +815,7 @@ const LANGUAGES = {
     'ref_kpi_framework': 'Taxonomía adoptada',
     'ref_kpi_framework_sub': 'operacionalizada por Sumé',
     'ref_prevalence_heading': 'Análisis de Prevalencia en el Mundo Real',
-    'ref_prevalence_desc': 'Distribución empírica de incidentes documentados por categoría de riesgo. Haga clic en cualquier riesgo para inspeccionar su definición técnica y evidencias.',
+    'ref_prevalence_desc': 'Distribución empírica de incidentes documentados por categoría de riesgo. Haz clic en cualquier riesgo para inspeccionar su definición técnica y evidencias.',
     'ref_layers_label': 'Capas:',
     'ref_layer_infra': 'Infraestructura',
     'index_badge': 'Índice de Amenazas a IA',
