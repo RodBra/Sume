@@ -565,8 +565,8 @@ func cmdTranslate(args []string) error {
 	if sum.Skipped != "" {
 		fmt.Printf("Tradução do resumo (%s): pulada — %s · %d pendente(s)\n", o.Model, sum.Skipped, sum.Pending)
 	}
-	fmt.Printf("Tradução do resumo (%s): %d gerada(s), %d falha(s), %d par(es) pendente(s), %d item(ns) no site · %.1fs\n",
-		o.Model, sum.Written, sum.Failed, sum.Pending, sum.Total, sum.Elapsed.Seconds())
+	fmt.Printf("Tradução do resumo (%s): %d gerada(s), %d purgada(s), %d rejeitada(s) (→ original), %d falha(s), %d par(es) pendente(s), %d item(ns) no site · %.1fs\n",
+		o.Model, sum.Written, sum.Scrubbed, sum.Rejected, sum.Failed, sum.Pending, sum.Total, sum.Elapsed.Seconds())
 	if sum.FirstErr != "" {
 		fmt.Printf("  1ª falha: %s\n", sum.FirstErr)
 	}
