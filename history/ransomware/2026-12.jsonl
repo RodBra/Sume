@@ -1587,3 +1587,5 @@
 {"id":"0ea0ff867a41793a","discovered":"2026-12-19T23:10:49Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-19"}
 {"id":"9aa0b7ba8d02a5ee","discovered":"2026-12-19T23:10:47Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-19"}
 {"id":"3459f3ccd12193cb","discovered":"2026-12-19T23:10:46Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-19"}
+{"id":"ce923f3e234924fe","discovered":"2026-12-20T02:08:12Z","group":"shiba","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-20"}
+{"id":"bf31d8d8f86ac17e","discovered":"2026-12-19T15:10:00Z","group":"emperador","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-20"}
