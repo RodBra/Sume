@@ -5,9 +5,46 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:26:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:17:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>BerriAI LiteLLM 1.87.0: server-side request forgery (CVE-2026-156181)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156181</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156181</guid>
+      <pubDate>Sun, 20 Dec 2026 21:17:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-918. BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request forgery vulnerability because the Gemini managed agents /v1beta/agents routes do not restrict caller-supplied request fields such as the provider endpoint. Any API key holder can make the proxy send requests to internal network services and read the re…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nezha: observable response discrepancy (CVE-2026-156152)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156152</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156152</guid>
+      <pubDate>Sun, 20 Dec 2026 21:17:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-203. Nezha before 2.9.0 contains an observable response discrepancy vulnerability in the MCP server.get and fs.list tools that allows authenticated RoleMember users to enumerate cross-tenant server IDs. Attackers holding a read-scoped MCP token can probe sequential server_id values and distinguish &amp;#34;permission denied&amp;#34; from &amp;#34;agent offline&amp;#34; errors to identify other tenants&amp;#39; servers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Birkly CMS: path traversal (CVE-2026-156019)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156019</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156019</guid>
+      <pubDate>Sun, 20 Dec 2026 21:16:35 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-22. Birkly CMS before 0.0.3 contains a path traversal vulnerability in the MCP content.set_entry_order and sub_entries.set_order admin actions due to unvalidated collection, entry_id and sub_collection values. Authenticated attackers with an MCP connection can supply .. sequences to create directories and write order.json or .order.json files outside content/collections/.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Birkly CMS: incorrect authorization (CVE-2026-156020)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156020</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156020</guid>
+      <pubDate>Sun, 20 Dec 2026 21:16:35 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-863. Birkly CMS before 0.0.3 contains an incorrect authorization vulnerability in the MCP cms_admin_action tool that lets read-only connections perform write and administrative actions. Attackers holding a read-only viewer MCP API key can edit content, install or delete plugins, change Git remotes, run pull and push, and modify site settings.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
       <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
@@ -429,44 +466,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-79. ServiceNow has addressed a cross-site scripting security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user, in certain circumstances, to cause script content to execute in the browser of another user who visits an affected page. ServiceNow deployed an update to hosted instances and provided the update to our partners and self-…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Defending Against a New Generation of AI-Powered Attacks</title>
-      <link>https://www.wiz.io/blog/defending-against-ai-powered-attacks</link>
-      <guid isPermaLink="true">https://www.wiz.io/blog/defending-against-ai-powered-attacks</guid>
-      <pubDate>Thu, 17 Dec 2026 18:31:22 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;AI-powered attacks are moving from initial access to impact in minutes. Learn what this shift changes for defenders and the practical steps teams can take to prevent and respond to these threats with Wiz.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-Assisted Cryptanalysis and What It Means for PQC and FHE</title>
-      <link>https://cloudsecurityalliance.org/articles/ai-assisted-cryptanalysis-and-what-it-means-for-pqc-and-fhe-csa</link>
-      <guid isPermaLink="true">https://cloudsecurityalliance.org/articles/ai-assisted-cryptanalysis-and-what-it-means-for-pqc-and-fhe-csa</guid>
-      <pubDate>Thu, 17 Dec 2026 18:29:18 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;What happenedFully Homomorphic Encryption (FHE) enables computation on encrypted data without exposing the underlying plaintext to the computing party. As organisations adopt such technologies, the resilience of their underlying cryptographic assumptions becomes an important consideration in privacy engineering and governance.Anthropic recently revealed two pieces of AI assisted research in cryptography. The first of…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cloud Security Alliance&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Negotiation-Based Attacks on Language Model Agents</title>
-      <link>https://arxiv.org/abs/2612.29325v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.29325v1</guid>
-      <pubDate>Thu, 17 Dec 2026 18:25:04 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;[Abhimanyu Hans, Octavian Suciu, Kassem Fawaz et al.] LLM agents increasingly act on users&amp;#39; behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. T…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Photofield 0.25.0: improper input validation (CVE-2026-155162)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155162</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155162</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:38 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-20. Photofield 0.25.0 before 0.25.2 contains an improper input validation vulnerability in the MCP server handler in internal/mcp/mcp.go that copies request Host headers into the server-wide baseURL. Unauthenticated attackers can send MCP requests with spoofed Host headers so preview_url, original_url, and face preview links returned to other clients point to attacker-controlled host…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
