@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:18:37 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Cursor renders Git commit metadata (author name, author email and commit message) into Markdown hovers for the blame… (CVE-2026-156671)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156671</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156671</guid>
+      <pubDate>Mon, 21 Dec 2026 16:18:37 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-94. Cursor renders Git commit metadata (author name, author email and commit message) into Markdown hovers for the blame, timeline and source-control graph views with the MarkdownString marked isTrusted=true. The author fields are appended without neutralizing Markdown link syntax, so a commit whose author name or email contains a command: URI (for example command:workbench.action.ter…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
     <item>
       <title>These are the Copilot skills GitHub employees use every day</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</link>
@@ -152,7 +162,7 @@
       <guid isPermaLink="true">https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</guid>
       <pubDate>Mon, 21 Dec 2026 11:30:00 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+      <description>&lt;p&gt;Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA)&lt;/p&gt;</description>
     </item>
     <item>
       <title>OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities</title>
@@ -448,15 +458,6 @@
       <category>Red team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Mengqi He, Xin Shen, Xinyu Tian et al.] Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether open models can provide a reusable low…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AION: Agentic Intent-Driven Orchestration for AI-Native 6G</title>
-      <link>https://arxiv.org/abs/2612.30927v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.30927v1</guid>
-      <pubDate>Fri, 18 Dec 2026 15:05:45 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Dani Termaat, Marios Avgeris, Chrysa Papagianni] Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and network operators across technological and administrative domains. Intent translation alone, however, does not address how the resulting objectives are grounded, coordinated, and fulfilled. In response, this work presents AION, an agentic intent-driven or…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
