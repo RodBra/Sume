@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:34:12 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>China-linked attackers used AI agents to target nearly 300 organizations</title>
+      <link>https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:34:12 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>2026: The Year Cybersecurity Changed Speed</title>
       <link>https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/</link>
@@ -447,16 +457,6 @@
       <pubDate>Fri, 18 Dec 2026 09:50:34 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology’s rapid development? While established technology companies are acquiring specialized vendors to strengthen their AI security capabilities, Upwind is pursuing a different strategy: building AI security into its existing cloud sec…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
-      <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</guid>
-      <pubDate>Fri, 18 Dec 2026 05:21:43 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. &amp;#34;&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
