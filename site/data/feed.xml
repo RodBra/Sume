@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:34:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:00:17 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Signs of sensitive data keep turning up in workplace AI prompts</title>
+      <link>https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/</guid>
+      <pubDate>Mon, 21 Dec 2026 05:00:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations. More people, a lot more apps AI is turning into a habit at work. About one in four employees now uses it at least once a week, up from roughly one…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
     <item>
       <title>GitHub AI Scan now flags weak cryptography by default</title>
       <link>https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/</link>
@@ -133,6 +142,15 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-862. Instatic before 1.0.0 contains a missing authorization vulnerability in the site bundle export endpoint, where handleExportRoute() in server/handlers/cms/export.ts checks only the data.export capability and row ownership and loads every data table without applying the canReadTable() system-table check that the data-row API and the AI/MCP read tools enforce. An authenticated user…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance</title>
+      <link>https://arxiv.org/abs/2612.31188v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31188v1</guid>
+      <pubDate>Fri, 18 Dec 2026 17:22:49 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Sabiyur Rahman Abdul Sathar] AI agents such as ChatGPT, Claude and Meta&amp;#39;s Muse now help people manage their finances. Users link their bank accounts through open banking, and the agent usually receives every transaction, even when a question needs only a small part. I present a consent gateway on the data provider&amp;#39;s side (a bank, aggregator or fintech): a Model Context Protocol (MCP) server that shares only data rel…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>In JetBrains DataGrip: server-side request forgery (CVE-2026-154229)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154229</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154229</guid>
@@ -167,6 +185,43 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.9). HCL AppScan MCP VSCode Extension is affected by a Vulnerable and Outdated Components vulnerability due to its use of third-party or open-source software components with known vulnerabilities, which could allow an attacker to leverage publicly documented exploits, enabling the compromise of the application or underlying system&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression</title>
+      <link>https://arxiv.org/abs/2612.31030v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31030v1</guid>
+      <pubDate>Fri, 18 Dec 2026 15:57:22 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Patrik P. Süli, Gergő Szabó, György Eigner et al.] Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data. Symbolic regression performs this search, but it needs expert configuration, a low error alone can favour an equation that fits for the wrong reason, and a formula is…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters</title>
+      <link>https://arxiv.org/abs/2612.30999v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.30999v1</guid>
+      <pubDate>Fri, 18 Dec 2026 15:42:33 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;[Chris Tava] Adaptive red teaming trains an attacker to find failures in a defender. A previous experiment showed that successful attacker training can narrow the generated attack distribution. This work includes providing a reward to the attacker to maintain a broad attack array. Then it was up to the defenders to provide and retain a strong defense on both frozen plus newly generated attacks. This study co-trains o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates</title>
+      <link>https://arxiv.org/abs/2612.30987v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.30987v1</guid>
+      <pubDate>Fri, 18 Dec 2026 15:36:50 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Mengqi He, Xin Shen, Xinyu Tian et al.] Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether open models can provide a reusable low…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AION: Agentic Intent-Driven Orchestration for AI-Native 6G</title>
+      <link>https://arxiv.org/abs/2612.30927v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.30927v1</guid>
+      <pubDate>Fri, 18 Dec 2026 15:05:45 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Dani Termaat, Marios Avgeris, Chrysa Papagianni] Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and network operators across technological and administrative domains. Intent translation alone, however, does not address how the resulting objectives are grounded, coordinated, and fulfilled. In response, this work presents AION, an agentic intent-driven or…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>Chatbots Are Your Frontline and Your Biggest Risk</title>
@@ -407,62 +462,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;[Fozle Rabbi Shafi, Mahdieh Safarzadehvahed, M. Anwar Hossain et al.] The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic systems, tool invocation serves as a primary mechanism for performing actions. Since tool selection depends on the agent&amp;#39;s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI&#39;s GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements</title>
-      <link>https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387</guid>
-      <pubDate>Thu, 17 Dec 2026 21:06:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Thumb movements spill secrets while shredded Epstein documents pieced back together&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-154815: Apache IoTDB MCP Server: IoTDB MCP Server strict read-only mode still lets SELECT ... INTO write data</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1232</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1232</guid>
-      <pubDate>Thu, 17 Dec 2026 20:51:33 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Haonan Hou on Dec 17 Severity: moderate Affected versions: - Apache IoTDB MCP Server 0.3.0 before 0.4.0 Description: Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade to version 0.4.0, which fixes the issue. Credit: Sanghyun Park (finder) References: https://iotdb.apache.org https://www.cve.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tapflow @tapflowio/android-agent versions prior to 0.35.0 contain an OS command injection vulnerability in the Android… (CVE-2026-150240)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150240</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150240</guid>
-      <pubDate>Thu, 17 Dec 2026 20:18:15 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-78. Tapflow @tapflowio/android-agent versions prior to 0.35.0 contain an OS command injection vulnerability in the Android agent&amp;#39;s adb wrapper. Values received from the relay, including the bundleId of an app:clear-state action and the url of an open-url action, are validated only as generic strings and placed unquoted after adb shell in AdbWrapper.ts (pm clear and am start -d). adb…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Unverified ownership of the default S3 bucket in the training and AI Registry workflows in AWS SageMaker Python SDK… (CVE-2026-149929)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149929</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-149929</guid>
-      <pubDate>Thu, 17 Dec 2026 20:18:14 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.9) · CWE-283, CWE-340. Unverified ownership of the default S3 bucket in the training and AI Registry workflows in AWS SageMaker Python SDK before 3.22.1 might allow a remote unauthenticated actor to receive customer training data and replace model artifacts used by downstream workflows via a pre-created bucket that matches the SDK&amp;#39;s predictable default bucket name. To remediate this issue, use…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Engineering AI Hub 1.0.0 could allow a remote authenticated attacker to inject forged log entries due to improper… (CVE-2026-148256)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148256</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148256</guid>
-      <pubDate>Thu, 17 Dec 2026 20:18:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-117. IBM Engineering AI Hub 1.0.0 could allow a remote authenticated attacker to inject forged log entries due to improper output neutralization for logs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Engineering AI Hub: error-message information exposure (CVE-2026-148257)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148257</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148257</guid>
-      <pubDate>Thu, 17 Dec 2026 20:18:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-209. IBM Engineering AI Hub 1.0.0 could allow a remote authenticated attacker to obtain sensitive information due to generation of error messages containing sensitive information.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
