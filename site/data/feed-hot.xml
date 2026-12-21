@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:26:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:37:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations</title>
+      <link>https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:37:18 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
       <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
@@ -459,15 +467,6 @@
       <category>LLM02 Sensitive Info Disclosure</category>
       <category>LLM07 Misinformation</category>
       <description>&lt;p&gt;[Sai Yashwant, Siddhartha Jain, Shreyash Gupta et al.] Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an untrusted-document boundary: an uploaded resume can contain instructions directed at an LLM, machine-readable tex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM02 Sensitive Info Disclosure · LLM07 Misinformation&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cobalt Strike licenses revoked by Fortra after security incident</title>
-      <link>https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/</guid>
-      <pubDate>Tue, 08 Dec 2026 12:29:35 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Fortra has revoked all current Cobalt Strike license keys and is reissuing them to every customer, following a security incident that came to light last week. The company took the Cobalt Strike download server offline on November 30, 2026, after detecting what it describes as “an AI-driven cybersecurity event.” (It has not said what part AI played in the incident.) When it spotted anomalous activity, Fortra temporari…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança), The Hacker News&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
