@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:50:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:05:15 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Rik Turner on AI&#39;s double-edged impact on cybersecurity and 2027 risks</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks</guid>
+      <pubDate>Mon, 21 Dec 2026 11:05:15 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Rik Turner, Chief Analyst at Omdia, examines AI&amp;#39;s dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Portkey AI Gateway: missing authentication (CVE-2026-156320)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156320</link>
@@ -451,16 +459,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-862. Prowler 5.8.0 through 5.55.0 contains a missing authorization vulnerability in Lighthouse AI viewsets that declare no required_permissions, allowing any authenticated tenant member access. Attackers with minimal roles can request lighthouse-configurations or lighthouse/providers fields to obtain decrypted LLM API keys and Bedrock AWS keys, or repoint provider base_url to attacker…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose… (CVE-2026-125457)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125457</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-125457</guid>
-      <pubDate>Thu, 17 Dec 2026 23:19:14 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-200. Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
