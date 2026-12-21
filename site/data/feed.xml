@@ -264,6 +264,16 @@
       <description>&lt;p&gt;ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. &amp;#34;&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection</title>
+      <link>https://arxiv.org/abs/2612.29963v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29963v1</guid>
+      <pubDate>Fri, 18 Dec 2026 03:22:05 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Daichi Zhang, Tianyu Cui, Yong Xiao et al.] Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Prism Coder provides persistent session memory for AI coding agents (CVE-2026-97392)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97392</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-97392</guid>
@@ -380,6 +390,17 @@
       <description>&lt;p&gt;In this video, Dark Reading editors discuss some of the news they didn&amp;#39;t get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving</title>
+      <link>https://arxiv.org/abs/2612.29683v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29683v1</guid>
+      <pubDate>Thu, 17 Dec 2026 21:21:42 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Fozle Rabbi Shafi, Mahdieh Safarzadehvahed, M. Anwar Hossain et al.] The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic systems, tool invocation serves as a primary mechanism for performing actions. Since tool selection depends on the agent&amp;#39;s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>OpenAI&#39;s GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements</title>
       <link>https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387</link>
       <guid isPermaLink="true">https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387</guid>
@@ -444,26 +465,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 3.3) · CWE-532. IBM Engineering AI Hub 1.0.0 could allow a local attacker to obtain sensitive information due to insertion of sensitive information into log files.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform (CVE-2026-138442)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138442</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138442</guid>
-      <pubDate>Thu, 17 Dec 2026 20:18:10 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-470. ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow de…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform (CVE-2026-133518)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133518</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133518</guid>
-      <pubDate>Thu, 17 Dec 2026 20:18:07 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform. This security issue could enable an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
