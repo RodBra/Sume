@@ -5,9 +5,65 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:20:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:07:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic&#39;s Claude Opus 5.6</title>
+      <link>https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks</guid>
+      <pubDate>Mon, 21 Dec 2026 20:07:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;In Tenable Research’s testing with Red Team Access in Anthropic’s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto safeguards that still require human oversight. Key takeaways: Opus 5.6 sets a new bar among the Anthropic models we teste…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cli-mcp-server: path traversal (CVE-2026-25871)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-25871</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-25871</guid>
+      <pubDate>Mon, 21 Dec 2026 19:19:10 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-22. cli-mcp-server through 0.2.5 contains a path confinement bypass vulnerability in the _validate_single_command function, which only sends arguments it classifies as path-like through the ALLOWED_DIR check and does not classify a bare .. argument as a path. Attackers who can supply commands to the run_command tool, such as through a prompt-injected MCP client, can pass .. as the op…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DeepSeek-Reasonix: absolute path traversal (CVE-2026-156856)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156856</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156856</guid>
+      <pubDate>Mon, 21 Dec 2026 19:19:08 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-36. DeepSeek-Reasonix before 1.34.0 contains an absolute path traversal vulnerability in the Preview() methods of the write_file, edit_file and multi_edit tools, which skip the confinePreview() workspace check. Attackers using prompt injection can steer the agent to request edits on absolute paths outside the workspace, leaking file contents into the approval card and session log.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP… (CVE-2026-156489)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156489</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156489</guid>
+      <pubDate>Mon, 21 Dec 2026 19:18:58 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-134. When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP server, the name of the tool is used as part of the message template of the created span. As this name is provided by the MCP server, the message template used by Logfire can be controlled by the server, which can result in denial of service or arbitrary code execu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mcp-python-interpreter: missing authentication (CVE-2026-155815)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155815</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155815</guid>
+      <pubDate>Mon, 21 Dec 2026 19:18:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-306. mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP tra…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cli-mcp-server: path traversal (CVE-2026-155816)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155816</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155816</guid>
+      <pubDate>Mon, 21 Dec 2026 19:18:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-22. cli-mcp-server through 0.2.5 contains a path confinement bypass vulnerability in the _is_path_safe function, which checks that a resolved path is inside ALLOWED_DIR with a plain string prefix comparison and no path separator boundary. Attackers who can supply commands to the run_command tool, such as through a prompt-injected MCP client, can use the default allowlisted commands li…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Octelium: IP-based policy bypass (CVE-2026-156786)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156786</link>
@@ -406,61 +462,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-1284. llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server with a Q8_0 tensor whose nb[0] is 0 feeding a GGML_OP_DUP node to read and write server process mem…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ComfyUI-Easy-Use: code injection (CVE-2026-155917)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155917</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155917</guid>
-      <pubDate>Fri, 18 Dec 2026 21:18:28 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-95. ComfyUI-Easy-Use 1.3.6 through 1.4.2 contains an eval injection vulnerability in evaluate_formula() that allows attackers to execute Python code via formula widget values. Attackers can craft a workflow with easy simpleMath or easy simpleMathDual nodes that traverses object subclasses to reach the os module, executing code with ComfyUI process privileges.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ScreenTinker: server-side request forgery (CVE-2026-29019)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-29019</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-29019</guid>
-      <pubDate>Fri, 18 Dec 2026 20:19:17 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-918. ScreenTinker before 2.6.2 contains a server-side request forgery vulnerability in the AI routes, where endpointAllowed() in server/routes/ai.js checks only the hostname string of a workspace admin supplied endpoint URL and never resolves it, and requests are made with a plain fetch that follows redirects. In hosted mode, an authenticated workspace admin can configure an endpoint…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Instatic: missing authorization (CVE-2026-155806)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155806</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155806</guid>
-      <pubDate>Fri, 18 Dec 2026 19:18:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-862. Instatic before 1.0.0 contains a missing authorization vulnerability in the site bundle export endpoint, where handleExportRoute() in server/handlers/cms/export.ts checks only the data.export capability and row ownership and loads every data table without applying the canReadTable() system-table check that the data-row API and the AI/MCP read tools enforce. An authenticated user…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance</title>
-      <link>https://arxiv.org/abs/2612.31188v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.31188v1</guid>
-      <pubDate>Fri, 18 Dec 2026 17:22:49 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Sabiyur Rahman Abdul Sathar] AI agents such as ChatGPT, Claude and Meta&amp;#39;s Muse now help people manage their finances. Users link their bank accounts through open banking, and the agent usually receives every transaction, even when a question needs only a small part. I present a consent gateway on the data provider&amp;#39;s side (a bank, aggregator or fintech): a Model Context Protocol (MCP) server that shares only data rel…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In JetBrains DataGrip: server-side request forgery (CVE-2026-154229)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154229</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154229</guid>
-      <pubDate>Fri, 18 Dec 2026 17:18:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.1) · CWE-918. In JetBrains DataGrip before 2026.3.2 stored database credentials could be sent to another host via the MCP connection editing tool&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration (CVE-2026-152690)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152690</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152690</guid>
-      <pubDate>Fri, 18 Dec 2026 17:18:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-829. In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
