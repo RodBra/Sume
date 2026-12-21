@@ -1629,3 +1629,7 @@
 {"id":"18cb8110480429c6","discovered":"2026-12-21T09:18:10Z","group":"barracuda","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-21"}
 {"id":"f1faa0fa4325d85b","discovered":"2026-12-21T09:18:09Z","group":"barracuda","victim":null,"sector":null,"country":null,"first_seen":"2026-12-21"}
 {"id":"e85d0d14223f0347","discovered":"2026-12-21T09:18:08Z","group":"alduin","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-21"}
+{"id":"df24aeddf15985c0","discovered":"2026-12-21T12:18:58Z","group":"ransomhouse","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-21"}
+{"id":"a905cf95223594df","discovered":"2026-12-21T12:18:57Z","group":"qilin","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-21"}
+{"id":"c49121bcd94e2356","discovered":"2026-12-21T12:18:34Z","group":"eclipse","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-21"}
+{"id":"7e9f8bb4c2aa3f9f","discovered":"2026-12-21T12:18:33Z","group":"eclipse","victim":null,"sector":"Tecnologia/TI","country":"Espanha","first_seen":"2026-12-21"}

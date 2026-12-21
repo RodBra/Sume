@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:37:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:17:50 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities</title>
+      <link>https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/</guid>
+      <pubDate>Mon, 21 Dec 2026 11:17:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations</title>
       <link>https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/</link>
@@ -456,17 +465,6 @@
       <category>Comunidade</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign &amp;#34;tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a &amp;#39;backup skill&amp;#39; at /index.md, a&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats</title>
-      <link>https://arxiv.org/abs/2612.13226v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13226v1</guid>
-      <pubDate>Tue, 08 Dec 2026 14:07:50 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM07 Misinformation</category>
-      <description>&lt;p&gt;[Sai Yashwant, Siddhartha Jain, Shreyash Gupta et al.] Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an untrusted-document boundary: an uploaded resume can contain instructions directed at an LLM, machine-readable tex…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM02 Sensitive Info Disclosure · LLM07 Misinformation&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

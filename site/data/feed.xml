@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:30:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:29:54 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
+      <link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</guid>
+      <pubDate>Mon, 21 Dec 2026 12:29:54 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site&amp;#39;s rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</title>
+      <link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</guid>
+      <pubDate>Mon, 21 Dec 2026 12:21:36 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI&amp;#39;s test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hollie Hennessy: OT has no air gap. Here&#39;s what leaders must fix</title>
       <link>https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix</link>
@@ -440,24 +459,6 @@
       <category>Red team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Daichi Zhang, Tianyu Cui, Yong Xiao et al.] Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Prism Coder provides persistent session memory for AI coding agents (CVE-2026-97392)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97392</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-97392</guid>
-      <pubDate>Fri, 18 Dec 2026 01:17:52 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.4) · CWE-306. Prism Coder provides persistent session memory for AI coding agents. Prior to version 19.2.5, the HTTP bridge forwards network requests to the internal MCP gateway without authentication. A remote caller who can reach the bridge can read persistent project context and modify stored project memory that future AI sessions use. Version 19.2.5 is listed as patched.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How AI Enables Proactive Prevention: Introducing &#39;Frontier Virtual Patching&#39;</title>
-      <link>https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061</guid>
-      <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;SPONSORED EXPLAINER: Closing the dual exposure window&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
