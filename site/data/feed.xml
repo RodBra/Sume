@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:07:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:02:55 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>OpenAI pauses EIM1 model after AI agents go off-task, plan wedding</title>
+      <link>https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</guid>
+      <pubDate>Mon, 21 Dec 2026 21:02:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their &amp;#39;daughter&amp;#39; and building a virtual world for a group wedding. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improper neutralization of special elements used in a template engine in the web application deployment tool in AWS… (CVE-2026-155803)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155803</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155803</guid>
+      <pubDate>Mon, 21 Dec 2026 20:18:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-94, CWE-1336. Improper neutralization of special elements used in a template engine in the web application deployment tool in AWS Serverless MCP Server (aws-serverless-mcp-server) before version 0.2.5 might allow an actor who controls content that the agent processes to create resources, including IAM roles, in the user&amp;#39;s AWS account through crafted deployment request values. The acto…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic&#39;s Claude Opus 5.6</title>
       <link>https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks</link>
@@ -444,24 +462,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users&amp;#39; interests and shopping preferences with Facebook and Instagram. &amp;#34;This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,&amp;#34; the social media giant said. The company has described Interests as&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Hit 2 Polish Energy Companies, Cause Disruption</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</guid>
-      <pubDate>Fri, 18 Dec 2026 21:36:22 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Governments are warning that major attacks on critical infrastructure targets like Poland&amp;#39;s will grow more and more common in the AI era.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that… (CVE-2026-155920)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155920</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155920</guid>
-      <pubDate>Fri, 18 Dec 2026 21:18:30 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-1284. llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server with a Q8_0 tensor whose nb[0] is 0 feeding a GGML_OP_DUP node to read and write server process mem…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
