@@ -1633,3 +1633,6 @@
 {"id":"a905cf95223594df","discovered":"2026-12-21T12:18:57Z","group":"qilin","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-21"}
 {"id":"c49121bcd94e2356","discovered":"2026-12-21T12:18:34Z","group":"eclipse","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-21"}
 {"id":"7e9f8bb4c2aa3f9f","discovered":"2026-12-21T12:18:33Z","group":"eclipse","victim":null,"sector":"Tecnologia/TI","country":"Espanha","first_seen":"2026-12-21"}
+{"id":"29353ce476f49c57","discovered":"2026-12-21T13:19:28Z","group":"money message","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-21"}
+{"id":"ce310320b5d7fb52","discovered":"2026-12-21T13:19:27Z","group":"money message","victim":null,"sector":null,"country":null,"first_seen":"2026-12-21"}
+{"id":"bb3859c1a960408c","discovered":"2026-12-21T13:19:10Z","group":"insomnia","victim":null,"sector":"Jurídico","country":"EUA","first_seen":"2026-12-21"}
