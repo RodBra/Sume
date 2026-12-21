@@ -1658,3 +1658,17 @@
 {"id":"a57f16a575f3b90e","discovered":"2026-12-21T17:21:49Z","group":"2027 dataleaks","victim":null,"sector":"Construção","country":"Nova Zelândia","first_seen":"2026-12-21"}
 {"id":"2cb1a9a6fb4bd1a8","discovered":"2026-12-21T17:21:48Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":"Nova Zelândia","first_seen":"2026-12-21"}
 {"id":"ad27e17eb44967d8","discovered":"2026-12-21T17:21:46Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":"Nova Zelândia","first_seen":"2026-12-21"}
+{"id":"3e797f14ebe906e1","discovered":"2026-12-21T18:18:54Z","group":"space bears","victim":null,"sector":"Educação","country":"Alemanha","first_seen":"2026-12-21"}
+{"id":"4e137cd0d90dcdc8","discovered":"2026-12-21T18:18:24Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-21"}
+{"id":"9ec4e1264e7e6e97","discovered":"2026-12-21T18:18:23Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-21"}
+{"id":"91cac808b1af411d","discovered":"2026-12-21T18:18:22Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-21"}
+{"id":"6826695fa93b9e7c","discovered":"2026-12-21T18:18:21Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":"Suíça","first_seen":"2026-12-21"}
+{"id":"bccb7d7c5251f9fc","discovered":"2026-12-21T18:18:20Z","group":"2027 dataleaks","victim":null,"sector":"Serviços empresariais","country":"Bélgica","first_seen":"2026-12-21"}
+{"id":"a19ed32dd0dc9aa3","discovered":"2026-12-21T18:18:19Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-21"}
+{"id":"4c45bcafe8a49cc1","discovered":"2026-12-21T18:18:18Z","group":"2027 dataleaks","victim":null,"sector":null,"country":null,"first_seen":"2026-12-21"}
+{"id":"0f3f44f46394e1e3","discovered":"2026-12-21T18:18:16Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":"Austrália","first_seen":"2026-12-21"}
+{"id":"28618b2849e65677","discovered":"2026-12-21T18:18:15Z","group":"2027 dataleaks","victim":null,"sector":"Educação","country":"Austrália","first_seen":"2026-12-21"}
+{"id":"a0039e65fcf20052","discovered":"2026-12-21T18:18:14Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-21"}
+{"id":"f07ec336935d6ffd","discovered":"2026-12-21T18:18:13Z","group":"2027 dataleaks","victim":null,"sector":"Saúde","country":"Austrália","first_seen":"2026-12-21"}
+{"id":"b0a5db8720842453","discovered":"2026-12-21T18:18:12Z","group":"2027 dataleaks","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-21"}
+{"id":"f0ab564ffd03bce0","discovered":"2026-12-21T18:18:11Z","group":"2027 dataleaks","victim":null,"sector":"Serviços empresariais","country":"Itália","first_seen":"2026-12-21"}

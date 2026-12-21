@@ -5,9 +5,58 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:18:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:20:27 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Octelium: IP-based policy bypass (CVE-2026-156786)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156786</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156786</guid>
+      <pubDate>Mon, 21 Dec 2026 18:20:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-348. Octelium before 0.43.0 contains an IP-based policy bypass vulnerability that allows authenticated users to spoof their client IP address by supplying the X-Octelium-Client-Address header. Connected users sending requests over WireGuard tunnels can set this header to an allowed address, which the Vigil preauth middleware exposes as ctx.request.ip, bypassing IP-based Policy rules…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tracecat: improper privilege management (CVE-2026-155386)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155386</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155386</guid>
+      <pubDate>Mon, 21 Dec 2026 18:19:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-269, CWE-863. Tracecat is an open-source security automation platform for teams and AI agents. From version 1.0.0-beta.14 to before version 1.0.0-beta.51-rc.14, role-assignment operations verified that a role existed but did not ensure the caller was permitted to grant all scopes carried by that role. The fix applies the same grant-scope ceiling across direct user, group, invitation,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tracecat: information exposure (CVE-2026-155387)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155387</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155387</guid>
+      <pubDate>Mon, 21 Dec 2026 18:19:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-200, CWE-532. Tracecat is an open-source security automation platform for teams and AI agents. From version 1.0.0-beta.5 to before version 1.0.0-beta.52-rc.24, some workflow argument-evaluation failures could include a referenced secret value in persisted execution errors or executor logs before masking was applied. The fix withholds secret-dependent error details, establishes masks…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tracecat: missing authorization (CVE-2026-155388)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155388</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155388</guid>
+      <pubDate>Mon, 21 Dec 2026 18:19:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-862. Tracecat is an open-source security automation platform for teams and AI agents. From version 1.0.0-beta.48-rc.1 to before version 1.0.0-beta.52-rc.11, in single-tenant deployments using BASIC authentication, self-registration could enroll a newly created account as a read-only member of the existing organization without an invitation. The fix makes organization enrollment opt-i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/</guid>
+      <pubDate>Mon, 21 Dec 2026 16:48:41 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Cursor renders Git commit metadata (author name, author email and commit message) into Markdown hovers for the blame… (CVE-2026-156671)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156671</link>
@@ -119,7 +168,7 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
     </item>
     <item>
       <title>2026: The Year Cybersecurity Changed Speed</title>
@@ -412,52 +461,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-829. In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>In JetBrains IntelliJ Platform: 2026.2.7, 2026.3.2 code execution was possible in untrusted projects via MCP server… (CVE-2026-152692)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152692</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-152692</guid>
-      <pubDate>Fri, 18 Dec 2026 17:18:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-749. In JetBrains IntelliJ Platform before 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in untrusted projects via MCP server debugger tools&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HCL AppScan MCP VSCode Extension is affected by a Vulnerable and Outdated Components vulnerability due to its use of… (CVE-2026-103143)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-103143</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-103143</guid>
-      <pubDate>Fri, 18 Dec 2026 16:17:53 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.9). HCL AppScan MCP VSCode Extension is affected by a Vulnerable and Outdated Components vulnerability due to its use of third-party or open-source software components with known vulnerabilities, which could allow an attacker to leverage publicly documented exploits, enabling the compromise of the application or underlying system&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression</title>
-      <link>https://arxiv.org/abs/2612.31030v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.31030v1</guid>
-      <pubDate>Fri, 18 Dec 2026 15:57:22 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Patrik P. Süli, Gergő Szabó, György Eigner et al.] Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data. Symbolic regression performs this search, but it needs expert configuration, a low error alone can favour an equation that fits for the wrong reason, and a formula is…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters</title>
-      <link>https://arxiv.org/abs/2612.30999v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.30999v1</guid>
-      <pubDate>Fri, 18 Dec 2026 15:42:33 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;[Chris Tava] Adaptive red teaming trains an attacker to find failures in a defender. A previous experiment showed that successful attacker training can narrow the generated attack distribution. This work includes providing a reward to the attacker to maintain a broad attack array. Then it was up to the defenders to provide and retain a strong defense on both frozen plus newly generated attacks. This study co-trains o…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates</title>
-      <link>https://arxiv.org/abs/2612.30987v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.30987v1</guid>
-      <pubDate>Fri, 18 Dec 2026 15:36:50 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Mengqi He, Xin Shen, Xinyu Tian et al.] Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether open models can provide a reusable low…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
