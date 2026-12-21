@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:12:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:34:26 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>GitHub AI Scan now flags weak cryptography by default</title>
+      <link>https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/</guid>
+      <pubDate>Mon, 21 Dec 2026 03:34:26 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm names across repositories shows where they appear, but it cannot tell a reviewer whether the code uses one to secure a co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Anthropic releases Rattle, a Rust-like language, for when AI writes most code</title>
       <link>https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/</link>
@@ -455,16 +463,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-209. IBM Engineering AI Hub 1.0.0 could allow a remote authenticated attacker to obtain sensitive information due to generation of error messages containing sensitive information.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM Engineering AI Hub: sensitive data in logs (CVE-2026-148258)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148258</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-148258</guid>
-      <pubDate>Thu, 17 Dec 2026 20:18:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 3.3) · CWE-532. IBM Engineering AI Hub 1.0.0 could allow a local attacker to obtain sensitive information due to insertion of sensitive information into log files.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
