@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:00:30 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Your compromised AI agent may look like a productive one</title>
+      <link>https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:30 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why each agent needs its own identity, and how to match an agent’s log to the system it changed. She describes a case where ……&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RedAmon: Open-source AI penetration testing</title>
+      <link>https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/</guid>
+      <pubDate>Mon, 21 Dec 2026 06:30:56 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it. RedAmon is a free penetration testing framework driven by an AI agent. It’s released under the MIT license and runs in Docker on your infrastructure. You pick the AI model behind it, including a local one if your data has … More…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Signs of sensitive data keep turning up in workplace AI prompts</title>
       <link>https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/</link>
@@ -443,25 +461,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;&amp;#39;First public signal&amp;#39; that spyware companies are using commercial LLMs to develop attack chains&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>What We Missed: Chinese Code Found in Air Force&#39;s Platform One</title>
-      <link>https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</link>
-      <guid isPermaLink="true">https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</guid>
-      <pubDate>Thu, 17 Dec 2026 21:30:07 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;In this video, Dark Reading editors discuss some of the news they didn&amp;#39;t get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving</title>
-      <link>https://arxiv.org/abs/2612.29683v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.29683v1</guid>
-      <pubDate>Thu, 17 Dec 2026 21:21:42 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Fozle Rabbi Shafi, Mahdieh Safarzadehvahed, M. Anwar Hossain et al.] The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic systems, tool invocation serves as a primary mechanism for performing actions. Since tool selection depends on the agent&amp;#39;s…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
