@@ -1687,3 +1687,5 @@
 {"id":"e08738932f1f9b3c","discovered":"2026-12-21T22:18:42Z","group":"dark project","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-21"}
 {"id":"29a7ad2285e2495e","discovered":"2026-12-21T23:20:35Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-22"}
 {"id":"074d7472f28897ba","discovered":"2026-12-22T01:19:34Z","group":"inc ransom","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-22"}
+{"id":"c6e9551c5e3939b1","discovered":"2026-12-22T02:20:08Z","group":"inc ransom","victim":null,"sector":"Financeiro","country":"Malásia","first_seen":"2026-12-22"}
+{"id":"87d06250f5443a82","discovered":"2026-12-22T02:20:01Z","group":"black x","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-22"}
