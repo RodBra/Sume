@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:53:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:23:38 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Insertion of Sensitive Information Into Sent Data vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows… (CVE-2026-157197)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157197</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-157197</guid>
+      <pubDate>Tue, 22 Dec 2026 16:23:38 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-201. Insertion of Sensitive Information Into Sent Data vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Retrieve Embedded Sensitive Data.This issue affects AI Text to Speech: from n/a before 3.3.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Missing Authorization vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Exploiting Incorrectly… (CVE-2026-157199)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157199</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-157199</guid>
+      <pubDate>Tue, 22 Dec 2026 16:23:38 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-862. Missing Authorization vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects AI Text to Speech: from n/a before 3.3.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
       <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
@@ -453,24 +472,6 @@
       <category>LLM08 Hidden Context Exposure</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-862. Flowise through 3.1.4 contains a missing authorization vulnerability in the GET /api/v1/public-chatbotConfig/:id endpoint that returns chatflow data without checking isPublic. Unauthenticated attackers who know a non-public chatflow ID can retrieve its flowData node graph and inputs, exposing system prompts and other configuration.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM08 Hidden Context Exposure · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Flowise: missing authorization (CVE-2026-156574)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156574</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156574</guid>
-      <pubDate>Mon, 21 Dec 2026 15:38:39 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-862. Flowise through 3.1.4 contains a missing authorization vulnerability in the NVIDIA NIM router that allows low-privileged authenticated users to manage Docker containers because the routes lack checkPermission middleware. Attackers with any workspace role can list running containers, pull and start NIM images with chosen tags, ports and NGC API keys, and stop containers on the ser…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>TeamCP: authorization bypass (CVE-2026-156571)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156571</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156571</guid>
-      <pubDate>Mon, 21 Dec 2026 15:38:38 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-639. TeamCP before commit aeb3df9 contains an authorization bypass vulnerability in handleStreamableHttp that allows authenticated members to hijack other members&amp;#39; MCP sessions by supplying their Mcp-Session-Id header. Attackers who know another member&amp;#39;s active session identifier, even across organizations, can invoke MCP tools as the session owner with audit records attributed to tha…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
