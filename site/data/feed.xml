@@ -5,9 +5,57 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:55:03 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>XSS golfing with AI</title>
+      <link>https://portswigger.net/research/xss-golfing-with-ai</link>
+      <guid isPermaLink="true">https://portswigger.net/research/xss-golfing-with-ai</guid>
+      <pubDate>Tue, 22 Dec 2026 13:55:03 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM10 Improper Output Handling</category>
+      <description>&lt;p&gt;In this post, I&amp;#39;ll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We&amp;#39;ll start with a 127 character vector&lt;/p&gt;&lt;p&gt;&lt;b&gt;PortSwigger Research&lt;/b&gt; · Fontes primárias · LLM10 Improper Output Handling&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Airia expands AI control plane with agent identity and delegation controls</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:33:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call made through Airia is bound to a verified agent identity. The capabilities support agents built on LangChain, Microsoft Copilot Studio, Microsoft Foundry, Claude Code, Cursor and other supported platforms. Identity has never been m…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sylius MCP Server Plugin is vulnerable to Server-Side Request Forgery (SSRF) in its MCP endpoint (CVE-2026-151211)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151211</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151211</guid>
+      <pubDate>Tue, 22 Dec 2026 13:19:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-918. Sylius MCP Server Plugin is vulnerable to Server-Side Request Forgery (SSRF) in its MCP endpoint. The plugin builds the Sylius Shop API address from the Host header of incoming requests and follows returned image URLs without restricting the destination. An unauthenticated remote attacker can make the server send requests to a destination of their choice and read the responses, l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sylius Admin MCP Server Plugin is vulnerable to Stored Cross-Site Scripting in its administration panel (CVE-2026-151212)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151212</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151212</guid>
+      <pubDate>Tue, 22 Dec 2026 13:19:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-79. Sylius Admin MCP Server Plugin is vulnerable to Stored Cross-Site Scripting in its administration panel. The plugin allows MCP clients to register themselves but the redirect URIs submitted at registration are stored without validation. An unauthenticated attacker can register a client with a javascript: redirect URI and get a signed-in administrator to open that client&amp;#39;s authori…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sylius Admin MCP Server Plugin is vulnerable to Open Redirect in its OAuth authorization flow (CVE-2026-151213)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151213</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151213</guid>
+      <pubDate>Tue, 22 Dec 2026 13:19:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.4) · CWE-601. Sylius Admin MCP Server Plugin is vulnerable to Open Redirect in its OAuth authorization flow. The public OAuth Dynamic Client Registration endpoint accepts any HTTPS redirect URI without validation. An unauthenticated attacker can register a client with a redirect URI under their control and get an administrator with the ROLE_API_ACCESS role into opening an authorization link an…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Brava Voyage brings real-world SecOps to the CTF arena</title>
       <link>https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/</link>
@@ -15,14 +63,6 @@
       <pubDate>Tue, 22 Dec 2026 13:00:15 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has become a blend of human judgment and machine speed, and any test of practitioner skill that ignores that reality is measu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Microsoft CEO warns AI could drive up the price of staying safe</title>
-      <link>https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/</guid>
-      <pubDate>Tue, 22 Dec 2026 12:27:55 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;AI is giving attackers an edge over defenders, and companies that once had a week to test an important patch may have only minutes to install it, Microsoft’s CEO warned in a LinkedIn post. “As AI advances, are we breaking more things than we’re building?” Satya Nadella asked, calling it one of his biggest concerns. He compared the situation to fire. It took centuries to develop the fire codes, fire departments and in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
       <title>A security vulnerability has been detected in sgl-project SGLang up to 1.0.0 (CVE-2026-156352)</title>
@@ -84,7 +124,7 @@
       <pubDate>Tue, 22 Dec 2026 10:50:26 +0000</pubDate>
       <category>Comunidade</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+      <description>&lt;p&gt;Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code</title>
@@ -93,7 +133,7 @@
       <pubDate>Tue, 22 Dec 2026 09:30:18 +0000</pubDate>
       <category>Comunidade</category>
       <category>Red team</category>
-      <description>&lt;p&gt;OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers. Vulnerability discovery and patching According to OpenAI’s evaluations, GPT-6.2 Cyber and GPT-6.3 Astra outperformed previous models in cybersecurity tasks. In E…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+      <description>&lt;p&gt;OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers. Vulnerability discovery and patching According to OpenAI’s evaluations, GPT-6.2 Cyber and GPT-6.3 Astra outperformed previous models in cybersecurity tasks. In E…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA)&lt;/p&gt;</description>
     </item>
     <item>
       <title>A vulnerability was identified in MervinPraison PraisonAI up to 4.8.4 (CVE-2026-156831)</title>
@@ -194,6 +234,15 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.9) · CWE-22, CWE-59. Skilleton is a deterministic AI skill dependency management system for teams. In versions before 0.3.2, Skilleton preserves repository-supplied symbolic links when installing a skill without verifying that their targets remain inside the skill root. If a user or automated job installs an untrusted skill, a consuming agent can follow those links and read files outside the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI Auditors Are Training Up to Find Proof of Governance In Action</title>
+      <link>https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement</guid>
+      <pubDate>Mon, 21 Dec 2026 23:18:38 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn&amp;#39;t just a vague checklist filed someplace; it&amp;#39;s being followed and enforced.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>OpenAI pauses EIM1 model after AI agents go off-task, plan wedding</title>
@@ -420,52 +469,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-287, CWE-306. A vulnerability was found in LobeHub LobeChat up to 1.143.3. This issue affects the function checkAuth of the file src/app/api/openai/createBizOpenAI/auth.ts of the component API Route Handler. Performing a manipulation results in missing authentication. Remote exploitation of the attack is possible. The exploit has been made public and could be used.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
-      <link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</guid>
-      <pubDate>Mon, 21 Dec 2026 15:10:41 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Somewhere in an old database, a security bug survived for 24 years. That&amp;#39;s a long time for something nobody wants to find. And now that it&amp;#39;s public, people are already poking at it. The newer stuff isn&amp;#39;t much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>China-linked attackers used AI agents to target nearly 300 organizations</title>
-      <link>https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/</guid>
-      <pubDate>Mon, 21 Dec 2026 14:34:12 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>2026: The Year Cybersecurity Changed Speed</title>
-      <link>https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
-      <link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</guid>
-      <pubDate>Mon, 21 Dec 2026 12:29:54 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site&amp;#39;s rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</title>
-      <link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</guid>
-      <pubDate>Mon, 21 Dec 2026 12:21:36 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI&amp;#39;s test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

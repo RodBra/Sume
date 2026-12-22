@@ -1760,3 +1760,4 @@
 {"id":"addb64ae1792575f","discovered":"2026-12-22T12:49:51Z","group":"kn0tt","victim":null,"sector":null,"country":null,"first_seen":"2026-12-22"}
 {"id":"51047791285854d0","discovered":"2026-12-22T12:49:31Z","group":"kn0tt","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-22"}
 {"id":"08b8b08c410567a1","discovered":"2026-12-22T12:49:02Z","group":"kn0tt","victim":null,"sector":"Educação","country":"Índia","first_seen":"2026-12-22"}
+{"id":"b7269ad87af10153","discovered":"2026-12-22T13:20:38Z","group":"inc ransom","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-22"}
