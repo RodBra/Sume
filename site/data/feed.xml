@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:55:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:34:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Abstract introduces real-time detection and response for AI-driven threats</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:34:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents. It collects evidence from systems agentic attacks hit first, detects threats in the data stream before anything is stored, and uses Astro AI to investigate and contain each attack within the policies the customer sets. It works alongside the security tools a company already runs, with no migration needed. Atta…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>mcp-memory-service: missing authentication (CVE-2026-157276)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157276</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-157276</guid>
+      <pubDate>Tue, 22 Dec 2026 14:20:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-306. mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in the SSE transport started by run_sse() that serves /sse and /messages/ without API key or OAuth checks. When MCP_SSE_HOST binds to a non-loopback address, unauthenticated network attackers can call every MCP tool, including memory_harvest and memory_ingest, to read, store, delete memories and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>XSS golfing with AI</title>
       <link>https://portswigger.net/research/xss-golfing-with-ai</link>
@@ -450,25 +470,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-829. EnvKit before 1.0.13 contains an untrusted control sphere vulnerability that allows attackers to execute commands by supplying malicious envkit.json processes or Composer and npm clone scripts. Attackers can lure victims into cloning or linking a malicious repository, starter, or blueprint, including via the MCP server&amp;#39;s clone and apply_project_config actions, to run commands as…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was detected in sgl-project SGLang up to 1.0.0 (CVE-2026-156353)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156353</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156353</guid>
-      <pubDate>Mon, 21 Dec 2026 15:38:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-20. A vulnerability was detected in sgl-project SGLang up to 1.0.0. Affected by this issue is the function create_video of the file python/sglang/multimodal_gen/runtime/entrypoints/openai/video_api.py. The manipulation of the argument diffusers_kwargs results in improper input validation. It is possible to launch the attack remotely. The exploit is now public and may be used. Upgradi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was found in LobeHub LobeChat up to 1.143.3 (CVE-2026-156250)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156250</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156250</guid>
-      <pubDate>Mon, 21 Dec 2026 15:38:01 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-287, CWE-306. A vulnerability was found in LobeHub LobeChat up to 1.143.3. This issue affects the function checkAuth of the file src/app/api/openai/createBizOpenAI/auth.ts of the component API Route Handler. Performing a manipulation results in missing authentication. Remote exploitation of the attack is possible. The exploit has been made public and could be used.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
