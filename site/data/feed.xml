@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:00:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:00:22 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Approving AI requests all day? The fix is fewer approvals, not more attention</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/</guid>
+      <pubDate>Tue, 22 Dec 2026 07:00:22 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;In this interview with Help Net Security, Ricardo Amper, CEO at Incode, discusses AI agent security and what companies get wrong when they hand work to agents. He explains why asking one person to approve hundreds of requests a day does not work, and why human sign-off should be kept for a few critical decisions. Amper says each agent needs its own identity, limited permissions and a record of its actions. He also ta…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Your AI agent installed a package, but who checked what came with it?</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:51 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent run commands on their machines are the ones exposed. A Python package can run code while it installs, so a malicious on…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Cybersecurity jobs available right now: December 22, 2026</title>
       <link>https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/</link>
@@ -146,15 +164,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-22. cli-mcp-server through 0.2.5 contains a path confinement bypass vulnerability in the _is_path_safe function, which checks that a resolved path is inside ALLOWED_DIR with a plain string prefix comparison and no path separator boundary. Attackers who can supply commands to the run_command tool, such as through a prompt-injected MCP client, can use the default allowlisted commands li…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-Powered ARTEX attacks target US chipmakers, federal agencies</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</guid>
-      <pubDate>Mon, 21 Dec 2026 19:02:59 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;An operation believed to serve China&amp;#39;s interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Octelium: IP-based policy bypass (CVE-2026-156786)</title>
@@ -316,7 +325,7 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
     </item>
     <item>
       <title>2026: The Year Cybersecurity Changed Speed</title>
@@ -388,6 +397,18 @@
       <description>&lt;p&gt;Rik Turner, Chief Analyst at Omdia, examines AI&amp;#39;s dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents</title>
+      <link>https://arxiv.org/abs/2612.34437v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.34437v1</guid>
+      <pubDate>Mon, 21 Dec 2026 10:01:54 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM07 Misinformation</category>
+      <description>&lt;p&gt;[Fabio Aliberti, Utkarsh Gupta, Lara Magdalena Lazier et al.] AI agents execute code, commands, and API calls chosen by an LLM. Prompt injection or hallucination can steer the LLM&amp;#39;s decisions toward malicious actions. Existing defenses are limited: guardrails are probabilistic, and monitoring models can be prompt-injected. Sandboxes limit the tool&amp;#39;s capability and reach, but their isolation mechanisms are static and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM07 Misinformation&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Portkey AI Gateway: missing authentication (CVE-2026-156320)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156320</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156320</guid>
@@ -449,23 +470,6 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it. RedAmon is a free penetration testing framework driven by an AI agent. It’s released under the MIT license and runs in Docker on your infrastructure. You pick the AI model behind it, including a local one if your data has … More…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Signs of sensitive data keep turning up in workplace AI prompts</title>
-      <link>https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/</guid>
-      <pubDate>Mon, 21 Dec 2026 05:00:17 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations. More people, a lot more apps AI is turning into a habit at work. About one in four employees now uses it at least once a week, up from roughly one…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GitHub AI Scan now flags weak cryptography by default</title>
-      <link>https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/</guid>
-      <pubDate>Mon, 21 Dec 2026 03:34:26 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm names across repositories shows where they appear, but it cannot tell a reviewer whether the code uses one to secure a co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
