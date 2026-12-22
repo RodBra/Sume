@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:28:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:00:03 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Cybersecurity jobs available right now: December 22, 2026</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/</guid>
+      <pubDate>Tue, 22 Dec 2026 05:00:03 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;AI Red Teamer, Cybersecurity Handshake | USA | Remote – View job details As an AI Red Teamer, Cybersecurity, you will design adversarial prompts and evaluate AI model responses across the cyber kill chain, assessing technical accuracy, real-world exploitability, and potential harm. You will test dual-use boundaries, simulate attacker personas and multi-step attack scenarios, and develop cybersecurity-specific evaluat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
       <link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
@@ -457,14 +466,6 @@
       <pubDate>Mon, 21 Dec 2026 03:34:26 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm names across repositories shows where they appear, but it cannot tell a reviewer whether the code uses one to secure a co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic releases Rattle, a Rust-like language, for when AI writes most code</title>
-      <link>https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/</guid>
-      <pubDate>Sun, 20 Dec 2026 23:12:25 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research preview, and warns that Rattle “should not be used for deployment or verification of untrusted or malicious code.” That wa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
