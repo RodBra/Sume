@@ -5,9 +5,52 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:00:15 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Brava Voyage brings real-world SecOps to the CTF arena</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:00:15 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has become a blend of human judgment and machine speed, and any test of practitioner skill that ignores that reality is measu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Microsoft CEO warns AI could drive up the price of staying safe</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:27:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;AI is giving attackers an edge over defenders, and companies that once had a week to test an important patch may have only minutes to install it, Microsoft’s CEO warned in a LinkedIn post. “As AI advances, are we breaking more things than we’re building?” Satya Nadella asked, calling it one of his biggest concerns. He compared the situation to fire. It took centuries to develop the fire codes, fire departments and in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A security vulnerability has been detected in sgl-project SGLang up to 1.0.0 (CVE-2026-156352)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156352</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156352</guid>
+      <pubDate>Tue, 22 Dec 2026 12:19:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-400, CWE-770. A security vulnerability has been detected in sgl-project SGLang up to 1.0.0. Affected by this vulnerability is the function build_sampling_params of the file python/sglang/multimodal_gen/runtime/entrypoints/openai/utils.py. The manipulation of the argument Profile leads to allocation of resources. It is possible to initiate the attack remotely. The exploit has been dis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller (CVE-2026-11599)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-11599</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-11599</guid>
+      <pubDate>Tue, 22 Dec 2026 12:19:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.9) · CWE-918. A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL. This action causes the controller to send its Service Account (SA) bearer token to the att…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Apple wraps up another iPhone zero-day just in time for Christmas</title>
+      <link>https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126</guid>
+      <pubDate>Tue, 22 Dec 2026 12:18:08 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Escaping the Lean web editor&#39;s sandbox</title>
       <link>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</link>
@@ -16,6 +59,15 @@
       <category>Fontes primárias</category>
       <category>Blue team</category>
       <description>&lt;p&gt;We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug last month by adding --unshare-ipc to the web editor’s Bubblewrap configuration,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tophant&#39;s MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym</title>
+      <link>https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
@@ -168,7 +220,7 @@
       <pubDate>Mon, 21 Dec 2026 20:07:00 +0000</pubDate>
       <category>Fontes primárias</category>
       <category>Red team</category>
-      <description>&lt;p&gt;In Tenable Research’s testing with Red Team Access in Anthropic’s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto safeguards that still require human oversight. Key takeaways: Opus 5.6 sets a new bar among the Anthropic models we teste…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;In Tenable Research’s testing with Red Team Access in Anthropic’s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto safeguards that still require human oversight. Key takeaways: Opus 5.6 sets a new bar among the Anthropic models we teste…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;&lt;p&gt;Também em: The Hacker News, Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>cli-mcp-server: path traversal (CVE-2026-25871)</title>
@@ -414,60 +466,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI&amp;#39;s test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hollie Hennessy: OT has no air gap. Here&#39;s what leaders must fix</title>
-      <link>https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix</link>
-      <guid isPermaLink="true">https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix</guid>
-      <pubDate>Mon, 21 Dec 2026 11:30:35 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Your Post-Quantum Migration Needs Five Deadlines</title>
-      <link>https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</guid>
-      <pubDate>Mon, 21 Dec 2026 11:30:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities</title>
-      <link>https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/</guid>
-      <pubDate>Mon, 21 Dec 2026 11:17:50 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Theresa Lanowitz on AI-driven offensive security and cyber resilience</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience</guid>
-      <pubDate>Mon, 21 Dec 2026 11:14:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Rik Turner on AI&#39;s double-edged impact on cybersecurity and 2027 risks</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks</guid>
-      <pubDate>Mon, 21 Dec 2026 11:05:15 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Rik Turner, Chief Analyst at Omdia, examines AI&amp;#39;s dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents</title>
-      <link>https://arxiv.org/abs/2612.34437v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.34437v1</guid>
-      <pubDate>Mon, 21 Dec 2026 10:01:54 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM07 Misinformation</category>
-      <description>&lt;p&gt;[Fabio Aliberti, Utkarsh Gupta, Lara Magdalena Lazier et al.] AI agents execute code, commands, and API calls chosen by an LLM. Prompt injection or hallucination can steer the LLM&amp;#39;s decisions toward malicious actions. Existing defenses are limited: guardrails are probabilistic, and monitoring models can be prompt-injected. Sandboxes limit the tool&amp;#39;s capability and reach, but their isolation mechanisms are static and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM07 Misinformation&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

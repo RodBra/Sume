@@ -1756,3 +1756,7 @@
 {"id":"bf73ddbddfc5a1c4","discovered":"2026-12-22T11:29:17Z","group":"the gentlemen","victim":null,"sector":null,"country":"Brasil","first_seen":"2026-12-22"}
 {"id":"0d24ef625533d1c7","discovered":"2026-12-22T11:29:16Z","group":"the gentlemen","victim":null,"sector":"Educação","country":"França","first_seen":"2026-12-22"}
 {"id":"7b00e2df722c1d41","discovered":"2026-12-22T11:29:15Z","group":"the gentlemen","victim":null,"sector":"Jurídico","country":"Espanha","first_seen":"2026-12-22"}
+{"id":"ebccaa9007e21721","discovered":"2026-12-22T12:50:15Z","group":"kn0tt","victim":null,"sector":null,"country":null,"first_seen":"2026-12-22"}
+{"id":"addb64ae1792575f","discovered":"2026-12-22T12:49:51Z","group":"kn0tt","victim":null,"sector":null,"country":null,"first_seen":"2026-12-22"}
+{"id":"51047791285854d0","discovered":"2026-12-22T12:49:31Z","group":"kn0tt","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-22"}
+{"id":"08b8b08c410567a1","discovered":"2026-12-22T12:49:02Z","group":"kn0tt","victim":null,"sector":"Educação","country":"Índia","first_seen":"2026-12-22"}
