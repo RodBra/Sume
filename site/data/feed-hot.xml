@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:10:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:02:59 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI-Powered ARTEX attacks target US chipmakers, federal agencies</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</guid>
+      <pubDate>Mon, 21 Dec 2026 19:02:59 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;An operation believed to serve China&amp;#39;s interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
       <link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
@@ -25,7 +34,7 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
@@ -459,16 +468,6 @@
       <category>Infra: RCE</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild. Key Takeaways CVE-2026-142748, dubbed NemesIIS, is a critical unauthenticated remote code execution vulnerability in ASP.NET on Mi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-144435 — F5 AI Guardrails and Red Team: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144435</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-144435</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Exploração ativa</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Prazo federal: 2026-12-23. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

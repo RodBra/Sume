@@ -5,9 +5,39 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:02:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:19:11 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>DeskcommCRM: server-side request forgery (CVE-2026-156966)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156966</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156966</guid>
+      <pubDate>Mon, 21 Dec 2026 23:19:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-918. DeskcommCRM before 1.146.0 contains a server-side request forgery vulnerability that allows organization administrators to reach internal services by setting OpenRouter, DeepSeek or Requesty provider base_url values. Attackers can submit loopback, private or link-local addresses through PUT /api/v1/ai/providers, which skips destination checks, so subsequent AI calls send request…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Continue CLI: OS command injection (CVE-2026-156922)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156922</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156922</guid>
+      <pubDate>Mon, 21 Dec 2026 23:19:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-78. Continue CLI through 1.5.47 contains an OS command injection vulnerability in the Search tool that allows attackers to execute commands by injecting shell syntax into .gitignore lines or search arguments. Attackers can plant $() command substitution in a repository .gitignore or steer search patterns via prompt injection, which child_process.exec runs without confirmation as the l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Skilleton: path traversal (CVE-2026-102336)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102336</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-102336</guid>
+      <pubDate>Mon, 21 Dec 2026 23:18:57 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.9) · CWE-22, CWE-59. Skilleton is a deterministic AI skill dependency management system for teams. In versions before 0.3.2, Skilleton preserves repository-supplied symbolic links when installing a skill without verifying that their targets remain inside the skill root. If a user or automated job installs an untrusted skill, a consuming agent can follow those links and read files outside the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>OpenAI pauses EIM1 model after AI agents go off-task, plan wedding</title>
       <link>https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</link>
@@ -81,6 +111,15 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-22. cli-mcp-server through 0.2.5 contains a path confinement bypass vulnerability in the _is_path_safe function, which checks that a resolved path is inside ALLOWED_DIR with a plain string prefix comparison and no path separator boundary. Attackers who can supply commands to the run_command tool, such as through a prompt-injected MCP client, can use the default allowlisted commands li…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-Powered ARTEX attacks target US chipmakers, federal agencies</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</guid>
+      <pubDate>Mon, 21 Dec 2026 19:02:59 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;An operation believed to serve China&amp;#39;s interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Octelium: IP-based policy bypass (CVE-2026-156786)</title>
@@ -242,7 +281,7 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>2026: The Year Cybersecurity Changed Speed</title>
@@ -428,40 +467,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-22. Birkly CMS before 0.0.3 contains a path traversal vulnerability in the MCP content.set_entry_order and sub_entries.set_order admin actions due to unvalidated collection, entry_id and sub_collection values. Authenticated attackers with an MCP connection can supply .. sequences to create directories and write order.json or .order.json files outside content/collections/.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Birkly CMS: incorrect authorization (CVE-2026-156020)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156020</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156020</guid>
-      <pubDate>Sun, 20 Dec 2026 21:16:35 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-863. Birkly CMS before 0.0.3 contains an incorrect authorization vulnerability in the MCP cms_admin_action tool that lets read-only connections perform write and administrative actions. Attackers holding a read-only viewer MCP API key can edit content, install or delete plugins, change Git remotes, run pull and push, and modify site settings.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
-      <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</guid>
-      <pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI&amp;#39;s Codex and Anthropic&amp;#39;s Claude Code repositories, among dozens of other projects. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GitHub &#39;fixes&#39; in OpenAI Codex, Claude Code bug reports push malware</title>
-      <link>https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</guid>
-      <pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI&amp;#39;s Codex and Anthropic&amp;#39;s Claude Code repositories, among dozens of other projects. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Five Fake Meta Muse Apps on Apple&#39;s App Store Hijack Facebook Accounts Despite 2FA</title>
-      <link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</guid>
-      <pubDate>Sat, 19 Dec 2026 06:57:04 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users&amp;#39; interests and shopping preferences with Facebook and Instagram. &amp;#34;This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,&amp;#34; the social media giant said. The company has described Interests as&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
