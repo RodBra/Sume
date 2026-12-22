@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:28:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:30:51 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Your AI agent installed a package, but who checked what came with it?</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:30:51 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent run commands on their machines are the ones exposed. A Python package can run code while it installs, so a malicious on…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
       <link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
@@ -460,15 +469,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CVE-2026-146866: Apache Airflow FAB provider: FAB auth manager: logout leaves the server-side session alive, so a copied cookie keeps minting JWTs</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1069</link>
-      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1069</guid>
-      <pubDate>Wed, 09 Dec 2026 19:56:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Posted by Shahar Epstein on Dec 09 Severity: low Affected versions: - Apache Airflow FAB provider 3.0.2 before 3.12.0 Description: In the Apache Airflow FAB auth manager, logout did not end the server-side session. Anyone holding a copy of a user&amp;#39;s session cookie could keep using it after logout to obtain new API tokens for that user. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later. Credi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

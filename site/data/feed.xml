@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:00:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:17:13 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Open-weight AI models are just a few months behind the best closed ones at hacking</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/</guid>
+      <pubDate>Tue, 22 Dec 2026 07:17:13 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said. Open-weight models are those whose trained weights are published, so anyone can download, run and mod…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Approving AI requests all day? The fix is fewer approvals, not more attention</title>
       <link>https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/</link>
@@ -203,6 +211,15 @@
       <category>Blue team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-862. Tracecat is an open-source security automation platform for teams and AI agents. From version 1.0.0-beta.48-rc.1 to before version 1.0.0-beta.52-rc.11, in single-tenant deployments using BASIC authentication, self-registration could enroll a newly created account as a read-only member of the existing organization without an invitation. The fix makes organization enrollment opt-i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming</title>
+      <link>https://arxiv.org/abs/2612.35217v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.35217v1</guid>
+      <pubDate>Mon, 21 Dec 2026 16:59:23 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;[Tuğçe Nur Pekçetin, Michael F. Xu, Bilge Mutlu] Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human adversaries iteratively probe deployed robots during…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</title>
@@ -452,24 +469,6 @@
       <pubDate>Mon, 21 Dec 2026 08:37:18 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Your compromised AI agent may look like a productive one</title>
-      <link>https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/</guid>
-      <pubDate>Mon, 21 Dec 2026 07:00:30 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why each agent needs its own identity, and how to match an agent’s log to the system it changed. She describes a case where ……&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RedAmon: Open-source AI penetration testing</title>
-      <link>https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/</guid>
-      <pubDate>Mon, 21 Dec 2026 06:30:56 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it. RedAmon is a free penetration testing framework driven by an AI agent. It’s released under the MIT license and runs in Docker on your infrastructure. You pick the AI model behind it, including a local one if your data has … More…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
