@@ -1695,3 +1695,4 @@
 {"id":"568607e706c49c83","discovered":"2026-12-22T03:19:36Z","group":"obsoft","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-22"}
 {"id":"65e1c2d82125b75b","discovered":"2026-12-22T08:19:25Z","group":"rhysida","victim":null,"sector":"Construção","country":"Israel","first_seen":"2026-12-22"}
 {"id":"d82ff95e3caa50b8","discovered":"2026-12-22T09:21:01Z","group":"run some wares","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-22"}
+{"id":"3a61b1a74e8f98dc","discovered":"2026-12-22T10:20:00Z","group":"morpheus","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-22"}
