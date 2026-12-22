@@ -159,7 +159,7 @@
       <pubDate>Mon, 21 Dec 2026 20:07:00 +0000</pubDate>
       <category>Fontes primárias</category>
       <category>Red team</category>
-      <description>&lt;p&gt;In Tenable Research’s testing with Red Team Access in Anthropic’s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto safeguards that still require human oversight. Key takeaways: Opus 5.6 sets a new bar among the Anthropic models we teste…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
+      <description>&lt;p&gt;In Tenable Research’s testing with Red Team Access in Anthropic’s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto safeguards that still require human oversight. Key takeaways: Opus 5.6 sets a new bar among the Anthropic models we teste…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>cli-mcp-server: path traversal (CVE-2026-25871)</title>
