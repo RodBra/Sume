@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:50:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:48:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>If someone you love is freaking out about AI, have them read this article</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208</link>
+      <guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208</guid>
+      <pubDate>Tue, 22 Dec 2026 22:48:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Before you believe the most outlandish claims about AI, consider who&amp;#39;s making them and why&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>German police investigate teen behind AI-built Prime Market drug platform</title>
       <link>https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</link>
@@ -463,14 +471,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-94. Cursor renders Git commit metadata (author name, author email and commit message) into Markdown hovers for the blame, timeline and source-control graph views with the MarkdownString marked isTrusted=true. The author fields are appended without neutralizing Markdown link syntax, so a commit whose author name or email contains a command: URI (for example command:workbench.action.ter…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>These are the Copilot skills GitHub employees use every day</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</link>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</guid>
-      <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Security Lab&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

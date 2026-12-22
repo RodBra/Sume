@@ -1794,3 +1794,6 @@
 {"id":"c426c4e7cc02f53f","discovered":"2026-12-22T21:24:27Z","group":"the gentlemen","victim":null,"sector":"Varejo/Consumo","country":"Holanda","first_seen":"2026-12-22"}
 {"id":"f3e76f62b771fd06","discovered":"2026-12-22T21:24:26Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-22"}
 {"id":"96e721525782f8b8","discovered":"2026-12-22T21:19:33Z","group":"leaknet","victim":null,"sector":null,"country":null,"first_seen":"2026-12-22"}
+{"id":"ee052b4cd64381f3","discovered":"2026-12-22T22:36:20Z","group":"the gentlemen","victim":null,"sector":"Saúde","country":"Turquia","first_seen":"2026-12-22"}
+{"id":"40f1846e730e7089","discovered":"2026-12-22T22:24:23Z","group":"the gentlemen","victim":null,"sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-22"}
+{"id":"086612ffa4bf4d28","discovered":"2026-12-22T22:24:22Z","group":"the gentlemen","victim":null,"sector":"Serviços empresariais","country":"Alemanha","first_seen":"2026-12-22"}
