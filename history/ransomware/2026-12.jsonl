@@ -1762,3 +1762,5 @@
 {"id":"08b8b08c410567a1","discovered":"2026-12-22T12:49:02Z","group":"kn0tt","victim":null,"sector":"Educação","country":"Índia","first_seen":"2026-12-22"}
 {"id":"b7269ad87af10153","discovered":"2026-12-22T13:20:38Z","group":"inc ransom","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-22"}
 {"id":"c7913584359ce593","discovered":"2026-12-22T14:19:43Z","group":"aoqin leaks","victim":null,"sector":"Tecnologia/TI","country":"Venezuela","first_seen":"2026-12-22"}
+{"id":"4c2b4978c08186b6","discovered":"2026-12-22T15:19:16Z","group":"obsoft","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-22"}
+{"id":"1d42a1d4bda30836","discovered":"2026-12-22T15:18:56Z","group":"inc ransom","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-22"}

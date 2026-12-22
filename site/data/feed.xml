@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:34:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:53:38 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
+      <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</guid>
+      <pubDate>Tue, 22 Dec 2026 14:53:38 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Supply Chain</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz&amp;#39;s open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project&amp;#39;s own release pipeline. The&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM04 Supply Chain · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Abstract introduces real-time detection and response for AI-driven threats</title>
       <link>https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/</link>
@@ -461,15 +471,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-639. TeamCP before commit aeb3df9 contains an authorization bypass vulnerability in handleStreamableHttp that allows authenticated members to hijack other members&amp;#39; MCP sessions by supplying their Mcp-Session-Id header. Attackers who know another member&amp;#39;s active session identifier, even across organizations, can invoke MCP tools as the session owner with audit records attributed to tha…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>EnvKit: untrusted control sphere (CVE-2026-156561)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156561</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156561</guid>
-      <pubDate>Mon, 21 Dec 2026 15:38:36 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-829. EnvKit before 1.0.13 contains an untrusted control sphere vulnerability that allows attackers to execute commands by supplying malicious envkit.json processes or Composer and npm clone scripts. Attackers can lure victims into cloning or linking a malicious repository, starter, or blueprint, including via the MCP server&amp;#39;s clone and apply_project_config actions, to run commands as…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
