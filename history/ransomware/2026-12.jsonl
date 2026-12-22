@@ -1689,3 +1689,7 @@
 {"id":"074d7472f28897ba","discovered":"2026-12-22T01:19:34Z","group":"inc ransom","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-22"}
 {"id":"c6e9551c5e3939b1","discovered":"2026-12-22T02:20:08Z","group":"inc ransom","victim":null,"sector":"Financeiro","country":"Malásia","first_seen":"2026-12-22"}
 {"id":"87d06250f5443a82","discovered":"2026-12-22T02:20:01Z","group":"black x","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-22"}
+{"id":"d196277f15bbd6f3","discovered":"2026-12-22T03:19:43Z","group":"spirals","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-22"}
+{"id":"ce5eeb4f3fd211d9","discovered":"2026-12-22T03:19:42Z","group":"space bears","victim":null,"sector":"Saúde","country":"Reino Unido","first_seen":"2026-12-22"}
+{"id":"5d40d6d2c90b67b5","discovered":"2026-12-22T03:19:41Z","group":"space bears","victim":null,"sector":"Saúde","country":"Reino Unido","first_seen":"2026-12-22"}
+{"id":"568607e706c49c83","discovered":"2026-12-22T03:19:36Z","group":"obsoft","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-22"}
