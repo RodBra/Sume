@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:17:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:30:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:30:18 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers. Vulnerability discovery and patching According to OpenAI’s evaluations, GPT-6.2 Cyber and GPT-6.3 Astra outperformed previous models in cybersecurity tasks. In E…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability was identified in MervinPraison PraisonAI up to 4.8.4 (CVE-2026-156831)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156831</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156831</guid>
+      <pubDate>Tue, 22 Dec 2026 09:18:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 1.9) · CWE-285, CWE-863. A vulnerability was identified in MervinPraison PraisonAI up to 4.8.4. Affected by this issue is the function _execute_sdk of the file src/praisonai/praisonai/integrations/claude_code.py of the component Claude Code Integration SDK Execution Path. Such manipulation of the argument disallowed_tools leads to incorrect authorization. Local access is required to approach th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Open-weight AI models are just a few months behind the best closed ones at hacking</title>
       <link>https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/</link>
@@ -453,22 +471,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-306. ComfyUI-Manager 2.48.1 before 3.43.2 and 4.0 before 4.4.2 contains a missing authentication vulnerability in share_3rdparty.py routes that return saved sharing credentials. Unauthenticated attackers reaching an exposed ComfyUI server can request get_matrix_auth, youml/settings, get_openart_auth, or get_comfyworkflows_auth to read Matrix passwords and third-party API tokens.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Adversa AI validated as an AI security vendor by IT-Harvest</title>
-      <link>https://adversa.ai/blog/adversa-ai-validated-ai-security-vendor-it-harvest/</link>
-      <guid isPermaLink="true">https://adversa.ai/blog/adversa-ai-validated-ai-security-vendor-it-harvest/</guid>
-      <pubDate>Mon, 21 Dec 2026 09:50:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Industry analyst Richard Stiennon validates Adversa AI as built on AI from the ground up, not a legacy product with an AI label added for marketing&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations</title>
-      <link>https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/</guid>
-      <pubDate>Mon, 21 Dec 2026 08:37:18 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
