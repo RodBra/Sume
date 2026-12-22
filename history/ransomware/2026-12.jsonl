@@ -1773,3 +1773,17 @@
 {"id":"d58487b22afe0c3a","discovered":"2026-12-22T19:19:26Z","group":"whitearmor","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-22"}
 {"id":"07e0626f21aa19f0","discovered":"2026-12-22T19:19:02Z","group":"global secret group","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-22"}
 {"id":"6d4f2b806b477c91","discovered":"2026-12-22T19:19:01Z","group":"global secret group","victim":null,"sector":"Construção","country":"EUA","first_seen":"2026-12-22"}
+{"id":"1e80a203a6a7ef9b","discovered":"2026-12-22T21:12:38Z","group":"the gentlemen","victim":null,"sector":"Hotelaria/Turismo","country":"Alemanha","first_seen":"2026-12-22"}
+{"id":"989ee5d46462e943","discovered":"2026-12-22T21:12:37Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"Alemanha","first_seen":"2026-12-22"}
+{"id":"4986acc308b657fd","discovered":"2026-12-22T21:12:36Z","group":"the gentlemen","victim":null,"sector":"Jurídico","country":"EUA","first_seen":"2026-12-22"}
+{"id":"8c54d4ce4a835731","discovered":"2026-12-22T21:12:35Z","group":"the gentlemen","victim":null,"sector":"Construção","country":"EUA","first_seen":"2026-12-22"}
+{"id":"7fc448dfeb59ee29","discovered":"2026-12-22T21:12:34Z","group":"the gentlemen","victim":null,"sector":"Saúde","country":"Taiwan","first_seen":"2026-12-22"}
+{"id":"f0b2af95cff9cee5","discovered":"2026-12-22T21:12:33Z","group":"the gentlemen","victim":null,"sector":"Energia/Utilities","country":"Bélgica","first_seen":"2026-12-22"}
+{"id":"3f0084d33071c96c","discovered":"2026-12-22T21:12:32Z","group":"the gentlemen","victim":null,"sector":"Varejo/Consumo","country":"Filipinas","first_seen":"2026-12-22"}
+{"id":"56aca6749e646530","discovered":"2026-12-22T20:21:03Z","group":"whitearmor","victim":null,"sector":"Tecnologia/TI","country":"Singapura","first_seen":"2026-12-22"}
+{"id":"4dceec34eec7c85b","discovered":"2026-12-22T20:20:57Z","group":"netrunner","victim":null,"sector":null,"country":"Índia","first_seen":"2026-12-22"}
+{"id":"a300b5b355ad1e37","discovered":"2026-12-22T20:20:36Z","group":"global secret group","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-22"}
+{"id":"96de76556bd10170","discovered":"2026-12-22T20:20:30Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":"Espanha","first_seen":"2026-12-22"}
+{"id":"52f212bb1e30f584","discovered":"2026-12-22T20:20:29Z","group":"brain cipher","victim":null,"sector":null,"country":"França","first_seen":"2026-12-22"}
+{"id":"7c0446015b8414d1","discovered":"2026-12-22T20:20:28Z","group":"brain cipher","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-22"}
+{"id":"7181cdc18f0a00bc","discovered":"2026-12-22T20:20:27Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-22"}
