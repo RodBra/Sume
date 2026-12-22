@@ -53,6 +53,16 @@
       <description>&lt;p&gt;Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti&amp;#39;s service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. &amp;#34;The activity involved unauthorized access and use of application credentials used to access&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>CVE-2026-138442 — ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138442</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138442</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Exploração ativa</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Prazo federal: 2026-12-25. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
       <link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</guid>
@@ -460,15 +470,6 @@
       <category>Red team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. &amp;#34;When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nvidia blames ransomware gang&#39;s leak on third-party supplier</title>
-      <link>https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739</guid>
-      <pubDate>Thu, 10 Dec 2026 00:08:44 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;The Gentlemen came calling and the AI chipmaker didn&amp;#39;t answer&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

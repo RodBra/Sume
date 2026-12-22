@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:23:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:50:58 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>German police investigate teen behind AI-built Prime Market drug platform</title>
+      <link>https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</guid>
+      <pubDate>Tue, 22 Dec 2026 18:50:58 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DelphiMVCFramework: hard-coded credentials (CVE-2026-102651)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102651</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-102651</guid>
+      <pubDate>Tue, 22 Dec 2026 18:19:20 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-798. DelphiMVCFramework is an open-source framework for building RESTful services, JSON-RPC APIs, web applications and MCP servers with Delphi. In versions 3.5.0-silicon-rc4 and earlier, the JWT middleware uses a publicly known signing secret when an application enables it without providing its own secret. An unauthenticated remote attacker can forge a token accepted by those deployme…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Insertion of Sensitive Information Into Sent Data vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows… (CVE-2026-157197)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157197</link>
@@ -255,6 +274,16 @@
       <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-404, CWE-409. A flaw has been found in sgl-project SGLang up to 1.0.1. This vulnerability affects the function decode_reasoning_state of the file python/sglang/srt/entrypoints/openai/responses_adapters.py of the component OpenAI Responses API. This manipulation of the argument encrypted_content causes highly compressed data. The attack may be initiated remotely. The exploit has been…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>CVE-2026-138442 — ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138442</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-138442</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Exploração ativa</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Prazo federal: 2026-12-25. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>DeskcommCRM: server-side request forgery (CVE-2026-156966)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156966</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156966</guid>
@@ -442,36 +471,6 @@
       <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
       <category>Fontes primárias</category>
       <description>&lt;p&gt;Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Security Lab&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A flaw was found in the Red Hat Openshift AI (RHOAI) (CVE-2026-2353)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-2353</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-2353</guid>
-      <pubDate>Mon, 21 Dec 2026 15:38:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-266. A flaw was found in the Red Hat Openshift AI (RHOAI). Operators are deployed with overly permissive cluster-wide Role-Based Access Control (RBAC) permissions. A local user with an edit role in the redhat-ods-applications namespace can exploit this to create pods using the feast-operator-controller-manager ServiceAccount. This enables them to extract a long-lived ServiceAccount to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Flowise: missing authentication (CVE-2026-156572)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156572</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156572</guid>
-      <pubDate>Mon, 21 Dec 2026 15:38:39 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. Flowise through 3.1.4 contains a missing authentication vulnerability in the chat message feedback API because /api/v1/feedback is whitelisted from authentication middleware. Unauthenticated attackers who know a chatflow ID can list feedback records including comments, chatId and messageId, and overwrite any feedback rating and content via PUT requests.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Flowise: missing authorization (CVE-2026-156573)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156573</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156573</guid>
-      <pubDate>Mon, 21 Dec 2026 15:38:39 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM08 Hidden Context Exposure</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-862. Flowise through 3.1.4 contains a missing authorization vulnerability in the GET /api/v1/public-chatbotConfig/:id endpoint that returns chatflow data without checking isPublic. Unauthenticated attackers who know a non-public chatflow ID can retrieve its flowData node graph and inputs, exposing system prompts and other configuration.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM08 Hidden Context Exposure · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
