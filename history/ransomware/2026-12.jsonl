@@ -1787,3 +1787,10 @@
 {"id":"52f212bb1e30f584","discovered":"2026-12-22T20:20:29Z","group":"brain cipher","victim":null,"sector":null,"country":"França","first_seen":"2026-12-22"}
 {"id":"7c0446015b8414d1","discovered":"2026-12-22T20:20:28Z","group":"brain cipher","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-22"}
 {"id":"7181cdc18f0a00bc","discovered":"2026-12-22T20:20:27Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-22"}
+{"id":"2b59ece3b43eb850","discovered":"2026-12-22T21:48:23Z","group":"the gentlemen","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-22"}
+{"id":"b87fb2db6e6e10ad","discovered":"2026-12-22T21:48:22Z","group":"the gentlemen","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-22"}
+{"id":"9267a7db3efd473b","discovered":"2026-12-22T21:36:47Z","group":"the gentlemen","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-22"}
+{"id":"8f4c6bc9d7168eaf","discovered":"2026-12-22T21:24:28Z","group":"the gentlemen","victim":null,"sector":"Energia/Utilities","country":"EUA","first_seen":"2026-12-22"}
+{"id":"c426c4e7cc02f53f","discovered":"2026-12-22T21:24:27Z","group":"the gentlemen","victim":null,"sector":"Varejo/Consumo","country":"Holanda","first_seen":"2026-12-22"}
+{"id":"f3e76f62b771fd06","discovered":"2026-12-22T21:24:26Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-22"}
+{"id":"96e721525782f8b8","discovered":"2026-12-22T21:19:33Z","group":"leaknet","victim":null,"sector":null,"country":null,"first_seen":"2026-12-22"}
