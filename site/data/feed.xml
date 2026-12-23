@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway</title>
+      <link>https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway</link>
+      <guid isPermaLink="true">https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway</guid>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Tenable Research uncovered a chain of vulnerabilities in GCP’s API management platform, Apigee, that could have allowed an attacker with routine API proxy-deployment permissions to escape the runtime sandbox, take over a victim’s entire Apigee organization, and ultimately read sensitive data belonging to other GCP customers through shared Google production infrastructure. Key takeaways Toxic combinations can create c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Cool Plugins AI… (CVE-2026-158752)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158752</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158752</guid>
+      <pubDate>Wed, 23 Dec 2026 13:18:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM10 Improper Output Handling</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in Cool Plugins AI Translation for Polylang automatic-translations-for-polylang allows Stored XSS.This issue affects AI Translation for Polylang: from n/a before 1.6.7.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
+    </item>
     <item>
       <title>It’s 10 p.m. Do you know what your crypto is doing?</title>
       <link>https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</link>
@@ -35,6 +55,15 @@
       <category>LLM02 Sensitive Info Disclosure</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Attacking AI &amp;amp; LLM Infrastructure: How I Stole 30-Day MCP OAuth Tokens and Pivoted to the Core Banking REST API on a HackerOne Program Chaining Unauthenticated Dynamic Client Registration, Hidden redirect URLs and Broken audience(aud) Binding to access Third-Party Financial Data and PII Hello Everyone! Today I want to share on of my favorites findings on my bug bounty journey so far, A Security research targeting AI…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Red team · LLM02 Sensitive Info Disclosure · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceNow warns of AI Platform zero-day exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:34:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Google DeepMind adds security checks between AI agents and their actions</title>
@@ -201,6 +230,15 @@
       <description>&lt;p&gt;Before you believe the most outlandish claims about AI, consider who&amp;#39;s making them and why&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Identity Security 2027: Four Predictions and Recommendations</title>
+      <link>https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations</link>
+      <guid isPermaLink="true">https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations</guid>
+      <pubDate>Tue, 22 Dec 2026 21:30:16 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>German police investigate teen behind AI-built Prime Market drug platform</title>
       <link>https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</guid>
@@ -333,14 +371,6 @@
       <description>&lt;p&gt;Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has become a blend of human judgment and machine speed, and any test of practitioner skill that ignores that reality is measu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Microsoft CEO warns AI could drive up the price of staying safe</title>
-      <link>https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/</guid>
-      <pubDate>Tue, 22 Dec 2026 12:27:55 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;AI is giving attackers an edge over defenders, and companies that once had a week to test an important patch may have only minutes to install it, Microsoft’s CEO warned in a LinkedIn post. “As AI advances, are we breaking more things than we’re building?” Satya Nadella asked, calling it one of his biggest concerns. He compared the situation to fire. It took centuries to develop the fire codes, fire departments and in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>A security vulnerability has been detected in sgl-project SGLang up to 1.0.0 (CVE-2026-156352)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156352</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156352</guid>
@@ -400,7 +430,7 @@
       <pubDate>Tue, 22 Dec 2026 10:50:26 +0000</pubDate>
       <category>Comunidade</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+      <description>&lt;p&gt;Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
     </item>
     <item>
       <title>AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents</title>
@@ -447,33 +477,6 @@
       <pubDate>Tue, 22 Dec 2026 07:17:13 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said. Open-weight models are those whose trained weights are published, so anyone can download, run and mod…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Approving AI requests all day? The fix is fewer approvals, not more attention</title>
-      <link>https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/</guid>
-      <pubDate>Tue, 22 Dec 2026 07:00:22 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;In this interview with Help Net Security, Ricardo Amper, CEO at Incode, discusses AI agent security and what companies get wrong when they hand work to agents. He explains why asking one person to approve hundreds of requests a day does not work, and why human sign-off should be kept for a few critical decisions. Amper says each agent needs its own identity, limited permissions and a record of its actions. He also ta…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Your AI agent installed a package, but who checked what came with it?</title>
-      <link>https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:51 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent run commands on their machines are the ones exposed. A Python package can run code while it installs, so a malicious on…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models</title>
-      <link>https://arxiv.org/abs/2612.36331v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.36331v1</guid>
-      <pubDate>Tue, 22 Dec 2026 05:44:53 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Mingxu Zhang, Ying Sun, Dazhong Shen et al.] Activation steering modifies LLM behavior at inference time by adding direction vectors to intermediate representations. However, unconstrained methods require manual strength search to balance behavioral gain against unintended distortion, whereas hard null-space projections require many domain-specific benign examples yet concentrate worst-case distortion on directions…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
