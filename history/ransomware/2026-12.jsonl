@@ -1833,3 +1833,9 @@
 {"id":"624585452d772f2e","discovered":"2026-12-23T15:49:25Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-23"}
 {"id":"1fca93aa645b22b0","discovered":"2026-12-23T15:49:23Z","group":"the gentlemen","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-23"}
 {"id":"bf5a5b38759dc68a","discovered":"2026-12-23T16:19:45Z","group":"rhysida","victim":null,"sector":"Tecnologia/TI","country":"Austrália","first_seen":"2026-12-23"}
+{"id":"1e43cb13239a9649","discovered":"2026-12-23T17:19:51Z","group":"vexy","victim":null,"sector":"Construção","country":"China","first_seen":"2026-12-23"}
+{"id":"e4bb18fc89efc144","discovered":"2026-12-23T17:19:50Z","group":"vexy","victim":null,"sector":null,"country":"Coreia do Sul","first_seen":"2026-12-23"}
+{"id":"74805c96803b9af6","discovered":"2026-12-23T17:19:48Z","group":"vexy","victim":null,"sector":null,"country":"França","first_seen":"2026-12-23"}
+{"id":"d2690343e2853c1a","discovered":"2026-12-23T17:19:47Z","group":"vexy","victim":null,"sector":null,"country":"Holanda","first_seen":"2026-12-23"}
+{"id":"6b83ecb5f5553174","discovered":"2026-12-23T17:19:23Z","group":"global secret group","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-23"}
+{"id":"154a9adba02a7d0d","discovered":"2026-12-23T17:19:17Z","group":"brain cipher","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-23"}
