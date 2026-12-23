@@ -1861,3 +1861,7 @@
 {"id":"6641f38cbe0dec8c","discovered":"2026-12-23T18:19:13Z","group":"n0n","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-23"}
 {"id":"a921256ec1fdd842","discovered":"2026-12-23T18:19:12Z","group":"n0n","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-23"}
 {"id":"d0b7ef6cf9e52a0f","discovered":"2026-12-23T18:19:11Z","group":"n0n","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-23"}
+{"id":"c8dc24008723e41f","discovered":"2026-12-23T20:19:10Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
+{"id":"5f3d6e5c63c95d5d","discovered":"2026-12-23T20:19:09Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
+{"id":"d662759a6f0adef2","discovered":"2026-12-23T20:19:08Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
+{"id":"84b67dab917aa0a2","discovered":"2026-12-23T20:19:06Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
