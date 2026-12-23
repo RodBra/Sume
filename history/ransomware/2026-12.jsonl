@@ -1813,3 +1813,11 @@
 {"id":"be4db7bb07204fc7","discovered":"2026-12-23T11:21:30Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-23"}
 {"id":"a73bb01f83be9cd8","discovered":"2026-12-23T11:21:08Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
 {"id":"bbe6bfefbf2db3bf","discovered":"2026-12-23T11:21:06Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
+{"id":"b434b4d780be5d86","discovered":"2026-12-23T13:16:32Z","group":"x corp","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
+{"id":"58f36c4d31c10dfa","discovered":"2026-12-23T13:14:39Z","group":"x corp","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-23"}
+{"id":"6c2939bdff569875","discovered":"2026-12-23T13:07:34Z","group":"ivy glimmer","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-23"}
+{"id":"3f7c0cffd4623126","discovered":"2026-12-23T13:03:36Z","group":"paradox","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
+{"id":"00a22fe70d3b39be","discovered":"2026-12-23T12:20:23Z","group":"ransomhouse","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
+{"id":"260f9fd83084c7f0","discovered":"2026-12-23T12:02:02Z","group":"paradox","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-23"}
+{"id":"e9a1d23b5087544a","discovered":"2026-12-21T12:10:12Z","group":"x corp","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-23"}
+{"id":"be833855b2041842","discovered":"2026-12-20T12:12:53Z","group":"x corp","victim":null,"sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-23"}
