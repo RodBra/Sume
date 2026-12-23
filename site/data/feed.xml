@@ -5,9 +5,20 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:06:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:53:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Attacking AI &amp; LLM Infrastructure: How I Stole 30-Day MCP OAuth Tokens and Pivoted to the Core…</title>
+      <link>https://infosecwriteups.com/attacking-ai-llm-infrastructure-how-i-stole-30-day-mcp-oauth-tokens-and-pivoted-to-the-core-d16819230238?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/attacking-ai-llm-infrastructure-how-i-stole-30-day-mcp-oauth-tokens-and-pivoted-to-the-core-d16819230238?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Wed, 23 Dec 2026 09:53:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Attacking AI &amp;amp; LLM Infrastructure: How I Stole 30-Day MCP OAuth Tokens and Pivoted to the Core Banking REST API on a HackerOne Program Chaining Unauthenticated Dynamic Client Registration, Hidden redirect URLs and Broken audience(aud) Binding to access Third-Party Financial Data and PII Hello Everyone! Today I want to share on of my favorites findings on my bug bounty journey so far, A Security research targeting AI…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Red team · LLM02 Sensitive Info Disclosure · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Google DeepMind adds security checks between AI agents and their actions</title>
       <link>https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/</link>
@@ -363,7 +374,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</guid>
       <pubDate>Tue, 22 Dec 2026 11:11:31 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
+      <description>&lt;p&gt;Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security, The Register (segurança)&lt;/p&gt;</description>
     </item>
     <item>
       <title>Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense</title>
@@ -464,14 +475,6 @@
       <category>Pesquisa</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Guiyi Zeng, Wei Liu, Junqing Yu et al.] Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted data override the trusted task. Instruction-data separation makes this role boundary explicit, but existing approaches enforce it through system-l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
-      <link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</guid>
-      <pubDate>Tue, 22 Dec 2026 02:28:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti&amp;#39;s service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. &amp;#34;The activity involved unauthorized access and use of application credentials used to access&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
