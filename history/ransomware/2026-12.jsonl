@@ -1809,3 +1809,7 @@
 {"id":"5fe07975184b709a","discovered":"2026-12-23T10:19:50Z","group":"rhysida","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-23"}
 {"id":"fcc780e00115065f","discovered":"2026-12-23T10:19:20Z","group":"aurora","victim":null,"sector":"Construção","country":"Alemanha","first_seen":"2026-12-23"}
 {"id":"3c7056a2e278d020","discovered":"2026-12-23T10:19:19Z","group":"aurora","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-23"}
+{"id":"59a258e1b188f0b2","discovered":"2026-12-23T11:21:31Z","group":"ransomhouse","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
+{"id":"be4db7bb07204fc7","discovered":"2026-12-23T11:21:30Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-23"}
+{"id":"a73bb01f83be9cd8","discovered":"2026-12-23T11:21:08Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
+{"id":"bbe6bfefbf2db3bf","discovered":"2026-12-23T11:21:06Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
