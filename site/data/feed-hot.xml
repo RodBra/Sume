@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:34:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:00:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Eclypsium&amp;#39;s December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</title>
+      <link>https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</guid>
+      <pubDate>Wed, 23 Dec 2026 13:49:52 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ServiceNow warns of AI Platform zero-day exploited in attacks</title>
       <link>https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</link>
@@ -87,7 +106,7 @@
       <guid isPermaLink="true">https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</guid>
       <pubDate>Tue, 22 Dec 2026 02:28:11 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti&amp;#39;s service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. &amp;#34;The activity involved unauthorized access and use of application credentials used to access&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA)&lt;/p&gt;</description>
+      <description>&lt;p&gt;Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti&amp;#39;s service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. &amp;#34;The activity involved unauthorized access and use of application credentials used to access&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
       <title>CVE-2026-138442 — ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability</title>
@@ -451,25 +470,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Should organizations be required to maintain a human-controlled kill switch for AI agents?</title>
-      <link>https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report. Agents are overstepping their boundaries Forty-one percent of organizations run more than 1,000 agents in production. Eighty-one percent experienced an agent-related incident i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>$10 million+ losses more common at firms hit by both AI agent and identity incidents</title>
-      <link>https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/</guid>
-      <pubDate>Fri, 11 Dec 2026 05:30:59 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks. At 40.7% of organizations, an AI agent had already led to a security incident. More than half of respondents said their organizations depl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,83 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:29:06 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware</title>
+      <link>https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</guid>
+      <pubDate>Wed, 23 Dec 2026 15:29:06 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm&amp;#39;s Lair, MyRealGames, Ziperto,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DeepTutor: permissive CORS policy (CVE-2026-158901)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158901</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158901</guid>
+      <pubDate>Wed, 23 Dec 2026 15:18:58 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-942. DeepTutor through 1.7.7 contains a permissive CORS policy vulnerability that allows any origin with credentials when authentication is disabled by default, while require_admin() treats every caller as an administrator. Malicious web pages visited by users can send cross-origin requests to the admin API to read and change settings and invoke /api/settings/mcp/test to execute attac…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Aimeos 2026.10.1: incorrect authorization (CVE-2026-158882)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158882</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158882</guid>
+      <pubDate>Wed, 23 Dec 2026 15:18:55 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-863. Aimeos 2026.10.1 before 2026.10.4 contains an incorrect authorization vulnerability that allows unverified sellers to access the admin MCP server because the admin/{site}/mcp route omits the verified middleware. In multishop installations with seller self-registration, newly registered sellers granted the admin group can obtain MCP tokens and manage their site without confirming…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Graphify: path traversal (CVE-2026-158877)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158877</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158877</guid>
+      <pubDate>Wed, 23 Dec 2026 15:18:54 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-22. Graphify before 0.9.70 contains a local file read vulnerability in _cpp_preprocess() that allows attackers to read victim files via crafted Fortran #include directives. Attackers can supply a repository with capital-F Fortran sources including absolute or ../ paths, inlining files like SSH keys into graph.json, reports, exports, and LLM context.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>code-review-graph: path traversal (CVE-2026-158880)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158880</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158880</guid>
+      <pubDate>Wed, 23 Dec 2026 15:18:54 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-22. code-review-graph before 2.4.0 contains a path traversal vulnerability in get_review_context() that allows attackers to read arbitrary files by supplying traversal sequences or absolute paths in changed_files. Attackers can steer the MCP tool call through instructions planted in a reviewed repository to read SSH keys, tokens and configuration files returned in source_snippets.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Blackboard LMS: missing authentication (CVE-2026-158833)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158833</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158833</guid>
+      <pubDate>Wed, 23 Dec 2026 15:18:53 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. Blackboard LMS from commit e5caf2c through commit 9fe7d64 contains a missing authentication vulnerability in the Chatwoot webhook endpoint that skips authentication, CSRF, and signature checks. Remote attackers can guess the numeric account id and POST forged payloads to /webhooks/chatwoot, triggering OpenAI vector search and posting results into attacker-chosen conversations vi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>@arcjet/redact 1.0.0-alpha.23 before 1.12.0 contains an incomplete redaction vulnerability in redact() because… (CVE-2026-158810)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158810</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158810</guid>
+      <pubDate>Wed, 23 Dec 2026 15:18:49 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-212. @arcjet/redact 1.0.0-alpha.23 before 1.12.0 contains an incomplete redaction vulnerability in redact() because Wasm-returned UTF-8 byte offsets are applied as UTF-16 code unit positions. Attackers controlling text before another user&amp;#39;s data can insert multi-byte characters or percent-escapes to shift replacements, leaving card numbers unredacted in logs or AI provider inputs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Milvus 2.6.16: missing authentication (CVE-2026-158813)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158813</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158813</guid>
+      <pubDate>Wed, 23 Dec 2026 15:18:49 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-306. Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. Attackers reaching management port 9091 can disable authorizationEnabled to read, modify or delete data, change superUsers, and redirect access lo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
       <link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</link>
@@ -151,6 +225,15 @@
       <category>Red team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Tenable Research uncovered a chain of vulnerabilities in GCP’s API management platform, Apigee, that could have allowed an attacker with routine API proxy-deployment permissions to escape the runtime sandbox, take over a victim’s entire Apigee organization, and ultimately read sensitive data belonging to other GCP customers through shared Google production infrastructure. Key takeaways Toxic combinations can create c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</title>
+      <link>https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</guid>
+      <pubDate>Wed, 23 Dec 2026 13:49:52 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Cool Plugins AI… (CVE-2026-158752)</title>
@@ -397,93 +480,6 @@
       <pubDate>Tue, 22 Dec 2026 18:21:19 +0000</pubDate>
       <category>Pesquisa</category>
       <description>&lt;p&gt;[Yifeng Ding, Zhe Wang, Haoyu Zhai et al.] Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DelphiMVCFramework: hard-coded credentials (CVE-2026-102651)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102651</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-102651</guid>
-      <pubDate>Tue, 22 Dec 2026 18:19:20 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-798. DelphiMVCFramework is an open-source framework for building RESTful services, JSON-RPC APIs, web applications and MCP servers with Delphi. In versions 3.5.0-silicon-rc4 and earlier, the JWT middleware uses a publicly known signing secret when an application enables it without providing its own secret. An unauthenticated remote attacker can forge a token accepted by those deployme…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Insertion of Sensitive Information Into Sent Data vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows… (CVE-2026-157197)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157197</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-157197</guid>
-      <pubDate>Tue, 22 Dec 2026 16:23:38 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-201. Insertion of Sensitive Information Into Sent Data vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Retrieve Embedded Sensitive Data.This issue affects AI Text to Speech: from n/a before 3.3.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Missing Authorization vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Exploiting Incorrectly… (CVE-2026-157199)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157199</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-157199</guid>
-      <pubDate>Tue, 22 Dec 2026 16:23:38 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-862. Missing Authorization vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects AI Text to Speech: from n/a before 3.3.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
-      <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</guid>
-      <pubDate>Tue, 22 Dec 2026 14:53:38 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM04 Supply Chain</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz&amp;#39;s open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project&amp;#39;s own release pipeline. The&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM04 Supply Chain · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Abstract introduces real-time detection and response for AI-driven threats</title>
-      <link>https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/</guid>
-      <pubDate>Tue, 22 Dec 2026 14:34:10 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents. It collects evidence from systems agentic attacks hit first, detects threats in the data stream before anything is stored, and uses Astro AI to investigate and contain each attack within the policies the customer sets. It works alongside the security tools a company already runs, with no migration needed. Atta…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>mcp-memory-service: missing authentication (CVE-2026-157276)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157276</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-157276</guid>
-      <pubDate>Tue, 22 Dec 2026 14:20:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-306. mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in the SSE transport started by run_sse() that serves /sse and /messages/ without API key or OAuth checks. When MCP_SSE_HOST binds to a non-loopback address, unauthenticated network attackers can call every MCP tool, including memory_harvest and memory_ingest, to read, store, delete memories and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>XSS golfing with AI</title>
-      <link>https://portswigger.net/research/xss-golfing-with-ai</link>
-      <guid isPermaLink="true">https://portswigger.net/research/xss-golfing-with-ai</guid>
-      <pubDate>Tue, 22 Dec 2026 13:55:03 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM10 Improper Output Handling</category>
-      <description>&lt;p&gt;In this post, I&amp;#39;ll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We&amp;#39;ll start with a 127 character vector&lt;/p&gt;&lt;p&gt;&lt;b&gt;PortSwigger Research&lt;/b&gt; · Fontes primárias · LLM10 Improper Output Handling&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Airia expands AI control plane with agent identity and delegation controls</title>
-      <link>https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/</guid>
-      <pubDate>Tue, 22 Dec 2026 13:33:50 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call made through Airia is bound to a verified agent identity. The capabilities support agents built on LangChain, Microsoft Copilot Studio, Microsoft Foundry, Claude Code, Cursor and other supported platforms. Identity has never been m…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sylius MCP Server Plugin is vulnerable to Server-Side Request Forgery (SSRF) in its MCP endpoint (CVE-2026-151211)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151211</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151211</guid>
-      <pubDate>Tue, 22 Dec 2026 13:19:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-918. Sylius MCP Server Plugin is vulnerable to Server-Side Request Forgery (SSRF) in its MCP endpoint. The plugin builds the Sylius Shop API address from the Host header of incoming requests and follows returned image URLs without restricting the destination. An unauthenticated remote attacker can make the server send requests to a destination of their choice and read the responses, l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
