@@ -5,9 +5,30 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:29:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:12:50 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>v2026.12</title>
+      <link>https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.12</link>
+      <guid isPermaLink="true">https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.12</guid>
+      <pubDate>Wed, 23 Dec 2026 17:12:50 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;Content v2026.12 This version of ATLAS data contains 1 matrix, 17 tactics, 141 techniques, 99 sub-techniques, 44 mitigations, 85 case studies, 50 entities, and 41 software records. Tactics Added new tactics Defense Impairment Updated existing tactics Stealth Previously &amp;#34;Defense Evasion&amp;#34; Techniques Added new techniques LLM Jailbreak: Prompting LLM Jailbreak: Model Modification Tamper with AI Agent Monitoring Exploitat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;MITRE ATLAS (releases)&lt;/b&gt; · Fontes primárias · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cyber Incident Velocity in the Age of AI-Enabled Attackers</title>
+      <link>https://www.wiz.io/blog/ai-cyber-incident-trends-data</link>
+      <guid isPermaLink="true">https://www.wiz.io/blog/ai-cyber-incident-trends-data</guid>
+      <pubDate>Wed, 23 Dec 2026 16:46:14 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Purple team</category>
+      <description>&lt;p&gt;Vetting the AI-powered attack surge with Wiz Research &amp;amp; CIRT telemetry, public data, and AI capability release timelines.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Wiz Research&lt;/b&gt; · Fontes primárias · Purple team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware</title>
       <link>https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</link>
@@ -463,23 +484,6 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>German police investigate teen behind AI-built Prime Market drug platform</title>
-      <link>https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</guid>
-      <pubDate>Tue, 22 Dec 2026 18:50:58 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PurpAgent: Integrating Security Reasoning into Coding Agents</title>
-      <link>https://arxiv.org/abs/2612.37651v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.37651v1</guid>
-      <pubDate>Tue, 22 Dec 2026 18:21:19 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Yifeng Ding, Zhe Wang, Haoyu Zhai et al.] Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
