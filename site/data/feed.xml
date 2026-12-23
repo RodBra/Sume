@@ -5,9 +5,107 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:48:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:18:42 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>SGLang: denial of service (CVE-2026-158327)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158327</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158327</guid>
+      <pubDate>Tue, 22 Dec 2026 23:18:42 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-1284. SGLang before 1.0.1 contains a denial of service vulnerability in get_lm_head_pruned_lens() that ignores the prefill-only token_indices_to_pool path when computing LoRA lm_head row counts. Unauthenticated attackers can send prefill-only POST /generate requests with multiple token_indices_to_pool positions to trigger an uncaught scheduler RuntimeError that terminates LoRA-enabled…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SGLang: denial of service (CVE-2026-158328)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158328</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158328</guid>
+      <pubDate>Tue, 22 Dec 2026 23:18:42 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-248. SGLang through 1.0.1 contains a denial of service vulnerability in ModelRunner._extend_forward_kwargs() that passes input_embeds to Qwen3VLForConditionalGeneration.forward(), which lacks that parameter. Unauthenticated attackers can send a single POST /generate request with input_embeds to a Qwen3-VL or Qwen3.5 server using --disable-radix-cache, raising an uncaught TypeError tha…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mage AI: missing authentication (CVE-2026-158329)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158329</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158329</guid>
+      <pubDate>Tue, 22 Dec 2026 23:18:42 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. Mage AI through 0.9.81 contains a missing authentication vulnerability in event handlers in mage_ai/server/api/events.py that skip the BaseApiHandler login check even when REQUIRE_USER_AUTHENTICATION is enabled. Unauthenticated remote attackers can post events to start pipelines, manage event matchers on any pipeline schedule, and read schedule tokens and trigger variables.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Snipe-IT 8.8.4: observable discrepancy (CVE-2026-158275)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158275</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158275</guid>
+      <pubDate>Tue, 22 Dec 2026 23:18:37 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-203. Snipe-IT 8.8.4 before 8.8.7 contains an observable discrepancy vulnerability in the MCP list_licenses tool that searches masked license serials without checking viewKeys permission. Authenticated users with license index access can search candidate product key values and infer masked license keys from which licenses are returned.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Laravel Boost: improper certificate validation (CVE-2026-158277)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158277</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158277</guid>
+      <pubDate>Tue, 22 Dec 2026 23:18:37 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-295. Laravel Boost before 2.11.2 contains an improper certificate validation vulnerability in MakesHttpRequests::client() that disables TLS verification when the environment is local or testing. Attackers positioned to intercept developer traffic can impersonate the hosted Boost API to read requests and tamper with documentation search results returned to AI agents.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tidewave for Rails 0.2.0 before 0.9.2 contains an insecure default configuration that sets allow_remote_access to true… (CVE-2026-158256)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158256</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158256</guid>
+      <pubDate>Tue, 22 Dec 2026 23:18:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-1188. Tidewave for Rails 0.2.0 before 0.9.2 contains an insecure default configuration that sets allow_remote_access to true, causing valid_client_ip? to skip loopback checks on REMOTE_ADDR. Unauthenticated network attackers can reach a Rails development server bound to a non-loopback interface and call Tidewave MCP tools like project_eval to execute arbitrary Ruby code.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Dify: missing authentication (CVE-2026-158233)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158233</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158233</guid>
+      <pubDate>Tue, 22 Dec 2026 23:18:29 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-306. Dify before 1.17.0 contains a missing authentication vulnerability in BedrockRetrievalApi.post() that allows unauthenticated attackers to access the POST /console/api/test/retrieval endpoint without login checks. Attackers can supply a Bedrock knowledge base ID and query to retrieve knowledge base content using the server&amp;#39;s configured AWS credentials.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Flowise: information disclosure (CVE-2026-158234)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158234</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158234</guid>
+      <pubDate>Tue, 22 Dec 2026 23:18:29 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-212. Flowise 3.1.0 through 3.1.4 contains an information disclosure vulnerability in sanitizeFlowDataForPublicEndpoint() that allows unauthenticated attackers to read secrets by requesting public chatflow data. Attackers can request GET /api/v1/public-chatflows/:id or the public chatbot configuration endpoint to retrieve MCP bearer tokens, CustomMCP configurations, and unstripped auth…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An issue was identified in Kibana Agent Builder where it does not place limits on the resources it allocates when… (CVE-2026-156666)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156666</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156666</guid>
+      <pubDate>Tue, 22 Dec 2026 23:18:26 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-770. An issue was identified in Kibana Agent Builder where it does not place limits on the resources it allocates when handling requests. If an AI connector is configured, an authenticated attacker with viewer privileges could issue specially crafted requests to consume excessive memory, leading to an out-of-memory condition and a denial of service for all users of the Kibana instanc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An improper neutralization of input vulnerability was discovered in Kibana Agent Builder (CVE-2026-156665)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156665</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156665</guid>
+      <pubDate>Tue, 22 Dec 2026 23:18:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.4). An improper neutralization of input vulnerability was discovered in Kibana Agent Builder. An attacker who can place specially crafted content in data that the deployment ingests could cause the AI agent to perform unauthorized actions when a user asks the agent to process that data. This could allow the attacker to read or modify data with the privileges of that user. If the Alert analysis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>If someone you love is freaking out about AI, have them read this article</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208</link>
@@ -141,6 +239,14 @@
       <description>&lt;p&gt;Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has become a blend of human judgment and machine speed, and any test of practitioner skill that ignores that reality is measu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Microsoft CEO warns AI could drive up the price of staying safe</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:27:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;AI is giving attackers an edge over defenders, and companies that once had a week to test an important patch may have only minutes to install it, Microsoft’s CEO warned in a LinkedIn post. “As AI advances, are we breaking more things than we’re building?” Satya Nadella asked, calling it one of his biggest concerns. He compared the situation to fire. It took centuries to develop the fire codes, fire departments and in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>A security vulnerability has been detected in sgl-project SGLang up to 1.0.0 (CVE-2026-156352)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156352</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156352</guid>
@@ -200,7 +306,7 @@
       <pubDate>Tue, 22 Dec 2026 10:50:26 +0000</pubDate>
       <category>Comunidade</category>
       <category>Blue team</category>
-      <description>&lt;p&gt;Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
+      <description>&lt;p&gt;Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code</title>
@@ -365,112 +471,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-22. cli-mcp-server through 0.2.5 contains a path confinement bypass vulnerability in the _validate_single_command function, which only sends arguments it classifies as path-like through the ALLOWED_DIR check and does not classify a bare .. argument as a path. Attackers who can supply commands to the run_command tool, such as through a prompt-injected MCP client, can pass .. as the op…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DeepSeek-Reasonix: absolute path traversal (CVE-2026-156856)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156856</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156856</guid>
-      <pubDate>Mon, 21 Dec 2026 19:19:08 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-36. DeepSeek-Reasonix before 1.34.0 contains an absolute path traversal vulnerability in the Preview() methods of the write_file, edit_file and multi_edit tools, which skip the confinePreview() workspace check. Attackers using prompt injection can steer the agent to request edits on absolute paths outside the workspace, leaking file contents into the approval card and session log.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP… (CVE-2026-156489)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156489</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156489</guid>
-      <pubDate>Mon, 21 Dec 2026 19:18:58 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.2) · CWE-134. When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP server, the name of the tool is used as part of the message template of the created span. As this name is provided by the MCP server, the message template used by Logfire can be controlled by the server, which can result in denial of service or arbitrary code execu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>mcp-python-interpreter: missing authentication (CVE-2026-155815)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155815</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155815</guid>
-      <pubDate>Mon, 21 Dec 2026 19:18:57 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-306. mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP tra…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>cli-mcp-server: path traversal (CVE-2026-155816)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155816</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155816</guid>
-      <pubDate>Mon, 21 Dec 2026 19:18:57 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-22. cli-mcp-server through 0.2.5 contains a path confinement bypass vulnerability in the _is_path_safe function, which checks that a resolved path is inside ALLOWED_DIR with a plain string prefix comparison and no path separator boundary. Attackers who can supply commands to the run_command tool, such as through a prompt-injected MCP client, can use the default allowlisted commands li…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Octelium: IP-based policy bypass (CVE-2026-156786)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156786</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156786</guid>
-      <pubDate>Mon, 21 Dec 2026 18:20:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-348. Octelium before 0.43.0 contains an IP-based policy bypass vulnerability that allows authenticated users to spoof their client IP address by supplying the X-Octelium-Client-Address header. Connected users sending requests over WireGuard tunnels can set this header to an allowed address, which the Vigil preauth middleware exposes as ctx.request.ip, bypassing IP-based Policy rules…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tracecat: improper privilege management (CVE-2026-155386)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155386</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155386</guid>
-      <pubDate>Mon, 21 Dec 2026 18:19:57 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.2) · CWE-269, CWE-863. Tracecat is an open-source security automation platform for teams and AI agents. From version 1.0.0-beta.14 to before version 1.0.0-beta.51-rc.14, role-assignment operations verified that a role existed but did not ensure the caller was permitted to grant all scopes carried by that role. The fix applies the same grant-scope ceiling across direct user, group, invitation,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tracecat: information exposure (CVE-2026-155387)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155387</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155387</guid>
-      <pubDate>Mon, 21 Dec 2026 18:19:57 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-200, CWE-532. Tracecat is an open-source security automation platform for teams and AI agents. From version 1.0.0-beta.5 to before version 1.0.0-beta.52-rc.24, some workflow argument-evaluation failures could include a referenced secret value in persisted execution errors or executor logs before masking was applied. The fix withholds secret-dependent error details, establishes masks…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tracecat: missing authorization (CVE-2026-155388)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155388</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155388</guid>
-      <pubDate>Mon, 21 Dec 2026 18:19:57 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-862. Tracecat is an open-source security automation platform for teams and AI agents. From version 1.0.0-beta.48-rc.1 to before version 1.0.0-beta.52-rc.11, in single-tenant deployments using BASIC authentication, self-registration could enroll a newly created account as a read-only member of the existing organization without an invitation. The fix makes organization enrollment opt-i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming</title>
-      <link>https://arxiv.org/abs/2612.35217v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.35217v1</guid>
-      <pubDate>Mon, 21 Dec 2026 16:59:23 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;[Tuğçe Nur Pekçetin, Michael F. Xu, Bilge Mutlu] Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human adversaries iteratively probe deployed robots during…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/</link>
-      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/</guid>
-      <pubDate>Mon, 21 Dec 2026 16:48:41 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: Microsoft Security Blog, Unit 42&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cursor renders Git commit metadata (author name, author email and commit message) into Markdown hovers for the blame… (CVE-2026-156671)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156671</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156671</guid>
-      <pubDate>Mon, 21 Dec 2026 16:18:37 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-94. Cursor renders Git commit metadata (author name, author email and commit message) into Markdown hovers for the blame, timeline and source-control graph views with the MarkdownString marked isTrusted=true. The author fields are appended without neutralizing Markdown link syntax, so a commit whose author name or email contains a command: URI (for example command:workbench.action.ter…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
