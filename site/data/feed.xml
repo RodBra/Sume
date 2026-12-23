@@ -5,9 +5,20 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:18:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:19:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Missing authorization in the POST /api/v1/agentflowv2-generator/generate endpoint in FlowiseAI Flowise through 3.1.4… (CVE-2026-128527)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128527</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128527</guid>
+      <pubDate>Wed, 23 Dec 2026 22:19:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS. Missing authorization in the POST /api/v1/agentflowv2-generator/generate endpoint in FlowiseAI Flowise through 3.1.4 allows a remote attacker holding any valid API key (including a zero-permission key issued for chatbot embeds) to execute attacker-supplied JavaScript in the server&amp;#39;s vm2 sandbox and to exfiltrate decrypted stored provider credentials to an attacker-controlled URL (server-side requ…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: SSRF&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement… (CVE-2026-158226)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158226</link>
@@ -466,15 +477,6 @@
       <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
       <category>Fontes primárias</category>
       <description>&lt;p&gt;Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use of 256-bit elliptic curve cryptography or non-post-quantum cryptography and builds a CycloneDX inventory for your codebase. Cryptogrep supports 26 l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Red Team Polymorphic Engine in Python</title>
-      <link>https://infosecwriteups.com/red-team-polymorphic-engine-in-python-167878a0f1cc?source=rss----7b722bfd1b8d---4</link>
-      <guid isPermaLink="true">https://infosecwriteups.com/red-team-polymorphic-engine-in-python-167878a0f1cc?source=rss----7b722bfd1b8d---4</guid>
-      <pubDate>Wed, 23 Dec 2026 10:25:07 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Learn how to create a simple polymorphic generator for red team payloads in Python to bypass anti-malware detections on disk and over the network. In penetration testing and red teaming engagements; it’s commonplace to obfuscate and encode payloads, or tweak exploits in hopes to bypass simple detection signatures. Many testers tend to stop at common encryption, base64 encodings, or using other published tools, typica…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
