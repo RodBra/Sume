@@ -5,9 +5,143 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:00:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Eclypsium&amp;#39;s December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability in keras-team/keras version 3.14.1 allows an attacker to cause memory exhaustion in the KerasFileEditor… (CVE-2026-18339)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-18339</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-18339</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:45 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-190. A vulnerability in keras-team/keras version 3.14.1 allows an attacker to cause memory exhaustion in the KerasFileEditor by opening a maliciously crafted weights or model file. The vulnerability arises due to the file editor&amp;#39;s unbounded memory allocation when processing untrusted files. The issue stems from the absence of decompression-ratio checks, lack of cumulative memory budge…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>huggingface/transformers versions 5.11.0 through 5.12.0 are vulnerable to arbitrary file read due to improper handling… (CVE-2026-15224)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-15224</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-15224</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:44 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-73. huggingface/transformers versions 5.11.0 through 5.12.0 are vulnerable to arbitrary file read due to improper handling of `tokenizer_config.json` in the `AutoTokenizer.from_pretrained` method. An attacker can inject malicious file paths into the `tokenizer_config.json` file, causing the library to read arbitrary local files when loading a tokenizer. This vulnerability can be expl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability in huggingface/transformers v5.12.1 allows path traversal via the `transformers_weights` configuration… (CVE-2026-15225)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-15225</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-15225</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:44 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.5) · CWE-22. A vulnerability in huggingface/transformers v5.12.1 allows path traversal via the `transformers_weights` configuration field in the `from_pretrained` method. The issue arises when a model configuration specifies a weights-filename field, which is joined onto the model directory and opened without proper validation. This allows a malicious local model directory to cause the loader…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution when… (CVE-2026-14284)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-14284</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-14284</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:28 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.8) · CWE-94. A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution when deserializing attacker-controlled configurations using keras.Model.from_config() or keras.Sequential.from_config(). Specifically, a Lambda layer configuration that omits the &amp;#39;module&amp;#39; key is routed to a legacy deserializer, which fails to enforce safe-mode protections…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The `safe_get_h5_dataset` function, used by the `model.load_weights` and `keras.saving.load_model` methods, fails to… (CVE-2026-13118)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13118</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-13118</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-770. In keras-team/keras version 3.15.0, the `safe_get_h5_dataset` function, used by the `model.load_weights` and `keras.saving.load_model` methods, fails to validate the declared shape of HDF5 datasets against the actual stored size on disk. This allows an attacker to craft a malicious HDF5 file with a declared shape that requires an enormous memory allocation, while the actual file…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability in keras-team/keras version 3.15.0 allows an attacker to exploit the `keras.saving.load_model` function… (CVE-2026-13120)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13120</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-13120</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-400. A vulnerability in keras-team/keras version 3.15.0 allows an attacker to exploit the `keras.saving.load_model` function to cause uncontrolled resource consumption. The issue arises when the `NpzIOStore` weights reader is selected based on the presence of a `model.weights.npz` file in the archive. An attacker can craft a `.keras` file with a malicious `.npy` header declaring an e…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The functions keras.utils.get_file with extract=True and keras.utils.extract_archive are vulnerable to a symlink… (CVE-2026-13123)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13123</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-13123</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-59. In keras 3.15.0, the functions keras.utils.get_file with extract=True and keras.utils.extract_archive are vulnerable to a symlink directory traversal issue. The containment check for extracted files is implemented incorrectly, allowing an attacker to craft a malicious TAR archive containing a symlink and a file path that traverses outside the intended extraction directory. This vu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The `keras.saving.load_model()` function is vulnerable to a decompression bomb attack (CVE-2026-13124)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13124</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-13124</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-409. In keras-team/keras version 3.15.0, the `keras.saving.load_model()` function is vulnerable to a decompression bomb attack. When loading a `.keras` file, the function reads the `config.json` file using `zf.open(name).read()`, which allocates memory for the file&amp;#39;s declared uncompressed size. A maliciously crafted `.keras` file with a highly compressed `config.json` can cause exces…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The dataset loaders `keras.datasets.imdb.load_data` and `keras.datasets.reuters.load_data` use `np.load` with… (CVE-2026-13263)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13263</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-13263</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-502. In keras-team/keras version 3.15.0, the dataset loaders `keras.datasets.imdb.load_data` and `keras.datasets.reuters.load_data` use `np.load` with `allow_pickle=True`, which can lead to arbitrary code execution when loading maliciously crafted `.npz` files. This issue arises because these loaders rely on object-dtype arrays, which are serialized as pickle blobs. While similar vuln…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NLTK: resource allocation without limits (CVE-2026-12928)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-12928</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-12928</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-770. NLTK version 3.10.0-rc1 contains a vulnerability in the NgramCounter component where memory allocation is unbounded during the training of a language model on attacker-controlled corpora. The n-gram counter stores every n-gram of every order in a nested dictionary tree without a cap on the number of entries. This allows an attacker to supply a corpus with a high number of distinc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability in huggingface/transformers versions prior to 5.10.1 allows for path traversal in the BarkProcessor… (CVE-2026-12498)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-12498</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-12498</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:19 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-22. A vulnerability in huggingface/transformers versions prior to 5.10.1 allows for path traversal in the BarkProcessor component. The BarkProcessor.from_pretrained method loads an untrusted JSON file, speaker_embeddings_path.json, from the model repository into self.speaker_embeddings. The top-level keys and per-prompt path values of this dictionary are used verbatim to construct fil…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A vulnerability in the `generate()` function allows arbitrary code execution when the `custom_generate` parameter is… (CVE-2026-12499)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-12499</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-12499</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:19 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-829. In huggingface/transformers versions prior to 5.12.0, a vulnerability in the `generate()` function allows arbitrary code execution when the `custom_generate` parameter is set to a local directory. The function imports and executes the `custom_generate/generate.py` file from the specified directory without requiring the `trust_remote_code` flag to be set to `True`. This bypasses t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>huggingface/transformers: code injection (CVE-2026-10614)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-10614</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-10614</guid>
+      <pubDate>Wed, 23 Dec 2026 14:19:17 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. huggingface/transformers v5.9.0 contains a vulnerability in the `compressed-tensors` quantization configuration. Specifically, the `sparsity_config.format` field in `config.json` is attacker-controlled and passed without validation to the `compressed_tensors` registry. This allows an attacker to specify a `&amp;#34; : &amp;#34;` plugin spec, leading to arbitrary file execution via the `exec_modul…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway</title>
       <link>https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway</link>
@@ -103,6 +237,15 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The company polled 900 technology leaders at organizations with 250 or more employees in the UK and US. Source: Gravitee Blame goes elsewhere Afte…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab</title>
+      <link>https://snyk.io/blog/snyk-partners-with-cmu-cylab/</link>
+      <guid isPermaLink="true">https://snyk.io/blog/snyk-partners-with-cmu-cylab/</guid>
+      <pubDate>Wed, 23 Dec 2026 04:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Purple team</category>
+      <description>&lt;p&gt;Snyk is a founding sponsor of CMU CyLab’s Cyber Autonomy Initiative, helping researchers develop and evaluate defenses against autonomous attacks on software and AI applications.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Snyk&lt;/b&gt; · Fontes primárias · Purple team&lt;/p&gt;</description>
     </item>
     <item>
       <title>llama.cpp: heap out-of-bounds read and write (CVE-2026-158483)</title>
@@ -341,142 +484,6 @@
       <category>Infra: SSRF</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-918. Sylius MCP Server Plugin is vulnerable to Server-Side Request Forgery (SSRF) in its MCP endpoint. The plugin builds the Sylius Shop API address from the Host header of incoming requests and follows returned image URLs without restricting the destination. An unauthenticated remote attacker can make the server send requests to a destination of their choice and read the responses, l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sylius Admin MCP Server Plugin is vulnerable to Stored Cross-Site Scripting in its administration panel (CVE-2026-151212)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151212</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151212</guid>
-      <pubDate>Tue, 22 Dec 2026 13:19:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-79. Sylius Admin MCP Server Plugin is vulnerable to Stored Cross-Site Scripting in its administration panel. The plugin allows MCP clients to register themselves but the redirect URIs submitted at registration are stored without validation. An unauthenticated attacker can register a client with a javascript: redirect URI and get a signed-in administrator to open that client&amp;#39;s authori…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sylius Admin MCP Server Plugin is vulnerable to Open Redirect in its OAuth authorization flow (CVE-2026-151213)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151213</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-151213</guid>
-      <pubDate>Tue, 22 Dec 2026 13:19:11 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.4) · CWE-601. Sylius Admin MCP Server Plugin is vulnerable to Open Redirect in its OAuth authorization flow. The public OAuth Dynamic Client Registration endpoint accepts any HTTPS redirect URI without validation. An unauthenticated attacker can register a client with a redirect URI under their control and get an administrator with the ROLE_API_ACCESS role into opening an authorization link an…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Brava Voyage brings real-world SecOps to the CTF arena</title>
-      <link>https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/</guid>
-      <pubDate>Tue, 22 Dec 2026 13:00:15 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has become a blend of human judgment and machine speed, and any test of practitioner skill that ignores that reality is measu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A security vulnerability has been detected in sgl-project SGLang up to 1.0.0 (CVE-2026-156352)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156352</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156352</guid>
-      <pubDate>Tue, 22 Dec 2026 12:19:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-400, CWE-770. A security vulnerability has been detected in sgl-project SGLang up to 1.0.0. Affected by this vulnerability is the function build_sampling_params of the file python/sglang/multimodal_gen/runtime/entrypoints/openai/utils.py. The manipulation of the argument Profile leads to allocation of resources. It is possible to initiate the attack remotely. The exploit has been dis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller (CVE-2026-11599)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-11599</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-11599</guid>
-      <pubDate>Tue, 22 Dec 2026 12:19:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.9) · CWE-918. A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL. This action causes the controller to send its Service Account (SA) bearer token to the att…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Apple wraps up another iPhone zero-day just in time for Christmas</title>
-      <link>https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126</guid>
-      <pubDate>Tue, 22 Dec 2026 12:18:08 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Escaping the Lean web editor&#39;s sandbox</title>
-      <link>https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug last month by adding --unshare-ipc to the web editor’s Bubblewrap configuration,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tophant&#39;s MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym</title>
-      <link>https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</guid>
-      <pubDate>Tue, 22 Dec 2026 11:11:31 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security, The Register (segurança)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense</title>
-      <link>https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/</guid>
-      <pubDate>Tue, 22 Dec 2026 10:50:26 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents</title>
-      <link>https://arxiv.org/abs/2612.36688v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.36688v1</guid>
-      <pubDate>Tue, 22 Dec 2026 10:02:23 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Radouane Bouchekir, Damir Safin, Dian Balta] Large language model (LLM) agents increasingly act on users&amp;#39; behalf through external tools and services, exposing a gap between authentication and task-level authorization. Today an agent acts under a bearer credential that impersonates the user. Such a credential carries neither an agent identity nor a verifiable record of the authority the user delegated, so a relying p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code</title>
-      <link>https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/</guid>
-      <pubDate>Tue, 22 Dec 2026 09:30:18 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers. Vulnerability discovery and patching According to OpenAI’s evaluations, GPT-6.2 Cyber and GPT-6.3 Astra outperformed previous models in cybersecurity tasks. In E…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was identified in MervinPraison PraisonAI up to 4.8.4 (CVE-2026-156831)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156831</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156831</guid>
-      <pubDate>Tue, 22 Dec 2026 09:18:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 1.9) · CWE-285, CWE-863. A vulnerability was identified in MervinPraison PraisonAI up to 4.8.4. Affected by this issue is the function _execute_sdk of the file src/praisonai/praisonai/integrations/claude_code.py of the component Claude Code Integration SDK Execution Path. Such manipulation of the argument disallowed_tools leads to incorrect authorization. Local access is required to approach th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents</title>
-      <link>https://arxiv.org/abs/2612.36512v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.36512v1</guid>
-      <pubDate>Tue, 22 Dec 2026 08:10:04 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Mohammed Alshaalan, Miguel R. D. Rodrigues] Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial suffix induces an attacker-chosen tool call while evading a standard perplexity filter. We ask whether predictive entropy provid…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open-weight AI models are just a few months behind the best closed ones at hacking</title>
-      <link>https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/</guid>
-      <pubDate>Tue, 22 Dec 2026 07:17:13 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said. Open-weight models are those whose trained weights are published, so anyone can download, run and mod…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
