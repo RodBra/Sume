@@ -5,9 +5,74 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:19:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:18:42 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement… (CVE-2026-158226)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158226</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158226</guid>
+      <pubDate>Wed, 23 Dec 2026 21:18:42 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-290, CWE-807. Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy/server.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). If a request includes a non-empty X-Mesh-Mcp-Tool HTTP header, the node skips inspecting the JSON-RPC request body…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Interpretation Conflict in InspectJSONRPCMCPBody (api/mcp.go) in Google Agent Mesh (github.com/google/agentmesh)… (CVE-2026-158227)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158227</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158227</guid>
+      <pubDate>Wed, 23 Dec 2026 21:18:42 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-436. Interpretation Conflict in InspectJSONRPCMCPBody (api/mcp.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). Agent Mesh parsed MCP JSON-RPC request bodies with Go&amp;#39;s encoding/json (which matches object keys case-insensitively and lets the last duplicate key win) and forwarded the raw unmodified bytes to the backend MCP ser…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improper Authentication and issuer confusion vulnerability in the Generic Toolbox Auth provider (internal/auth/generic… (CVE-2026-158188)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158188</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158188</guid>
+      <pubDate>Wed, 23 Dec 2026 21:18:41 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-287. Improper Authentication and issuer confusion vulnerability in the Generic Toolbox Auth provider (internal/auth/generic, AuthService.GetClaimsFromHeader) in Google MCP Toolbox for Databases (googleapis/mcp-toolbox) versions 0.31.0 through 1.14.0 (fixed in 1.15.0). When a generic authService is configured in standard tool-level mode (mcpEnabled: false), AuthService.GetClaimsFromHea…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Function Call with Incorrectly Specified Arguments in DPExhaustiveReportHistogram (formerly DPClosedDomainHistogram) in… (CVE-2026-146708)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146708</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-146708</guid>
+      <pubDate>Wed, 23 Dec 2026 21:18:40 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-628. Function Call with Incorrectly Specified Arguments in DPExhaustiveReportHistogram (formerly DPClosedDomainHistogram) in cc/core/impl/aggregation/core/ in Google TensorFlow Federated (google-parfait/tensorflow-federated) from commit 3d8fa0d before commit 24ac024 allows an observer of released histogram outputs to distinguish private aggregate values in violation of the (epsilon,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM ContextForge MCP Gateway: missing authorization (CVE-2026-127068)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127068</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-127068</guid>
+      <pubDate>Wed, 23 Dec 2026 21:18:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-862. IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to bypass security restrictions due to missing authorization.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM ContextForge MCP Gateway: authorization bypass (CVE-2026-128883)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128883</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128883</guid>
+      <pubDate>Wed, 23 Dec 2026 21:18:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-639. IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive information due to improper authorization.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IBM ContextForge MCP Gateway: improper authentication (CVE-2026-130564)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130564</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130564</guid>
+      <pubDate>Wed, 23 Dec 2026 21:18:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.4) · CWE-287. IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote attacker to take over an existing user account due to improper authentication.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A missing authorization check in the MongoDB MCP Server HTTP transport lets one user read data that another user… (CVE-2026-159017)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159017</link>
@@ -410,74 +475,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Learn how to create a simple polymorphic generator for red team payloads in Python to bypass anti-malware detections on disk and over the network. In penetration testing and red teaming engagements; it’s commonplace to obfuscate and encode payloads, or tweak exploits in hopes to bypass simple detection signatures. Many testers tend to stop at common encryption, base64 encodings, or using other published tools, typica…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attacking AI &amp; LLM Infrastructure: How I Stole 30-Day MCP OAuth Tokens and Pivoted to the Core…</title>
-      <link>https://infosecwriteups.com/attacking-ai-llm-infrastructure-how-i-stole-30-day-mcp-oauth-tokens-and-pivoted-to-the-core-d16819230238?source=rss----7b722bfd1b8d---4</link>
-      <guid isPermaLink="true">https://infosecwriteups.com/attacking-ai-llm-infrastructure-how-i-stole-30-day-mcp-oauth-tokens-and-pivoted-to-the-core-d16819230238?source=rss----7b722bfd1b8d---4</guid>
-      <pubDate>Wed, 23 Dec 2026 09:53:10 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Attacking AI &amp;amp; LLM Infrastructure: How I Stole 30-Day MCP OAuth Tokens and Pivoted to the Core Banking REST API on a HackerOne Program Chaining Unauthenticated Dynamic Client Registration, Hidden redirect URLs and Broken audience(aud) Binding to access Third-Party Financial Data and PII Hello Everyone! Today I want to share on of my favorites findings on my bug bounty journey so far, A Security research targeting AI…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Red team · LLM02 Sensitive Info Disclosure · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ServiceNow warns of AI Platform zero-day exploited in attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</guid>
-      <pubDate>Wed, 23 Dec 2026 09:34:17 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google DeepMind adds security checks between AI agents and their actions</title>
-      <link>https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/</guid>
-      <pubDate>Wed, 23 Dec 2026 09:06:57 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout is underway in Antigravity’s Auto mode and for code execution in the Gemini app. “The key advance behi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Someone pasted confidential data into a chatbot? Here’s what to ask first</title>
-      <link>https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/</guid>
-      <pubDate>Wed, 23 Dec 2026 07:00:10 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;In this interview with Help Net Security, Chris Newton-Smith, CEO of IO, explains how security teams can deal with unapproved AI tools at work. He says companies should start with their own records when tracing what data an AI connection touched, since vendors often share little. Newton-Smith sets out the questions to ask an employee who pasted confidential material into a chatbot, and the words to avoid. He also cov…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A 90-day plan for securing enterprise AI</title>
-      <link>https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:30 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security. Pietrabella covers four parts of the attack surface: shadow AI, data leakage, prompt injection, and AI agents. He explains why blocking public tools…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Blame for AI agent misbehavior falls on vendors and staff almost equally</title>
-      <link>https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/</guid>
-      <pubDate>Wed, 23 Dec 2026 05:30:12 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The company polled 900 technology leaders at organizations with 250 or more employees in the UK and US. Source: Gravitee Blame goes elsewhere Afte…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab</title>
-      <link>https://snyk.io/blog/snyk-partners-with-cmu-cylab/</link>
-      <guid isPermaLink="true">https://snyk.io/blog/snyk-partners-with-cmu-cylab/</guid>
-      <pubDate>Wed, 23 Dec 2026 04:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Purple team</category>
-      <description>&lt;p&gt;Snyk is a founding sponsor of CMU CyLab’s Cyber Autonomy Initiative, helping researchers develop and evaluate defenses against autonomous attacks on software and AI applications.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Snyk&lt;/b&gt; · Fontes primárias · Purple team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
