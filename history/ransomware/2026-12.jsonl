@@ -1806,3 +1806,6 @@
 {"id":"9aefb49b9fec559b","discovered":"2026-12-23T04:19:10Z","group":"spirals","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-23"}
 {"id":"e2b030c52d4fa402","discovered":"2026-12-23T05:19:53Z","group":"hyflock","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-23"}
 {"id":"374eca52e86892dc","discovered":"2026-12-23T08:19:52Z","group":"qilin","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-23"}
+{"id":"5fe07975184b709a","discovered":"2026-12-23T10:19:50Z","group":"rhysida","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-23"}
+{"id":"fcc780e00115065f","discovered":"2026-12-23T10:19:20Z","group":"aurora","victim":null,"sector":"Construção","country":"Alemanha","first_seen":"2026-12-23"}
+{"id":"3c7056a2e278d020","discovered":"2026-12-23T10:19:19Z","group":"aurora","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-23"}

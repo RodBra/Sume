@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:53:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:25:07 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Red Team Polymorphic Engine in Python</title>
+      <link>https://infosecwriteups.com/red-team-polymorphic-engine-in-python-167878a0f1cc?source=rss----7b722bfd1b8d---4</link>
+      <guid isPermaLink="true">https://infosecwriteups.com/red-team-polymorphic-engine-in-python-167878a0f1cc?source=rss----7b722bfd1b8d---4</guid>
+      <pubDate>Wed, 23 Dec 2026 10:25:07 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Learn how to create a simple polymorphic generator for red team payloads in Python to bypass anti-malware detections on disk and over the network. In penetration testing and red teaming engagements; it’s commonplace to obfuscate and encode payloads, or tweak exploits in hopes to bypass simple detection signatures. Many testers tend to stop at common encryption, base64 encodings, or using other published tools, typica…&lt;/p&gt;&lt;p&gt;&lt;b&gt;InfoSec Write-ups&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Attacking AI &amp; LLM Infrastructure: How I Stole 30-Day MCP OAuth Tokens and Pivoted to the Core…</title>
       <link>https://infosecwriteups.com/attacking-ai-llm-infrastructure-how-i-stole-30-day-mcp-oauth-tokens-and-pivoted-to-the-core-d16819230238?source=rss----7b722bfd1b8d---4</link>
@@ -466,15 +475,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;AI Red Teamer, Cybersecurity Handshake | USA | Remote – View job details As an AI Red Teamer, Cybersecurity, you will design adversarial prompts and evaluate AI model responses across the cyber kill chain, assessing technical accuracy, real-world exploitability, and potential harm. You will test dual-use boundaries, simulate attacker personas and multi-step attack scenarios, and develop cybersecurity-specific evaluat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs</title>
-      <link>https://arxiv.org/abs/2612.36208v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.36208v1</guid>
-      <pubDate>Tue, 22 Dec 2026 03:30:31 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Guiyi Zeng, Wei Liu, Junqing Yu et al.] Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted data override the trusted task. Instruction-data separation makes this role boundary explicit, but existing approaches enforce it through system-l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
