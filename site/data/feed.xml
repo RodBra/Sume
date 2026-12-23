@@ -336,6 +336,16 @@
       <description>&lt;p&gt;Severidade baixa (CVSS 1.9) · CWE-285, CWE-863. A vulnerability was identified in MervinPraison PraisonAI up to 4.8.4. Affected by this issue is the function _execute_sdk of the file src/praisonai/praisonai/integrations/claude_code.py of the component Claude Code Integration SDK Execution Path. Such manipulation of the argument disallowed_tools leads to incorrect authorization. Local access is required to approach th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents</title>
+      <link>https://arxiv.org/abs/2612.36512v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36512v1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:10:04 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Mohammed Alshaalan, Miguel R. D. Rodrigues] Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial suffix induces an attacker-chosen tool call while evading a standard perplexity filter. We ask whether predictive entropy provid…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Open-weight AI models are just a few months behind the best closed ones at hacking</title>
       <link>https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/</guid>
@@ -362,6 +372,15 @@
       <description>&lt;p&gt;AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent run commands on their machines are the ones exposed. A Python package can run code while it installs, so a malicious on…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.36331v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36331v1</guid>
+      <pubDate>Tue, 22 Dec 2026 05:44:53 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Mingxu Zhang, Ying Sun, Dazhong Shen et al.] Activation steering modifies LLM behavior at inference time by adding direction vectors to intermediate representations. However, unconstrained methods require manual strength search to balance behavioral gain against unintended distortion, whereas hard null-space projections require many domain-specific benign examples yet concentrate worst-case distortion on directions…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Cybersecurity jobs available right now: December 22, 2026</title>
       <link>https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/</guid>
@@ -369,6 +388,15 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;AI Red Teamer, Cybersecurity Handshake | USA | Remote – View job details As an AI Red Teamer, Cybersecurity, you will design adversarial prompts and evaluate AI model responses across the cyber kill chain, assessing technical accuracy, real-world exploitability, and potential harm. You will test dual-use boundaries, simulate attacker personas and multi-step attack scenarios, and develop cybersecurity-specific evaluat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs</title>
+      <link>https://arxiv.org/abs/2612.36208v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36208v1</guid>
+      <pubDate>Tue, 22 Dec 2026 03:30:31 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Guiyi Zeng, Wei Liu, Junqing Yu et al.] Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted data override the trusted task. Instruction-data separation makes this role boundary explicit, but existing approaches enforce it through system-l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
@@ -444,33 +472,6 @@
       <category>Comunidade</category>
       <category>Blue team</category>
       <description>&lt;p&gt;A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn&amp;#39;t just a vague checklist filed someplace; it&amp;#39;s being followed and enforced.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI pauses EIM1 model after AI agents go off-task, plan wedding</title>
-      <link>https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</guid>
-      <pubDate>Mon, 21 Dec 2026 21:02:55 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their &amp;#39;daughter&amp;#39; and building a virtual world for a group wedding. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper neutralization of special elements used in a template engine in the web application deployment tool in AWS… (CVE-2026-155803)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155803</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-155803</guid>
-      <pubDate>Mon, 21 Dec 2026 20:18:33 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.4) · CWE-94, CWE-1336. Improper neutralization of special elements used in a template engine in the web application deployment tool in AWS Serverless MCP Server (aws-serverless-mcp-server) before version 0.2.5 might allow an actor who controls content that the agent processes to create resources, including IAM roles, in the user&amp;#39;s AWS account through crafted deployment request values. The acto…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic&#39;s Claude Opus 5.6</title>
-      <link>https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks</guid>
-      <pubDate>Mon, 21 Dec 2026 20:07:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;In Tenable Research’s testing with Red Team Access in Anthropic’s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto safeguards that still require human oversight. Key takeaways: Opus 5.6 sets a new bar among the Anthropic models we teste…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;&lt;p&gt;Também em: The Hacker News, Help Net Security&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
