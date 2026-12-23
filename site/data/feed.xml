@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:19:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:18:21 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>llama.cpp: heap out-of-bounds read and write (CVE-2026-158483)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158483</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158483</guid>
+      <pubDate>Wed, 23 Dec 2026 03:18:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-1284. llama.cpp through b13638 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that allows unauthenticated attackers to bypass buffer bounds checks by supplying undersized nb[0] tensor strides. Attackers can send GRAPH_COMPUTE requests placing crafted tensors at buffer ends so GGML_OP_DUP, GGML_OP_RMS_NORM, or GGML_OP_GET_ROWS access past…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Model Context Protocol (MCP) server in Quarkus allows the server to request information from clients (CVE-2026-157949)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157949</link>
@@ -318,6 +328,16 @@
       <description>&lt;p&gt;Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents</title>
+      <link>https://arxiv.org/abs/2612.36688v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36688v1</guid>
+      <pubDate>Tue, 22 Dec 2026 10:02:23 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Radouane Bouchekir, Damir Safin, Dian Balta] Large language model (LLM) agents increasingly act on users&amp;#39; behalf through external tools and services, exposing a gap between authentication and task-level authorization. Today an agent acts under a bearer credential that impersonates the user. Such a credential carries neither an agent identity nor a verifiable record of the authority the user delegated, so a relying p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code</title>
       <link>https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/</guid>
@@ -454,24 +474,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-78. Continue CLI through 1.5.47 contains an OS command injection vulnerability in the Search tool that allows attackers to execute commands by injecting shell syntax into .gitignore lines or search arguments. Attackers can plant $() command substitution in a repository .gitignore or steer search patterns via prompt injection, which child_process.exec runs without confirmation as the l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Skilleton: path traversal (CVE-2026-102336)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102336</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-102336</guid>
-      <pubDate>Mon, 21 Dec 2026 23:18:57 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.9) · CWE-22, CWE-59. Skilleton is a deterministic AI skill dependency management system for teams. In versions before 0.3.2, Skilleton preserves repository-supplied symbolic links when installing a skill without verifying that their targets remain inside the skill root. If a user or automated job installs an untrusted skill, a consuming agent can follow those links and read files outside the…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI Auditors Are Training Up to Find Proof of Governance In Action</title>
-      <link>https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement</guid>
-      <pubDate>Mon, 21 Dec 2026 23:18:38 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn&amp;#39;t just a vague checklist filed someplace; it&amp;#39;s being followed and enforced.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

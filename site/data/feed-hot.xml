@@ -36,6 +36,16 @@
       <description>&lt;p&gt;Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents</title>
+      <link>https://arxiv.org/abs/2612.36512v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36512v1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:10:04 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Mohammed Alshaalan, Miguel R. D. Rodrigues] Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial suffix induces an attacker-chosen tool call while evading a standard perplexity filter. We ask whether predictive entropy provid…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Your AI agent installed a package, but who checked what came with it?</title>
       <link>https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/</guid>
@@ -43,6 +53,15 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent run commands on their machines are the ones exposed. A Python package can run code while it installs, so a malicious on…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs</title>
+      <link>https://arxiv.org/abs/2612.36208v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36208v1</guid>
+      <pubDate>Tue, 22 Dec 2026 03:30:31 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Guiyi Zeng, Wei Liu, Junqing Yu et al.] Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted data override the trusted task. Instruction-data separation makes this role boundary explicit, but existing approaches enforce it through system-l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
@@ -451,25 +470,6 @@
       <pubDate>Thu, 10 Dec 2026 12:15:11 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs</title>
-      <link>https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html</guid>
-      <pubDate>Thu, 10 Dec 2026 10:45:54 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. &amp;#34;The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,&amp;#34; the tech giant said. &amp;#34;The command downloads an installer that adds a malicious PDF&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</title>
-      <link>https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html</guid>
-      <pubDate>Thu, 10 Dec 2026 06:25:53 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. &amp;#34;When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
