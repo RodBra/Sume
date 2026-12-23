@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:00:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:00:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Someone pasted confidential data into a chatbot? Here’s what to ask first</title>
+      <link>https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;In this interview with Help Net Security, Chris Newton-Smith, CEO of IO, explains how security teams can deal with unapproved AI tools at work. He says companies should start with their own records when tracing what data an AI connection touched, since vendors often share little. Newton-Smith sets out the questions to ask an employee who pasted confidential material into a chatbot, and the words to avoid. He also cov…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A 90-day plan for securing enterprise AI</title>
       <link>https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/</link>
@@ -463,15 +471,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-400, CWE-770. A vulnerability has been found in sgl-project SGLang up to 1.0.0. This issue affects the function build_cosmos3_action_sampling_params of the file python/sglang/multimodal_gen/runtime/entrypoints/action/cosmos3.py. Such manipulation leads to allocation of resources. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The pu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A flaw has been found in sgl-project SGLang up to 1.0.1 (CVE-2026-156593)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156593</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-156593</guid>
-      <pubDate>Tue, 22 Dec 2026 02:19:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-404, CWE-409. A flaw has been found in sgl-project SGLang up to 1.0.1. This vulnerability affects the function decode_reasoning_state of the file python/sglang/srt/entrypoints/openai/responses_adapters.py of the component OpenAI Responses API. This manipulation of the argument encrypted_content causes highly compressed data. The attack may be initiated remotely. The exploit has been…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
