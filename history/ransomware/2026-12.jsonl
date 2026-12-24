@@ -1868,3 +1868,4 @@
 {"id":"1e97138979ef9a11","discovered":"2026-12-23T21:20:05Z","group":"metaencryptor","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
 {"id":"77728e9ffd9ec597","discovered":"2026-12-23T22:19:15Z","group":"direwolf","victim":null,"sector":null,"country":null,"first_seen":"2026-12-23"}
 {"id":"6c081f8fcc9910b6","discovered":"2026-12-23T23:20:12Z","group":"sanguis","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-24"}
+{"id":"e9420e00c085784f","discovered":"2026-12-24T00:21:19Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-24"}

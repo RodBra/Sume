@@ -5,9 +5,200 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:18:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:19:21 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Aimeos 2023.04.1: insufficient session expiration (CVE-2026-159156)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159156</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159156</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-613. Aimeos 2023.04.1 before 2026.10.4 contains an insufficient session expiration vulnerability in PasswordController::update() and NewPasswordController::store() that fails to invalidate sessions or Sanctum tokens. Attackers holding a stolen session cookie or Sanctum token retain access after password changes or resets, including indefinite admin access to the MCP server.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>one-mcp: information exposure (CVE-2026-159135)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159135</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159135</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-200. one-mcp through 1.0.13 contains an information disclosure vulnerability that allows authenticated non-administrative users to read stored MCP service credentials via the GET /api/mcp_market/installed endpoint. Attackers can self-register an ordinary account and query the route, which lacks AdminAuth(), to retrieve administrator-configured API keys, bearer tokens and passwords fro…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: authorization bypass (CVE-2026-154717)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154717</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154717</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:15 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.2) · CWE-639, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In version 0.13.4, a continue-mode chat collaborator can change the chat&amp;#39;s terminal selection without a check against the collaborator&amp;#39;s own grants. When the collaborator opens a chat-scoped terminal, the lookup uses the chat owner&amp;#39;s template permission. With Tool Servers…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: time-of-check/time-of-use race (CVE-2026-154777)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154777</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154777</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:15 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.8) · CWE-367, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.12.0, the shared-chat clone handler loads the chat snapshot before it reads the share&amp;#39;s access record and does not fail closed when that record is missing. A verified user who knows a restricted share identifier but lacks a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: authorization bypass (CVE-2026-154778)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154778</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154778</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:15 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-639, CWE-915. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.12.4, the chat create, import and update routes copy client-supplied message author values into analytics without binding the author to the signed-in user. A verified user can attribute fabricated text, message counts, and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: uncontrolled resource consumption (CVE-2026-154698)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154698</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154698</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-409. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.1.124 and prior to version 0.12.5, the retrieval web-page loader and remote-document fetch can read a complete response after automatic HTTP decompression, without an effective bound on expansion. A verified user who can cause retrieval to fetch a com…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: incorrect authorization (CVE-2026-154700)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154700</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154700</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.3 and prior to version 0.12.0, the built-in calendar update and delete tools treat event creation as continuing authorization even after the creator loses calendar write access. A former collaborator can edit, cancel, or delete events they previously created…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: improper access control (CVE-2026-154713)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154713</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154713</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 3.1) · CWE-284, CWE-362, CWE-367. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.14.0, a live chat subscription can pass its access check during revocation but enter the session registry after the revocation cleanup has run. A previously authorized user whose join overlaps removal of access to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: uncontrolled resource consumption (CVE-2026-154714)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154714</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154714</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-834. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.13.1, chat search preview generation synchronously compares an unbounded set of search terms against chat message text. A verified user can cause the worker to stop serving other requests while it builds a preview from thei…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: The Socket.IO encrypted-channel relay does not validate the type of the participation identifier before… (CVE-2026-154715)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154715</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154715</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-1287. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.3 and prior to version 0.13.5, the Socket.IO encrypted-channel relay does not validate the type of the participation identifier before lookup. With Channels and Encrypted Channels enabled, a member who holds both permissions can cause the relay to terminat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: incorrect authorization (CVE-2026-154716)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154716</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154716</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-807, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.13.5, built-in note tool selection trusts a note-chat classification derived from client-controlled chat import metadata and skips the Notes feature checks for those chats. An authenticated user with permission to import ch…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: cross-site scripting (CVE-2026-154691)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154691</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154691</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-79, CWE-83. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI origin. An unauthenticated attacker can target a signed-in user who opens a c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: missing authorization (CVE-2026-154692)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154692</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154692</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 3.5) · CWE-862. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.13.5, the single-message update and message-event handlers authorize a continue-mode shared chat&amp;#39;s owner to edit messages without checking the message author. The owner can change a collaborator&amp;#39;s existing message while retaining th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: race condition (CVE-2026-154693)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154693</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154693</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-362, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. With Channels enabled, group-channel actions starting in 0.6.41 and prior to version 0.14.0 can recreate a membership after its removal. Message insertion applies the automatic membership behavior intended for standard channels, so a post that overlaps removal can restore…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: incorrect authorization (CVE-2026-154694)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154694</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154694</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.2) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in 0.6.16 and prior to version 0.13.1, the live note collaboration handlers do not enforce the instance-wide Notes switch. When Notes is disabled, a user can open a new live connection to read or edit a note they own or still have a corresponding grant for. Before 0.12.0,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: incorrect authorization (CVE-2026-154696)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154696</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154696</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 3.1) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.12.0, the channel automation runner checks the owner&amp;#39;s Automations permission and channel access but not their current Channels permission. On an instance with Channels enabled, an existing channel automation can continue posting as…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: authorization bypass (CVE-2026-154697)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154697</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154697</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-639, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.0 and prior to version 0.12.0, shared-folder updates and subfolder creation validate new knowledge base and file attachments against the folder owner&amp;#39;s permissions instead of the editor&amp;#39;s. A verified user with write access to the folder and knowled…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: Verify Connection in the direct tool server form sends the signed-in user&#39;s session token to the configured… (CVE-2026-154674)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154674</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154674</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-201. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.27 and prior to version 0.12.4, Verify Connection in the direct tool server form sends the signed-in user&amp;#39;s session token to the configured external server even when the user selects No authentication. A user with permission to configure direct tool servers…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: missing authorization (CVE-2026-154675)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154675</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154675</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 3.7) · CWE-862. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In 0.6.16 through versions before 0.12.0 and in 0.12.5 through versions before 0.13.1, the live collaboration handler accepts non-note document IDs and cancels background tasks using the document ID without checking access to the corresponding chat. A caller who knows another user&amp;#39;…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: authentication bypass (CVE-2026-154676)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154676</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154676</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-290, CWE-345, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.7.0 and prior to version 0.12.2, channel message creation and editing store client-supplied metadata that the message and pinned-message views trust for webhook attribution. With Channels enabled, a channel member with write access can make t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: incorrect authorization (CVE-2026-154690)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154690</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154690</guid>
+      <pubDate>Thu, 24 Dec 2026 00:19:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.41 and prior to version 0.12.0, Socket.IO channel subscriptions do not apply the administrator&amp;#39;s current Channels permission. The handlers omit the feature check through 0.7.2; from 0.8.0 they use the configured default instead of the current setting. With C…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Open WebUI: incorrect authorization (CVE-2026-154672)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154672</link>
@@ -25,6 +216,16 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-1322. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.14.0, the calendar event-range handler expands user-defined recurring events synchronously on the request worker without a time bound. When Calendar is enabled, an authenticated user with Calendar permission can store an ev…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Behind the prompts: What agentic attackers’ own conversations reveal</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</guid>
+      <pubDate>Wed, 23 Dec 2026 22:22:29 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI-powered attacks are getting cheaper, but they&amp;#39;re not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>Missing authorization in the POST /api/v1/agentflowv2-generator/generate endpoint in FlowiseAI Flowise through 3.1.4… (CVE-2026-128527)</title>
@@ -268,215 +469,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-942. DeepTutor through 1.7.7 contains a permissive CORS policy vulnerability that allows any origin with credentials when authentication is disabled by default, while require_admin() treats every caller as an administrator. Malicious web pages visited by users can send cross-origin requests to the admin API to read and change settings and invoke /api/settings/mcp/test to execute attac…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Aimeos 2026.10.1: incorrect authorization (CVE-2026-158882)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158882</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158882</guid>
-      <pubDate>Wed, 23 Dec 2026 15:18:55 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-863. Aimeos 2026.10.1 before 2026.10.4 contains an incorrect authorization vulnerability that allows unverified sellers to access the admin MCP server because the admin/{site}/mcp route omits the verified middleware. In multishop installations with seller self-registration, newly registered sellers granted the admin group can obtain MCP tokens and manage their site without confirming…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Graphify: path traversal (CVE-2026-158877)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158877</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158877</guid>
-      <pubDate>Wed, 23 Dec 2026 15:18:54 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-22. Graphify before 0.9.70 contains a local file read vulnerability in _cpp_preprocess() that allows attackers to read victim files via crafted Fortran #include directives. Attackers can supply a repository with capital-F Fortran sources including absolute or ../ paths, inlining files like SSH keys into graph.json, reports, exports, and LLM context.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>code-review-graph: path traversal (CVE-2026-158880)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158880</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158880</guid>
-      <pubDate>Wed, 23 Dec 2026 15:18:54 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-22. code-review-graph before 2.4.0 contains a path traversal vulnerability in get_review_context() that allows attackers to read arbitrary files by supplying traversal sequences or absolute paths in changed_files. Attackers can steer the MCP tool call through instructions planted in a reviewed repository to read SSH keys, tokens and configuration files returned in source_snippets.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Blackboard LMS: missing authentication (CVE-2026-158833)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158833</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158833</guid>
-      <pubDate>Wed, 23 Dec 2026 15:18:53 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. Blackboard LMS from commit e5caf2c through commit 9fe7d64 contains a missing authentication vulnerability in the Chatwoot webhook endpoint that skips authentication, CSRF, and signature checks. Remote attackers can guess the numeric account id and POST forged payloads to /webhooks/chatwoot, triggering OpenAI vector search and posting results into attacker-chosen conversations vi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>@arcjet/redact 1.0.0-alpha.23 before 1.12.0 contains an incomplete redaction vulnerability in redact() because… (CVE-2026-158810)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158810</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158810</guid>
-      <pubDate>Wed, 23 Dec 2026 15:18:49 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-212. @arcjet/redact 1.0.0-alpha.23 before 1.12.0 contains an incomplete redaction vulnerability in redact() because Wasm-returned UTF-8 byte offsets are applied as UTF-16 code unit positions. Attackers controlling text before another user&amp;#39;s data can insert multi-byte characters or percent-escapes to shift replacements, leaving card numbers unredacted in logs or AI provider inputs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Milvus 2.6.16: missing authentication (CVE-2026-158813)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158813</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158813</guid>
-      <pubDate>Wed, 23 Dec 2026 15:18:49 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-306. Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. Attackers reaching management port 9091 can disable authorizationEnabled to read, modify or delete data, change superUsers, and redirect access lo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:10 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Eclypsium&amp;#39;s December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability in keras-team/keras version 3.14.1 allows an attacker to cause memory exhaustion in the KerasFileEditor… (CVE-2026-18339)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-18339</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-18339</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:45 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-190. A vulnerability in keras-team/keras version 3.14.1 allows an attacker to cause memory exhaustion in the KerasFileEditor by opening a maliciously crafted weights or model file. The vulnerability arises due to the file editor&amp;#39;s unbounded memory allocation when processing untrusted files. The issue stems from the absence of decompression-ratio checks, lack of cumulative memory budge…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>huggingface/transformers versions 5.11.0 through 5.12.0 are vulnerable to arbitrary file read due to improper handling… (CVE-2026-15224)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-15224</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-15224</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-73. huggingface/transformers versions 5.11.0 through 5.12.0 are vulnerable to arbitrary file read due to improper handling of `tokenizer_config.json` in the `AutoTokenizer.from_pretrained` method. An attacker can inject malicious file paths into the `tokenizer_config.json` file, causing the library to read arbitrary local files when loading a tokenizer. This vulnerability can be expl…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability in huggingface/transformers v5.12.1 allows path traversal via the `transformers_weights` configuration… (CVE-2026-15225)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-15225</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-15225</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.5) · CWE-22. A vulnerability in huggingface/transformers v5.12.1 allows path traversal via the `transformers_weights` configuration field in the `from_pretrained` method. The issue arises when a model configuration specifies a weights-filename field, which is joined onto the model directory and opened without proper validation. This allows a malicious local model directory to cause the loader…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution when… (CVE-2026-14284)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-14284</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-14284</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:28 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.8) · CWE-94. A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution when deserializing attacker-controlled configurations using keras.Model.from_config() or keras.Sequential.from_config(). Specifically, a Lambda layer configuration that omits the &amp;#39;module&amp;#39; key is routed to a legacy deserializer, which fails to enforce safe-mode protections…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The `safe_get_h5_dataset` function, used by the `model.load_weights` and `keras.saving.load_model` methods, fails to… (CVE-2026-13118)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13118</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-13118</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-770. In keras-team/keras version 3.15.0, the `safe_get_h5_dataset` function, used by the `model.load_weights` and `keras.saving.load_model` methods, fails to validate the declared shape of HDF5 datasets against the actual stored size on disk. This allows an attacker to craft a malicious HDF5 file with a declared shape that requires an enormous memory allocation, while the actual file…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability in keras-team/keras version 3.15.0 allows an attacker to exploit the `keras.saving.load_model` function… (CVE-2026-13120)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13120</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-13120</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-400. A vulnerability in keras-team/keras version 3.15.0 allows an attacker to exploit the `keras.saving.load_model` function to cause uncontrolled resource consumption. The issue arises when the `NpzIOStore` weights reader is selected based on the presence of a `model.weights.npz` file in the archive. An attacker can craft a `.keras` file with a malicious `.npy` header declaring an e…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The functions keras.utils.get_file with extract=True and keras.utils.extract_archive are vulnerable to a symlink… (CVE-2026-13123)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13123</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-13123</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-59. In keras 3.15.0, the functions keras.utils.get_file with extract=True and keras.utils.extract_archive are vulnerable to a symlink directory traversal issue. The containment check for extracted files is implemented incorrectly, allowing an attacker to craft a malicious TAR archive containing a symlink and a file path that traverses outside the intended extraction directory. This vu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The `keras.saving.load_model()` function is vulnerable to a decompression bomb attack (CVE-2026-13124)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13124</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-13124</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-409. In keras-team/keras version 3.15.0, the `keras.saving.load_model()` function is vulnerable to a decompression bomb attack. When loading a `.keras` file, the function reads the `config.json` file using `zf.open(name).read()`, which allocates memory for the file&amp;#39;s declared uncompressed size. A maliciously crafted `.keras` file with a highly compressed `config.json` can cause exces…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The dataset loaders `keras.datasets.imdb.load_data` and `keras.datasets.reuters.load_data` use `np.load` with… (CVE-2026-13263)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13263</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-13263</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.0) · CWE-502. In keras-team/keras version 3.15.0, the dataset loaders `keras.datasets.imdb.load_data` and `keras.datasets.reuters.load_data` use `np.load` with `allow_pickle=True`, which can lead to arbitrary code execution when loading maliciously crafted `.npz` files. This issue arises because these loaders rely on object-dtype arrays, which are serialized as pickle blobs. While similar vuln…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NLTK: resource allocation without limits (CVE-2026-12928)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-12928</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-12928</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.5) · CWE-770. NLTK version 3.10.0-rc1 contains a vulnerability in the NgramCounter component where memory allocation is unbounded during the training of a language model on attacker-controlled corpora. The n-gram counter stores every n-gram of every order in a nested dictionary tree without a cap on the number of entries. This allows an attacker to supply a corpus with a high number of distinc…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability in huggingface/transformers versions prior to 5.10.1 allows for path traversal in the BarkProcessor… (CVE-2026-12498)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-12498</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-12498</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:19 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM04 Supply Chain</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-22. A vulnerability in huggingface/transformers versions prior to 5.10.1 allows for path traversal in the BarkProcessor component. The BarkProcessor.from_pretrained method loads an untrusted JSON file, speaker_embeddings_path.json, from the model repository into self.speaker_embeddings. The top-level keys and per-prompt path values of this dictionary are used verbatim to construct fil…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability in the `generate()` function allows arbitrary code execution when the `custom_generate` parameter is… (CVE-2026-12499)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-12499</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-12499</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:19 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-829. In huggingface/transformers versions prior to 5.12.0, a vulnerability in the `generate()` function allows arbitrary code execution when the `custom_generate` parameter is set to a local directory. The function imports and executes the `custom_generate/generate.py` file from the specified directory without requiring the `trust_remote_code` flag to be set to `True`. This bypasses t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>huggingface/transformers: code injection (CVE-2026-10614)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-10614</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-10614</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:17 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.8) · CWE-94. huggingface/transformers v5.9.0 contains a vulnerability in the `compressed-tensors` quantization configuration. Specifically, the `sparsity_config.format` field in `config.json` is attacker-controlled and passed without validation to the `compressed_tensors` registry. This allows an attacker to specify a `&amp;#34; : &amp;#34;` plugin spec, leading to arbitrary file execution via the `exec_modul…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway</title>
-      <link>https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway</link>
-      <guid isPermaLink="true">https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway</guid>
-      <pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Tenable Research uncovered a chain of vulnerabilities in GCP’s API management platform, Apigee, that could have allowed an attacker with routine API proxy-deployment permissions to escape the runtime sandbox, take over a victim’s entire Apigee organization, and ultimately read sensitive data belonging to other GCP customers through shared Google production infrastructure. Key takeaways Toxic combinations can create c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Tenable Research&lt;/b&gt; · Fontes primárias · Red team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</title>
-      <link>https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</guid>
-      <pubDate>Wed, 23 Dec 2026 13:49:52 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
