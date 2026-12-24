@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:00:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:19:39 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>OpenClaw mcporter 0.11.0 before 0.20.1 contains an origin validation error in serveHttp() that routes /mcp requests… (CVE-2026-159434)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159434</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159434</guid>
+      <pubDate>Thu, 24 Dec 2026 14:19:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-346. OpenClaw mcporter 0.11.0 before 0.20.1 contains an origin validation error in serveHttp() that routes /mcp requests without checking Host or Origin headers or requiring authentication. Attackers can use DNS rebinding from a malicious website to call bridged MCP tools with arbitrary arguments, such as reading and writing files.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>As AI Finds More Flaws, Insurers Debate the Breach Risk</title>
       <link>https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk</link>
@@ -417,6 +426,15 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-1322. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.14.0, the calendar event-range handler expands user-defined recurring events synchronously on the request worker without a time bound. When Calendar is enabled, an authenticated user with Calendar permission can store an ev…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>F5 Bets Agent Intent will Become a Critical Security Control</title>
+      <link>https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control</link>
+      <guid isPermaLink="true">https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control</guid>
+      <pubDate>Wed, 23 Dec 2026 22:51:14 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Behind the prompts: What agentic attackers’ own conversations reveal</title>
       <link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
       <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</guid>
@@ -446,24 +464,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-290, CWE-807. Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy/server.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). If a request includes a non-empty X-Mesh-Mcp-Tool HTTP header, the node skips inspecting the JSON-RPC request body…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Interpretation Conflict in InspectJSONRPCMCPBody (api/mcp.go) in Google Agent Mesh (github.com/google/agentmesh)… (CVE-2026-158227)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158227</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158227</guid>
-      <pubDate>Wed, 23 Dec 2026 21:18:42 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-436. Interpretation Conflict in InspectJSONRPCMCPBody (api/mcp.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). Agent Mesh parsed MCP JSON-RPC request bodies with Go&amp;#39;s encoding/json (which matches object keys case-insensitively and lets the last duplicate key win) and forwarded the raw unmodified bytes to the backend MCP ser…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper Authentication and issuer confusion vulnerability in the Generic Toolbox Auth provider (internal/auth/generic… (CVE-2026-158188)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158188</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158188</guid>
-      <pubDate>Wed, 23 Dec 2026 21:18:41 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-287. Improper Authentication and issuer confusion vulnerability in the Generic Toolbox Auth provider (internal/auth/generic, AuthService.GetClaimsFromHeader) in Google MCP Toolbox for Databases (googleapis/mcp-toolbox) versions 0.31.0 through 1.14.0 (fixed in 1.15.0). When a generic authService is configured in standard tool-level mode (mcpEnabled: false), AuthService.GetClaimsFromHea…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
