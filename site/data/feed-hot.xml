@@ -150,6 +150,15 @@
       <description>&lt;p&gt;ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Prazo federal: 2026-12-25. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team · Infra: Auth bypass&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AI-Powered ARTEX attacks target US chipmakers, federal agencies</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</guid>
+      <pubDate>Mon, 21 Dec 2026 19:02:59 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;An operation believed to serve China&amp;#39;s interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
       <link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</guid>
@@ -166,7 +175,7 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
@@ -465,14 +474,6 @@
       <category>Red team</category>
       <category>LLM05 Data/Model Poisoning</category>
       <description>&lt;p&gt;Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks</title>
-      <link>https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291</guid>
-      <pubDate>Mon, 14 Dec 2026 01:08:39 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

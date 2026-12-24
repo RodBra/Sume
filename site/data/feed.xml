@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:17:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:24:19 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
+      <link>https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</guid>
+      <pubDate>Thu, 24 Dec 2026 09:24:19 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a coordinated campaign that&amp;#39;s abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cool Plugins Linguator… (CVE-2026-159107)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159107</link>
@@ -457,15 +467,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-639. IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive information due to improper authorization.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM ContextForge MCP Gateway: improper authentication (CVE-2026-130564)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130564</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-130564</guid>
-      <pubDate>Wed, 23 Dec 2026 21:18:39 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.4) · CWE-287. IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote attacker to take over an existing user account due to improper authentication.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
