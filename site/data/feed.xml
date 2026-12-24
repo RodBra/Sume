@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:18:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:00:09 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Cybercriminals find new ways to weaponize AI in Android malware</title>
+      <link>https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:09 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven actions PromptSpy, an Android ma…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>n8n: information disclosure (CVE-2026-159204)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159204</link>
@@ -456,15 +464,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-639. A missing authorization check in the MongoDB MCP Server HTTP transport lets one user read data that another user exported, on a server instance they share. Any user with basic access to a multi-user deployment can list and read other users&amp;#39; exported database contents. This may result in unintended disclosure of data.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM ContextForge MCP Gateway: authorization bypass (CVE-2026-133123)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133123</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-133123</guid>
-      <pubDate>Wed, 23 Dec 2026 20:19:35 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.2) · CWE-639. IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user to invoke another tenant&amp;#39;s private A2A agent with that tenant&amp;#39;s stored credential, caused by a missing authorization check on the agent referenced by an A2A tool. An attacker could exploit this vulnerability to read agent responses and perform agent actions as the victim.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
