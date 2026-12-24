@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:24:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:02:50 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</guid>
+      <pubDate>Thu, 24 Dec 2026 13:02:50 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
       <link>https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</link>
@@ -65,6 +74,15 @@
       <category>Comunidade</category>
       <category>Blue team</category>
       <description>&lt;p&gt;The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ServiceNow warns of AI Platform zero-day exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:34:17 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Blame for AI agent misbehavior falls on vendors and staff almost equally</title>
@@ -157,7 +175,7 @@
       <category>Exploração ativa</category>
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Prazo federal: 2026-12-25. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team · Infra: Auth bypass&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+      <description>&lt;p&gt;ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Prazo federal: 2026-12-25. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI-Powered ARTEX attacks target US chipmakers, federal agencies</title>
@@ -455,25 +473,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Threat actors compromised &amp;#34;zotero-mcp-server,&amp;#34; a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. &amp;#34;Zotero-mcp-server&amp;#34; is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers</title>
-      <link>https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/</guid>
-      <pubDate>Mon, 14 Dec 2026 12:18:45 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infrastructure pointing to compromised US government servers. From cryptominers to ransomware Acronis has counted at least eig…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: Dark Reading&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States</title>
-      <link>https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</guid>
-      <pubDate>Mon, 14 Dec 2026 09:26:25 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

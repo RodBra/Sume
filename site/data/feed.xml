@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:02:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:00:33 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>As AI Finds More Flaws, Insurers Debate the Breach Risk</title>
+      <link>https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk</guid>
+      <pubDate>Thu, 24 Dec 2026 14:00:33 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
       <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
@@ -26,6 +34,14 @@
       <category>Red team</category>
       <category>LLM04 Supply Chain</category>
       <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a coordinated campaign that&amp;#39;s abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Over 100 Fake Language Models Turned an Image Platform&#39;s Model Loader into a Shell</title>
+      <link>https://www.knostic.ai/blog/fake-llama-models-comfyui-model-loader-shell</link>
+      <guid isPermaLink="true">https://www.knostic.ai/blog/fake-llama-models-comfyui-model-loader-shell</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;Since December 16, one Hugging Face account has uploaded 108 repositories that claim to be Llama models. Each one runs code inside a hosted ComfyUI GPU pod when the pod&amp;#39;s language-model loader imports it, and the uploader reads the result from the error message. In five days the code went from installing the uploader&amp;#39;s own image models to reading the platform&amp;#39;s cloud keys, deleting its models and copying its files ou…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
     <item>
       <title>Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cool Plugins Linguator… (CVE-2026-159107)</title>
@@ -448,24 +464,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-287. Improper Authentication and issuer confusion vulnerability in the Generic Toolbox Auth provider (internal/auth/generic, AuthService.GetClaimsFromHeader) in Google MCP Toolbox for Databases (googleapis/mcp-toolbox) versions 0.31.0 through 1.14.0 (fixed in 1.15.0). When a generic authService is configured in standard tool-level mode (mcpEnabled: false), AuthService.GetClaimsFromHea…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Function Call with Incorrectly Specified Arguments in DPExhaustiveReportHistogram (formerly DPClosedDomainHistogram) in… (CVE-2026-146708)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146708</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-146708</guid>
-      <pubDate>Wed, 23 Dec 2026 21:18:40 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-628. Function Call with Incorrectly Specified Arguments in DPExhaustiveReportHistogram (formerly DPClosedDomainHistogram) in cc/core/impl/aggregation/core/ in Google TensorFlow Federated (google-parfait/tensorflow-federated) from commit 3d8fa0d before commit 24ac024 allows an observer of released histogram outputs to distinguish private aggregate values in violation of the (epsilon,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IBM ContextForge MCP Gateway: missing authorization (CVE-2026-127068)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127068</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-127068</guid>
-      <pubDate>Wed, 23 Dec 2026 21:18:39 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-862. IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to bypass security restrictions due to missing authorization.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
