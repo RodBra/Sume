@@ -15,7 +15,7 @@
       <pubDate>Thu, 24 Dec 2026 13:02:50 +0000</pubDate>
       <category>Comunidade</category>
       <category>Red team</category>
-      <description>&lt;p&gt;Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+      <description>&lt;p&gt;Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
@@ -186,6 +186,15 @@
       <description>&lt;p&gt;ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Prazo federal: 2026-12-25. Ransomware: Unknown.&lt;/p&gt;&lt;p&gt;&lt;b&gt;CISA KEV&lt;/b&gt; · Exploração ativa · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AI-Powered ARTEX attacks target US chipmakers, federal agencies</title>
+      <link>https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</guid>
+      <pubDate>Mon, 21 Dec 2026 19:02:59 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;An operation believed to serve China&amp;#39;s interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
       <link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</guid>
@@ -202,7 +211,7 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+      <description>&lt;p&gt;A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in November,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
@@ -463,15 +472,6 @@
       <category>LLM03 Excessive Agency</category>
       <category>LLM04 Supply Chain</category>
       <description>&lt;p&gt;A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS</title>
-      <link>https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</guid>
-      <pubDate>Mon, 14 Dec 2026 13:16:08 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Threat actors compromised &amp;#34;zotero-mcp-server,&amp;#34; a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. &amp;#34;Zotero-mcp-server&amp;#34; is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
