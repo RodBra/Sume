@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:18:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:18:06 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in RelyWP AI Text to… (CVE-2026-159399)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159399</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159399</guid>
+      <pubDate>Thu, 24 Dec 2026 17:18:06 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM10 Improper Output Handling</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Stored XSS.This issue affects AI Text to Speech: from n/a before 3.3.2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension (CVE-2026-157950)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157950</link>
@@ -452,17 +462,6 @@
       <category>Red team</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;AI-powered attacks are getting cheaper, but they&amp;#39;re not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Missing authorization in the POST /api/v1/agentflowv2-generator/generate endpoint in FlowiseAI Flowise through 3.1.4… (CVE-2026-128527)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128527</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-128527</guid>
-      <pubDate>Wed, 23 Dec 2026 22:19:18 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS. Missing authorization in the POST /api/v1/agentflowv2-generator/generate endpoint in FlowiseAI Flowise through 3.1.4 allows a remote attacker holding any valid API key (including a zero-permission key issued for chatbot embeds) to execute attacker-supplied JavaScript in the server&amp;#39;s vm2 sandbox and to exfiltrate decrypted stored provider credentials to an attacker-controlled URL (server-side requ…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: SSRF&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
