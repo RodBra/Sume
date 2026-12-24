@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:19:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:18:49 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Open WebUI: incorrect authorization (CVE-2026-154672)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154672</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154672</guid>
+      <pubDate>Wed, 23 Dec 2026 23:18:49 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.8.11 and prior to version 0.13.4, the terminal proxy checks access to an Open Terminal connection but not to the named policy selected through an unscoped connection. With Tool Servers enabled, an authenticated user who can access a connection with no Policy I…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Open WebUI: uncontrolled resource consumption (CVE-2026-154673)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154673</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154673</guid>
+      <pubDate>Wed, 23 Dec 2026 23:18:49 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-1322. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.14.0, the calendar event-range handler expands user-defined recurring events synchronously on the request worker without a time bound. When Calendar is enabled, an authenticated user with Calendar permission can store an ev…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Missing authorization in the POST /api/v1/agentflowv2-generator/generate endpoint in FlowiseAI Flowise through 3.1.4… (CVE-2026-128527)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-128527</link>
@@ -459,24 +477,6 @@
       <category>Comunidade</category>
       <category>Blue team</category>
       <description>&lt;p&gt;The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Cool Plugins AI… (CVE-2026-158752)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158752</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158752</guid>
-      <pubDate>Wed, 23 Dec 2026 13:18:25 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM10 Improper Output Handling</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in Cool Plugins AI Translation for Polylang automatic-translations-for-polylang allows Stored XSS.This issue affects AI Translation for Polylang: from n/a before 1.6.7.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>It’s 10 p.m. Do you know what your crypto is doing?</title>
-      <link>https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</link>
-      <guid isPermaLink="true">https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use of 256-bit elliptic curve cryptography or non-post-quantum cryptography and builds a CycloneDX inventory for your codebase. Cryptogrep supports 26 l…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trail of Bits&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
