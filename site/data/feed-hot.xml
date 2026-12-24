@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:24:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:35:45 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Singapore healthcare data breach impacts 1.1 million people</title>
+      <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</guid>
+      <pubDate>Thu, 24 Dec 2026 20:35:45 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Singapore&amp;#39;s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country&amp;#39;s health minister indicating that threat actors may have used AI tools in the attack. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ARTEX agents posed as an Air Force colonel to self-register on a DoD platform</title>
       <link>https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429</link>
@@ -461,15 +469,6 @@
       <category>LLM03 Excessive Agency</category>
       <category>LLM04 Supply Chain</category>
       <description>&lt;p&gt;Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
-      <link>https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:37:39 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;A lot of security advice boils down to checking who sent you something. This week, that wouldn&amp;#39;t have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
