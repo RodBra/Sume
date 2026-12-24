@@ -1906,3 +1906,4 @@
 {"id":"ea06685ae99caf2f","discovered":"2026-12-24T18:19:33Z","group":"eclipse","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-24"}
 {"id":"b5baa71254132b68","discovered":"2026-12-24T19:20:33Z","group":"qilin","victim":null,"sector":"Varejo/Consumo","country":"Canadá","first_seen":"2026-12-24"}
 {"id":"646e1ea1f14c9781","discovered":"2026-12-24T19:20:09Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-24"}
+{"id":"f2f27bc993a7a210","discovered":"2026-12-24T22:20:09Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-24"}
