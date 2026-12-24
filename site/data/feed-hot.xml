@@ -67,6 +67,17 @@
       <description>&lt;p&gt;More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The company polled 900 technology leaders at organizations with 250 or more employees in the UK and US. Source: Gravitee Blame goes elsewhere Afte…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems</title>
+      <link>https://arxiv.org/abs/2612.37946v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.37946v1</guid>
+      <pubDate>Tue, 22 Dec 2026 21:24:51 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;[Marlena Flüh, Tolga Erdönmez, Johannes Lohmöller et al.] In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
       <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</guid>
@@ -463,15 +474,6 @@
       <pubDate>Mon, 14 Dec 2026 01:08:39 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
-      <link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</guid>
-      <pubDate>Sat, 12 Dec 2026 10:10:06 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers&amp;#39; code, and the searching ran for the next 21 minutes. The company does not say whether any of the&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
