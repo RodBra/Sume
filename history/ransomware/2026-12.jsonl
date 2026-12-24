@@ -1897,3 +1897,10 @@
 {"id":"a4c1b39591e90825","discovered":"2026-12-24T15:19:06Z","group":"booba team","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-24"}
 {"id":"566a3711bc758e12","discovered":"2026-12-24T15:19:05Z","group":"booba team","victim":null,"sector":"Saúde","country":"Holanda","first_seen":"2026-12-24"}
 {"id":"b1f2d0e75a7b57c6","discovered":"2026-12-24T15:19:04Z","group":"booba team","victim":null,"sector":null,"country":"Luxemburgo","first_seen":"2026-12-24"}
+{"id":"707578d75c1db33a","discovered":"2026-12-24T18:20:05Z","group":"vexy","victim":null,"sector":"Terceiro setor","country":"França","first_seen":"2026-12-24"}
+{"id":"8be553099e4badc8","discovered":"2026-12-24T18:20:04Z","group":"vexy","victim":null,"sector":"Tecnologia/TI","country":"Indonésia","first_seen":"2026-12-24"}
+{"id":"c8a89f4857e9fce1","discovered":"2026-12-24T18:19:37Z","group":"eclipse","victim":null,"sector":"Indústria","country":"Irlanda","first_seen":"2026-12-24"}
+{"id":"12c8f08790f4839d","discovered":"2026-12-24T18:19:36Z","group":"eclipse","victim":null,"sector":"Indústria","country":"China","first_seen":"2026-12-24"}
+{"id":"f23ef2649988cac3","discovered":"2026-12-24T18:19:35Z","group":"eclipse","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-24"}
+{"id":"743c59afd32a851d","discovered":"2026-12-24T18:19:34Z","group":"eclipse","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-24"}
+{"id":"ea06685ae99caf2f","discovered":"2026-12-24T18:19:33Z","group":"eclipse","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-24"}
