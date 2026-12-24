@@ -1885,3 +1885,4 @@
 {"id":"e2e1a310b076b139","discovered":"2026-12-24T02:18:38Z","group":"everest","victim":null,"sector":null,"country":null,"first_seen":"2026-12-24"}
 {"id":"03901e56b62f3541","discovered":"2026-12-24T03:19:25Z","group":"everest","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-24"}
 {"id":"72c8da89325aeb80","discovered":"2026-12-24T03:19:24Z","group":"everest","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-24"}
+{"id":"18a627ad909654c6","discovered":"2026-12-24T11:20:20Z","group":"abyss-data","victim":null,"sector":null,"country":null,"first_seen":"2026-12-24"}
