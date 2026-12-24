@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:24:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:35:45 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Singapore healthcare data breach impacts 1.1 million people</title>
+      <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</guid>
+      <pubDate>Thu, 24 Dec 2026 20:35:45 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Singapore&amp;#39;s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country&amp;#39;s health minister indicating that threat actors may have used AI tools in the attack. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ARTEX agents posed as an Air Force colonel to self-register on a DoD platform</title>
       <link>https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429</link>
@@ -451,15 +459,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-1322. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.14.0, the calendar event-range handler expands user-defined recurring events synchronously on the request worker without a time bound. When Calendar is enabled, an authenticated user with Calendar permission can store an ev…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>F5 Bets Agent Intent will Become a Critical Security Control</title>
-      <link>https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control</link>
-      <guid isPermaLink="true">https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control</guid>
-      <pubDate>Wed, 23 Dec 2026 22:51:14 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
