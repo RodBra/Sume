@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:00:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:24:19 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
+      <link>https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</guid>
+      <pubDate>Thu, 24 Dec 2026 09:24:19 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a coordinated campaign that&amp;#39;s abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Cybercriminals find new ways to weaponize AI in Android malware</title>
       <link>https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/</link>
@@ -464,16 +474,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex</title>
-      <link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</guid>
-      <pubDate>Mon, 14 Dec 2026 07:57:25 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
