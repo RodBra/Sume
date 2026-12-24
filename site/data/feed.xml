@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:19:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:18:06 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension (CVE-2026-157950)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157950</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-157950</guid>
+      <pubDate>Thu, 24 Dec 2026 15:18:06 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-340. A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can exploit this to intercept, modify, or terminate notification streams belonging to other users.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>OpenClaw mcporter 0.11.0 before 0.20.1 contains an origin validation error in serveHttp() that routes /mcp requests… (CVE-2026-159434)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159434</link>
@@ -454,16 +463,6 @@
       <category>LLM02 Sensitive Info Disclosure</category>
       <category>Infra: SSRF</category>
       <description>&lt;p&gt;Ainda sem nota CVSS. Missing authorization in the POST /api/v1/agentflowv2-generator/generate endpoint in FlowiseAI Flowise through 3.1.4 allows a remote attacker holding any valid API key (including a zero-permission key issued for chatbot embeds) to execute attacker-supplied JavaScript in the server&amp;#39;s vm2 sandbox and to exfiltrate decrypted stored provider credentials to an attacker-controlled URL (server-side requ…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement… (CVE-2026-158226)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-158226</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-158226</guid>
-      <pubDate>Wed, 23 Dec 2026 21:18:42 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-290, CWE-807. Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy/server.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). If a request includes a non-empty X-Mesh-Mcp-Tool HTTP header, the node skips inspecting the JSON-RPC request body…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1890,3 +1890,10 @@
 {"id":"88bd0c5e5d29f700","discovered":"2026-12-24T13:20:00Z","group":"rhysida","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-24"}
 {"id":"eae7c2dfeab7c876","discovered":"2026-12-24T14:20:44Z","group":"anubis","victim":null,"sector":null,"country":"França","first_seen":"2026-12-24"}
 {"id":"32785b0162a234bf","discovered":"2026-12-24T14:18:55Z","group":"inc ransom","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-24"}
+{"id":"c3d4231d226bc400","discovered":"2026-12-24T15:24:20Z","group":"the gentlemen","victim":null,"sector":null,"country":"Canadá","first_seen":"2026-12-24"}
+{"id":"2645e84040255cad","discovered":"2026-12-24T15:19:17Z","group":"leakeddata","victim":null,"sector":null,"country":null,"first_seen":"2026-12-24"}
+{"id":"39f18d97db510417","discovered":"2026-12-24T15:19:08Z","group":"booba team","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-24"}
+{"id":"8c36c65c9a188b00","discovered":"2026-12-24T15:19:07Z","group":"booba team","victim":null,"sector":"Governo","country":"EUA","first_seen":"2026-12-24"}
+{"id":"a4c1b39591e90825","discovered":"2026-12-24T15:19:06Z","group":"booba team","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-24"}
+{"id":"566a3711bc758e12","discovered":"2026-12-24T15:19:05Z","group":"booba team","victim":null,"sector":"Saúde","country":"Holanda","first_seen":"2026-12-24"}
+{"id":"b1f2d0e75a7b57c6","discovered":"2026-12-24T15:19:04Z","group":"booba team","victim":null,"sector":null,"country":"Luxemburgo","first_seen":"2026-12-24"}
