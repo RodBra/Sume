@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:18:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:18:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in AtlasAiDev MCP… (CVE-2026-159313)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159313</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159313</guid>
+      <pubDate>Fri, 25 Dec 2026 09:18:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM10 Improper Output Handling</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in AtlasAiDev MCP Server for WordPress ai-workflow-automation-ai-agent-hub allows Stored XSS.This issue affects MCP Server for WordPress: from n/a before 2.0.10.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
+    </item>
     <item>
       <title>@yawlabs/fetch-mcp 0.3.0 before 0.7.1 contains a server-side request forgery vulnerability in httpRequest() and… (CVE-2026-159632)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159632</link>
@@ -458,15 +468,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 3.5) · CWE-862. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.13.5, the single-message update and message-event handlers authorize a continue-mode shared chat&amp;#39;s owner to edit messages without checking the message author. The owner can change a collaborator&amp;#39;s existing message while retaining th…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: race condition (CVE-2026-154693)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154693</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154693</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-362, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. With Channels enabled, group-channel actions starting in 0.6.41 and prior to version 0.14.0 can recreate a membership after its removal. Message insertion applies the automatic membership behavior intended for standard channels, so a post that overlaps removal can restore…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
