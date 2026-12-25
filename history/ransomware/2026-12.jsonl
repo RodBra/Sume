@@ -1959,3 +1959,7 @@
 {"id":"8478645f32e26373","discovered":"2026-12-25T17:32:18Z","group":"memory hole","victim":null,"sector":"Serviços empresariais","country":"Tchéquia","first_seen":"2026-12-25"}
 {"id":"495651f7c01cdad7","discovered":"2026-12-25T17:32:17Z","group":"memory hole","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-25"}
 {"id":"37d289a2c930740e","discovered":"2026-12-25T17:32:16Z","group":"memory hole","victim":null,"sector":"Mídia","country":"EUA","first_seen":"2026-12-25"}
+{"id":"59d64e5e9c574059","discovered":"2026-12-25T18:19:24Z","group":"rhysida","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-25"}
+{"id":"3b55258738806aef","discovered":"2026-12-25T18:19:21Z","group":"pear","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-25"}
+{"id":"bcd7294e16c98974","discovered":"2026-12-25T18:19:18Z","group":"n0n","victim":null,"sector":"Mídia","country":"França","first_seen":"2026-12-25"}
+{"id":"9a7b1669fd273045","discovered":"2026-12-25T18:19:00Z","group":"inc ransom","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-25"}
