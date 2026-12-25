@@ -1963,3 +1963,4 @@
 {"id":"3b55258738806aef","discovered":"2026-12-25T18:19:21Z","group":"pear","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-25"}
 {"id":"bcd7294e16c98974","discovered":"2026-12-25T18:19:18Z","group":"n0n","victim":null,"sector":"Mídia","country":"França","first_seen":"2026-12-25"}
 {"id":"9a7b1669fd273045","discovered":"2026-12-25T18:19:00Z","group":"inc ransom","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-25"}
+{"id":"c00ae50e914b9f3f","discovered":"2026-12-25T19:19:07Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":"Taiwan","first_seen":"2026-12-25"}
