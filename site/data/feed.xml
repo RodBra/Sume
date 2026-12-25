@@ -90,6 +90,28 @@
       <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a coordinated campaign that&amp;#39;s abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
     <item>
+      <title>QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2612.40649v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40649v1</guid>
+      <pubDate>Thu, 24 Dec 2026 09:18:28 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Ziyang Dou, Ao Liu, Linjing Li et al.] In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs). Existing defenses often estimate jailbreak risk directly in the raw hidden space or subspaces derived from it, and then apply fixed interventions. Such designs have two limitations. First, the representation spaces retain residual benign task semantics that may i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth</title>
+      <link>https://arxiv.org/abs/2612.40648v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40648v1</guid>
+      <pubDate>Thu, 24 Dec 2026 09:16:18 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;[Li Shi, Shipei Qu, Xuangan Xiao et al.] System-level AI agents shipped on mainstream smartphones in 2026. These agents read the screen, inspect notifications, access the clipboard, and inject touch and text input across apps. Unlike standalone chatbots, they wire probabilistic language and vision-language models directly to privileged OS actuators on devices that hold personal messages, authentication codes, and fin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Over 100 Fake Language Models Turned an Image Platform&#39;s Model Loader into a Shell</title>
       <link>https://www.knostic.ai/blog/fake-llama-models-comfyui-model-loader-shell</link>
       <guid isPermaLink="true">https://www.knostic.ai/blog/fake-llama-models-comfyui-model-loader-shell</guid>
@@ -107,6 +129,26 @@
       <category>LLM10 Improper Output Handling</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-80. Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cool Plugins Linguator AI translate-words allows Code Injection.This issue affects Linguator AI: from n/a before 2.3.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report</title>
+      <link>https://arxiv.org/abs/2612.40402v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40402v1</guid>
+      <pubDate>Thu, 24 Dec 2026 06:21:22 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Sagnik Basu, Arjun Mittal] Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (LLMs) that could write the incident report are both prone to unsupported claims and exposed to prompt injection through the evidence itself. We present TriageGu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection</title>
+      <link>https://arxiv.org/abs/2612.40396v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40396v1</guid>
+      <pubDate>Thu, 24 Dec 2026 06:12:51 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Wei Ma] LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent should do with an injected tool response, and the usual alternatives (ASR, an LLM judge, human labels) each add a per-case dependency. We relocate that d…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>Cybercriminals find new ways to weaponize AI in Android malware</title>
@@ -425,42 +467,6 @@
       <category>Blue team</category>
       <category>LLM09 Vector/Embedding</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-639, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.0 and prior to version 0.12.0, shared-folder updates and subfolder creation validate new knowledge base and file attachments against the folder owner&amp;#39;s permissions instead of the editor&amp;#39;s. A verified user with write access to the folder and knowled…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: Verify Connection in the direct tool server form sends the signed-in user&#39;s session token to the configured… (CVE-2026-154674)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154674</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154674</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-201. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.27 and prior to version 0.12.4, Verify Connection in the direct tool server form sends the signed-in user&amp;#39;s session token to the configured external server even when the user selects No authentication. A user with permission to configure direct tool servers…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: missing authorization (CVE-2026-154675)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154675</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154675</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 3.7) · CWE-862. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In 0.6.16 through versions before 0.12.0 and in 0.12.5 through versions before 0.13.1, the live collaboration handler accepts non-note document IDs and cancels background tasks using the document ID without checking access to the corresponding chat. A caller who knows another user&amp;#39;…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: authentication bypass (CVE-2026-154676)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154676</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154676</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-290, CWE-345, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.7.0 and prior to version 0.12.2, channel message creation and editing store client-supplied metadata that the message and pinned-message views trust for webhook attribution. With Channels enabled, a channel member with write access can make t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: incorrect authorization (CVE-2026-154690)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154690</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154690</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:12 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.41 and prior to version 0.12.0, Socket.IO channel subscriptions do not apply the administrator&amp;#39;s current Channels permission. The handlers omit the feature check through 0.7.2; from 0.8.0 they use the configured default instead of the current setting. With C…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
