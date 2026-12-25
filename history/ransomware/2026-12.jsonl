@@ -1925,3 +1925,10 @@
 {"id":"66d1f6a9ef229582","discovered":"2026-12-25T08:18:53Z","group":"inc ransom","victim":null,"sector":"Construção","country":"Austrália","first_seen":"2026-12-25"}
 {"id":"f8540675b9842d65","discovered":"2026-12-25T08:18:50Z","group":"doommageddon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-25"}
 {"id":"9fa73f85974900af","discovered":"2026-12-25T08:18:49Z","group":"doommageddon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-25"}
+{"id":"4de76dc4e9c2ff2a","discovered":"2026-12-25T14:19:46Z","group":"rhysida","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-25"}
+{"id":"f7ecef4e6c7d7c6d","discovered":"2026-12-25T14:19:43Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-25"}
+{"id":"cd0b9458e796d9dd","discovered":"2026-12-25T14:19:42Z","group":"qilin","victim":null,"sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-12-25"}
+{"id":"1b2588c9141efea0","discovered":"2026-12-25T14:19:41Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-25"}
+{"id":"08d36dcdf43c29ba","discovered":"2026-12-25T14:19:40Z","group":"qilin","victim":null,"sector":null,"country":null,"first_seen":"2026-12-25"}
+{"id":"957eb8b81a408c73","discovered":"2026-12-25T14:19:39Z","group":"qilin","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-25"}
+{"id":"20b5dae402135ab2","discovered":"2026-12-25T14:19:38Z","group":"qilin","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-25"}
