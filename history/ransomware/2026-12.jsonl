@@ -1909,3 +1909,11 @@
 {"id":"f2f27bc993a7a210","discovered":"2026-12-24T22:20:09Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-24"}
 {"id":"01dce95df96e61ab","discovered":"2026-12-24T23:20:16Z","group":"vexy","victim":null,"sector":"Governo","country":"Tailândia","first_seen":"2026-12-25"}
 {"id":"7b3f4fcc92e14c51","discovered":"2026-12-24T23:19:48Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-25"}
+{"id":"08f890c8a6f1d51a","discovered":"2026-12-25T00:19:56Z","group":"redwire","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-25"}
+{"id":"c3690f502ec9d275","discovered":"2026-12-25T00:19:55Z","group":"redwire","victim":null,"sector":null,"country":null,"first_seen":"2026-12-25"}
+{"id":"047b7b453a8a5313","discovered":"2026-12-25T00:19:54Z","group":"redwire","victim":null,"sector":"Saúde","country":"Emirados Árabes","first_seen":"2026-12-25"}
+{"id":"25e278dee0fcbd93","discovered":"2026-12-25T00:19:53Z","group":"redwire","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-25"}
+{"id":"ee461b00fff5041e","discovered":"2026-12-25T00:19:52Z","group":"redwire","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-25"}
+{"id":"468389a843d246a5","discovered":"2026-12-25T00:19:51Z","group":"redwire","victim":null,"sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-25"}
+{"id":"2eddc28f76937f57","discovered":"2026-12-25T00:19:50Z","group":"redwire","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-25"}
+{"id":"bd014a3bb6a6f61c","discovered":"2026-12-25T00:19:49Z","group":"redwire","victim":null,"sector":"Saúde","country":"Emirados Árabes","first_seen":"2026-12-25"}
