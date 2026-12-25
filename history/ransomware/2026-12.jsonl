@@ -1940,3 +1940,8 @@
 {"id":"e8d55ff4ea0ac6ae","discovered":"2026-12-25T15:48:26Z","group":"the gentlemen","victim":null,"sector":"Energia/Utilities","country":"Nigéria","first_seen":"2026-12-25"}
 {"id":"c025c7a3f529cd32","discovered":"2026-12-25T15:36:39Z","group":"the gentlemen","victim":null,"sector":"Educação","country":"EUA","first_seen":"2026-12-25"}
 {"id":"9a19fc084a51d2e8","discovered":"2026-12-25T15:19:43Z","group":"inc ransom","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-25"}
+{"id":"385a6d95d5d3992d","discovered":"2026-12-25T16:49:10Z","group":"the gentlemen","victim":null,"sector":null,"country":"China","first_seen":"2026-12-25"}
+{"id":"6eb5413b6d7a597c","discovered":"2026-12-25T16:49:09Z","group":"the gentlemen","victim":null,"sector":"Saúde","country":"Austrália","first_seen":"2026-12-25"}
+{"id":"ec16c910312c76fd","discovered":"2026-12-25T16:37:10Z","group":"the gentlemen","victim":null,"sector":"Agro","country":"França","first_seen":"2026-12-25"}
+{"id":"9c4878ea477a4ed8","discovered":"2026-12-25T16:25:07Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-25"}
+{"id":"32ac542fee59f596","discovered":"2026-12-25T16:25:05Z","group":"the gentlemen","victim":null,"sector":"Energia/Utilities","country":"Alemanha","first_seen":"2026-12-25"}
