@@ -1945,3 +1945,17 @@
 {"id":"ec16c910312c76fd","discovered":"2026-12-25T16:37:10Z","group":"the gentlemen","victim":null,"sector":"Agro","country":"França","first_seen":"2026-12-25"}
 {"id":"9c4878ea477a4ed8","discovered":"2026-12-25T16:25:07Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-25"}
 {"id":"32ac542fee59f596","discovered":"2026-12-25T16:25:05Z","group":"the gentlemen","victim":null,"sector":"Energia/Utilities","country":"Alemanha","first_seen":"2026-12-25"}
+{"id":"92649e33dba40c19","discovered":"2026-12-25T17:32:30Z","group":"x corp","victim":null,"sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-25"}
+{"id":"030d59395388d56e","discovered":"2026-12-25T17:32:29Z","group":"x corp","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-25"}
+{"id":"938dc14f52a32c20","discovered":"2026-12-25T17:32:28Z","group":"x corp","victim":null,"sector":null,"country":null,"first_seen":"2026-12-25"}
+{"id":"cea8c289236d7c74","discovered":"2026-12-25T17:32:27Z","group":"x corp","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-25"}
+{"id":"80ae4e2fbc3ac3a4","discovered":"2026-12-25T17:32:26Z","group":"x corp","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-25"}
+{"id":"65bace60bc2c5d7a","discovered":"2026-12-25T17:32:25Z","group":"x corp","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-25"}
+{"id":"7c9bfe8c910b5715","discovered":"2026-12-25T17:32:24Z","group":"rooklocker","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-25"}
+{"id":"023d54c644a40db3","discovered":"2026-12-25T17:32:22Z","group":"rooklocker","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-25"}
+{"id":"1647fab6916f16f4","discovered":"2026-12-25T17:32:21Z","group":"ammit","victim":null,"sector":null,"country":null,"first_seen":"2026-12-25"}
+{"id":"7850408cdf6dfe70","discovered":"2026-12-25T17:32:20Z","group":"memory hole","victim":null,"sector":"Tecnologia/TI","country":"Itália","first_seen":"2026-12-25"}
+{"id":"fd26849a4645e979","discovered":"2026-12-25T17:32:19Z","group":"memory hole","victim":null,"sector":"Indústria","country":"Brasil","first_seen":"2026-12-25"}
+{"id":"8478645f32e26373","discovered":"2026-12-25T17:32:18Z","group":"memory hole","victim":null,"sector":"Serviços empresariais","country":"Tchéquia","first_seen":"2026-12-25"}
+{"id":"495651f7c01cdad7","discovered":"2026-12-25T17:32:17Z","group":"memory hole","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-25"}
+{"id":"37d289a2c930740e","discovered":"2026-12-25T17:32:16Z","group":"memory hole","victim":null,"sector":"Mídia","country":"EUA","first_seen":"2026-12-25"}
