@@ -1918,3 +1918,4 @@
 {"id":"2eddc28f76937f57","discovered":"2026-12-25T00:19:50Z","group":"redwire","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-25"}
 {"id":"bd014a3bb6a6f61c","discovered":"2026-12-25T00:19:49Z","group":"redwire","victim":null,"sector":"Saúde","country":"Emirados Árabes","first_seen":"2026-12-25"}
 {"id":"5508ebfcd91f3e00","discovered":"2026-12-25T01:21:14Z","group":"redwire","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-25"}
+{"id":"8dcabc3eb002feab","discovered":"2026-12-25T02:18:58Z","group":"whitearmor","victim":null,"sector":"Serviços empresariais","country":"Canadá","first_seen":"2026-12-25"}
