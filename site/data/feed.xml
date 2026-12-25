@@ -5,9 +5,20 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:18:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:18:13 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>@yawlabs/fetch-mcp 0.3.0 before 0.7.1 contains a server-side request forgery vulnerability in httpRequest() and… (CVE-2026-159632)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159632</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159632</guid>
+      <pubDate>Fri, 25 Dec 2026 03:18:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-918. @yawlabs/fetch-mcp 0.3.0 before 0.7.1 contains a server-side request forgery vulnerability in httpRequest() and sendHop() that skips validation for literal-IP redirect hops. Attackers using prompt injection can redirect fetches to loopback, private, or cloud metadata addresses, exposing instance credentials and internal HTTP services.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0 (CVE-2026-159335)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159335</link>
@@ -33,6 +44,23 @@
       <pubDate>Thu, 24 Dec 2026 19:24:22 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses</title>
+      <link>https://arxiv.org/abs/2612.41397v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41397v1</guid>
+      <pubDate>Thu, 24 Dec 2026 18:37:23 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;[Muchan Deng, Xiaoyu Zhang, Shuai Wang et al.] A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carrie…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents</title>
+      <link>https://arxiv.org/abs/2612.41368v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41368v1</guid>
+      <pubDate>Thu, 24 Dec 2026 18:21:59 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al.] Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
     </item>
     <item>
       <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in RelyWP AI Text to… (CVE-2026-159399)</title>
@@ -439,34 +467,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-362, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. With Channels enabled, group-channel actions starting in 0.6.41 and prior to version 0.14.0 can recreate a membership after its removal. Message insertion applies the automatic membership behavior intended for standard channels, so a post that overlaps removal can restore…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: incorrect authorization (CVE-2026-154694)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154694</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154694</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.2) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in 0.6.16 and prior to version 0.13.1, the live note collaboration handlers do not enforce the instance-wide Notes switch. When Notes is disabled, a user can open a new live connection to read or edit a note they own or still have a corresponding grant for. Before 0.12.0,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: incorrect authorization (CVE-2026-154696)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154696</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154696</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 3.1) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.12.0, the channel automation runner checks the owner&amp;#39;s Automations permission and channel access but not their current Channels permission. On an instance with Channels enabled, an existing channel automation can continue posting as…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: authorization bypass (CVE-2026-154697)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154697</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154697</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-639, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.0 and prior to version 0.12.0, shared-folder updates and subfolder creation validate new knowledge base and file attachments against the folder owner&amp;#39;s permissions instead of the editor&amp;#39;s. A verified user with write access to the folder and knowled…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
