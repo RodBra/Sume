@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:35:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:18:33 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0 (CVE-2026-159335)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159335</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159335</guid>
+      <pubDate>Fri, 25 Dec 2026 01:18:33 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-918. A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0. Impacted is the function validateUploadProxyTarget of the file src/lib/uploadProxyTarget.js of the component Upload Proxy. The manipulation of the argument x-proxy-target-url results in server-side request forgery. The attack may be launched remotely. The exploit is now public and may be used. The patch is ide…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Singapore healthcare data breach impacts 1.1 million people</title>
       <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
@@ -105,6 +115,16 @@
       <pubDate>Thu, 24 Dec 2026 06:00:09 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven actions PromptSpy, an Android ma…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Improving Attacks on Agents with Adversarial Decision Support</title>
+      <link>https://arxiv.org/abs/2612.40277v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40277v1</guid>
+      <pubDate>Thu, 24 Dec 2026 04:10:04 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Roman Belaire, Ramayya Krishnan] LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>n8n: information disclosure (CVE-2026-159204)</title>
@@ -441,24 +461,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.41 and prior to version 0.12.0, Socket.IO channel subscriptions do not apply the administrator&amp;#39;s current Channels permission. The handlers omit the feature check through 0.7.2; from 0.8.0 they use the configured default instead of the current setting. With C…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: incorrect authorization (CVE-2026-154672)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154672</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154672</guid>
-      <pubDate>Wed, 23 Dec 2026 23:18:49 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.8.11 and prior to version 0.13.4, the terminal proxy checks access to an Open Terminal connection but not to the named policy selected through an unscoped connection. With Tool Servers enabled, an authenticated user who can access a connection with no Policy I…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: uncontrolled resource consumption (CVE-2026-154673)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154673</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154673</guid>
-      <pubDate>Wed, 23 Dec 2026 23:18:49 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-1322. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.14.0, the calendar event-range handler expands user-defined recurring events synchronously on the request worker without a time bound. When Calendar is enabled, an authenticated user with Calendar permission can store an ev…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

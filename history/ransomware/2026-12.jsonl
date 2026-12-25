@@ -1917,3 +1917,4 @@
 {"id":"468389a843d246a5","discovered":"2026-12-25T00:19:51Z","group":"redwire","victim":null,"sector":"Varejo/Consumo","country":"EUA","first_seen":"2026-12-25"}
 {"id":"2eddc28f76937f57","discovered":"2026-12-25T00:19:50Z","group":"redwire","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-25"}
 {"id":"bd014a3bb6a6f61c","discovered":"2026-12-25T00:19:49Z","group":"redwire","victim":null,"sector":"Saúde","country":"Emirados Árabes","first_seen":"2026-12-25"}
+{"id":"5508ebfcd91f3e00","discovered":"2026-12-25T01:21:14Z","group":"redwire","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-25"}
