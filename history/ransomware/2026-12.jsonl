@@ -1920,3 +1920,8 @@
 {"id":"5508ebfcd91f3e00","discovered":"2026-12-25T01:21:14Z","group":"redwire","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-25"}
 {"id":"8dcabc3eb002feab","discovered":"2026-12-25T02:18:58Z","group":"whitearmor","victim":null,"sector":"Serviços empresariais","country":"Canadá","first_seen":"2026-12-25"}
 {"id":"585720666b828951","discovered":"2026-12-25T05:56:00Z","group":"emperador","victim":null,"sector":"Varejo/Consumo","country":"Canadá","first_seen":"2026-12-25"}
+{"id":"2d13b99cf5da34b7","discovered":"2026-12-25T08:19:18Z","group":"the cabal","victim":null,"sector":null,"country":null,"first_seen":"2026-12-25"}
+{"id":"5669175fc5e2dd6c","discovered":"2026-12-25T08:19:16Z","group":"rhysida","victim":null,"sector":"Construção","country":"Israel","first_seen":"2026-12-25"}
+{"id":"66d1f6a9ef229582","discovered":"2026-12-25T08:18:53Z","group":"inc ransom","victim":null,"sector":"Construção","country":"Austrália","first_seen":"2026-12-25"}
+{"id":"f8540675b9842d65","discovered":"2026-12-25T08:18:50Z","group":"doommageddon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-25"}
+{"id":"9fa73f85974900af","discovered":"2026-12-25T08:18:49Z","group":"doommageddon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-25"}
