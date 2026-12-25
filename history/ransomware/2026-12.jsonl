@@ -1907,3 +1907,5 @@
 {"id":"b5baa71254132b68","discovered":"2026-12-24T19:20:33Z","group":"qilin","victim":null,"sector":"Varejo/Consumo","country":"Canadá","first_seen":"2026-12-24"}
 {"id":"646e1ea1f14c9781","discovered":"2026-12-24T19:20:09Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-24"}
 {"id":"f2f27bc993a7a210","discovered":"2026-12-24T22:20:09Z","group":"bavacai","victim":null,"sector":null,"country":null,"first_seen":"2026-12-24"}
+{"id":"01dce95df96e61ab","discovered":"2026-12-24T23:20:16Z","group":"vexy","victim":null,"sector":"Governo","country":"Tailândia","first_seen":"2026-12-25"}
+{"id":"7b3f4fcc92e14c51","discovered":"2026-12-24T23:19:48Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-25"}
