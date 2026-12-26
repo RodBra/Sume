@@ -2040,3 +2040,5 @@
 {"id":"92dc67d5cbf4b48d","discovered":"2026-12-26T16:18:22Z","group":"obsoft","victim":null,"sector":"Construção","country":"Emirados Árabes","first_seen":"2026-12-26"}
 {"id":"5f1eadaa764b9b55","discovered":"2026-12-26T16:18:21Z","group":"obsoft","victim":null,"sector":"Educação","country":"Coreia do Sul","first_seen":"2026-12-26"}
 {"id":"164671f5e66f4150","discovered":"2026-12-26T16:18:20Z","group":"takeover","victim":null,"sector":"Financeiro","country":"Espanha","first_seen":"2026-12-26"}
+{"id":"4cdbc3f94aeae361","discovered":"2026-12-26T17:19:03Z","group":"qilin","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
+{"id":"d7bbde3f777ebd14","discovered":"2026-12-26T17:19:01Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-26"}
