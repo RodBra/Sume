@@ -2034,3 +2034,9 @@
 {"id":"2a3f4bcc30531873","discovered":"2026-12-26T16:07:24Z","group":"safepay","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
 {"id":"895337c0bd32c8c9","discovered":"2026-12-26T16:07:23Z","group":"redwire","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-26"}
 {"id":"7f4c1e296a41fdaa","discovered":"2026-12-26T16:07:22Z","group":"redwire","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-26"}
+{"id":"d5216b98abe18cfc","discovered":"2026-12-26T16:20:29Z","group":"qilin","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-26"}
+{"id":"a6d62197a86d51ed","discovered":"2026-12-26T16:20:28Z","group":"qilin","victim":null,"sector":"Energia/Utilities","country":"Alemanha","first_seen":"2026-12-26"}
+{"id":"afac54b89df35dbc","discovered":"2026-12-26T16:20:27Z","group":"qilin","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
+{"id":"92dc67d5cbf4b48d","discovered":"2026-12-26T16:18:22Z","group":"obsoft","victim":null,"sector":"Construção","country":"Emirados Árabes","first_seen":"2026-12-26"}
+{"id":"5f1eadaa764b9b55","discovered":"2026-12-26T16:18:21Z","group":"obsoft","victim":null,"sector":"Educação","country":"Coreia do Sul","first_seen":"2026-12-26"}
+{"id":"164671f5e66f4150","discovered":"2026-12-26T16:18:20Z","group":"takeover","victim":null,"sector":"Financeiro","country":"Espanha","first_seen":"2026-12-26"}

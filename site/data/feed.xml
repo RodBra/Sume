@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:18:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:49:38 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Orlando Health confirms AI-powered ARTEX cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</guid>
+      <pubDate>Sat, 26 Dec 2026 16:49:38 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Florida healthcare system Orlando Health has confirmed that it&amp;#39;s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>dots.ocr: code injection (CVE-2026-160205)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160205</link>
@@ -462,15 +470,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-834. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.13.1, chat search preview generation synchronously compares an unbounded set of search terms against chat message text. A verified user can cause the worker to stop serving other requests while it builds a preview from thei…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: The Socket.IO encrypted-channel relay does not validate the type of the participation identifier before… (CVE-2026-154715)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154715</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154715</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:14 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-1287. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.3 and prior to version 0.13.5, the Socket.IO encrypted-channel relay does not validate the type of the participation identifier before lookup. With Channels and Encrypted Channels enabled, a member who holds both permissions can cause the relay to terminat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
