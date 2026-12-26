@@ -1978,3 +1978,12 @@
 {"id":"e2265cc575c6ddc2","discovered":"2026-12-26T11:19:30Z","group":"takahashi","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
 {"id":"f957f65091e1d5b5","discovered":"2026-12-26T11:19:28Z","group":"takahashi","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-26"}
 {"id":"94966dc5b30af75c","discovered":"2026-12-26T11:19:00Z","group":"blackout","victim":null,"sector":"Construção","country":"Índia","first_seen":"2026-12-26"}
+{"id":"8bbe63bcaa91f5bf","discovered":"2026-12-26T13:17:10Z","group":"silentvault","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-26"}
+{"id":"7fdefeee75156018","discovered":"2026-12-26T13:17:09Z","group":"silentvault","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-26"}
+{"id":"ae0bee13532d86af","discovered":"2026-12-26T13:17:08Z","group":"silentvault","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-26"}
+{"id":"7630da239b8a30d7","discovered":"2026-12-26T13:17:07Z","group":"silentvault","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
+{"id":"d7d5512db9a9fd4e","discovered":"2026-12-26T13:17:06Z","group":"silentvault","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-26"}
+{"id":"245934125a2c5d6a","discovered":"2026-12-26T13:17:04Z","group":"silentvault","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-26"}
+{"id":"fb5b180fa6a45d40","discovered":"2026-12-26T13:17:03Z","group":"silentvault","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-26"}
+{"id":"b947aab96fbc8eeb","discovered":"2026-12-26T13:17:02Z","group":"silentvault","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-26"}
+{"id":"c5fb9fc7e50d890b","discovered":"2026-12-26T13:17:01Z","group":"silentvault","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-26"}
