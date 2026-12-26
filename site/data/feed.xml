@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:18:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:18:13 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>llm-d-router: resource allocation without limits (CVE-2026-160128)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160128</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160128</guid>
+      <pubDate>Sat, 26 Dec 2026 04:18:13 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-770. llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory via unbounded prefill response buffering. Attackers can send long prompts with prompt_logprobs so bufferedResponseWriter and json.Unmarshal consume gigabytes, getting the sidecar pod OOM-killed and failing routed r…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Arcjet Go SDK: incomplete redaction (CVE-2026-160030)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160030</link>
@@ -459,16 +469,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-807, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.13.5, built-in note tool selection trusts a note-chat classification derived from client-controlled chat import metadata and skips the Notes feature checks for those chats. An authenticated user with permission to import ch…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: cross-site scripting (CVE-2026-154691)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154691</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154691</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.1) · CWE-79, CWE-83. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI origin. An unauthenticated attacker can target a signed-in user who opens a c…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
