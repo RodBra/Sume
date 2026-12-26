@@ -1975,3 +1975,6 @@
 {"id":"9e80fd5b1d86727b","discovered":"2026-12-26T08:19:27Z","group":"lockbit5","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
 {"id":"61348b9acb5bef13","discovered":"2026-12-26T08:19:26Z","group":"lockbit5","victim":null,"sector":"Indústria","country":"Taiwan","first_seen":"2026-12-26"}
 {"id":"4b81951dcd1dd4f5","discovered":"2026-12-26T08:19:25Z","group":"lockbit5","victim":null,"sector":"Educação","country":"EUA","first_seen":"2026-12-26"}
+{"id":"e2265cc575c6ddc2","discovered":"2026-12-26T11:19:30Z","group":"takahashi","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
+{"id":"f957f65091e1d5b5","discovered":"2026-12-26T11:19:28Z","group":"takahashi","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-26"}
+{"id":"94966dc5b30af75c","discovered":"2026-12-26T11:19:00Z","group":"blackout","victim":null,"sector":"Construção","country":"Índia","first_seen":"2026-12-26"}
