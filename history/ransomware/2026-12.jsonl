@@ -2042,3 +2042,7 @@
 {"id":"164671f5e66f4150","discovered":"2026-12-26T16:18:20Z","group":"takeover","victim":null,"sector":"Financeiro","country":"Espanha","first_seen":"2026-12-26"}
 {"id":"4cdbc3f94aeae361","discovered":"2026-12-26T17:19:03Z","group":"qilin","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
 {"id":"d7bbde3f777ebd14","discovered":"2026-12-26T17:19:01Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-26"}
+{"id":"6beca114a86dd13d","discovered":"2026-12-26T20:19:38Z","group":"redwire","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-26"}
+{"id":"7bda4c4ba8f74f05","discovered":"2026-12-26T20:19:37Z","group":"redwire","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-26"}
+{"id":"df907ad9b74a18c6","discovered":"2026-12-26T20:19:35Z","group":"redwire","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-26"}
+{"id":"17c604e257f85662","discovered":"2026-12-26T20:19:32Z","group":"obsoft","victim":null,"sector":"Educação","country":"Coreia do Sul","first_seen":"2026-12-26"}
