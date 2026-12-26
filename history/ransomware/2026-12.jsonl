@@ -2018,3 +2018,19 @@
 {"id":"dcfaea5ab7188d58","discovered":"2026-12-26T13:18:34Z","group":"gunra","victim":null,"sector":null,"country":"Coreia do Sul","first_seen":"2026-12-26"}
 {"id":"0043b6777864937a","discovered":"2026-12-26T13:18:28Z","group":"black nevas","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-26"}
 {"id":"7ae165748a2e66a9","discovered":"2026-12-26T13:18:27Z","group":"black nevas","victim":null,"sector":"Hotelaria/Turismo","country":"Hong Kong","first_seen":"2026-12-26"}
+{"id":"5f3c03bec676d95c","discovered":"2026-12-26T16:07:38Z","group":"qilin","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-26"}
+{"id":"0b7296165648b068","discovered":"2026-12-26T16:07:37Z","group":"qilin","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-26"}
+{"id":"9b685fe815cb8bce","discovered":"2026-12-26T16:07:36Z","group":"qilin","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-26"}
+{"id":"e821133742768f11","discovered":"2026-12-26T16:07:35Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-26"}
+{"id":"73a0419a3c748d19","discovered":"2026-12-26T16:07:33Z","group":"safepay","victim":null,"sector":null,"country":"Romênia","first_seen":"2026-12-26"}
+{"id":"0d400a3848210c5c","discovered":"2026-12-26T16:07:32Z","group":"safepay","victim":null,"sector":"Serviços empresariais","country":"Alemanha","first_seen":"2026-12-26"}
+{"id":"62527268f93bb913","discovered":"2026-12-26T16:07:31Z","group":"safepay","victim":null,"sector":"Jurídico","country":"Israel","first_seen":"2026-12-26"}
+{"id":"e79f354c54fe55e9","discovered":"2026-12-26T16:07:30Z","group":"safepay","victim":null,"sector":"Agro","country":"Tailândia","first_seen":"2026-12-26"}
+{"id":"7e3b611bfd7669e4","discovered":"2026-12-26T16:07:29Z","group":"safepay","victim":null,"sector":null,"country":"Noruega","first_seen":"2026-12-26"}
+{"id":"f2ffebea8694e0f0","discovered":"2026-12-26T16:07:28Z","group":"safepay","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
+{"id":"14f5a7eb9dd7a083","discovered":"2026-12-26T16:07:27Z","group":"safepay","victim":null,"sector":null,"country":"Alemanha","first_seen":"2026-12-26"}
+{"id":"8a740bb78b7afb79","discovered":"2026-12-26T16:07:26Z","group":"safepay","victim":null,"sector":"Construção","country":"Japão","first_seen":"2026-12-26"}
+{"id":"9194e4435c233218","discovered":"2026-12-26T16:07:25Z","group":"safepay","victim":null,"sector":null,"country":"Alemanha","first_seen":"2026-12-26"}
+{"id":"2a3f4bcc30531873","discovered":"2026-12-26T16:07:24Z","group":"safepay","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
+{"id":"895337c0bd32c8c9","discovered":"2026-12-26T16:07:23Z","group":"redwire","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-26"}
+{"id":"7f4c1e296a41fdaa","discovered":"2026-12-26T16:07:22Z","group":"redwire","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-26"}
