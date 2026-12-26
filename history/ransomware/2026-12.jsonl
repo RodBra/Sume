@@ -2077,3 +2077,6 @@
 {"id":"d163dfc674cc9ad3","discovered":"2026-12-26T21:33:14Z","group":"vantacore","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
 {"id":"aac4fb04aff9a7d7","discovered":"2026-12-26T21:33:13Z","group":"vantacore","victim":null,"sector":null,"country":null,"first_seen":"2026-12-26"}
 {"id":"17becb24bd4f4fd8","discovered":"2026-12-26T21:21:16Z","group":"osiris2026","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-26"}
+{"id":"32b87c480be235fd","discovered":"2026-12-26T22:23:08Z","group":"payload","victim":null,"sector":"Construção","country":"Alemanha","first_seen":"2026-12-26"}
+{"id":"89e4a3382c21f34a","discovered":"2026-12-26T22:23:07Z","group":"payload","victim":null,"sector":"Construção","country":"Alemanha","first_seen":"2026-12-26"}
+{"id":"86366b6cb83fc3fd","discovered":"2026-12-26T22:23:06Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-26"}

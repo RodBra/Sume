@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:17:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:18:38 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>EMCP Tools: incorrect authorization (CVE-2026-160407)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160407</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160407</guid>
+      <pubDate>Sat, 26 Dec 2026 22:18:38 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-863. EMCP Tools before 3.23.5 and EMCP Lite before 1.0.20 contain an incorrect authorization vulnerability in the create-post and update-post MCP tools that lets Contributors write protected post meta. Attackers can send meta keys with a leading space that bypass reject_protected_meta() but are saved via sanitize_key(), storing script in Elementor data that runs when editors preview…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A vulnerability was determined in langgenius dify 1.20.0/1.21.0 (CVE-2026-160079)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160079</link>
@@ -461,15 +470,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.3 and prior to version 0.12.0, the built-in calendar update and delete tools treat event creation as continuing authorization even after the creator loses calendar write access. A former collaborator can edit, cancel, or delete events they previously created…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: improper access control (CVE-2026-154713)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154713</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154713</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:14 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 3.1) · CWE-284, CWE-362, CWE-367. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.14.0, a live chat subscription can pass its access check during revocation but enter the session registry after the revocation cleanup has run. A previously authorized user whose join overlaps removal of access to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
