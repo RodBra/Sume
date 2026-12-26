@@ -129,6 +129,16 @@
       <description>&lt;p&gt;[Marlena Flüh, Tolga Erdönmez, Johannes Lohmöller et al.] In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Vercel removes 9,100 malicious AI skills stealing Windows credentials</title>
+      <link>https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:32:08 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Threat actors flooded the top of Vercel&amp;#39;s skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
       <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</guid>
@@ -237,7 +247,7 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site&amp;#39;s rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
+      <description>&lt;p&gt;Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site&amp;#39;s rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
     <item>
       <title>Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</title>
@@ -255,7 +265,7 @@
       <pubDate>Mon, 21 Dec 2026 11:17:50 +0000</pubDate>
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: The Hacker News, Help Net Security, Tenable Research&lt;/p&gt;</description>
+      <description>&lt;p&gt;OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .&lt;/p&gt;&lt;p&gt;&lt;b&gt;SecurityWeek (IA)&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;&lt;p&gt;Também em: Tenable Research&lt;/p&gt;</description>
     </item>
     <item>
       <title>Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations</title>
@@ -458,17 +468,6 @@
       <category>LLM03 Excessive Agency</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Agentic offensive framework used in software supply chain attack affecting hundreds</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/</link>
-      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/</guid>
-      <pubDate>Mon, 14 Dec 2026 18:45:07 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
