@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 22:18:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:19:28 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A vulnerability has been found in ggml-org llama.cpp up to b13235 (CVE-2026-160148)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160148</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160148</guid>
+      <pubDate>Sun, 27 Dec 2026 05:19:28 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 1.9) · CWE-189, CWE-197. A vulnerability has been found in ggml-org llama.cpp up to b13235. The impacted element is the function get_arr of the file src/llama-model-loader.cpp. The manipulation leads to numeric truncation error. The attack needs to be performed locally. The exploit has been disclosed to the public and may be used. The pull request to fix this issue awaits acceptance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>EMCP Tools: incorrect authorization (CVE-2026-160407)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160407</link>
@@ -461,15 +470,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-639, CWE-915. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.12.4, the chat create, import and update routes copy client-supplied message author values into analytics without binding the author to the signed-in user. A verified user can attribute fabricated text, message counts, and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: uncontrolled resource consumption (CVE-2026-154698)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154698</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154698</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:14 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-409. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.1.124 and prior to version 0.12.5, the retrieval web-page loader and remote-document fetch can read a complete response after automatic HTTP decompression, without an effective bound on expansion. A verified user who can cause retrieval to fetch a com…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
