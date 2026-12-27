@@ -109,6 +109,15 @@
       <description>&lt;p&gt;ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AI-driven attack forces Ivanti to shut down its cloud ITSM platform</title>
+      <link>https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:18:19 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and business applications. The database stored credentials for those connections. Hundreds of customers have r…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Blame for AI agent misbehavior falls on vendors and staff almost equally</title>
       <link>https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/</guid>
@@ -163,7 +172,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</guid>
       <pubDate>Tue, 22 Dec 2026 11:11:31 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security, The Register (segurança)&lt;/p&gt;</description>
+      <description>&lt;p&gt;Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
     </item>
     <item>
       <title>Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents</title>
@@ -457,17 +466,6 @@
       <category>LLM05 Data/Model Poisoning</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper Encoding or Escaping of Output vulnerability that allows unauthenticated attackers to achieve code execution by sending a spe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</title>
-      <link>https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</guid>
-      <pubDate>Tue, 15 Dec 2026 12:35:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
