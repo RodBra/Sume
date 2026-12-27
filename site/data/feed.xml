@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:19:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:18:30 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Missing Authorization vulnerability in Mehul Gohil Aculect AI Companion aculect-ai-companion allows Exploiting… (CVE-2026-150896)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150896</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150896</guid>
+      <pubDate>Sun, 27 Dec 2026 08:18:30 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-862. Missing Authorization vulnerability in Mehul Gohil Aculect AI Companion aculect-ai-companion allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Aculect AI Companion: from n/a before 0.8.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A vulnerability has been found in ggml-org llama.cpp up to b13235 (CVE-2026-160148)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160148</link>
@@ -461,15 +470,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 4.8) · CWE-367, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.12.0, the shared-chat clone handler loads the chat snapshot before it reads the share&amp;#39;s access record and does not fail closed when that record is missing. A verified user who knows a restricted share identifier but lacks a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: authorization bypass (CVE-2026-154778)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154778</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154778</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:15 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-639, CWE-915. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.12.4, the chat create, import and update routes copy client-supplied message author values into analytics without binding the author to the signed-in user. A verified user can attribute fabricated text, message counts, and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
