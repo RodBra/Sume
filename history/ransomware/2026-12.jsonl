@@ -2080,3 +2080,11 @@
 {"id":"32b87c480be235fd","discovered":"2026-12-26T22:23:08Z","group":"payload","victim":null,"sector":"Construção","country":"Alemanha","first_seen":"2026-12-26"}
 {"id":"89e4a3382c21f34a","discovered":"2026-12-26T22:23:07Z","group":"payload","victim":null,"sector":"Construção","country":"Alemanha","first_seen":"2026-12-26"}
 {"id":"86366b6cb83fc3fd","discovered":"2026-12-26T22:23:06Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-26"}
+{"id":"876bc8f179a485b6","discovered":"2026-12-27T10:34:43Z","group":"mimori","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-27"}
+{"id":"9cacc1b0e7e28d59","discovered":"2026-12-27T10:34:41Z","group":"mimori","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-27"}
+{"id":"8b1da514d4c4eb4b","discovered":"2026-12-27T10:34:40Z","group":"mimori","victim":null,"sector":"Jurídico","country":"Itália","first_seen":"2026-12-27"}
+{"id":"cfd35353c663c1f1","discovered":"2026-12-27T10:34:39Z","group":"mimori","victim":null,"sector":"Jurídico","country":"EUA","first_seen":"2026-12-27"}
+{"id":"31359f691cc4a1d8","discovered":"2026-12-27T10:34:38Z","group":"mimori","victim":null,"sector":"Jurídico","country":"EUA","first_seen":"2026-12-27"}
+{"id":"d9686807180c46a3","discovered":"2026-12-27T10:34:37Z","group":"mimori","victim":null,"sector":"Jurídico","country":"EUA","first_seen":"2026-12-27"}
+{"id":"bb0fe978325fccf8","discovered":"2026-12-27T10:34:36Z","group":"mimori","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-27"}
+{"id":"b6c3642aa54b3f01","discovered":"2026-12-27T10:34:35Z","group":"mimori","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-27"}
