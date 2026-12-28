@@ -2120,3 +2120,7 @@
 {"id":"242aaed33489f21e","discovered":"2026-12-28T02:16:03Z","group":"n0n","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-28"}
 {"id":"ffc79ee728dab5ac","discovered":"2026-12-28T11:15:26Z","group":"redwire","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-28"}
 {"id":"2ecc31f8ee542be5","discovered":"2026-12-28T11:15:23Z","group":"payload","victim":null,"sector":"Tecnologia/TI","country":"Itália","first_seen":"2026-12-28"}
+{"id":"534a965809571295","discovered":"2026-12-28T12:15:41Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-28"}
+{"id":"9821f2a2135a1f21","discovered":"2026-12-28T12:15:40Z","group":"payload","victim":null,"sector":"Indústria","country":"Itália","first_seen":"2026-12-28"}
+{"id":"0a8ae9ddce74c3ed","discovered":"2026-12-28T12:15:39Z","group":"payload","victim":null,"sector":"Construção","country":"Alemanha","first_seen":"2026-12-28"}
+{"id":"ef0441322c4b9a06","discovered":"2026-12-28T12:15:38Z","group":"payload","victim":null,"sector":"Construção","country":"Espanha","first_seen":"2026-12-28"}
