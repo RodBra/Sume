@@ -2152,3 +2152,11 @@
 {"id":"01156aa64bdb6471","discovered":"2026-12-28T19:14:52Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
 {"id":"b1bd8a103e537302","discovered":"2026-12-28T19:14:51Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
 {"id":"a693fb4bc2ea6fd9","discovered":"2026-12-28T19:14:29Z","group":"hyflock","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
+{"id":"dba8b42f7cfa666f","discovered":"2026-12-28T20:13:16Z","group":"the gentlemen","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-28"}
+{"id":"5ad4f6ade523bcec","discovered":"2026-12-28T20:13:15Z","group":"the gentlemen","victim":null,"sector":"Indústria","country":"Taiwan","first_seen":"2026-12-28"}
+{"id":"6c4bdb6f27cd447d","discovered":"2026-12-28T20:01:31Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-28"}
+{"id":"1622b0de79a8fe49","discovered":"2026-12-28T20:01:30Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"Taiwan","first_seen":"2026-12-28"}
+{"id":"ac12654ab2b50b5d","discovered":"2026-12-28T20:01:29Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2026-12-28"}
+{"id":"88e690f3680743b9","discovered":"2026-12-28T20:01:28Z","group":"the gentlemen","victim":null,"sector":"Indústria","country":"Áustria","first_seen":"2026-12-28"}
+{"id":"dc0bd4c9f3588e28","discovered":"2026-12-28T20:01:27Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"Taiwan","first_seen":"2026-12-28"}
+{"id":"3189bff55523ca35","discovered":"2026-12-28T19:48:26Z","group":"the gentlemen","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-28"}
