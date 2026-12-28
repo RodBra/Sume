@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:20:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:27:40 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
+      <link>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:27:40 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom&amp;#39;s cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (&amp;#34;&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>MCP TypeScript SDK 1.10.0: resource allocation without limits (CVE-2026-160880)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160880</link>
@@ -39,6 +48,24 @@
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-185. browser-use through 1.0.12 contains an allowlist bypass vulnerability in the wildcard host matching of allowed_domains and prohibited_domains, where fnmatch-based patterns let * cross domain-label boundaries. Attackers who steer agent navigation via prompt injection, links, or redirects can reach attacker-controlled hosts like good.com.evil.com that the allowlist accepts.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</title>
+      <link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:09:24 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic</title>
+      <link>https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</guid>
+      <pubDate>Mon, 28 Dec 2026 15:47:05 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Anthropic removes Claude app system scanner after privacy backlash</title>
       <link>https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/</link>
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/</guid>
@@ -53,6 +80,15 @@
       <pubDate>Mon, 28 Dec 2026 14:01:00 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;&amp;#39;Patching becomes an overnight emergency,&amp;#39; former FBI cyber official tells El Reg&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?</title>
+      <link>https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation</link>
+      <guid isPermaLink="true">https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation</guid>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Purple team</category>
+      <description>&lt;p&gt;A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Purple team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Exposure of sensitive information through metadata vulnerability in Apache Answer (CVE-2026-113376)</title>
@@ -433,47 +469,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Ziyang Dou, Ao Liu, Linjing Li et al.] In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs). Existing defenses often estimate jailbreak risk directly in the raw hidden space or subspaces derived from it, and then apply fixed interventions. Such designs have two limitations. First, the representation spaces retain residual benign task semantics that may i…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth</title>
-      <link>https://arxiv.org/abs/2612.40648v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.40648v1</guid>
-      <pubDate>Thu, 24 Dec 2026 09:16:18 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;[Li Shi, Shipei Qu, Xuangan Xiao et al.] System-level AI agents shipped on mainstream smartphones in 2026. These agents read the screen, inspect notifications, access the clipboard, and inject touch and text input across apps. Unlike standalone chatbots, they wire probabilistic language and vision-language models directly to privileged OS actuators on devices that hold personal messages, authentication codes, and fin…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection · LLM03 Excessive Agency · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Over 100 Fake Language Models Turned an Image Platform&#39;s Model Loader into a Shell</title>
-      <link>https://www.knostic.ai/blog/fake-llama-models-comfyui-model-loader-shell</link>
-      <guid isPermaLink="true">https://www.knostic.ai/blog/fake-llama-models-comfyui-model-loader-shell</guid>
-      <pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <description>&lt;p&gt;Since December 16, one Hugging Face account has uploaded 108 repositories that claim to be Llama models. Each one runs code inside a hosted ComfyUI GPU pod when the pod&amp;#39;s language-model loader imports it, and the uploader reads the result from the error message. In five days the code went from installing the uploader&amp;#39;s own image models to reading the platform&amp;#39;s cloud keys, deleting its models and copying its files ou…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cool Plugins Linguator… (CVE-2026-159107)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159107</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159107</guid>
-      <pubDate>Thu, 24 Dec 2026 07:17:29 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM10 Improper Output Handling</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-80. Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cool Plugins Linguator AI translate-words allows Code Injection.This issue affects Linguator AI: from n/a before 2.3.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report</title>
-      <link>https://arxiv.org/abs/2612.40402v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.40402v1</guid>
-      <pubDate>Thu, 24 Dec 2026 06:21:22 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Sagnik Basu, Arjun Mittal] Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (LLMs) that could write the incident report are both prone to unsupported claims and exposed to prompt injection through the evidence itself. We present TriageGu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
