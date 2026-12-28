@@ -2126,3 +2126,23 @@
 {"id":"ef0441322c4b9a06","discovered":"2026-12-28T12:15:38Z","group":"payload","victim":null,"sector":"Construção","country":"Espanha","first_seen":"2026-12-28"}
 {"id":"f2870c4002abe22c","discovered":"2026-12-28T13:19:28Z","group":"whitearmor","victim":null,"sector":"Saúde","country":"Noruega","first_seen":"2026-12-28"}
 {"id":"ab7ac7615e720230","discovered":"2026-12-28T13:19:22Z","group":"osiris2026","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-28"}
+{"id":"60513612e377f664","discovered":"2026-12-28T16:04:48Z","group":"wasp","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-28"}
+{"id":"074ff9224ab37e20","discovered":"2026-12-28T16:04:45Z","group":"wasp","victim":null,"sector":null,"country":"Brasil","first_seen":"2026-12-28"}
+{"id":"a607d4e70f54b008","discovered":"2026-12-28T16:04:42Z","group":"wasp","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-28"}
+{"id":"68cb1bfa50244b8f","discovered":"2026-12-28T16:04:39Z","group":"wasp","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-28"}
+{"id":"d1a42be8023c0af5","discovered":"2026-12-28T16:04:36Z","group":"wasp","victim":null,"sector":"Saúde","country":"Reino Unido","first_seen":"2026-12-28"}
+{"id":"0e4bacfed272ed70","discovered":"2026-12-28T16:04:33Z","group":"wasp","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-28"}
+{"id":"d077b9b2e564b374","discovered":"2026-12-28T16:04:30Z","group":"wasp","victim":null,"sector":"Governo","country":"Canadá","first_seen":"2026-12-28"}
+{"id":"fb35873f087abd71","discovered":"2026-12-28T16:04:27Z","group":"wasp","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-28"}
+{"id":"02d27c4058ab735f","discovered":"2026-12-28T16:04:24Z","group":"wasp","victim":null,"sector":null,"country":"França","first_seen":"2026-12-28"}
+{"id":"78b36fc0c98d2c59","discovered":"2026-12-28T16:04:21Z","group":"wasp","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-28"}
+{"id":"89a48633803bd9df","discovered":"2026-12-28T16:04:18Z","group":"wasp","victim":null,"sector":"Saúde","country":"Reino Unido","first_seen":"2026-12-28"}
+{"id":"e117a6d80e4dc41b","discovered":"2026-12-28T16:04:15Z","group":"wasp","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
+{"id":"9ed11aabee939f0d","discovered":"2026-12-28T16:04:12Z","group":"wasp","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-28"}
+{"id":"b0f2b8c0bd58048e","discovered":"2026-12-28T16:04:08Z","group":"wasp","victim":null,"sector":null,"country":"Canadá","first_seen":"2026-12-28"}
+{"id":"866a93fab2e6066e","discovered":"2026-12-28T16:04:05Z","group":"wasp","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-28"}
+{"id":"ba32623bdeafd2dc","discovered":"2026-12-28T16:04:02Z","group":"wasp","victim":null,"sector":null,"country":"Suíça","first_seen":"2026-12-28"}
+{"id":"86c437a943eb7a2b","discovered":"2026-12-28T16:03:59Z","group":"wasp","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
+{"id":"e91eb211ef2bb1c9","discovered":"2026-12-28T15:18:47Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-28"}
+{"id":"6e8266b23734d6f7","discovered":"2026-12-28T15:18:23Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
+{"id":"0348258b3f76c6e5","discovered":"2026-12-28T15:18:22Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
