@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:18:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:01:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Hollywood-style cyberattacks became a reality in 2026, thanks to AI</title>
+      <link>https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335</guid>
+      <pubDate>Mon, 28 Dec 2026 14:01:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;&amp;#39;Patching becomes an overnight emergency,&amp;#39; former FBI cyber official tells El Reg&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Exposure of sensitive information through metadata vulnerability in Apache Answer (CVE-2026-113376)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-113376</link>
@@ -465,15 +473,6 @@
       <category>Red team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Roman Belaire, Ramayya Krishnan] LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>n8n: information disclosure (CVE-2026-159204)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159204</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159204</guid>
-      <pubDate>Thu, 24 Dec 2026 02:18:35 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-201. n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI Foundry, Custom Endpoint and Custom Model Endpoint nodes, which skip the withoutHostEnvHeaders and getOpenAiClientIdentity guards. Authenticated users who can create credentials and run workflows can point the base URL at a server they contro…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -2124,3 +2124,5 @@
 {"id":"9821f2a2135a1f21","discovered":"2026-12-28T12:15:40Z","group":"payload","victim":null,"sector":"Indústria","country":"Itália","first_seen":"2026-12-28"}
 {"id":"0a8ae9ddce74c3ed","discovered":"2026-12-28T12:15:39Z","group":"payload","victim":null,"sector":"Construção","country":"Alemanha","first_seen":"2026-12-28"}
 {"id":"ef0441322c4b9a06","discovered":"2026-12-28T12:15:38Z","group":"payload","victim":null,"sector":"Construção","country":"Espanha","first_seen":"2026-12-28"}
+{"id":"f2870c4002abe22c","discovered":"2026-12-28T13:19:28Z","group":"whitearmor","victim":null,"sector":"Saúde","country":"Noruega","first_seen":"2026-12-28"}
+{"id":"ab7ac7615e720230","discovered":"2026-12-28T13:19:22Z","group":"osiris2026","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-28"}
