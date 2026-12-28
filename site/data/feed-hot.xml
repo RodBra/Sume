@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:09:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:00:39 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
+      <link>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:39 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone&amp;#39;s been digging through the board&amp;#39;s emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers&amp;#39; databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</title>
       <link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
@@ -453,15 +462,6 @@
       <pubDate>Wed, 16 Dec 2026 09:34:00 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on &amp;#34;artificial intelligence-driven cyberattacks.&amp;#34; [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: Help Net Security&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Unapproved AI commands wipe directories, drop databases and overwrite shared code</title>
-      <link>https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:17 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the monitored enterprise endpoints, performing tasks ranging from software installation and file management to cloud administrat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

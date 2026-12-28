@@ -2146,3 +2146,9 @@
 {"id":"e91eb211ef2bb1c9","discovered":"2026-12-28T15:18:47Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-28"}
 {"id":"6e8266b23734d6f7","discovered":"2026-12-28T15:18:23Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
 {"id":"0348258b3f76c6e5","discovered":"2026-12-28T15:18:22Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
+{"id":"879d823c5d22a8b9","discovered":"2026-12-28T19:14:56Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
+{"id":"cd6791eb428ae11d","discovered":"2026-12-28T19:14:54Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
+{"id":"8c971c352efa2136","discovered":"2026-12-28T19:14:53Z","group":"play","victim":null,"sector":"Jurídico","country":null,"first_seen":"2026-12-28"}
+{"id":"01156aa64bdb6471","discovered":"2026-12-28T19:14:52Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
+{"id":"b1bd8a103e537302","discovered":"2026-12-28T19:14:51Z","group":"play","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
+{"id":"a693fb4bc2ea6fd9","discovered":"2026-12-28T19:14:29Z","group":"hyflock","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
