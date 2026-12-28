@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:18:05 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Exposure of sensitive information through metadata vulnerability in Apache Answer (CVE-2026-113376)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-113376</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-113376</guid>
+      <pubDate>Mon, 28 Dec 2026 11:18:05 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-1230. Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: from 2.0.1 through 2.0.3. When AI chat and a VectorSearch plugin are enabled, semantic search did not enforce content visibility checks, allowing authenticated users to retrieve hidden, pending, or deleted question and answer content. Users are recommended to upgrade to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The fake Zoom call your AI SDR booked for you</title>
       <link>https://adversa.ai/blog/fake-zoom-call-ai-sdr/</link>
@@ -453,16 +463,6 @@
       <category>LLM03 Excessive Agency</category>
       <category>LLM04 Supply Chain</category>
       <description>&lt;p&gt;Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</guid>
-      <pubDate>Tue, 15 Dec 2026 20:00:03 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
