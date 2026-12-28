@@ -5,9 +5,26 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:19:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:00:31 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The old data you delete today could be what AI needs tomorrow</title>
+      <link>https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/</guid>
+      <pubDate>Mon, 28 Dec 2026 05:00:31 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill far bigger than they’d want to explain. It’s easy to see how this happens. Storage costs money, systems fill up, … More…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Intruder Breached Mistral AI&#39;s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</title>
+      <link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</guid>
+      <pubDate>Mon, 28 Dec 2026 04:34:56 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer&amp;#39;s source code from GitHub repositories, files uploaded to Vibe,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Magic Cloud MCP module before 1.0.1 contains a missing authorization vulnerability in tools.hl that allows… (CVE-2026-160676)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160676</link>
@@ -457,24 +474,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-862. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in 0.7.0 and prior to version 0.13.5, the group listing omits the membership check when filtering for groups whose sharing setting is No one. A signed-in non-member can read those groups&amp;#39; permissions, configuration, owner IDs and member counts but cannot read member lists…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: regex denial of service (ReDoS) (CVE-2026-154789)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154789</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154789</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-1333. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.2 and prior to version 0.12.0, the custom Unicode-aware SQLite LIKE function turns wildcards from user-supplied search patterns into a regular expression that can backtrack excessively. An approved user can block a request worker through chat search or fil…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: uncontrolled resource consumption (CVE-2026-154790)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154790</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154790</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In 0.11.0 through version 0.14.0, creating or updating a notification target resolves its hostname using a blocking call on the server request loop. With user webhooks enabled, a user with Webhooks permission can stall a worker during slow DNS lookups, making the default single-wor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
