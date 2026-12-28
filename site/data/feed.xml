@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:19:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:18:34 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A flaw has been found in dgtlmoon changedetection.io up to 0.71.3 (CVE-2026-160468)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160468</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160468</guid>
+      <pubDate>Mon, 28 Dec 2026 01:18:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-400, CWE-1333. A flaw has been found in dgtlmoon changedetection.io up to 0.71.3. This impacts the function _html_text of the file changedetectionio/processors/restock_diff/plugins/llm_restock.py of the component LLM Restock Plugin. This manipulation causes inefficient regular expression complexity. The attack may be initiated remotely. Upgrading to version 0.71.4 will fix this issue…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A security flaw has been discovered in enricoros big-AGI up to 2.1.1 (CVE-2026-160187)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160187</link>
@@ -464,15 +473,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-409. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.13.0, the retrieval document loader decides whether to apply an archive expansion limit from the upload&amp;#39;s name or declared type, while spreadsheet parsing recognizes the file by its contents. An authenticated user can submi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Aimeos 2023.04.1: insufficient session expiration (CVE-2026-159156)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159156</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159156</guid>
-      <pubDate>Thu, 24 Dec 2026 00:19:21 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-613. Aimeos 2023.04.1 before 2026.10.4 contains an insufficient session expiration vulnerability in PasswordController::update() and NewPasswordController::store() that fails to invalidate sessions or Sanctum tokens. Attackers holding a stolen session cookie or Sanctum token retain access after password changes or resets, including indefinite admin access to the MCP server.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
