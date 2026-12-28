@@ -5,9 +5,56 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:18:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:19:24 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The Magic Cloud MCP module before 1.0.1 contains a missing authorization vulnerability in tools.hl that allows… (CVE-2026-160676)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160676</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160676</guid>
+      <pubDate>Mon, 28 Dec 2026 02:19:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-862. The Magic Cloud MCP module before 1.0.1 contains a missing authorization vulnerability in tools.hl that allows authenticated users to bypass interceptor.hl role checks by executing endpoint files directly. Attackers can list and invoke endpoints under magic/modules/ that interceptors restrict to other roles, reading or modifying the protected data.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Magic: authorization bypass (CVE-2026-160664)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160664</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160664</guid>
+      <pubDate>Mon, 28 Dec 2026 02:19:22 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-639. Magic before 24.5.19 contains a missing authorization vulnerability in the magic.ai.chat slot that allows unauthenticated attackers to access other users&amp;#39; questionnaire answers by supplying their user_id. Attackers can start a chat through the POST /magic/system/openai/chat endpoint with a known username and ask the chatbot to repeat stored e-mail addresses, names, or telephone…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>drawio-mcp-server: cross-site WebSocket hijacking (CVE-2026-160652)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160652</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160652</guid>
+      <pubDate>Mon, 28 Dec 2026 02:19:20 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-1385. drawio-mcp-server before 2.6.0 contains a cross-site WebSocket hijacking vulnerability because startWebSocketServer() omits Host and Origin header validation on port 3333. Malicious or DNS-rebound web pages can impersonate the draw.io extension to read document metadata, intercept MCP tool requests, and return forged tool replies.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in… (CVE-2026-160654)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160654</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160654</guid>
+      <pubDate>Mon, 28 Dec 2026 02:19:20 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-94. Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.evaluate() that allows attackers to bypass assertNoForbiddenAccess() using non-literal computed property keys. Attackers can place a crafted .base file in a shared or synced vault to execute JavaScript with Node.js access when an MCP client queries it through…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>jupyter-mcp-server: missing authorization (CVE-2026-160650)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160650</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160650</guid>
+      <pubDate>Mon, 28 Dec 2026 02:19:19 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-862. jupyter-mcp-server 0.22.1 before 2.2.6 contains a missing authorization vulnerability in the connect_to_jupyter MCP tool that lets callers repoint backend Jupyter configuration. Attackers able to invoke MCP tools can supply an attacker-controlled jupyter_url and jupyter_token to redirect notebook and code execution traffic and issue server-side requests.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A flaw has been found in dgtlmoon changedetection.io up to 0.71.3 (CVE-2026-160468)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160468</link>
@@ -428,51 +475,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In 0.11.0 through version 0.14.0, creating or updating a notification target resolves its hostname using a blocking call on the server request loop. With user webhooks enabled, a user with Webhooks permission can stall a worker during slow DNS lookups, making the default single-wor…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: regex denial of service (ReDoS) (CVE-2026-154779)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154779</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154779</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-1333. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.11 and prior to version 0.12.0, the inline-image cleanup in the background task handler applies a regular expression with excessive backtracking to stored message text after a saved-chat completion. An approved user can stall the request loop by causing tha…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: The prompt and skill history diff handlers perform unbounded line comparisons on stored versions in the… (CVE-2026-154780)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154780</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154780</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-407. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.13.1, the prompt and skill history diff handlers perform unbounded line comparisons on stored versions in the request worker. A user who can author, import, or edit shared prompts or skills can supply the versions, and a user with r…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: incorrect authorization (CVE-2026-154781)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154781</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154781</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.2) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.0, live note collaboration checks the grant on a note but omits the user&amp;#39;s Notes feature permission. A user denied that permission can still open a new live connection to read a shared note when another user has it open for live…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: incorrect authorization (CVE-2026-154782)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154782</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154782</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.12.0 and prior to version 0.12.4, note updates and collaborative saves accept attachment IDs without checking whether the writer can read the referenced files. A write collaborator who knows the note owner&amp;#39;s private file ID can attach it and make its content a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: uncontrolled resource consumption (CVE-2026-154783)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154783</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154783</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:04 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-400, CWE-409. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.1 and prior to version 0.13.0, the retrieval document loader decides whether to apply an archive expansion limit from the upload&amp;#39;s name or declared type, while spreadsheet parsing recognizes the file by its contents. An authenticated user can submi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
