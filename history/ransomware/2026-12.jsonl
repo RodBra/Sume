@@ -2160,3 +2160,9 @@
 {"id":"88e690f3680743b9","discovered":"2026-12-28T20:01:28Z","group":"the gentlemen","victim":null,"sector":"Indústria","country":"Áustria","first_seen":"2026-12-28"}
 {"id":"dc0bd4c9f3588e28","discovered":"2026-12-28T20:01:27Z","group":"the gentlemen","victim":null,"sector":"Tecnologia/TI","country":"Taiwan","first_seen":"2026-12-28"}
 {"id":"3189bff55523ca35","discovered":"2026-12-28T19:48:26Z","group":"the gentlemen","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-28"}
+{"id":"b8e4817b032173b4","discovered":"2026-12-28T21:14:55Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":"Canadá","first_seen":"2026-12-28"}
+{"id":"8dcb297a15119372","discovered":"2026-12-28T21:14:53Z","group":"bavacai","victim":null,"sector":"Financeiro","country":"Índia","first_seen":"2026-12-28"}
+{"id":"141160715e374eec","discovered":"2026-12-28T20:40:15Z","group":"wasp","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
+{"id":"4e0a6f9e66e19154","discovered":"2026-12-28T20:40:12Z","group":"wasp","victim":null,"sector":"Saúde","country":"Índia","first_seen":"2026-12-28"}
+{"id":"948e507d0bf13260","discovered":"2026-12-28T20:20:35Z","group":"atlas","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-28"}
+{"id":"58387547fdb67569","discovered":"2026-12-28T20:19:57Z","group":"atlas","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-28"}
