@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:18:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:09:24 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</title>
+      <link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:09:24 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Exposure of sensitive information through metadata vulnerability in Apache Answer (CVE-2026-113376)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-113376</link>
@@ -452,17 +462,6 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the monitored enterprise endpoints, performing tasks ranging from software installation and file management to cloud administrat…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain</title>
-      <link>https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain</guid>
-      <pubDate>Tue, 15 Dec 2026 22:06:45 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
