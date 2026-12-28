@@ -5,9 +5,64 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:00:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:00:46 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Companies give AI agents human-level access, often without a key security control</title>
+      <link>https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:46 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold human-level permissions or more, 51% answered “no” for at least one of five security capabilities. Where agents are kep…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CISOs on when to trust AI, which flaws need fixing first and where money should go</title>
+      <link>https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/</guid>
+      <pubDate>Mon, 28 Dec 2026 05:30:31 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations. The interviews also explore how organizations can manage evolving risks,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Vstorm full-stack-ai-agent-template (aka fastapi-fullstack) before 0.2.23 has incorrect access control in generated… (CVE-2026-160698)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160698</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160698</guid>
+      <pubDate>Mon, 28 Dec 2026 05:19:41 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM09 Vector/Embedding</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-863. Vstorm full-stack-ai-agent-template (aka fastapi-fullstack) before 0.2.23 has incorrect access control in generated FastAPI RAG applications. Authenticated users can clone third-party sync source credentials across tenants via POST /knowledge-bases/{kb_id}/sync-sources/{source_id}/clone, query unauthorized collections via POST /rag/search, and perform write or delete actions on…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In VoiceMode: The opt-in whisper_install and kokoro_install MCP tools accepted an unvalidated caller-supplied… (CVE-2026-160699)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160699</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160699</guid>
+      <pubDate>Mon, 28 Dec 2026 05:19:41 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 4.2) · CWE-73. In VoiceMode before 9.2.0, the opt-in whisper_install and kokoro_install MCP tools accepted an unvalidated caller-supplied install_dir parameter and executed shutil.rmtree (when force_reinstall was enabled) or git reset --hard and git clean -fd on that path, allowing a caller to delete arbitrary writable directories or discard uncommitted work in an enclosing git repository. This…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without… (CVE-2026-160695)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160695</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160695</guid>
+      <pubDate>Mon, 28 Dec 2026 05:19:40 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-306. The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without authentication and relied only on an Origin check, which also accepted any request whose Origin matched its Host header. A remote attacker can use DNS rebinding so that a web page visited by the user sends requests to the local server with both Host and Origin set to t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A security vulnerability has been detected in ai-action code-ollama up to 0.36.0 (CVE-2026-160496)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160496</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160496</guid>
+      <pubDate>Mon, 28 Dec 2026 05:19:39 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 1.9) · CWE-77, CWE-78. A security vulnerability has been detected in ai-action code-ollama up to 0.36.0. This vulnerability affects the function grepSearch in the library /var/lib/apt/lists/* of the file src/utils/tools/filesystem/grep.ts of the component grep_search. The manipulation of the argument Pattern leads to os command injection. An attack has to be approached locally. The exploit has…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The old data you delete today could be what AI needs tomorrow</title>
       <link>https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/</link>
@@ -419,61 +474,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-613, CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.14.1, Socket.IO channel and note joins accept a user&amp;#39;s token without binding the connection to the same account. A connection established while the token owner has read access can stay subscribed after revocation if it belon…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: The model-list handler parses chat-variable values from active custom model system prompts before filtering… (CVE-2026-154793)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154793</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154793</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM08 Hidden Context Exposure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-674, CWE-755. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.11.0 and prior to version 0.12.0, the model-list handler parses chat-variable values from active custom model system prompts before filtering models by user. If at least one model connection is configured, a user with workspace model-creation permissi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: incorrect authorization (CVE-2026-154795)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154795</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154795</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-863. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.6 and prior to version 0.13.0, the knowledge base pending-files feed checks authorization only when it opens and then continues polling for up to an hour. If the subscriber&amp;#39;s account is deactivated or their read access is revoked, the open feed can still dis…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: cross-site scripting (CVE-2026-154784)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154784</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154784</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-79. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.12.4, the calendar event chip passes a shared event&amp;#39;s title and location to a tooltip that renders HTML by default. A verified user can share a calendar with another user without acceptance and affect the recipient&amp;#39;s page when they hov…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: path traversal (CVE-2026-154786)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154786</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154786</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.6) · CWE-22. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab&amp;#39;s terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured term…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: Trusted-header sign-in can select a stale login record left when SCIM changed an account&#39;s email on 0.12.0… (CVE-2026-154787)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154787</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154787</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.2) · CWE-305. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. In 0.6.19 through 0.13.5, trusted-header sign-in can select a stale login record left when SCIM changed an account&amp;#39;s email on 0.12.0 or earlier. If the identity provider reassigns that former address and the lookup selects the old record, the new holder can obtain the renamed user&amp;#39;…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Open WebUI: missing authorization (CVE-2026-154788)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-154788</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-154788</guid>
-      <pubDate>Thu, 24 Dec 2026 01:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-862. Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in 0.7.0 and prior to version 0.13.5, the group listing omits the membership check when filtering for groups whose sharing setting is No one. A signed-in non-member can read those groups&amp;#39; permissions, configuration, owner IDs and member counts but cannot read member lists…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
