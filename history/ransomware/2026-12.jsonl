@@ -2118,3 +2118,5 @@
 {"id":"a710659ee37c06b0","discovered":"2026-12-28T02:16:05Z","group":"n0n","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-28"}
 {"id":"d630136becc00e34","discovered":"2026-12-28T02:16:04Z","group":"n0n","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-28"}
 {"id":"242aaed33489f21e","discovered":"2026-12-28T02:16:03Z","group":"n0n","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-28"}
+{"id":"ffc79ee728dab5ac","discovered":"2026-12-28T11:15:26Z","group":"redwire","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-28"}
+{"id":"2ecc31f8ee542be5","discovered":"2026-12-28T11:15:23Z","group":"payload","victim":null,"sector":"Tecnologia/TI","country":"Itália","first_seen":"2026-12-28"}
