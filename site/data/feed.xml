@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:00:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:50:25 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</guid>
+      <pubDate>Tue, 29 Dec 2026 07:50:25 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI agent attacks are noisy, predictable and beatable, says Defused CEO</title>
       <link>https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/</link>
@@ -62,6 +72,15 @@
       <pubDate>Mon, 28 Dec 2026 22:03:09 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;The Claudefather is watching&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences</title>
+      <link>https://arxiv.org/abs/2612.45258v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45258v1</guid>
+      <pubDate>Mon, 28 Dec 2026 17:57:00 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <description>&lt;p&gt;[Xinping Lei, Kefan Yu, Jiajun Shi et al.] Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier&amp;#39;s bank details yet fail to redirect a single payment because it misunderstands the organization&amp;#39;s settlement rules. Achieving such outcomes requires joint reasoning about technical dependencies and business dependencies. We introduce EvilBench, an…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
     </item>
     <item>
       <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
@@ -454,26 +473,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 1.9) · CWE-189, CWE-197. A vulnerability has been found in ggml-org llama.cpp up to b13235. The impacted element is the function get_arr of the file src/llama-model-loader.cpp. The manipulation leads to numeric truncation error. The attack needs to be performed locally. The exploit has been disclosed to the public and may be used. The pull request to fix this issue awaits acceptance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>EMCP Tools: incorrect authorization (CVE-2026-160407)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160407</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160407</guid>
-      <pubDate>Sat, 26 Dec 2026 22:18:38 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-863. EMCP Tools before 3.23.5 and EMCP Lite before 1.0.20 contain an incorrect authorization vulnerability in the create-post and update-post MCP tools that lets Contributors write protected post meta. Attackers can send meta keys with a leading space that bypass reject_protected_meta() but are saved via sanitize_key(), storing script in Elementor data that runs when editors preview…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks</title>
-      <link>https://arxiv.org/abs/2612.43034v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.43034v1</guid>
-      <pubDate>Sat, 26 Dec 2026 21:00:34 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;[Aditya Akella] The Model Context Protocol (MCP) connects LLM agents to external tools, and its rapid adoption has brought a growing stream of CVE disclosures involving command injection, path traversal, and argument injection. The usual response is a code-level patch, judged successful when the original proof-of-concept (PoC) exploit no longer works. That check shows the original bug is fixed, but it is easily mista…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM05 Data/Model Poisoning · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
