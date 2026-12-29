@@ -2205,3 +2205,7 @@
 {"id":"640af8ea3829f3a0","discovered":"2026-12-29T19:16:07Z","group":"obsoft","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-29"}
 {"id":"1c0620f9a85c4517","discovered":"2026-12-29T20:15:51Z","group":"rhysida","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-29"}
 {"id":"69b4d3151b9e5065","discovered":"2026-12-29T20:15:48Z","group":"qilin","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-29"}
+{"id":"e02cf0f9a83359f4","discovered":"2026-12-29T21:16:08Z","group":"m3rx","victim":null,"sector":"Hotelaria/Turismo","country":null,"first_seen":"2026-12-29"}
+{"id":"e6356c773db260ba","discovered":"2026-12-29T21:15:50Z","group":"insomnia","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-29"}
+{"id":"23a5beeb76373a01","discovered":"2026-12-29T21:15:46Z","group":"dark project","victim":null,"sector":null,"country":null,"first_seen":"2026-12-29"}
+{"id":"0a2a56f794b1d423","discovered":"2026-12-29T21:15:44Z","group":"dark project","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-29"}
