@@ -2182,3 +2182,5 @@
 {"id":"5414bbe138886b0e","discovered":"2026-12-29T07:15:22Z","group":"n0n","victim":null,"sector":null,"country":"Tchéquia","first_seen":"2026-12-29"}
 {"id":"ce1da98122dadd85","discovered":"2026-12-29T07:15:21Z","group":"n0n","victim":null,"sector":"Saúde","country":"Grécia","first_seen":"2026-12-29"}
 {"id":"3a776d089851c5e1","discovered":"2026-12-29T05:45:00Z","group":"emperador","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-29"}
+{"id":"e1ddbe3a7d75bac1","discovered":"2026-12-29T08:15:16Z","group":"n0n","victim":null,"sector":"Saúde","country":"Índia","first_seen":"2026-12-29"}
+{"id":"d1c7606ea3aab188","discovered":"2026-12-29T08:14:54Z","group":"falcon","victim":null,"sector":null,"country":null,"first_seen":"2026-12-29"}
