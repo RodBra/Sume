@@ -2167,3 +2167,4 @@
 {"id":"948e507d0bf13260","discovered":"2026-12-28T20:20:35Z","group":"atlas","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-28"}
 {"id":"58387547fdb67569","discovered":"2026-12-28T20:19:57Z","group":"atlas","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-28"}
 {"id":"40a3f55c46e97e2d","discovered":"2026-12-28T22:40:09Z","group":"wasp","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
+{"id":"882ec498fd531830","discovered":"2026-12-29T00:40:16Z","group":"wasp","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-29"}
