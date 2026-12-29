@@ -27,6 +27,16 @@
       <description>&lt;p&gt;AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, industrial security, and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)</title>
+      <link>https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/</link>
+      <guid isPermaLink="true">https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:17:26 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>Red team</category>
+      <category>Infra: SQLi</category>
+      <description>&lt;p&gt;Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked about this in my NahamCon and Prompt2Pwn keynote in Novembe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Embrace The Red&lt;/b&gt; · Fontes primárias · Red team · Infra: SQLi&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>What Happens When Security Teams Give AI a Goal Instead of a Task</title>
       <link>https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</guid>
@@ -112,6 +122,16 @@
       <description>&lt;p&gt;Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models</title>
+      <link>https://arxiv.org/abs/2612.45073v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45073v1</guid>
+      <pubDate>Mon, 28 Dec 2026 16:03:37 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM05 Data/Model Poisoning</category>
+      <description>&lt;p&gt;[Travis Lelle] US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic</title>
       <link>https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</link>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</guid>
@@ -143,6 +163,15 @@
       <category>Comunidade</category>
       <category>Purple team</category>
       <description>&lt;p&gt;A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Purple team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gibberish Detector: High-Accuracy Text Classification Model</title>
+      <link>https://arxiv.org/abs/2612.44778v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.44778v1</guid>
+      <pubDate>Mon, 28 Dec 2026 12:43:23 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;[Madhur Jindal] Before the generative AI era, Gibberish Detector was built to keep gibberish out of conversational chatbots. Its use has since grown far beyond anything it was built for. Meant to check what people type, this small classifier has over 12 million downloads and today judges what language models write. In red teaming, it steers attacking models towards readable prompts; in machine unlearning, it measures…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Exposure of sensitive information through metadata vulnerability in Apache Answer (CVE-2026-113376)</title>
@@ -445,34 +474,6 @@
       <category>LLM05 Data/Model Poisoning</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;[Aditya Akella] The Model Context Protocol (MCP) connects LLM agents to external tools, and its rapid adoption has brought a growing stream of CVE disclosures involving command injection, path traversal, and argument injection. The usual response is a code-level patch, judged successful when the original proof-of-concept (PoC) exploit no longer works. That check shows the original bug is fixed, but it is easily mista…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM05 Data/Model Poisoning · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was determined in langgenius dify 1.20.0/1.21.0 (CVE-2026-160079)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160079</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160079</guid>
-      <pubDate>Sat, 26 Dec 2026 17:17:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-22. A vulnerability was determined in langgenius dify 1.20.0/1.21.0. This issue affects the function resolve_binding_path of the file dify-agent/src/dify_agent/server/binding_files.py of the component Execution Bindings. This manipulation of the argument path causes path traversal. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be u…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Orlando Health confirms AI-powered ARTEX cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</guid>
-      <pubDate>Sat, 26 Dec 2026 16:49:38 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Florida healthcare system Orlando Health has confirmed that it&amp;#39;s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>dots.ocr: code injection (CVE-2026-160205)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160205</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160205</guid>
-      <pubDate>Sat, 26 Dec 2026 13:18:02 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-94. dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path class and object introspection to escape _safe_builtins() and execute code as the demo user.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
