@@ -369,6 +369,14 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-212. Arcjet Go SDK before 1.0.0-rc.2 contains an incomplete redaction vulnerability in redact.Redact() that applies incorrect byte offsets from the redact.wasm engine to original text. Attackers controlling preceding text with percent-escapes or leading dots can shift redaction spans, leaving card numbers or other sensitive data in logs or AI provider inputs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition</title>
+      <link>https://arxiv.org/abs/2612.42163v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.42163v1</guid>
+      <pubDate>Fri, 25 Dec 2026 14:10:51 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Yonatan Vernik, John Fleming, Shan Pandya et al.] Factored cognition is an alignment concept where a task is split into subtasks, each worked on by separate instance of the model with specific roles and limited communication, making it harder to coordinate and implement different parts of an attack. We investigate whether a control protocol with planner-implementers and implementer-implementer separation can improve…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in AtlasAiDev MCP… (CVE-2026-159313)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159313</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159313</guid>
@@ -459,15 +467,6 @@
       <category>Blue team</category>
       <category>LLM10 Improper Output Handling</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Stored XSS.This issue affects AI Text to Speech: from n/a before 3.3.2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension (CVE-2026-157950)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157950</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-157950</guid>
-      <pubDate>Thu, 24 Dec 2026 15:18:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-340. A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can exploit this to intercept, modify, or terminate notification streams belonging to other users.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
