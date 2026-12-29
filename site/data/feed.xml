@@ -349,6 +349,23 @@
       <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-94. dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path class and object introspection to escape _safe_builtins() and execute code as the demo user.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
+      <title>From Solving to Understanding: An Empirical Study of a Solver-Connected Language Model in No-Limit Hold&#39;em</title>
+      <link>https://arxiv.org/abs/2612.42608v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.42608v1</guid>
+      <pubDate>Sat, 26 Dec 2026 07:39:33 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Alex Lin, Andrew Cooper] How reliable is the poker advice that large language models give? We evaluated Claude Fable 5.2 on postflop decisions in six-handed no-limit hold&amp;#39;em with starting stacks of 100 big blinds (bb). We tested Fable with and without access to GTO Fisher through the Model Context Protocol (MCP) as it answered strategy questions and reviewed real hands. Without a solver, Fable&amp;#39;s qualitative understa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SGuard: A Semantic Firewall for LLM Agents at the Network Gateway</title>
+      <link>https://arxiv.org/abs/2612.42606v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.42606v1</guid>
+      <pubDate>Sat, 26 Dec 2026 07:38:23 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Cheng Li, Peichun Hua, Yibo Huang et al.] Large language model (LLM) agents are increasingly deployed in personal and enterprise environments, where they invoke tools to access data and act on users&amp;#39; behalf. They operate in an iterative loop: a remote model proposes tool calls, and a local runtime executes them and returns the outputs to guide subsequent actions. This loop exposes agents to two complementary threats…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>llm-d-router: resource allocation without limits (CVE-2026-160128)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160128</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160128</guid>
@@ -449,24 +466,6 @@
       <category>Pesquisa</category>
       <category>Red team</category>
       <description>&lt;p&gt;[Muchan Deng, Xiaoyu Zhang, Shuai Wang et al.] A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carrie…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents</title>
-      <link>https://arxiv.org/abs/2612.41368v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41368v1</guid>
-      <pubDate>Thu, 24 Dec 2026 18:21:59 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al.] Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in RelyWP AI Text to… (CVE-2026-159399)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159399</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159399</guid>
-      <pubDate>Thu, 24 Dec 2026 17:18:06 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM10 Improper Output Handling</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Stored XSS.This issue affects AI Text to Speech: from n/a before 3.3.2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

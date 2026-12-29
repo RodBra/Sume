@@ -2168,3 +2168,10 @@
 {"id":"58387547fdb67569","discovered":"2026-12-28T20:19:57Z","group":"atlas","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-28"}
 {"id":"40a3f55c46e97e2d","discovered":"2026-12-28T22:40:09Z","group":"wasp","victim":null,"sector":null,"country":null,"first_seen":"2026-12-28"}
 {"id":"882ec498fd531830","discovered":"2026-12-29T00:40:16Z","group":"wasp","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-29"}
+{"id":"75aeb19ea8b823e6","discovered":"2026-12-29T04:15:10Z","group":"n0n","victim":null,"sector":"Jurídico","country":"EUA","first_seen":"2026-12-29"}
+{"id":"92438775e0ae275e","discovered":"2026-12-29T04:15:09Z","group":"n0n","victim":null,"sector":null,"country":"Canadá","first_seen":"2026-12-29"}
+{"id":"f200cb9b7fd9f2d7","discovered":"2026-12-29T04:15:08Z","group":"n0n","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-29"}
+{"id":"e32f6af1a6f818db","discovered":"2026-12-29T04:15:07Z","group":"n0n","victim":null,"sector":"Saúde","country":"Chile","first_seen":"2026-12-29"}
+{"id":"857086047a2b309c","discovered":"2026-12-29T04:15:06Z","group":"n0n","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-29"}
+{"id":"b3043d43829a7d29","discovered":"2026-12-29T04:15:05Z","group":"n0n","victim":null,"sector":"Saúde","country":"África do Sul","first_seen":"2026-12-29"}
+{"id":"9f6395caccef8ba8","discovered":"2026-12-29T04:15:04Z","group":"n0n","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-29"}
