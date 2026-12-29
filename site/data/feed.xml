@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:03:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:25:30 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>MLflow: server-side request forgery (CVE-2026-161336)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161336</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161336</guid>
+      <pubDate>Tue, 29 Dec 2026 02:25:30 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. MLflow before 3.18.1 contains a server-side request forgery vulnerability that allows attackers to redirect judge requests by injecting api_base or base_url into scorer inference_params, which validation fails to reject. Attackers who can register or invoke scorers or run GenAI evaluations can make the server contact internal hosts and read response bodies returned in error mess…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Anthropic under fire for hoovering up metadata on Claude users</title>
       <link>https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</link>
@@ -369,6 +379,24 @@
       <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in AtlasAiDev MCP Server for WordPress ai-workflow-automation-ai-agent-hub allows Stored XSS.This issue affects MCP Server for WordPress: from n/a before 2.0.10.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows</title>
+      <link>https://arxiv.org/abs/2612.41825v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41825v1</guid>
+      <pubDate>Fri, 25 Dec 2026 06:18:56 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Ting Liu] Stateless LLM agent protocols orchestrate data transfers across tools run by distinct organizations, exposing three escalating security regimes: (I) containing an untrusted or prompt-injected relay when peers act honestly, (II) adjudicating post-execution repudiation disputes without trusting mutable logs, and (III) enforcing atomic fairness when a peer or witness actively deviates mid-exchange. Prior agen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection</title>
+      <link>https://arxiv.org/abs/2612.41719v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41719v1</guid>
+      <pubDate>Fri, 25 Dec 2026 03:36:36 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Zhengqing Liu, Han Fang, Zehua Ma et al.] Adaptive indirect prompt injection (IPI) relies on feedback to determine whether an attack has succeeded and how it should proceed. Yet receiving feedback does not necessarily reveal whether an injection has worked. In black-box settings with limited execution visibility, a target agent may execute an injected action while reporting only the legitimate user task, or claim co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>@yawlabs/fetch-mcp 0.3.0 before 0.7.1 contains a server-side request forgery vulnerability in httpRequest() and… (CVE-2026-159632)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159632</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159632</guid>
@@ -440,32 +468,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-340. A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can exploit this to intercept, modify, or terminate notification streams belonging to other users.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenClaw mcporter 0.11.0 before 0.20.1 contains an origin validation error in serveHttp() that routes /mcp requests… (CVE-2026-159434)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159434</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159434</guid>
-      <pubDate>Thu, 24 Dec 2026 14:19:39 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.6) · CWE-346. OpenClaw mcporter 0.11.0 before 0.20.1 contains an origin validation error in serveHttp() that routes /mcp requests without checking Host or Origin headers or requiring authentication. Attackers can use DNS rebinding from a malicious website to call bridged MCP tools with arbitrary arguments, such as reading and writing files.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>As AI Finds More Flaws, Insurers Debate the Breach Risk</title>
-      <link>https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk</guid>
-      <pubDate>Thu, 24 Dec 2026 14:00:33 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</guid>
-      <pubDate>Thu, 24 Dec 2026 13:02:50 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
