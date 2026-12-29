@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:19:46 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>llm-d-router: missing resource release (CVE-2026-162006)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162006</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162006</guid>
+      <pubDate>Tue, 29 Dec 2026 17:19:46 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-772. llm-d-router 0.4.0 through 1.1.0 contains a missing resource release vulnerability in the pd-sidecar proxy that allows unauthenticated attackers to pin KV cache blocks on prefill pods. Attackers can send long prompts with min_tokens greater than max_tokens, or stream_options without stream, so decode rejects requests while prefill KV blocks stay pinned, degrading prefill capacit…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
       <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
@@ -23,7 +33,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/</guid>
       <pubDate>Tue, 29 Dec 2026 15:00:16 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA), The Hacker News&lt;/p&gt;</description>
     </item>
     <item>
       <title>3 AI Adoption Risks That Can Be Corrected — If You Act Now</title>
@@ -464,15 +474,6 @@
       <category>Blue team</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-94. Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.evaluate() that allows attackers to bypass assertNoForbiddenAccess() using non-literal computed property keys. Attackers can place a crafted .base file in a shared or synced vault to execute JavaScript with Node.js access when an MCP client queries it through…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>jupyter-mcp-server: missing authorization (CVE-2026-160650)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160650</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160650</guid>
-      <pubDate>Mon, 28 Dec 2026 02:19:19 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-862. jupyter-mcp-server 0.22.1 before 2.2.6 contains a missing authorization vulnerability in the connect_to_jupyter MCP tool that lets callers repoint backend Jupyter configuration. Attackers able to invoke MCP tools can supply an attacker-controlled jupyter_url and jupyter_token to redirect notebook and code execution traffic and issue server-side requests.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
