@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:00:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:03:09 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Anthropic under fire for hoovering up metadata on Claude users</title>
+      <link>https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</guid>
+      <pubDate>Mon, 28 Dec 2026 22:03:09 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The Claudefather is watching&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
       <link>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</link>
@@ -80,7 +88,7 @@
       <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/</guid>
       <pubDate>Mon, 28 Dec 2026 15:23:54 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Register (segurança)&lt;/p&gt;</description>
+      <description>&lt;p&gt;Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
     <item>
       <title>Hollywood-style cyberattacks became a reality in 2026, thanks to AI</title>
@@ -458,16 +466,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;&lt;p&gt;Também em: The Hacker News&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
-      <link>https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</guid>
-      <pubDate>Thu, 24 Dec 2026 09:24:19 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM04 Supply Chain</category>
-      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a coordinated campaign that&amp;#39;s abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM04 Supply Chain&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
