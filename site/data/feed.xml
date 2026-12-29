@@ -5,9 +5,40 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:50:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:19:27 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Gmail-MCP-Server: path traversal (CVE-2026-161558)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161558</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161558</guid>
+      <pubDate>Tue, 29 Dec 2026 12:19:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-22. Gmail-MCP-Server 1.1.10 through 1.1.11 contains a path traversal vulnerability in the download_attachment tool handler that allows remote attackers to write files outside savePath via unsanitized attachment filenames. Attackers can email victims attachments with ../ sequences in filenames so the AI agent overwrites files like shell startup scripts, leading to code execution.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>godot-mcp: unsafe reflection (CVE-2026-161559)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161559</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161559</guid>
+      <pubDate>Tue, 29 Dec 2026 12:19:27 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-470. godot-mcp through 0.1.1 contains an unsafe reflection vulnerability in godot_operations.gd that allows attackers to execute code by passing unsanitized nodeType and rootNodeType arguments to instantiate_class(). Attackers who plant a GDScript file in a loadable location and use prompt injection against the calling AI agent can trigger load() and new(), running _init() code with t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Defensive Framework to Mitigate Agentic Attacks</title>
+      <link>https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html</guid>
+      <pubDate>Tue, 29 Dec 2026 12:15:11 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
       <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
@@ -445,34 +476,6 @@
       <category>Pesquisa</category>
       <category>Blue team</category>
       <description>&lt;p&gt;[Yusuf Khalid Shire, Sang-Chul Kim] A prompt-injection detector can keep a fixed false-positive rate if its threshold is re-set on a stored reference of benign text. One global threshold spends this false-positive budget unevenly across benign groups, such as input channels and text formats. We found no earlier measurement of how much detection one threshold per group costs when the attacker chooses the group. We rep…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Missing Authorization vulnerability in Mehul Gohil Aculect AI Companion aculect-ai-companion allows Exploiting… (CVE-2026-150896)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150896</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-150896</guid>
-      <pubDate>Sun, 27 Dec 2026 08:18:30 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 4.3) · CWE-862. Missing Authorization vulnerability in Mehul Gohil Aculect AI Companion aculect-ai-companion allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Aculect AI Companion: from n/a before 0.8.4.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs</title>
-      <link>https://arxiv.org/abs/2612.43355v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.43355v1</guid>
-      <pubDate>Sun, 27 Dec 2026 08:15:29 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Mahyar Mahmoudi, Tieming Liu] Attack success rate (ASR) is the headline number of jailbreak and prompt-injection research, yet it often rests on one judge, one wording of each attack and one sampling run. We treat a security evaluation as a measurement process and apply measurement-systems analysis (&amp;#34;Gage R&amp;amp;R&amp;#34;) and generalizability theory, with the system under test (model, defense, attack) as the measured part. In…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability has been found in ggml-org llama.cpp up to b13235 (CVE-2026-160148)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160148</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160148</guid>
-      <pubDate>Sun, 27 Dec 2026 05:19:28 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 1.9) · CWE-189, CWE-197. A vulnerability has been found in ggml-org llama.cpp up to b13235. The impacted element is the function get_arr of the file src/llama-model-loader.cpp. The manipulation leads to numeric truncation error. The attack needs to be performed locally. The exploit has been disclosed to the public and may be used. The pull request to fix this issue awaits acceptance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
