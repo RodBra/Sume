@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:18:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:00:55 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>AI agent attacks are noisy, predictable and beatable, says Defused CEO</title>
+      <link>https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:55 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can mislead defenders. Kohonen describes what makes a decoy easy for an agent to spot, what a company should do in the first hour after finding a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI is changing cybersecurity from the codebase to the factory floor</title>
+      <link>https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:30:18 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, industrial security, and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>What Happens When Security Teams Give AI a Goal Instead of a Task</title>
       <link>https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</link>
@@ -135,6 +153,55 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Ainda sem nota CVSS · CWE-1230. Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: from 2.0.1 through 2.0.3. When AI chat and a VectorSearch plugin are enabled, semantic search did not enforce content visibility checks, allowing authenticated users to retrieve hidden, pending, or deleted question and answer content. Users are recommended to upgrade to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Polyphony: Recursive Self-Improvement for Agent Red-Teaming</title>
+      <link>https://arxiv.org/abs/2612.44660v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.44660v1</guid>
+      <pubDate>Mon, 28 Dec 2026 11:14:55 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;[Tengyun Ma, Yihao Zhang, Hangsheng Zhang et al.] An automated red team can build a library of successful tests without ever producing one program that reproduces them together. We present Polyphony, a recursive self-improvement framework for agent red-teaming in real interactive environments, where safety failures alter system state and cause tangible harm. Driven by execution-grounded environment feedback, Polyphon…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies</title>
+      <link>https://arxiv.org/abs/2612.44514v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.44514v1</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:30 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Itamar Eliakim, Yoni Birman] Some vision-language-action (VLA) policies encode a robot&amp;#39;s joint and gripper measurements in the same token sequence as the task instruction. Of 30,641 public LeRobot checkpoints we classified on the Hugging Face Hub, 3,285 (10.7%) used this design. We study measurement-forgery prompt injection, in which task text presents a false reading alongside genuine sensor feedback while the requ…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Do Language Models Reassess Safety When the Task Changes?</title>
+      <link>https://arxiv.org/abs/2612.44404v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.44404v1</guid>
+      <pubDate>Mon, 28 Dec 2026 07:32:23 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM08 Hidden Context Exposure</category>
+      <description>&lt;p&gt;[Jincheng Ying, Yinhao Xiao, Wenlin Li et al.] Safety alignment trains large language models (LLMs) to refuse harmful requests while remaining useful on benign tasks. To make this distinction, an LLM must consider both the content of a request and what the user asks it to do. For example, translating a question about a dangerous activity may be safe, whereas answering it may provide instructions for carrying out that…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM08 Hidden Context Exposure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Grant Once, Revoke Everywhere: Cross-Application AI Agent Authorization via On-Chain Credentials</title>
+      <link>https://arxiv.org/abs/2612.44375v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.44375v1</guid>
+      <pubDate>Mon, 28 Dec 2026 07:08:57 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Ko Fujimura] A human who delegates work to an autonomous agent must be able to grant, inspect, time-bound and unilaterally revoke its authority across every tool it may touch: Model Context Protocol (MCP) servers, web APIs, smart contracts. Where authorization is administered application by application, each keeps its own subject-role list and revocation path, so one delegation is administered repeatedly and a stale…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Agentic AI in System-on-Chip Design and Verification: A Survey</title>
+      <link>https://arxiv.org/abs/2612.44367v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.44367v1</guid>
+      <pubDate>Mon, 28 Dec 2026 07:05:55 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Muhammed Kawser Ahmed, Forcha Peter, Zhaoqi Wang et al.] Large language models (LLMs) can write hardware description code, but a single model response rarely meets the correctness, timing, and security requirements of a System-on-Chip (SoC). Recent work therefore places LLMs inside agents that plan, call electronic design automation (EDA) tools, read the results, and revise their own output. This survey reviews agen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>The fake Zoom call your AI SDR booked for you</title>
@@ -406,69 +473,6 @@
       <category>Infra: RCE</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-94. dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path class and object introspection to escape _safe_builtins() and execute code as the demo user.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>From Solving to Understanding: An Empirical Study of a Solver-Connected Language Model in No-Limit Hold&#39;em</title>
-      <link>https://arxiv.org/abs/2612.42608v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.42608v1</guid>
-      <pubDate>Sat, 26 Dec 2026 07:39:33 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Alex Lin, Andrew Cooper] How reliable is the poker advice that large language models give? We evaluated Claude Fable 5.2 on postflop decisions in six-handed no-limit hold&amp;#39;em with starting stacks of 100 big blinds (bb). We tested Fable with and without access to GTO Fisher through the Model Context Protocol (MCP) as it answered strategy questions and reviewed real hands. Without a solver, Fable&amp;#39;s qualitative understa…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SGuard: A Semantic Firewall for LLM Agents at the Network Gateway</title>
-      <link>https://arxiv.org/abs/2612.42606v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.42606v1</guid>
-      <pubDate>Sat, 26 Dec 2026 07:38:23 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Cheng Li, Peichun Hua, Yibo Huang et al.] Large language model (LLM) agents are increasingly deployed in personal and enterprise environments, where they invoke tools to access data and act on users&amp;#39; behalf. They operate in an iterative loop: a remote model proposes tool calls, and a local runtime executes them and returns the outputs to guide subsequent actions. This loop exposes agents to two complementary threats…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llm-d-router: resource allocation without limits (CVE-2026-160128)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160128</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160128</guid>
-      <pubDate>Sat, 26 Dec 2026 04:18:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-770. llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory via unbounded prefill response buffering. Attackers can send long prompts with prompt_logprobs so bufferedResponseWriter and json.Unmarshal consume gigabytes, getting the sidecar pod OOM-killed and failing routed r…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Arcjet Go SDK: incomplete redaction (CVE-2026-160030)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160030</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160030</guid>
-      <pubDate>Fri, 25 Dec 2026 16:18:31 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-212. Arcjet Go SDK before 1.0.0-rc.2 contains an incomplete redaction vulnerability in redact.Redact() that applies incorrect byte offsets from the redact.wasm engine to original text. Attackers controlling preceding text with percent-escapes or leading dots can shift redaction spans, leaving card numbers or other sensitive data in logs or AI provider inputs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition</title>
-      <link>https://arxiv.org/abs/2612.42163v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.42163v1</guid>
-      <pubDate>Fri, 25 Dec 2026 14:10:51 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Yonatan Vernik, John Fleming, Shan Pandya et al.] Factored cognition is an alignment concept where a task is split into subtasks, each worked on by separate instance of the model with specific roles and limited communication, making it harder to coordinate and implement different parts of an attack. We investigate whether a control protocol with planner-implementers and implementer-implementer separation can improve…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in AtlasAiDev MCP… (CVE-2026-159313)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159313</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159313</guid>
-      <pubDate>Fri, 25 Dec 2026 09:18:00 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM10 Improper Output Handling</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in AtlasAiDev MCP Server for WordPress ai-workflow-automation-ai-agent-hub allows Stored XSS.This issue affects MCP Server for WordPress: from n/a before 2.0.10.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows</title>
-      <link>https://arxiv.org/abs/2612.41825v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41825v1</guid>
-      <pubDate>Fri, 25 Dec 2026 06:18:56 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Ting Liu] Stateless LLM agent protocols orchestrate data transfers across tools run by distinct organizations, exposing three escalating security regimes: (I) containing an untrusted or prompt-injected relay when peers act honestly, (II) adjudicating post-execution repudiation disputes without trusting mutable logs, and (III) enforcing atomic fairness when a peer or witness actively deviates mid-exchange. Prior agen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
