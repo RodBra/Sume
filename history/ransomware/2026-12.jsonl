@@ -2198,3 +2198,5 @@
 {"id":"c1689ae101a1e6d7","discovered":"2026-12-29T15:15:06Z","group":"booba team","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2026-12-29"}
 {"id":"795be12d1b64156f","discovered":"2026-12-29T15:15:05Z","group":"booba team","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-29"}
 {"id":"109a0a5eb52a175e","discovered":"2026-12-29T15:15:04Z","group":"booba team","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-29"}
+{"id":"a3a8a791baa82a4d","discovered":"2026-12-29T16:15:42Z","group":"booba team","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-29"}
+{"id":"05bd94c0b38e9330","discovered":"2026-12-29T16:15:40Z","group":"alduin","victim":null,"sector":null,"country":"Índia","first_seen":"2026-12-29"}
