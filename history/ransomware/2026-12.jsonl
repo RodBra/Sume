@@ -2209,3 +2209,5 @@
 {"id":"e6356c773db260ba","discovered":"2026-12-29T21:15:50Z","group":"insomnia","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-29"}
 {"id":"23a5beeb76373a01","discovered":"2026-12-29T21:15:46Z","group":"dark project","victim":null,"sector":null,"country":null,"first_seen":"2026-12-29"}
 {"id":"0a2a56f794b1d423","discovered":"2026-12-29T21:15:44Z","group":"dark project","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-29"}
+{"id":"941ee184c5b8f712","discovered":"2026-12-29T23:15:14Z","group":"2027 dataleaks","victim":null,"sector":null,"country":null,"first_seen":"2026-12-29"}
+{"id":"ce8fca2e11fbfd0e","discovered":"2026-12-29T23:15:12Z","group":"2027 dataleaks","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-29"}
