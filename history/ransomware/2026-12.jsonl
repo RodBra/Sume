@@ -2175,3 +2175,6 @@
 {"id":"857086047a2b309c","discovered":"2026-12-29T04:15:06Z","group":"n0n","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-29"}
 {"id":"b3043d43829a7d29","discovered":"2026-12-29T04:15:05Z","group":"n0n","victim":null,"sector":"Saúde","country":"África do Sul","first_seen":"2026-12-29"}
 {"id":"9f6395caccef8ba8","discovered":"2026-12-29T04:15:04Z","group":"n0n","victim":null,"sector":null,"country":"EUA","first_seen":"2026-12-29"}
+{"id":"c240a086bbcc2b37","discovered":"2026-12-29T06:15:08Z","group":"n0n","victim":null,"sector":"Jurídico","country":"EUA","first_seen":"2026-12-29"}
+{"id":"df424ef612ced6e9","discovered":"2026-12-29T05:40:13Z","group":"wasp","victim":null,"sector":null,"country":"Portugal","first_seen":"2026-12-29"}
+{"id":"749d4aec1cc29c84","discovered":"2026-12-29T05:40:10Z","group":"wasp","victim":null,"sector":null,"country":null,"first_seen":"2026-12-29"}

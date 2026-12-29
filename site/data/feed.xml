@@ -273,6 +273,16 @@
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-400, CWE-1333. A flaw has been found in dgtlmoon changedetection.io up to 0.71.3. This impacts the function _html_text of the file changedetectionio/processors/restock_diff/plugins/llm_restock.py of the component LLM Restock Plugin. This manipulation causes inefficient regular expression complexity. The attack may be initiated remotely. Upgrading to version 0.71.4 will fix this issue…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling</title>
+      <link>https://arxiv.org/abs/2612.44038v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.44038v1</guid>
+      <pubDate>Sun, 27 Dec 2026 23:54:40 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Kamrul Hasan, Joyce Malicha] The reported success of automated jailbreak attacks depends on choices that are rarely held fixed: the judge, the query budget, the prompt format, and the number of samples drawn. Our earlier study of four open-weight 7B chat models found that a black-box evolutionary attack matched a reduced-step variant of the white-box GCG attack (47.0% success each, against 33.5% for static prompts).…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>A security flaw has been discovered in enricoros big-AGI up to 2.1.1 (CVE-2026-160187)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160187</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160187</guid>
@@ -280,6 +290,16 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-522. A security flaw has been discovered in enricoros big-AGI up to 2.1.1. This vulnerability affects the function openAIAccess of the file src/modules/llms/server/openai/openai.access.ts. Performing a manipulation of the argument oaiHost results in insufficiently protected credentials. The attack can be initiated remotely. The exploit has been released to the public and may be used…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees</title>
+      <link>https://arxiv.org/abs/2612.43636v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.43636v1</guid>
+      <pubDate>Sun, 27 Dec 2026 14:27:40 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Zedian Shao, Jehad Hussein, Teodora Baluta] When following user instructions, large language models (LLMs) often process data from untrusted sources. Such data may contain attacker-injected instructions that manipulate LLMs into following only the attacker&amp;#39;s instructions.This threat, known as indirect prompt injection, is among the top security vulnerabilities for LLMs. Most existing defenses aim to distinguish inje…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
     <item>
       <title>ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in… (CVE-2026-160584)</title>
@@ -301,6 +321,15 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-306. OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_file and write_file to read and overwrite workspace files, and abuse /ui/api to read configuration a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Cost of Per-Group Thresholds for Prompt-Injection Detectors When the Attacker Chooses the Group</title>
+      <link>https://arxiv.org/abs/2612.43617v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.43617v1</guid>
+      <pubDate>Sun, 27 Dec 2026 14:13:55 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;[Yusuf Khalid Shire, Sang-Chul Kim] A prompt-injection detector can keep a fixed false-positive rate if its threshold is re-set on a stored reference of benign text. One global threshold spends this false-positive budget unevenly across benign groups, such as input channels and text formats. We found no earlier measurement of how much detection one threshold per group costs when the attacker chooses the group. We rep…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
     </item>
     <item>
       <title>Missing Authorization vulnerability in Mehul Gohil Aculect AI Companion aculect-ai-companion allows Exploiting… (CVE-2026-150896)</title>
@@ -440,37 +469,6 @@
       <pubDate>Fri, 25 Dec 2026 06:18:56 +0000</pubDate>
       <category>Pesquisa</category>
       <description>&lt;p&gt;[Ting Liu] Stateless LLM agent protocols orchestrate data transfers across tools run by distinct organizations, exposing three escalating security regimes: (I) containing an untrusted or prompt-injected relay when peers act honestly, (II) adjudicating post-execution repudiation disputes without trusting mutable logs, and (III) enforcing atomic fairness when a peer or witness actively deviates mid-exchange. Prior agen…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection</title>
-      <link>https://arxiv.org/abs/2612.41719v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41719v1</guid>
-      <pubDate>Fri, 25 Dec 2026 03:36:36 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Zhengqing Liu, Han Fang, Zehua Ma et al.] Adaptive indirect prompt injection (IPI) relies on feedback to determine whether an attack has succeeded and how it should proceed. Yet receiving feedback does not necessarily reveal whether an injection has worked. In black-box settings with limited execution visibility, a target agent may execute an injected action while reporting only the legitimate user task, or claim co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>@yawlabs/fetch-mcp 0.3.0 before 0.7.1 contains a server-side request forgery vulnerability in httpRequest() and… (CVE-2026-159632)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159632</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159632</guid>
-      <pubDate>Fri, 25 Dec 2026 03:18:13 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-918. @yawlabs/fetch-mcp 0.3.0 before 0.7.1 contains a server-side request forgery vulnerability in httpRequest() and sendHop() that skips validation for literal-IP redirect hops. Attackers using prompt injection can redirect fetches to loopback, private, or cloud metadata addresses, exposing instance credentials and internal HTTP services.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0 (CVE-2026-159335)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159335</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159335</guid>
-      <pubDate>Fri, 25 Dec 2026 01:18:33 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-918. A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0. Impacted is the function validateUploadProxyTarget of the file src/lib/uploadProxyTarget.js of the component Upload Proxy. The manipulation of the argument x-proxy-target-url results in server-side request forgery. The attack may be launched remotely. The exploit is now public and may be used. The patch is ide…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
