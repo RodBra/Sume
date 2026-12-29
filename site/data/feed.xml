@@ -5,9 +5,65 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:19:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:43:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Hidden Claude Code data collector used on less than 10% of users</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/</guid>
+      <pubDate>Tue, 29 Dec 2026 14:43:10 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>3 AI Adoption Risks That Can Be Corrected — If You Act Now</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now</guid>
+      <pubDate>Tue, 29 Dec 2026 14:30:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pulumi MCP Server (@pulumi/mcp-server) prior to 0.3.0 contains an argument injection vulnerability in its registry… (CVE-2026-82516)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-82516</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-82516</guid>
+      <pubDate>Tue, 29 Dec 2026 14:19:59 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-88. Pulumi MCP Server (@pulumi/mcp-server) prior to 0.3.0 contains an argument injection vulnerability in its registry tools, which pass the caller-supplied provider parameter to &amp;#39;pulumi package get-schema&amp;#39; without a &amp;#39;--&amp;#39; terminator, so a value beginning with &amp;#39;-&amp;#39; is parsed as a command-line option. Attackers who can invoke the registry tools, including unauthenticated remote attacker…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in… (CVE-2026-82515)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-82515</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-82515</guid>
+      <pubDate>Tue, 29 Dec 2026 14:19:58 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-94, CWE-306. Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport, which binds to all interfaces by default and mints MCP sessions without any credential, combined with registry tools that pass a caller-supplied provider value to &amp;#39;pulumi package get-schema&amp;#39;, which fetches and runs the named provid…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Skyphone: OS command injection (CVE-2026-161875)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161875</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161875</guid>
+      <pubDate>Tue, 29 Dec 2026 14:19:55 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM03 Excessive Agency</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-78. Skyphone before 0.3.5 contains an OS command injection vulnerability in launch_app() that allows attackers to run shell commands by supplying unsanitized app names interpolated into an adb monkey command. Attackers steering the AI agent through screen content, notifications, or web pages can inject shell metacharacters via the MCP launch_app tool to grant permissions, install pack…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PhoneBox: UI misrepresentation (CVE-2026-161872)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161872</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161872</guid>
+      <pubDate>Tue, 29 Dec 2026 14:19:54 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-451. PhoneBox before 0.13.3 contains a UI misrepresentation vulnerability in phone permission cards for AI coding-agent requests, which truncate commands at 3,000 characters and omit the sandbox, background and notebook edit fields. Attackers steering a coding agent through hostile repository or web content can hide harmful commands beyond the cut, so users approving on the phone unkn…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Gmail-MCP-Server: path traversal (CVE-2026-161558)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161558</link>
@@ -187,7 +243,7 @@
       <guid isPermaLink="true">https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</guid>
       <pubDate>Mon, 28 Dec 2026 15:47:05 +0000</pubDate>
       <category>Comunidade</category>
-      <description>&lt;p&gt;Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+      <description>&lt;p&gt;Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
     </item>
     <item>
       <title>Anthropic removes Claude app system scanner after privacy backlash</title>
@@ -417,65 +473,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-400, CWE-1333. A flaw has been found in dgtlmoon changedetection.io up to 0.71.3. This impacts the function _html_text of the file changedetectionio/processors/restock_diff/plugins/llm_restock.py of the component LLM Restock Plugin. This manipulation causes inefficient regular expression complexity. The attack may be initiated remotely. Upgrading to version 0.71.4 will fix this issue…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling</title>
-      <link>https://arxiv.org/abs/2612.44038v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.44038v1</guid>
-      <pubDate>Sun, 27 Dec 2026 23:54:40 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Kamrul Hasan, Joyce Malicha] The reported success of automated jailbreak attacks depends on choices that are rarely held fixed: the judge, the query budget, the prompt format, and the number of samples drawn. Our earlier study of four open-weight 7B chat models found that a black-box evolutionary attack matched a reduced-step variant of the white-box GCG attack (47.0% success each, against 33.5% for static prompts).…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A security flaw has been discovered in enricoros big-AGI up to 2.1.1 (CVE-2026-160187)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160187</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160187</guid>
-      <pubDate>Sun, 27 Dec 2026 16:19:03 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-522. A security flaw has been discovered in enricoros big-AGI up to 2.1.1. This vulnerability affects the function openAIAccess of the file src/modules/llms/server/openai/openai.access.ts. Performing a manipulation of the argument oaiHost results in insufficiently protected credentials. The attack can be initiated remotely. The exploit has been released to the public and may be used…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees</title>
-      <link>https://arxiv.org/abs/2612.43636v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.43636v1</guid>
-      <pubDate>Sun, 27 Dec 2026 14:27:40 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Zedian Shao, Jehad Hussein, Teodora Baluta] When following user instructions, large language models (LLMs) often process data from untrusted sources. Such data may contain attacker-injected instructions that manipulate LLMs into following only the attacker&amp;#39;s instructions.This threat, known as indirect prompt injection, is among the top security vulnerabilities for LLMs. Most existing defenses aim to distinguish inje…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in… (CVE-2026-160584)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160584</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160584</guid>
-      <pubDate>Sun, 27 Dec 2026 14:19:52 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-78. ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell metacharacters, which reconnectCommand() inserts into ECC_MCP_RECONNECT_COMMAND for…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote… (CVE-2026-160567)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160567</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160567</guid>
-      <pubDate>Sun, 27 Dec 2026 14:19:44 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-306. OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_file and write_file to read and overwrite workspace files, and abuse /ui/api to read configuration a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Cost of Per-Group Thresholds for Prompt-Injection Detectors When the Attacker Chooses the Group</title>
-      <link>https://arxiv.org/abs/2612.43617v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.43617v1</guid>
-      <pubDate>Sun, 27 Dec 2026 14:13:55 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;[Yusuf Khalid Shire, Sang-Chul Kim] A prompt-injection detector can keep a fixed false-positive rate if its threshold is re-set on a stored reference of benign text. One global threshold spends this false-positive budget unevenly across benign groups, such as input channels and text formats. We found no earlier measurement of how much detection one threshold per group costs when the attacker chooses the group. We rep…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
