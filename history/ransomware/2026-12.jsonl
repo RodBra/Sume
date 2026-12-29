@@ -2190,3 +2190,5 @@
 {"id":"cdb414aa016f605e","discovered":"2026-12-29T11:15:25Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-29"}
 {"id":"5277a68f9ca312f5","discovered":"2026-12-29T11:15:24Z","group":"qilin","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-29"}
 {"id":"6950746e1343e244","discovered":"2026-12-29T11:15:23Z","group":"qilin","victim":null,"sector":"Serviços empresariais","country":null,"first_seen":"2026-12-29"}
+{"id":"f79c7e44afcd60ac","discovered":"2026-12-29T12:15:33Z","group":"sanguis","victim":null,"sector":null,"country":null,"first_seen":"2026-12-29"}
+{"id":"eb7d4d7ba499f6e1","discovered":"2026-12-29T12:15:30Z","group":"qilin","victim":null,"sector":"Terceiro setor","country":null,"first_seen":"2026-12-29"}
