@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:00:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:30:40 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Companies gave AI agents power they’re struggling to take back</title>
+      <link>https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:40 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out destructive actions without human approval. In many cases, it doesn’t take an attacker for things to go wrong. Unapproved AI comma…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Security teams rate human threat hunters above LLMs for catching new attacks</title>
       <link>https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/</link>
@@ -467,16 +476,6 @@
       <category>Pesquisa</category>
       <category>Blue team</category>
       <description>&lt;p&gt;[Madhur Jindal] Before the generative AI era, Gibberish Detector was built to keep gibberish out of conversational chatbots. Its use has since grown far beyond anything it was built for. Meant to check what people type, this small classifier has over 12 million downloads and today judges what language models write. In red teaming, it steers attacking models towards readable prompts; in machine unlearning, it measures…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Exposure of sensitive information through metadata vulnerability in Apache Answer (CVE-2026-113376)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-113376</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-113376</guid>
-      <pubDate>Mon, 28 Dec 2026 11:18:05 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Ainda sem nota CVSS · CWE-1230. Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: from 2.0.1 through 2.0.3. When AI chat and a VectorSearch plugin are enabled, semantic search did not enforce content visibility checks, allowing authenticated users to retrieve hidden, pending, or deleted question and answer content. Users are recommended to upgrade to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
