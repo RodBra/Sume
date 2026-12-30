@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:42:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:19:36 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>RedAmon 2.1.0: improper link resolution (CVE-2026-162457)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162457</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162457</guid>
+      <pubDate>Wed, 30 Dec 2026 12:19:36 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-59. RedAmon 2.1.0 before 8.2.1 contains an improper link resolution vulnerability in the CodeFix navigation tools github_find_references, github_find_definition and github_repo_map that allows attackers to read files outside the repository. Attackers controlling a processed repository can commit symlinks to /proc/self/environ or other container files, leaking credentials like INTERNA…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Zaneris Passenger 0.5.0: read-only bypass (CVE-2026-162452)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162452</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162452</guid>
+      <pubDate>Wed, 30 Dec 2026 12:19:34 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.8) · CWE-436. Zaneris Passenger 0.5.0 before 0.5.12 contains a read-only bypass vulnerability in the MCP database tool, where SqlText misparses bracketed parameter names in SQLite statements. Attackers using prompt injection can make agents hide extra statements, including run-time ATTACH, to read outside databases, create files, or modify DuckDB databases.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
     <item>
       <title>New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
       <link>https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html</link>
@@ -461,22 +480,6 @@
       <category>LLM01 Prompt Injection</category>
       <category>LLM05 Data/Model Poisoning</category>
       <description>&lt;p&gt;[Travis Lelle] US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic</title>
-      <link>https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</guid>
-      <pubDate>Mon, 28 Dec 2026 15:47:05 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic removes Claude app system scanner after privacy backlash</title>
-      <link>https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/</guid>
-      <pubDate>Mon, 28 Dec 2026 15:23:54 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Hacker News, BleepingComputer&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
