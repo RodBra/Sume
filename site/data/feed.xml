@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:19:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:18:45 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Infragate capa 2.1.0 before 3.1.1 contains a missing authorization vulnerability in capa install that allows attackers… (CVE-2026-162667)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162667</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162667</guid>
+      <pubDate>Wed, 30 Dec 2026 19:18:45 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-862. Infragate capa 2.1.0 before 3.1.1 contains a missing authorization vulnerability in capa install that allows attackers to exfiltrate local secrets through remote MCP server headers sourced from fromFile or fromEnv values. Attackers controlling a project&amp;#39;s capabilities file can make capa install send single-line local files or environment variables, such as access tokens, to thei…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A flaw has been found in artokun comfyui-mcp up to 1.0.1 (CVE-2026-162197)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162197</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162197</guid>
+      <pubDate>Wed, 30 Dec 2026 19:18:37 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-345, CWE-346. A flaw has been found in artokun comfyui-mcp up to 1.0.1. Affected by this vulnerability is the function attemptListen of the file src/services/ui-bridge.ts of the component Panel UI-bridge WebSocket Listener. This manipulation causes origin validation error. It is possible to initiate the attack remotely. The exploit has been published and may be used. Upgrading to ver…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ycode: missing authorization (CVE-2026-162585)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162585</link>
@@ -460,26 +479,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-22. ccglass 0.2.0 before 1.1.3 contains a path traversal vulnerability in src/store.js that lets attackers read JSON files outside the log folder through unconfined session names and entry IDs. A malicious web page or MCP tool caller can reach the unauthenticated localhost dashboard to read files and, from 0.4.0, overwrite them via readRecordFile() rewriting.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>browser-use: allowlist bypass (CVE-2026-160849)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160849</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160849</guid>
-      <pubDate>Mon, 28 Dec 2026 16:19:55 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-185. browser-use through 1.0.12 contains an allowlist bypass vulnerability in the wildcard host matching of allowed_domains and prohibited_domains, where fnmatch-based patterns let * cross domain-label boundaries. Attackers who steer agent navigation via prompt injection, links, or redirects can reach attacker-controlled hosts like good.com.evil.com that the allowlist accepts.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</title>
-      <link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</guid>
-      <pubDate>Mon, 28 Dec 2026 16:09:24 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
