@@ -2234,3 +2234,5 @@
 {"id":"86cdd41bb1616c59","discovered":"2026-12-30T08:43:54Z","group":"kodot","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-30"}
 {"id":"b08ecdaf37d53539","discovered":"2026-12-30T08:43:53Z","group":"kodot","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-30"}
 {"id":"1f27588495057a39","discovered":"2026-12-30T08:43:52Z","group":"kodot","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-30"}
+{"id":"8215f5f4fed72ecd","discovered":"2026-12-30T14:15:12Z","group":"rhysida","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-30"}
+{"id":"bbbfffe9ca8e58ab","discovered":"2026-12-30T14:15:09Z","group":"qilin","victim":null,"sector":"Educação","country":null,"first_seen":"2026-12-30"}
