@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:20:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:00:04 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Security teams rate human threat hunters above LLMs for catching new attacks</title>
+      <link>https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:04 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same group called the models effective. Put those numbers together and roughly a quarter of these users, at m…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A vulnerability was found in Dataease SQLBot up to 1.10.1/1.10.2/1.10.3/1.10.4 (CVE-2026-161588)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161588</link>
@@ -468,15 +477,6 @@
       <category>Blue team</category>
       <category>LLM02 Sensitive Info Disclosure</category>
       <description>&lt;p&gt;Ainda sem nota CVSS · CWE-1230. Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: from 2.0.1 through 2.0.3. When AI chat and a VectorSearch plugin are enabled, semantic search did not enforce content visibility checks, allowing authenticated users to retrieve hidden, pending, or deleted question and answer content. Users are recommended to upgrade to…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Polyphony: Recursive Self-Improvement for Agent Red-Teaming</title>
-      <link>https://arxiv.org/abs/2612.44660v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.44660v1</guid>
-      <pubDate>Mon, 28 Dec 2026 11:14:55 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;[Tengyun Ma, Yihao Zhang, Hangsheng Zhang et al.] An automated red team can build a library of successful tests without ever producing one program that reproduces them together. We present Polyphony, a recursive self-improvement framework for agent red-teaming in real interactive environments, where safety failures alter system state and cause tangible harm. Driven by execution-grounded environment feedback, Polyphon…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
