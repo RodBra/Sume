@@ -2212,3 +2212,6 @@
 {"id":"941ee184c5b8f712","discovered":"2026-12-29T23:15:14Z","group":"2027 dataleaks","victim":null,"sector":null,"country":null,"first_seen":"2026-12-29"}
 {"id":"ce8fca2e11fbfd0e","discovered":"2026-12-29T23:15:12Z","group":"2027 dataleaks","victim":null,"sector":"Construção","country":null,"first_seen":"2026-12-29"}
 {"id":"1caa4ddc3220f0af","discovered":"2026-12-29T23:40:10Z","group":"wasp","victim":null,"sector":null,"country":null,"first_seen":"2026-12-30"}
+{"id":"d8c28179e4cdbc31","discovered":"2026-12-30T01:15:52Z","group":"n0n","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-30"}
+{"id":"8e75d5e265301d57","discovered":"2026-12-30T00:20:15Z","group":"lockbit5","victim":null,"sector":null,"country":null,"first_seen":"2026-12-30"}
+{"id":"7568d87613e62dc3","discovered":"2026-12-30T00:19:52Z","group":"climax","victim":null,"sector":"Indústria","country":null,"first_seen":"2026-12-30"}
