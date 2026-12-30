@@ -5,9 +5,36 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:19:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Why One-Size-Fits-All AI Governance Fails in APAC</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac</guid>
+      <pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Global AI strategies often fall short in the Asia-Pacific region. In this video Q&amp;amp;A, IQSIGHT&amp;#39;s Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Yunion Cloudpods: authorization bypass (CVE-2026-162302)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162302</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162302</guid>
+      <pubDate>Wed, 30 Dec 2026 01:18:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-639. Yunion Cloudpods through 4.1.0-rc.4 contains an authorization bypass vulnerability in the llm service MCP agent feature because aiproxy_virtual_key_id ownership is never verified. Authenticated project users can bind another user&amp;#39;s gateway key ID to an agent with an attacker-controlled llm_url, then chat to receive the plaintext key as a Bearer token.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MCP Registry 0.0.1: resource allocation without limits (CVE-2026-162304)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162304</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162304</guid>
+      <pubDate>Wed, 30 Dec 2026 01:18:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-770. MCP Registry 0.0.1 before 1.8.57 contains an allocation of resources without limits vulnerability in package ownership validation that allows authenticated publishers to exhaust memory. Attackers can submit server entries referencing npm, PyPI, or NuGet packages with oversized metadata, indexes, or READMEs to slow the service or interrupt other users&amp;#39; requests.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>BentoML: OS command injection (CVE-2026-162157)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162157</link>
@@ -451,33 +478,6 @@
       <pubDate>Mon, 28 Dec 2026 06:50:00 +0000</pubDate>
       <category>Fontes primárias</category>
       <description>&lt;p&gt;A fake Zoom call booked by an AI SDR ended with malware on a fintech work laptop. How the attack works, why careful people fall for it and how to stop it.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Adversa AI&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Companies give AI agents human-level access, often without a key security control</title>
-      <link>https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/</guid>
-      <pubDate>Mon, 28 Dec 2026 06:00:46 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold human-level permissions or more, 51% answered “no” for at least one of five security capabilities. Where agents are kep…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CISOs on when to trust AI, which flaws need fixing first and where money should go</title>
-      <link>https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/</guid>
-      <pubDate>Mon, 28 Dec 2026 05:30:31 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations. The interviews also explore how organizations can manage evolving risks,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Vstorm full-stack-ai-agent-template (aka fastapi-fullstack) before 0.2.23 has incorrect access control in generated… (CVE-2026-160698)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160698</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160698</guid>
-      <pubDate>Mon, 28 Dec 2026 05:19:41 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM09 Vector/Embedding</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.4) · CWE-863. Vstorm full-stack-ai-agent-template (aka fastapi-fullstack) before 0.2.23 has incorrect access control in generated FastAPI RAG applications. Authenticated users can clone third-party sync source credentials across tenants via POST /knowledge-bases/{kb_id}/sync-sources/{source_id}/clone, query unauthorized collections via POST /rag/search, and perform write or delete actions on…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM09 Vector/Embedding&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
