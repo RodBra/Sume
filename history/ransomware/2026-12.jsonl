@@ -2222,3 +2222,15 @@
 {"id":"51728bf727071358","discovered":"2026-12-30T05:15:28Z","group":"obsoft","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-30"}
 {"id":"1372212fd3393c91","discovered":"2026-12-30T06:15:04Z","group":"majinahanashi","victim":null,"sector":null,"country":null,"first_seen":"2026-12-30"}
 {"id":"6dc1974aa2501b6c","discovered":"2026-12-30T08:15:09Z","group":"exodus","victim":null,"sector":null,"country":null,"first_seen":"2026-12-30"}
+{"id":"7e877f8ad422ed50","discovered":"2026-12-30T08:44:03Z","group":"red john","victim":null,"sector":null,"country":null,"first_seen":"2026-12-30"}
+{"id":"c806fa21efab247b","discovered":"2026-12-30T08:44:02Z","group":"red john","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-30"}
+{"id":"33b9d96045aa5bf2","discovered":"2026-12-30T08:44:01Z","group":"red john","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-30"}
+{"id":"5a9fbe87544eb778","discovered":"2026-12-30T08:44:00Z","group":"red john","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-30"}
+{"id":"b6c01352991cd822","discovered":"2026-12-30T08:43:59Z","group":"red john","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-30"}
+{"id":"cc339972a3c777f0","discovered":"2026-12-30T08:43:58Z","group":"red john","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-30"}
+{"id":"fbd72f36a4b4c8de","discovered":"2026-12-30T08:43:57Z","group":"red john","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-30"}
+{"id":"b4d8c1a3796b923f","discovered":"2026-12-30T08:43:56Z","group":"red john","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-30"}
+{"id":"cea400de39d802b0","discovered":"2026-12-30T08:43:55Z","group":"red john","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-30"}
+{"id":"86cdd41bb1616c59","discovered":"2026-12-30T08:43:54Z","group":"kodot","victim":null,"sector":"Logística","country":null,"first_seen":"2026-12-30"}
+{"id":"b08ecdaf37d53539","discovered":"2026-12-30T08:43:53Z","group":"kodot","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-30"}
+{"id":"1f27588495057a39","discovered":"2026-12-30T08:43:52Z","group":"kodot","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-30"}
