@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:19:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:19:26 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Ycode: missing authorization (CVE-2026-162585)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162585</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162585</guid>
+      <pubDate>Wed, 30 Dec 2026 16:19:26 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-862. Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/roles.ts assigns roleless Supabase accounts a default role. Attackers can self-register using the public Supabase anon key to read form submissions, modify and publish site custom code, and create API keys and MCP tokens…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>RedAmon 2.1.0: improper link resolution (CVE-2026-162457)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162457</link>
@@ -470,16 +480,6 @@
       <category>Red team</category>
       <category>LLM05 Data/Model Poisoning</category>
       <description>&lt;p&gt;Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models</title>
-      <link>https://arxiv.org/abs/2612.45073v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45073v1</guid>
-      <pubDate>Mon, 28 Dec 2026 16:03:37 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;[Travis Lelle] US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
