@@ -2247,3 +2247,5 @@
 {"id":"120a34a63afee540","discovered":"2026-12-30T22:15:34Z","group":"nullset","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-30"}
 {"id":"ae59bdda9b92ccf3","discovered":"2026-12-30T22:15:07Z","group":"cuckleaks","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-30"}
 {"id":"56984f133984dcd6","discovered":"2026-12-30T22:15:06Z","group":"cuckleaks","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-30"}
+{"id":"c9ccd6acb5246137","discovered":"2026-12-30T23:16:15Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-30"}
+{"id":"a1f489bd2750d0ef","discovered":"2026-12-30T23:16:14Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-30"}

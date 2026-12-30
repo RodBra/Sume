@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:44:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:47:28 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
+      <link>https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</guid>
+      <pubDate>Wed, 30 Dec 2026 22:47:28 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)</title>
       <link>https://osv.dev/vulnerability/GHSA-cpqq-22v3-2wfm</link>
@@ -471,15 +479,6 @@
       <category>Pesquisa</category>
       <category>Purple team</category>
       <description>&lt;p&gt;[Xinping Lei, Kefan Yu, Jiajun Shi et al.] Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier&amp;#39;s bank details yet fail to redirect a single payment because it misunderstands the organization&amp;#39;s settlement rules. Achieving such outcomes requires joint reasoning about technical dependencies and business dependencies. We introduce EvilBench, an…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
-      <link>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</guid>
-      <pubDate>Mon, 28 Dec 2026 17:00:39 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone&amp;#39;s been digging through the board&amp;#39;s emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers&amp;#39; databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
