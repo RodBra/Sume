@@ -198,6 +198,14 @@
       <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-451. PhoneBox before 0.13.3 contains a UI misrepresentation vulnerability in phone permission cards for AI coding-agent requests, which truncate commands at 3,000 characters and omit the sandbox, background and notebook edit fields. Attackers steering a coding agent through hostile repository or web content can hide harmful commands beyond the cut, so users approving on the phone unkn…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem</title>
+      <link>https://arxiv.org/abs/2612.46586v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.46586v1</guid>
+      <pubDate>Tue, 29 Dec 2026 13:27:45 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Daniel Ogenrwot, Woojoong Kim, John Businge] The Model Context Protocol (MCP) connects applications built on large language models to external tools and data. Its 2026-07-28 revision shipped with v2 of the official Python and TypeScript SDKs. We mined 32,939 GitHub repositories for v2 adoption signals, v1 ceilings, and source-inferred protocol support. Existing TypeScript server entry points retain legacy behavior a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Gmail-MCP-Server: path traversal (CVE-2026-161558)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161558</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161558</guid>
@@ -469,16 +477,6 @@
       <category>Pesquisa</category>
       <category>Red team</category>
       <description>&lt;p&gt;[Tengyun Ma, Yihao Zhang, Hangsheng Zhang et al.] An automated red team can build a library of successful tests without ever producing one program that reproduces them together. We present Polyphony, a recursive self-improvement framework for agent red-teaming in real interactive environments, where safety failures alter system state and cause tangible harm. Driven by execution-grounded environment feedback, Polyphon…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies</title>
-      <link>https://arxiv.org/abs/2612.44514v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.44514v1</guid>
-      <pubDate>Mon, 28 Dec 2026 09:00:30 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Itamar Eliakim, Yoni Birman] Some vision-language-action (VLA) policies encode a robot&amp;#39;s joint and gripper measurements in the same token sequence as the task instruction. Of 30,641 public LeRobot checkpoints we classified on the Hugging Face Hub, 3,285 (10.7%) used this design. We study measurement-forgery prompt injection, in which task text presents a false reading alongside genuine sensor feedback while the requ…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
