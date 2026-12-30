@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:18:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:42:48 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
+      <link>https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html</guid>
+      <pubDate>Wed, 30 Dec 2026 11:42:48 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Mage AI: path traversal (CVE-2026-162368)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162368</link>
@@ -468,14 +477,6 @@
       <pubDate>Mon, 28 Dec 2026 15:23:54 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: The Hacker News, BleepingComputer&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hollywood-style cyberattacks became a reality in 2026, thanks to AI</title>
-      <link>https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335</guid>
-      <pubDate>Mon, 28 Dec 2026 14:01:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;&amp;#39;Patching becomes an overnight emergency,&amp;#39; former FBI cyber official tells El Reg&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
