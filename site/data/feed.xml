@@ -5,9 +5,29 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:44:40 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)</title>
+      <link>https://osv.dev/vulnerability/GHSA-cpqq-22v3-2wfm</link>
+      <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-cpqq-22v3-2wfm</guid>
+      <pubDate>Wed, 30 Dec 2026 21:44:40 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM02 Sensitive Info Disclosure</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica · CVE-2026-15978 · PyPI/sglang. SGLang&amp;#39;s weight-transfer endpoints let an HTTP caller do two things: - enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model weight to it; - push weights into the served model. Before 1.0.0 these endpoints needed no credential on servers started witho…&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Advisory / OSV&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)</title>
+      <link>https://osv.dev/vulnerability/GHSA-r8xv-p3w3-58q4</link>
+      <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-r8xv-p3w3-58q4</guid>
+      <pubDate>Wed, 30 Dec 2026 21:36:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta · CVE-2026-15977 · PyPI/sglang. SGLang&amp;#39;s `/server_info` and deprecated `/get_server_info` endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password. From 0.5.20, the response also included the original launch command, which could contain these credentials. Depending on the server configurati…&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Advisory / OSV&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks</title>
       <link>https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/</link>
@@ -460,25 +480,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone&amp;#39;s been digging through the board&amp;#39;s emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers&amp;#39; databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
-      <link>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</guid>
-      <pubDate>Mon, 28 Dec 2026 16:27:40 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom&amp;#39;s cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (&amp;#34;&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCP TypeScript SDK 1.10.0: resource allocation without limits (CVE-2026-160880)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160880</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-160880</guid>
-      <pubDate>Mon, 28 Dec 2026 16:20:01 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-770. MCP TypeScript SDK 1.10.0 before 1.30.1 and 2.0.0 before 2.1.0 contains a resource allocation without limits vulnerability in the Streamable HTTP server transport&amp;#39;s handlePostRequest(). Unauthenticated remote attackers can send oversized POST bodies or very long JSON-RPC batch arrays to exhaust server memory and deny service to other clients.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

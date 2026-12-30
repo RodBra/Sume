@@ -2243,3 +2243,7 @@
 {"id":"9acb77e25516b0a2","discovered":"2026-12-30T17:15:35Z","group":"qilin","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-30"}
 {"id":"ac1f36b2f4f6542f","discovered":"2026-12-30T19:15:39Z","group":"rhysida","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-30"}
 {"id":"853393aa08de03ea","discovered":"2026-12-30T20:15:08Z","group":"brain cipher","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-30"}
+{"id":"5409647891528f7b","discovered":"2026-12-30T22:15:35Z","group":"nullset","victim":null,"sector":null,"country":"Austrália","first_seen":"2026-12-30"}
+{"id":"120a34a63afee540","discovered":"2026-12-30T22:15:34Z","group":"nullset","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-30"}
+{"id":"ae59bdda9b92ccf3","discovered":"2026-12-30T22:15:07Z","group":"cuckleaks","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-30"}
+{"id":"56984f133984dcd6","discovered":"2026-12-30T22:15:06Z","group":"cuckleaks","victim":null,"sector":"Varejo/Consumo","country":"Reino Unido","first_seen":"2026-12-30"}
