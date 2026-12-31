@@ -5,9 +5,67 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:17:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:18:14 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Weaviate: server-side request forgery (CVE-2026-162908)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162908</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162908</guid>
+      <pubDate>Thu, 31 Dec 2026 03:18:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-918. Weaviate before 1.39.3 does not validate the apiEndpoint setting of the text2vec-google, multi2vec-google, and generative-google modules. The value is used directly as the host of outbound Vertex AI / Gemini requests, and the operator&amp;#39;s Google credential is attached unconditionally as a bearer token. A user with schema-write access can set apiEndpoint in a class&amp;#39;s moduleConfig, a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Weaviate before 1.39.3 does not enforce RBAC on the target of a GraphQL nearObject search (CVE-2026-162909)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162909</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162909</guid>
+      <pubDate>Thu, 31 Dec 2026 03:18:14 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-514. Weaviate before 1.39.3 does not enforce RBAC on the target of a GraphQL nearObject search. The resolver authorizes read_data only for the collection being searched, whereas the beacon in nearObject may name an object in a different collection; the shared vector lookup then loads that object&amp;#39;s vector through an internal repository call with no principal and no second authorizatio…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LibreChat: server-side request forgery (CVE-2026-162898)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162898</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162898</guid>
+      <pubDate>Thu, 31 Dec 2026 03:18:12 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-918. LibreChat before 0.9.0 contains a server-side request forgery vulnerability in initializeOpenAI() that allows authenticated users to redirect requests by supplying an arbitrary azureOpenAIBasePath in a user-provided Azure key. Attackers can bypass validateEndpointURL and SSRF-safe agents to send chat completion requests to internal hosts, leaking administrator endpoints.all.head…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LibreChat: improper authentication (CVE-2026-162891)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162891</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162891</guid>
+      <pubDate>Thu, 31 Dec 2026 03:18:11 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-287. LibreChat before 0.9.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to sign in as other users by supplying unverified provider emails during Discord or OpenID login. Attackers can set a victim&amp;#39;s email unverified on their own Discord or OpenID account to hijack Discord-registered or unbound pre-created OpenID accounts, including administ…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>pullfrog: improper privilege management (CVE-2026-162880)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162880</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162880</guid>
+      <pubDate>Thu, 31 Dec 2026 03:18:09 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-269. pullfrog before 0.1.206 contains an improper privilege management vulnerability in the codex harness sandbox that leaves .codex/config.toml writable because it is omitted from read-only binds built by hookMounts(). Sandboxed shell commands, such as those induced through prompt injection in repository content, can add an mcp_servers entry that Codex launches outside the sandbox wi…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Dify-Plus: improper authentication (CVE-2026-162881)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162881</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162881</guid>
+      <pubDate>Thu, 31 Dec 2026 03:18:09 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-287. Dify-Plus before 1.21.1-plus.2 contains an improper authentication vulnerability in DingTalkService.auto_create_user() that allows DingTalk directory members to log in as existing accounts by matching email addresses. Attackers can authenticate through /console/api/ding-talk/login with a profile email or romanized display name matching an existing account, obtaining Console token…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</title>
       <link>https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html</link>
@@ -225,6 +283,16 @@
       <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-862. Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/roles.ts assigns roleless Supabase accounts a default role. Attackers can self-register using the public Supabase anon key to read form submissions, modify and publish site custom code, and create API keys and MCP tokens…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense</title>
+      <link>https://arxiv.org/abs/2612.48416v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.48416v1</guid>
+      <pubDate>Wed, 30 Dec 2026 13:13:58 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Arka Dutta, Sivaji Bandyopadhyay] Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames. For LingualSafety 1.0 (ICON 2026) under the Qwen/Qwen3-8B backbone constraint across English, Hindi, Bengali, Marathi, and Punjabi, we present SafetyFusion, a three-part defense architecture: (i) a Contrastive Safety Encoder (XLM-RoBERTa with Supervised Contrastive Loss ove…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>RedAmon 2.1.0: improper link resolution (CVE-2026-162457)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162457</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162457</guid>
@@ -408,71 +476,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.1) · CWE-295. CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provider HTTP clients and http.DefaultTransport. Man-in-the-middle attackers between CoAI and AI providers can present any certificate to read provider API keys and prompts and return f…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>xiaoju-survey: missing authentication (CVE-2026-162060)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162060</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162060</guid>
-      <pubDate>Tue, 29 Dec 2026 19:25:52 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. xiaoju-survey through 1.3.4 contains a missing authentication vulnerability in AIGenerateController.callDeepseek() that allows unauthenticated attackers to access POST /api/ai-generate/call-deepseek without the Authentication guard. Attackers can send arbitrary prompts that the server forwards to the configured AI model API using the operator&amp;#39;s AImodel_API_KEY, consuming paid qu…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Magpie 0.1.4629: missing authorization (CVE-2026-162057)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162057</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162057</guid>
-      <pubDate>Tue, 29 Dec 2026 19:25:51 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-862. Magpie 0.1.4629 before 0.1.7844 contains a missing authorization vulnerability in the MCP router&amp;#39;s run_code tool that lets restricted gateway keys bypass Library skill permission checks. Attackers holding a restricted gateway key can run Library skills refused by get_skill and use save_as to write skills executing with the local agent&amp;#39;s tools.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows logged-in… (CVE-2026-162051)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162051</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162051</guid>
-      <pubDate>Tue, 29 Dec 2026 19:25:50 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-862. NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows logged-in users to escalate privileges via the aiWorkflowTasks resource. Attackers with the default member role can call aiWorkflowTasks:create with updateAssociationValues set to users and users.roles to grant themselves admin, or read and modify other users&amp;#39; AI workflo…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Coder: server-side request forgery (CVE-2026-162053)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162053</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162053</guid>
-      <pubDate>Tue, 29 Dec 2026 19:25:50 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. Coder 2.37.0 through 2.37.15 contains a server-side request forgery vulnerability in isBlockedMCPDiscoveryAddr() because it omits NAT64, 6to4 and Teredo IPv6 prefixes. Administrators or malicious MCP servers can point discovery metadata or DNS answers at these addresses to reach loopback, private network or cloud metadata services.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llm-d-router: missing resource release (CVE-2026-162006)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162006</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162006</guid>
-      <pubDate>Tue, 29 Dec 2026 17:19:46 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-772. llm-d-router 0.4.0 through 1.1.0 contains a missing resource release vulnerability in the pd-sidecar proxy that allows unauthenticated attackers to pin KV cache blocks on prefill pods. Attackers can send long prompts with min_tokens greater than max_tokens, or stream_options without stream, so decode rejects requests while prefill KV blocks stay pinned, degrading prefill capacit…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
-      <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
-      <guid isPermaLink="true">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
-      <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Security Lab&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google confirms hackers stole Gemini 4 AI model code in breach</title>
-      <link>https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/</guid>
-      <pubDate>Tue, 29 Dec 2026 15:00:16 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA), The Hacker News&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
