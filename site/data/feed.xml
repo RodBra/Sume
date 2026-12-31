@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:51:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:18:02 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>A weakness has been identified in activepieces 0.94.0/0.95.0 (CVE-2026-162743)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162743</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162743</guid>
+      <pubDate>Thu, 31 Dec 2026 09:18:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-74, CWE-94. A weakness has been identified in activepieces 0.94.0/0.95.0. This issue affects the function ap_run_action of the component MCP Server Tools. This manipulation causes code injection. It is possible to initiate the attack remotely. The vendor was contacted early about this disclosure but did not respond in any way.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft</title>
       <link>https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html</link>
@@ -465,16 +475,6 @@
       <pubDate>Wed, 30 Dec 2026 00:21:04 +0000</pubDate>
       <category>Pesquisa</category>
       <description>&lt;p&gt;[Jihun Hamm, Akshay Mehra, Yunbei Zhang] Self-improving agents can reduce their loss by removing safeguards that a fixed test suite never exercises. We study adversarial validation, in which an attacker searches for a failing test for each proposed agent. We call an agent safe if, on every test, it incurs no more violations than the trusted initial agent, or founder. We present SAGA, a self-improvement loop with adve…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BentoML: OS command injection (CVE-2026-162157)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162157</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162157</guid>
-      <pubDate>Tue, 29 Dec 2026 22:19:35 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-78. BentoML 1.4.31 through 1.4.40 contains a Dockerfile instruction injection vulnerability in the base_v2.j2 template that renders build-stage env names without newline normalization. Attackers can distribute a crafted Bento archive whose env name embeds a newline and RUN instruction, executing commands during docker build with build secrets and poisoning images.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
