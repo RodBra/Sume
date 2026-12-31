@@ -2282,3 +2282,4 @@
 {"id":"258d74adf67b221d","discovered":"2026-12-31T21:14:34Z","group":"bluewhale","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-31"}
 {"id":"51e676fcd84f2d29","discovered":"2026-12-31T21:14:33Z","group":"bluewhale","victim":null,"sector":null,"country":"México","first_seen":"2026-12-31"}
 {"id":"c2a6cbd528488d3e","discovered":"2026-12-31T21:14:32Z","group":"bluewhale","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-31"}
+{"id":"d134e437cdfe3421","discovered":"2026-12-31T22:16:24Z","group":"whitearmor","victim":null,"sector":"Saúde","country":"EUA","first_seen":"2026-12-31"}
