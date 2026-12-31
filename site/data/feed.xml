@@ -5,9 +5,28 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:00:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:00:49 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Chicane: Open-source deception proxy for AI attackers</title>
+      <link>https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:49 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <description>&lt;p&gt;Manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application. A 403 response tells an agent its approach failed, so it changes headers or tools and moves to another endpoint. Chicane answers with a 200 OK. An agent that reque…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The identity security blind spots attackers are counting on</title>
+      <link>https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/</link>
+      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/</guid>
+      <pubDate>Thu, 31 Dec 2026 05:30:46 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>Red team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we’ve covered numerous reports looking at how identity-related threats are changing, where security teams are struggling, and what attackers are taking advantage of. Here’s a look at some of the findings that caught our attentio…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Your AI agent just went rogue, and there’s probably no incident plan</title>
       <link>https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/</link>
@@ -459,24 +478,6 @@
       <category>LLM05 Data/Model Poisoning</category>
       <category>Infra: RCE</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-78. BentoML 1.3.10 through 1.4.40 contains an OS command injection vulnerability that allows attackers to execute commands by supplying an unvalidated python_version rendered unquoted in the base_v2.j2 Dockerfile template. Attackers can distribute crafted Bento archives with shell metacharacters or injected RUN instructions that execute during docker build after import and containeriz…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM05 Data/Model Poisoning · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BentoML: OS command injection (CVE-2026-162155)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162155</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162155</guid>
-      <pubDate>Tue, 29 Dec 2026 22:19:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-78. BentoML 1.4.31 and 1.4.36 through 1.4.40 contains a Dockerfile instruction injection vulnerability in the base_v2.j2 template, which renders image.build_include entries without newline filtering. Attackers can distribute crafted Bento archives with newline-injected RUN instructions that execute during docker build after bentoml import and containerize, exposing build secrets and p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents</title>
-      <link>https://arxiv.org/abs/2612.47277v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47277v1</guid>
-      <pubDate>Tue, 29 Dec 2026 19:31:19 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Puyu Wang, Yishun Lu, Hang Dong et al.] Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks. Semantic Agents provides…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
