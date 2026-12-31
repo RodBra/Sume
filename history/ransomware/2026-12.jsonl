@@ -2254,3 +2254,4 @@
 {"id":"798a8f83ce90db52","discovered":"2026-12-31T03:15:18Z","group":"everest","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-31"}
 {"id":"1b7934f7187f1da1","discovered":"2026-12-31T02:40:28Z","group":"wasp","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-31"}
 {"id":"824b8fa440b33ae9","discovered":"2026-12-31T04:15:31Z","group":"sub-rosa","victim":null,"sector":"Jurídico","country":"EUA","first_seen":"2026-12-31"}
+{"id":"a06c7abafd98eace","discovered":"2026-12-31T08:15:03Z","group":"brain cipher","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-31"}
