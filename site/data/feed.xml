@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:30:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:17:01 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>NSA names the crypto algos AI has weakened, ruins NYE plans everywhere</title>
+      <link>https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764</guid>
+      <pubDate>Thu, 31 Dec 2026 17:17:01 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Sorry, security teams: You&amp;#39;ve got a lot of work to do&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security</title>
       <link>https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security</link>
@@ -471,15 +479,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-78, CWE-863. In Mage AI, any authenticated user can execute operating system commands through the version control API, regardless of their assigned role. VersionControlFilePolicy defines override_permission_condition=lambda _policy: True, which unconditionally grants access when the primary Editor-role check fails. The command field then passes through shlex.split() and &amp;#39; &amp;#39;.join() int…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Companies gave AI agents power they’re struggling to take back</title>
-      <link>https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/</guid>
-      <pubDate>Wed, 30 Dec 2026 06:30:40 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out destructive actions without human approval. In many cases, it doesn’t take an attacker for things to go wrong. Unapproved AI comma…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
