@@ -5,9 +5,27 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:17:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/</guid>
+      <pubDate>Thu, 31 Dec 2026 20:00:00 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>jiuwenswarm: incorrect permission assignment (CVE-2026-163655)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163655</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-163655</guid>
+      <pubDate>Thu, 31 Dec 2026 19:18:43 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-732. jiuwenswarm before 0.2.11 contains an incorrect default permissions vulnerability that allows local users to access the JiuwenBox management socket because _chmod_uds_socket_if_any() applies a default 0666 mode while API authentication stays disabled. Local attackers can connect to the world-writable socket and call sandbox exec, policy, proxy and MCP management APIs to run comma…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NSA names the crypto algos AI has weakened, ruins NYE plans everywhere</title>
       <link>https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764</link>
@@ -461,24 +479,6 @@
       <category>Comunidade</category>
       <category>Red team</category>
       <description>&lt;p&gt;Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mage AI: path traversal (CVE-2026-162368)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162368</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162368</guid>
-      <pubDate>Wed, 30 Dec 2026 09:18:23 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.6) · CWE-22, CWE-174. In Mage AI, an authenticated user can read or write files outside the project directory when platform mode is active. The request path filter checks for ../ after one URL decode, but FileContentResource.member() decodes the path parameter again, so a double-encoded sequence %252e%252e%252f passes the initial check and becomes ../ at the filesystem operation. In addition,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mage AI: OS command injection (CVE-2026-162369)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162369</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162369</guid>
-      <pubDate>Wed, 30 Dec 2026 09:18:23 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-78, CWE-863. In Mage AI, any authenticated user can execute operating system commands through the version control API, regardless of their assigned role. VersionControlFilePolicy defines override_permission_condition=lambda _policy: True, which unconditionally grants access when the primary Editor-role check fails. The command field then passes through shlex.split() and &amp;#39; &amp;#39;.join() int…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
