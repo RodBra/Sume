@@ -5,9 +5,67 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:19:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:00:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The Good News: Cybersecurity&#39;s Bright Spots in 2026</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>reasoning-core: code injection (CVE-2026-163511)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163511</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-163511</guid>
+      <pubDate>Thu, 31 Dec 2026 13:18:04 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-95. reasoning-core before 0.5.1 contains an eval injection vulnerability in the sequential_induction and cluster_seed_evolution scorers that pass model answers to sympy.sympify(). Attackers controlling a scored model answer, such as through prompt injection, can bypass keyword filtering to execute arbitrary Python code in the scoring process.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ripgrepy: argument injection (CVE-2026-163505)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163505</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-163505</guid>
+      <pubDate>Thu, 31 Dec 2026 13:18:03 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-88. ripgrepy before 2.3.0 contains an argument injection vulnerability in Ripgrepy.run() that lets attackers inject ripgrep options by supplying a search pattern starting with a dash. Attackers controlling the pattern, such as through an agent or MCP grep tool, can pass --pre=sh and plant a file to execute commands as the calling process.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Holix: code injection (CVE-2026-163503)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163503</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-163503</guid>
+      <pubDate>Thu, 31 Dec 2026 13:18:02 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-95. Holix before 1.1.26 contains an eval injection vulnerability in MathCalculatorTool.execute() that allows attackers to execute commands by supplying crafted expressions to eval(). Attackers can use prompt injection to make the unconfirmed calculate tool reach os.system through object subclasses, bypassing ActionGuard confirmation to run commands as the user.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>StarRocks mcp-server-starrocks before 0.5.0 contains an eval injection vulnerability in the query_and_plotly_chart tool… (CVE-2026-163493)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163493</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-163493</guid>
+      <pubDate>Thu, 31 Dec 2026 13:18:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-95. StarRocks mcp-server-starrocks before 0.5.0 contains an eval injection vulnerability in the query_and_plotly_chart tool that allows attackers to execute code by supplying a crafted plotly_expr argument. Attackers can bypass validate_plotly_expr() by passing pandas DataFrame.eval by reference in trendline_options, including via prompt injection, to execute OS commands as the MCP se…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ComfyUI-Login: authentication bypass (CVE-2026-163495)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163495</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-163495</guid>
+      <pubDate>Thu, 31 Dec 2026 13:18:00 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: Auth bypass</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-288. ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_login_status middleware in password.py that skips login checks for paths ending in .js, .css, .css.map or .ico. Unauthenticated attackers can call /userdata/{file} routes with such suffixed file names to read, rename, overwrite and delete user data files including saved workflows and comfy.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Gemini Labs Site… (CVE-2026-159971)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159971</link>
@@ -422,62 +480,6 @@
       <category>Pesquisa</category>
       <category>Purple team</category>
       <description>&lt;p&gt;[Matan Shtepel, Andrew Ilyas] One of the most promising defenses against misaligned AI systems is to detect when they misbehave by monitoring their reasoning. Evaluating the robustness of reasoning monitors requires eliciting AI models to perform covert, misaligned actions that can be used to stress-test monitors. Thus far, existing methods (e.g., prompt optimization, finetuning) largely fail at eliciting successful…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Security teams rate human threat hunters above LLMs for catching new attacks</title>
-      <link>https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:04 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same group called the models effective. Put those numbers together and roughly a quarter of these users, at m…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems</title>
-      <link>https://arxiv.org/abs/2612.47747v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47747v1</guid>
-      <pubDate>Wed, 30 Dec 2026 04:43:46 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM07 Misinformation</category>
-      <description>&lt;p&gt;[Zakaria Elghazzali, Kenneth Eaton] Multi-agent AI systems are usually hardened against adversarial content such as prompt injection, misinformation, or corrupted tool output by monitoring aggregate statistics such as how many agents are compromised or by treating the spread of their resistance levels as a risk signal. We show, both theoretically and on a deployed MAS, that this is the wrong axis. We model a MAS as a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM07 Misinformation&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content</title>
-      <link>https://arxiv.org/abs/2612.47668v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47668v1</guid>
-      <pubDate>Wed, 30 Dec 2026 03:31:33 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Woohyuk Choi, Myungbin Hwang, Byoungyoung Lee] Decision models are a new type of large language models that choose among given options instead of generating free-form text. Several vendors now offer decision models, because they are faster and cheaper than chat models. However, while jailbreaks of chat models have been widely studied, the safety of decision models is largely unknown. This paper presents ChoiceBreak,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A vulnerability was found in Dataease SQLBot up to 1.10.1/1.10.2/1.10.3/1.10.4 (CVE-2026-161588)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161588</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161588</guid>
-      <pubDate>Wed, 30 Dec 2026 02:20:54 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.5) · CWE-862, CWE-863. A vulnerability was found in Dataease SQLBot up to 1.10.1/1.10.2/1.10.3/1.10.4. Affected by this issue is the function get_model_by_ws of the file backend/apps/mcp/mcp.py of the component MCP API. The manipulation of the argument oid results in missing authorization. The attack can be launched remotely. The exploit has been made public and could be used. The patch is id…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Why One-Size-Fits-All AI Governance Fails in APAC</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Global AI strategies often fall short in the Asia-Pacific region. In this video Q&amp;amp;A, IQSIGHT&amp;#39;s Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Yunion Cloudpods: authorization bypass (CVE-2026-162302)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162302</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162302</guid>
-      <pubDate>Wed, 30 Dec 2026 01:18:14 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-639. Yunion Cloudpods through 4.1.0-rc.4 contains an authorization bypass vulnerability in the llm service MCP agent feature because aiproxy_virtual_key_id ownership is never verified. Authenticated project users can bind another user&amp;#39;s gateway key ID to an agent with an attacker-controlled llm_url, then chat to receive the plaintext key as a Bearer token.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
