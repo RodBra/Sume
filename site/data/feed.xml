@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:47:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:19:51 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Gemini Labs Site… (CVE-2026-159971)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-159971</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-159971</guid>
+      <pubDate>Thu, 31 Dec 2026 12:19:51 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM10 Improper Output Handling</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.5) · CWE-79. Improper Neutralization of Input During Web Page Generation (&amp;#39;Cross-site Scripting&amp;#39;) vulnerability in Gemini Labs Site Reviews site-reviews allows Stored XSS.This issue affects Site Reviews: from n/a before 8.3.11.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM10 Improper Output Handling&lt;/p&gt;</description>
+    </item>
     <item>
       <title>In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor</title>
       <link>https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/</link>
@@ -468,15 +478,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-639. Yunion Cloudpods through 4.1.0-rc.4 contains an authorization bypass vulnerability in the llm service MCP agent feature because aiproxy_virtual_key_id ownership is never verified. Authenticated project users can bind another user&amp;#39;s gateway key ID to an agent with an attacker-controlled llm_url, then chat to receive the plaintext key as a Bearer token.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCP Registry 0.0.1: resource allocation without limits (CVE-2026-162304)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162304</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162304</guid>
-      <pubDate>Wed, 30 Dec 2026 01:18:14 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-770. MCP Registry 0.0.1 before 1.8.57 contains an allocation of resources without limits vulnerability in package ownership validation that allows authenticated publishers to exhaust memory. Attackers can submit server entries referencing npm, PyPI, or NuGet packages with oversized metadata, indexes, or READMEs to slow the service or interrupt other users&amp;#39; requests.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
