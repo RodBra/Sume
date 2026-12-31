@@ -2259,3 +2259,5 @@
 {"id":"95519e4a78ee1894","discovered":"2026-12-31T12:16:03Z","group":"m3rx","victim":null,"sector":"Varejo/Consumo","country":"Austrália","first_seen":"2026-12-31"}
 {"id":"23d467ff38f8f008","discovered":"2026-12-31T15:15:31Z","group":"whitearmor","victim":null,"sector":"Indústria","country":"EUA","first_seen":"2026-12-31"}
 {"id":"4963d532447ff02e","discovered":"2026-12-31T17:14:49Z","group":"kodot","victim":null,"sector":"Saúde","country":"Brasil","first_seen":"2026-12-31"}
+{"id":"73481537f3c1ce09","discovered":"2026-12-31T19:14:35Z","group":"blackledger","victim":null,"sector":null,"country":null,"first_seen":"2026-12-31"}
+{"id":"bbc90440e3c58dcb","discovered":"2026-12-31T19:13:10Z","group":"blackledger","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-31"}
