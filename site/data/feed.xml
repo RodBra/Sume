@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:56:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:19:17 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>MCP Registry 0.0.1: incorrect authorization (CVE-2026-163682)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163682</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-163682</guid>
+      <pubDate>Thu, 31 Dec 2026 22:19:17 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.1) · CWE-863. MCP Registry 0.0.1 before 1.8.44 contains an incorrect authorization vulnerability that allows attackers to take over namespaces by registering released GitHub user or organization logins. ExchangeToken() and buildPermissions() in github_at.go grant io.github. /* publish rights without binding to numeric account IDs, letting attackers publish, edit, or change status of the forme…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Virginia declares state of emergency over escalating AI cyberattacks</title>
       <link>https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/</link>
@@ -468,16 +477,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-59. RedAmon 2.1.0 before 8.2.1 contains an improper link resolution vulnerability in the CodeFix navigation tools github_find_references, github_find_definition and github_repo_map that allows attackers to read files outside the repository. Attackers controlling a processed repository can commit symlinks to /proc/self/environ or other container files, leaking credentials like INTERNA…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Zaneris Passenger 0.5.0: read-only bypass (CVE-2026-162452)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162452</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162452</guid>
-      <pubDate>Wed, 30 Dec 2026 12:19:34 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.8) · CWE-436. Zaneris Passenger 0.5.0 before 0.5.12 contains a read-only bypass vulnerability in the MCP database tool, where SqlText misparses bracketed parameter names in SQLite statements. Attackers using prompt injection can make agents hide extra statements, including run-time ATTACH, to read outside databases, create files, or modify DuckDB databases.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
