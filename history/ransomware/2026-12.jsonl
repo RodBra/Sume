@@ -2250,3 +2250,6 @@
 {"id":"c9ccd6acb5246137","discovered":"2026-12-30T23:16:15Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-30"}
 {"id":"a1f489bd2750d0ef","discovered":"2026-12-30T23:16:14Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2026-12-30"}
 {"id":"c52f80f34d6b513c","discovered":"2026-12-31T01:16:12Z","group":"nullset","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-31"}
+{"id":"690350391e95a255","discovered":"2026-12-31T03:15:19Z","group":"everest","victim":null,"sector":null,"country":null,"first_seen":"2026-12-31"}
+{"id":"798a8f83ce90db52","discovered":"2026-12-31T03:15:18Z","group":"everest","victim":null,"sector":"Saúde","country":null,"first_seen":"2026-12-31"}
+{"id":"1b7934f7187f1da1","discovered":"2026-12-31T02:40:28Z","group":"wasp","victim":null,"sector":"Governo","country":null,"first_seen":"2026-12-31"}

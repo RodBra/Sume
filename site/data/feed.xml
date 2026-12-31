@@ -280,6 +280,15 @@
       <description>&lt;p&gt;AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out destructive actions without human approval. In many cases, it doesn’t take an attacker for things to go wrong. Unapproved AI comma…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads</title>
+      <link>https://arxiv.org/abs/2612.47859v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47859v1</guid>
+      <pubDate>Wed, 30 Dec 2026 06:27:13 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <description>&lt;p&gt;[Matan Shtepel, Andrew Ilyas] One of the most promising defenses against misaligned AI systems is to detect when they misbehave by monitoring their reasoning. Evaluating the robustness of reasoning monitors requires eliciting AI models to perform covert, misaligned actions that can be used to stress-test monitors. Thus far, existing methods (e.g., prompt optimization, finetuning) largely fail at eliciting successful…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Security teams rate human threat hunters above LLMs for catching new attacks</title>
       <link>https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/</link>
       <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/</guid>
@@ -464,14 +473,6 @@
       <pubDate>Tue, 29 Dec 2026 15:00:16 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;&lt;p&gt;Também em: SecurityWeek (IA), The Hacker News&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>3 AI Adoption Risks That Can Be Corrected — If You Act Now</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now</guid>
-      <pubDate>Tue, 29 Dec 2026 14:30:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
