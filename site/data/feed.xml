@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:00:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:51:31 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft</title>
+      <link>https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:51:31 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Chicane: Open-source deception proxy for AI attackers</title>
       <link>https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/</link>
@@ -467,17 +475,6 @@
       <category>Blue team</category>
       <category>LLM05 Data/Model Poisoning</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-78. BentoML 1.4.31 through 1.4.40 contains a Dockerfile instruction injection vulnerability in the base_v2.j2 template that renders build-stage env names without newline normalization. Attackers can distribute a crafted Bento archive whose env name embeds a newline and RUN instruction, executing commands during docker build with build secrets and poisoning images.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BentoML: OS command injection (CVE-2026-162158)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162158</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162158</guid>
-      <pubDate>Tue, 29 Dec 2026 22:19:35 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-78. BentoML 1.3.10 through 1.4.40 contains an OS command injection vulnerability that allows attackers to execute commands by supplying an unvalidated python_version rendered unquoted in the base_v2.j2 Dockerfile template. Attackers can distribute crafted Bento archives with shell metacharacters or injected RUN instructions that execute during docker build after import and containeriz…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM05 Data/Model Poisoning · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
