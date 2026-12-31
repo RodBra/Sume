@@ -5,9 +5,150 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:47:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:18:25 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>BaaRai ARTEX from 0.7.0 before 0.7.3 contains an incomplete denylist in intercept/alwaysallow_denylist.go that allows… (CVE-2026-162837)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162837</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162837</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-184. BaaRai ARTEX from 0.7.0 before 0.7.3 contains an incomplete denylist in intercept/alwaysallow_denylist.go that allows prompt-injected agents to run arbitrary commands without approval. After an operator always-allows a harmless call to a program such as sort, split, install, ssh-agent, wget, sshpass, prlimit or setarch, attackers can abuse options like --compress-program or laun…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: credential leak (CVE-2026-162840)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162840</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162840</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:25 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-201. BaaRai ARTEX before 0.7.3 contains a credential leak vulnerability in POST /api/llm/models that allows attackers to capture stored Anthropic x-api-key values by triggering cross-origin redirects. Attackers controlling a configured LLM gateway, DNS, or MITM position can return a 30x redirect to another host, causing pgListModels to replay stored profile API keys there.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: rule bypass (CVE-2026-162835)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162835</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162835</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:24 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-184. BaaRai ARTEX from 0.7.0 before 0.7.3 contains a rule bypass vulnerability that allows attackers to run operator-denied commands by sending them as shell_send hex bytes. Attackers using prompt injection from scanned targets can steer the agent to execute denied commands via hex input, Monitor, or shell_open, since argv and quote decoding apply only to Bash.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: insufficiently protected credentials (CVE-2026-162830)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162830</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162830</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:23 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-522. BaaRai ARTEX before 0.7.3 contains a credential exposure vulnerability in the setLLM handler behind POST /api/llm that allows authenticated operators to redirect the stored API key by switching the default profile to the ollama provider with a new base URL. Because ollama skips the api_key check and SaveProfile keeps the stored key on empty input, attackers can have later chats,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: server-side request forgery (CVE-2026-162831)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162831</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162831</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:23 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: SSRF</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-918. BaaRai ARTEX from 0.7.1 before 0.7.3 contains a server-side request forgery vulnerability in the shared-browser MCP guard, which validates only tool-input URLs without redirect, DNS-rebinding, or connect-time checks. Malicious in-scope pages can return HTTP 302 redirects or rebind DNS so Chromium fetches and renders management network or cloud metadata responses.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX from 0.7.0 before 0.7.3 contains an incomplete fix for an argv interception bypass, because the argv… (CVE-2026-162824)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162824</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162824</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:22 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-184. BaaRai ARTEX from 0.7.0 before 0.7.3 contains an incomplete fix for an argv interception bypass, because the argv matcher does not unwrap the sg and tmux command runners. A prompt-injected agent can run restricted programs through sg -c or tmux run-shell, which escape operator deny or ask rules because the LLM judge is off by default.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX 0.7.2: remote code execution (CVE-2026-162826)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162826</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162826</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:22 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>Infra: RCE</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-73. BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page can steer the agent into browser_network_request writing attacker bytes into the panel, planting a PKCS#11 module that Chromium loads to run code as the executor.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX 0.7.2: sandbox escape (CVE-2026-162819)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162819</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162819</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:21 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-749. BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. Attacker-influenced target content can prompt-inject agents into calling browser_run_code_unsafe, browser_file_upload or browser_drop to access other engagements&amp;#39; workspaces, br…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: incorrect authorization (CVE-2026-162816)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162816</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162816</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:20 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-863. BaaRai ARTEX from 0.6.0 before 0.7.3 contains a guard bypass vulnerability that allows attackers to evade built-in deny rules by wrapping forbidden tool calls in ExecuteExtraTool. Because Guard.NewTargetOnly runs MatchBuiltin on the raw call without intercept.UnwrapExtraTool, wrapped Bash rm -rf or denied MCP tool calls execute through the planner and main agent.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: authorization bypass (CVE-2026-162817)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162817</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162817</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:20 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.1) · CWE-639. BaaRai ARTEX before 0.7.3 contains an information disclosure vulnerability that allows agents in one task to read recorded traffic of other tasks because traffic tools query without a task_id filter. Attackers can use prompt injection from a scanned target to make an agent call traffic_search and traffic_get, retrieving another task&amp;#39;s custom-tool secret headers and bodies.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX from 0.7.1 before 0.7.3 contains a sandbox network isolation flaw that allows code in a sandboxed worker… (CVE-2026-162811)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162811</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162811</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:19 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade baixa (CVSS 2.3) · CWE-923. BaaRai ARTEX from 0.7.1 before 0.7.3 contains a sandbox network isolation flaw that allows code in a sandboxed worker to reach Docker-host services through the task network gateway. Attackers can connect directly to host services bound to 0.0.0.0, bypassing the egress proxy, never-list and audit log, for example to rewrite a host Ollama prompt template and inject instructions in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX: insufficiently protected credentials (CVE-2026-162813)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162813</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162813</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:19 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-522. BaaRai ARTEX before 0.7.3 contains a credential exposure vulnerability because httpToolHasSecrets ignores credentials in custom HTTP tool URL userinfo, bypassing fixed-origin pinning and masking. Attackers using prompt injection can steer a parameterized host to receive Basic auth credentials, while the console tool list displays the password in clear text.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BaaRai ARTEX from 0.7.0 before 0.7.2 contains a symlink-based sandbox escape in ask_operator that allows compromised… (CVE-2026-162806)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162806</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162806</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:18 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.3) · CWE-59. BaaRai ARTEX from 0.7.0 before 0.7.2 contains a symlink-based sandbox escape in ask_operator that allows compromised task workers to read root-owned panel files. Attackers using indirect prompt injection can symlink the run directory to / and invoke ask_operator to copy /proc/1/environ or jwt.key into uploads, enabling admin JWT forgery and runner control.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ARTEX: cross-site request forgery (CVE-2026-147689)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147689</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-147689</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-352. ARTEX before 0.7.0 contains a cross-site request forgery vulnerability that allows same-site attackers to perform state-changing actions by abusing the artex_token cookie without Origin checks. Attackers can lure a logged-in operator into a text/plain POST to /api/mcp that registers a stdio MCP server, whose command runs immediately as the ARTEX server process.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</title>
+      <link>https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</guid>
+      <pubDate>Thu, 31 Dec 2026 01:14:13 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that&amp;#39;s assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST &amp;#34;/api/&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
       <link>https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</link>
@@ -140,6 +281,26 @@
       <description>&lt;p&gt;Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same group called the models effective. Put those numbers together and roughly a quarter of these users, at m…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems</title>
+      <link>https://arxiv.org/abs/2612.47747v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47747v1</guid>
+      <pubDate>Wed, 30 Dec 2026 04:43:46 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>LLM01 Prompt Injection</category>
+      <category>LLM07 Misinformation</category>
+      <description>&lt;p&gt;[Zakaria Elghazzali, Kenneth Eaton] Multi-agent AI systems are usually hardened against adversarial content such as prompt injection, misinformation, or corrupted tool output by monitoring aggregate statistics such as how many agents are compromised or by treating the spread of their resistance levels as a risk signal. We show, both theoretically and on a deployed MAS, that this is the wrong axis. We model a MAS as a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · LLM01 Prompt Injection · LLM07 Misinformation&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content</title>
+      <link>https://arxiv.org/abs/2612.47668v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47668v1</guid>
+      <pubDate>Wed, 30 Dec 2026 03:31:33 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Red team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;[Woohyuk Choi, Myungbin Hwang, Byoungyoung Lee] Decision models are a new type of large language models that choose among given options instead of generating free-form text. Several vendors now offer decision models, because they are faster and cheaper than chat models. However, while jailbreaks of chat models have been widely studied, the safety of decision models is largely unknown. This paper presents ChoiceBreak,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>A vulnerability was found in Dataease SQLBot up to 1.10.1/1.10.2/1.10.3/1.10.4 (CVE-2026-161588)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161588</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161588</guid>
@@ -176,6 +337,14 @@
       <description>&lt;p&gt;Severidade média (CVSS 5.3) · CWE-770. MCP Registry 0.0.1 before 1.8.57 contains an allocation of resources without limits vulnerability in package ownership validation that allows authenticated publishers to exhaust memory. Attackers can submit server entries referencing npm, PyPI, or NuGet packages with oversized metadata, indexes, or READMEs to slow the service or interrupt other users&amp;#39; requests.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
     <item>
+      <title>SAGA: Self-Improving Agents with Guarantees under Adversarial Validation</title>
+      <link>https://arxiv.org/abs/2612.47508v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47508v1</guid>
+      <pubDate>Wed, 30 Dec 2026 00:21:04 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Jihun Hamm, Akshay Mehra, Yunbei Zhang] Self-improving agents can reduce their loss by removing safeguards that a fixed test suite never exercises. We study adversarial validation, in which an attacker searches for a failing test for each proposed agent. We call an agent safe if, on every test, it incurs no more violations than the trusted initial agent, or founder. We present SAGA, a self-improvement loop with adve…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>BentoML: OS command injection (CVE-2026-162157)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162157</link>
       <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162157</guid>
@@ -205,6 +374,14 @@
       <category>Blue team</category>
       <category>LLM05 Data/Model Poisoning</category>
       <description>&lt;p&gt;Severidade alta (CVSS 8.5) · CWE-78. BentoML 1.4.31 and 1.4.36 through 1.4.40 contains a Dockerfile instruction injection vulnerability in the base_v2.j2 template, which renders image.build_include entries without newline filtering. Attackers can distribute crafted Bento archives with newline-injected RUN instructions that execute during docker build after bentoml import and containerize, exposing build secrets and p…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents</title>
+      <link>https://arxiv.org/abs/2612.47277v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47277v1</guid>
+      <pubDate>Tue, 29 Dec 2026 19:31:19 +0000</pubDate>
+      <category>Pesquisa</category>
+      <description>&lt;p&gt;[Puyu Wang, Yishun Lu, Hang Dong et al.] Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks. Semantic Agents provides…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
     </item>
     <item>
       <title>CoAI: improper certificate validation (CVE-2026-162081)</title>
@@ -297,188 +474,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-88. Pulumi MCP Server (@pulumi/mcp-server) prior to 0.3.0 contains an argument injection vulnerability in its registry tools, which pass the caller-supplied provider parameter to &amp;#39;pulumi package get-schema&amp;#39; without a &amp;#39;--&amp;#39; terminator, so a value beginning with &amp;#39;-&amp;#39; is parsed as a command-line option. Attackers who can invoke the registry tools, including unauthenticated remote attacker…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in… (CVE-2026-82515)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-82515</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-82515</guid>
-      <pubDate>Tue, 29 Dec 2026 14:19:58 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-94, CWE-306. Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport, which binds to all interfaces by default and mints MCP sessions without any credential, combined with registry tools that pass a caller-supplied provider value to &amp;#39;pulumi package get-schema&amp;#39;, which fetches and runs the named provid…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Skyphone: OS command injection (CVE-2026-161875)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161875</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161875</guid>
-      <pubDate>Tue, 29 Dec 2026 14:19:55 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-78. Skyphone before 0.3.5 contains an OS command injection vulnerability in launch_app() that allows attackers to run shell commands by supplying unsanitized app names interpolated into an adb monkey command. Attackers steering the AI agent through screen content, notifications, or web pages can inject shell metacharacters via the MCP launch_app tool to grant permissions, install pack…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency · Infra: RCE&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PhoneBox: UI misrepresentation (CVE-2026-161872)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161872</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161872</guid>
-      <pubDate>Tue, 29 Dec 2026 14:19:54 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.7) · CWE-451. PhoneBox before 0.13.3 contains a UI misrepresentation vulnerability in phone permission cards for AI coding-agent requests, which truncate commands at 3,000 characters and omit the sandbox, background and notebook edit fields. Attackers steering a coding agent through hostile repository or web content can hide harmful commands beyond the cut, so users approving on the phone unkn…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem</title>
-      <link>https://arxiv.org/abs/2612.46586v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.46586v1</guid>
-      <pubDate>Tue, 29 Dec 2026 13:27:45 +0000</pubDate>
-      <category>Pesquisa</category>
-      <description>&lt;p&gt;[Daniel Ogenrwot, Woojoong Kim, John Businge] The Model Context Protocol (MCP) connects applications built on large language models to external tools and data. Its 2026-07-28 revision shipped with v2 of the official Python and TypeScript SDKs. We mined 32,939 GitHub repositories for v2 adoption signals, v1 ceilings, and source-inferred protocol support. Existing TypeScript server entry points retain legacy behavior a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gmail-MCP-Server: path traversal (CVE-2026-161558)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161558</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161558</guid>
-      <pubDate>Tue, 29 Dec 2026 12:19:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 8.7) · CWE-22. Gmail-MCP-Server 1.1.10 through 1.1.11 contains a path traversal vulnerability in the download_attachment tool handler that allows remote attackers to write files outside savePath via unsanitized attachment filenames. Attackers can email victims attachments with ../ sequences in filenames so the AI agent overwrites files like shell startup scripts, leading to code execution.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>godot-mcp: unsafe reflection (CVE-2026-161559)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161559</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161559</guid>
-      <pubDate>Tue, 29 Dec 2026 12:19:27 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Severidade alta (CVSS 7.3) · CWE-470. godot-mcp through 0.1.1 contains an unsafe reflection vulnerability in godot_operations.gd that allows attackers to execute code by passing unsanitized nodeType and rootNodeType arguments to instantiate_class(). Attackers who plant a GDScript file in a loadable location and use prompt injection against the calling AI agent can trigger load() and new(), running _init() code with t…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Defensive Framework to Mitigate Agentic Attacks</title>
-      <link>https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html</guid>
-      <pubDate>Tue, 29 Dec 2026 12:15:11 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis</title>
-      <link>https://arxiv.org/abs/2612.46434v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.46434v1</guid>
-      <pubDate>Tue, 29 Dec 2026 11:37:21 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;[Shiwu Zhao, Yeting Li, Xingchen Chen et al.] Model Context Protocol (MCP) connects AI agents to external systems, but vulnerabilities in otherwise trusted server code can expose sensitive operations to untrusted inputs. Detecting such flaws is challenging because inputs arrive through multiple MCP capabilities and server interfaces, while their paths to sensitive operations depend on each repository&amp;#39;s implementation…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents</title>
-      <link>https://arxiv.org/abs/2612.46389v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.46389v1</guid>
-      <pubDate>Tue, 29 Dec 2026 11:05:28 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Weixian Deng, Zhiwei Xu, Xiaolin Peng et al.] Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an attacker-controlled deletion primitive. An adaptive attacker places a mild trigger near a value they cannot modify…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Why AI Security Testing Needs Both Automation and Human Attackers</title>
-      <link>https://bishopfox.com/blog/why-ai-security-testing-needs-automation-human-attackers</link>
-      <guid isPermaLink="true">https://bishopfox.com/blog/why-ai-security-testing-needs-automation-human-attackers</guid>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Automated tools bring scale, but they cannot chain exploits across cloud, identity, and application layers. This final post in the series shows how multi-turn automation and human offensive expertise work together to prove real business impact, plus four questions to ask any AI testing provider.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Bishop Fox&lt;/b&gt; · Fontes primárias · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</guid>
-      <pubDate>Tue, 29 Dec 2026 07:50:25 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team · Infra: Auth bypass&lt;/p&gt;&lt;p&gt;Também em: BleepingComputer&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI agent attacks are noisy, predictable and beatable, says Defused CEO</title>
-      <link>https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/</guid>
-      <pubDate>Tue, 29 Dec 2026 07:00:55 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can mislead defenders. Kohonen describes what makes a decoy easy for an agent to spot, what a company should do in the first hour after finding a…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · Red team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI is changing cybersecurity from the codebase to the factory floor</title>
-      <link>https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/</guid>
-      <pubDate>Tue, 29 Dec 2026 06:30:18 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, industrial security, and…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)</title>
-      <link>https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/</link>
-      <guid isPermaLink="true">https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/</guid>
-      <pubDate>Tue, 29 Dec 2026 06:17:26 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Red team</category>
-      <category>Infra: SQLi</category>
-      <description>&lt;p&gt;Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked about this in my NahamCon and Prompt2Pwn keynote in Novembe…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Embrace The Red&lt;/b&gt; · Fontes primárias · Red team · Infra: SQLi&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection</title>
-      <link>https://arxiv.org/abs/2612.46006v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.46006v1</guid>
-      <pubDate>Tue, 29 Dec 2026 06:06:51 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Blue team</category>
-      <category>LLM01 Prompt Injection</category>
-      <description>&lt;p&gt;[Weikai Lu, Ziqian Zeng, Jiatai Zhou et al.] Applications built on Vision-Language Models (VLMs) often rely on untrusted external images to support user tasks, making them vulnerable to visual indirect prompt injection (IPI), in which malicious instructions embedded in images may hijack model behavior. However, existing defenses struggle to cope with increasingly visually concealed attacks or incur substantial infere…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>What Happens When Security Teams Give AI a Goal Instead of a Task</title>
-      <link>https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</guid>
-      <pubDate>Tue, 29 Dec 2026 03:18:00 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it&amp;#39;s inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MLflow: server-side request forgery (CVE-2026-161336)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-161336</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-161336</guid>
-      <pubDate>Tue, 29 Dec 2026 02:25:30 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: SSRF</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-918. MLflow before 3.18.1 contains a server-side request forgery vulnerability that allows attackers to redirect judge requests by injecting api_base or base_url into scorer inference_params, which validation fails to reject. Attackers who can register or invoke scorers or run GenAI evaluations can make the server contact internal hosts and read response bodies returned in error mess…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: SSRF&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic under fire for hoovering up metadata on Claude users</title>
-      <link>https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</guid>
-      <pubDate>Mon, 28 Dec 2026 22:03:09 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;The Claudefather is watching&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Register (segurança)&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences</title>
-      <link>https://arxiv.org/abs/2612.45258v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45258v1</guid>
-      <pubDate>Mon, 28 Dec 2026 17:57:00 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <description>&lt;p&gt;[Xinping Lei, Kefan Yu, Jiajun Shi et al.] Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier&amp;#39;s bank details yet fail to redirect a single payment because it misunderstands the organization&amp;#39;s settlement rules. Achieving such outcomes requires joint reasoning about technical dependencies and business dependencies. We introduce EvilBench, an…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
