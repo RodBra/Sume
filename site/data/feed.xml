@@ -5,9 +5,17 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:56:54 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Virginia declares state of emergency over escalating AI cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/</guid>
+      <pubDate>Thu, 31 Dec 2026 20:56:54 +0000</pubDate>
+      <category>Comunidade</category>
+      <description>&lt;p&gt;Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash</title>
       <link>https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/</link>
@@ -470,15 +478,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;Severidade média (CVSS 5.8) · CWE-436. Zaneris Passenger 0.5.0 before 0.5.12 contains a read-only bypass vulnerability in the MCP database tool, where SqlText misparses bracketed parameter names in SQLite statements. Attackers using prompt injection can make agents hide extra statements, including run-time ATTACH, to read outside databases, create files, or modify DuckDB databases.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
-      <link>https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html</guid>
-      <pubDate>Wed, 30 Dec 2026 11:42:48 +0000</pubDate>
-      <category>Comunidade</category>
-      <category>Red team</category>
-      <description>&lt;p&gt;Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and&lt;/p&gt;&lt;p&gt;&lt;b&gt;The Hacker News&lt;/b&gt; · Comunidade · Red team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

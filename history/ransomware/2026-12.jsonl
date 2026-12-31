@@ -2262,3 +2262,23 @@
 {"id":"73481537f3c1ce09","discovered":"2026-12-31T19:14:35Z","group":"blackledger","victim":null,"sector":null,"country":null,"first_seen":"2026-12-31"}
 {"id":"bbc90440e3c58dcb","discovered":"2026-12-31T19:13:10Z","group":"blackledger","victim":null,"sector":"Financeiro","country":null,"first_seen":"2026-12-31"}
 {"id":"f73c7bb83cef2538","discovered":"2026-12-31T20:15:58Z","group":"iah647","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-31"}
+{"id":"f2e71b6b0391c768","discovered":"2026-12-31T21:15:35Z","group":"whitearmor","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2026-12-31"}
+{"id":"cbd79ea058eee27f","discovered":"2026-12-31T21:15:34Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-31"}
+{"id":"4fa9492017b3a8fd","discovered":"2026-12-31T21:15:33Z","group":"vortex","victim":null,"sector":null,"country":null,"first_seen":"2026-12-31"}
+{"id":"65feea74693e6aac","discovered":"2026-12-31T21:14:49Z","group":"bluewhale","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-31"}
+{"id":"a5fe9958297f1fa1","discovered":"2026-12-31T21:14:48Z","group":"bluewhale","victim":null,"sector":null,"country":null,"first_seen":"2026-12-31"}
+{"id":"ffc2538db6ad178d","discovered":"2026-12-31T21:14:47Z","group":"bluewhale","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-31"}
+{"id":"97121f9308f48bcd","discovered":"2026-12-31T21:14:46Z","group":"bluewhale","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-31"}
+{"id":"2cd488634f60253f","discovered":"2026-12-31T21:14:45Z","group":"bluewhale","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-31"}
+{"id":"fd5ad0554694185c","discovered":"2026-12-31T21:14:44Z","group":"bluewhale","victim":null,"sector":null,"country":null,"first_seen":"2026-12-31"}
+{"id":"e46044290b17ccc6","discovered":"2026-12-31T21:14:43Z","group":"bluewhale","victim":null,"sector":"Educação","country":"Índia","first_seen":"2026-12-31"}
+{"id":"355a22578cb73c69","discovered":"2026-12-31T21:14:42Z","group":"bluewhale","victim":null,"sector":"Educação","country":"Índia","first_seen":"2026-12-31"}
+{"id":"09c1283b524083d5","discovered":"2026-12-31T21:14:40Z","group":"bluewhale","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-31"}
+{"id":"f0e6729903d295bb","discovered":"2026-12-31T21:14:39Z","group":"bluewhale","victim":null,"sector":null,"country":"Índia","first_seen":"2026-12-31"}
+{"id":"d18056504fee4d27","discovered":"2026-12-31T21:14:38Z","group":"bluewhale","victim":null,"sector":null,"country":"China","first_seen":"2026-12-31"}
+{"id":"ff60a1d17b846e37","discovered":"2026-12-31T21:14:37Z","group":"bluewhale","victim":null,"sector":null,"country":null,"first_seen":"2026-12-31"}
+{"id":"8723f60412c9a940","discovered":"2026-12-31T21:14:36Z","group":"bluewhale","victim":null,"sector":"Serviços empresariais","country":"Portugal","first_seen":"2026-12-31"}
+{"id":"d3374f0679643d0b","discovered":"2026-12-31T21:14:35Z","group":"bluewhale","victim":null,"sector":"Tecnologia/TI","country":"África do Sul","first_seen":"2026-12-31"}
+{"id":"258d74adf67b221d","discovered":"2026-12-31T21:14:34Z","group":"bluewhale","victim":null,"sector":"Tecnologia/TI","country":null,"first_seen":"2026-12-31"}
+{"id":"51e676fcd84f2d29","discovered":"2026-12-31T21:14:33Z","group":"bluewhale","victim":null,"sector":null,"country":"México","first_seen":"2026-12-31"}
+{"id":"c2a6cbd528488d3e","discovered":"2026-12-31T21:14:32Z","group":"bluewhale","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2026-12-31"}
