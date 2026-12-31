@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:30:54 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security</link>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security</guid>
+      <pubDate>Thu, 31 Dec 2026 14:30:54 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Good News: Cybersecurity&#39;s Bright Spots in 2026</title>
       <link>https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026</link>
@@ -471,15 +480,6 @@
       <category>Comunidade</category>
       <category>LLM03 Excessive Agency</category>
       <description>&lt;p&gt;AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out destructive actions without human approval. In many cases, it doesn’t take an attacker for things to go wrong. Unapproved AI comma…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Help Net Security&lt;/b&gt; · Comunidade · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads</title>
-      <link>https://arxiv.org/abs/2612.47859v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47859v1</guid>
-      <pubDate>Wed, 30 Dec 2026 06:27:13 +0000</pubDate>
-      <category>Pesquisa</category>
-      <category>Purple team</category>
-      <description>&lt;p&gt;[Matan Shtepel, Andrew Ilyas] One of the most promising defenses against misaligned AI systems is to detect when they misbehave by monitoring their reasoning. Evaluating the robustness of reasoning monitors requires eliciting AI models to perform covert, misaligned actions that can be used to stress-test monitors. Thus far, existing methods (e.g., prompt optimization, finetuning) largely fail at eliciting successful…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
