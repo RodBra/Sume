@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:19:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:49:06 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>LLMs reviewing LLM authored code and security gates (was: Northstar web browser)</title>
+      <link>https://seclists.org/oss-sec/2027/q1/8</link>
+      <guid isPermaLink="true">https://seclists.org/oss-sec/2027/q1/8</guid>
+      <pubDate>Fri, 01 Jan 2027 22:49:06 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Posted by Jeffrey Walton on Jan 01 Apologies for this reply, Alexander. I hope it is not flaming a dumpster fire. I&amp;#39;m going to change the subject since I am less concerned about Northstar. I would be interested in learning how the community feels about LLMs reviewing LLM authored code, and whether that meets criteria to pass through a security gate typically manned by individuals. The point was raised at &amp;lt; https://li…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Data-Analysis-Agent: missing authentication (CVE-2026-163973)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163973</link>
@@ -469,16 +478,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-184. BaaRai ARTEX from 0.7.0 before 0.7.3 contains an incomplete fix for an argv interception bypass, because the argv matcher does not unwrap the sg and tmux command runners. A prompt-injected agent can run restricted programs through sg -c or tmux run-shell, which escape operator deny or ask rules because the LLM judge is off by default.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX 0.7.2: remote code execution (CVE-2026-162826)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162826</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162826</guid>
-      <pubDate>Thu, 31 Dec 2026 01:18:22 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: RCE</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-73. BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page can steer the agent into browser_network_request writing attacker bytes into the panel, planting a PKCS#11 module that Chromium loads to run code as the executor.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: RCE&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
