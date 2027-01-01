@@ -2,3 +2,6 @@
 {"id":"2e4637ef241a573c","discovered":"2027-01-01T00:40:13Z","group":"wasp","victim":null,"sector":"Saúde","country":"Austrália","first_seen":"2027-01-01"}
 {"id":"e99ca9f347a87039","discovered":"2027-01-01T05:20:36Z","group":"anubis","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
 {"id":"490619832208ef44","discovered":"2027-01-01T07:14:58Z","group":"inc ransom","victim":null,"sector":"Saúde","country":null,"first_seen":"2027-01-01"}
+{"id":"a02599bd67c40d2b","discovered":"2027-01-01T07:58:55Z","group":"osiris2026","victim":null,"sector":"Energia/Utilities","country":"Espanha","first_seen":"2027-01-01"}
+{"id":"327a9116f8793dee","discovered":"2027-01-01T07:58:54Z","group":"osiris2026","victim":null,"sector":"Educação","country":"EUA","first_seen":"2027-01-01"}
+{"id":"c12be60870ff957b","discovered":"2027-01-01T07:40:16Z","group":"wasp","victim":null,"sector":"Saúde","country":null,"first_seen":"2027-01-01"}
