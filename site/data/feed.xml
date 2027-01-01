@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:19:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:19:44 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The burn-ndarray crate before 0.22.0-pre.3 for Rust (of the Burn deep learning framework) constructs tensors from… (CVE-2026-163733)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163733</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-163733</guid>
+      <pubDate>Fri, 01 Jan 2027 00:19:44 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade alta (CVSS 8.8) · CWE-787. The burn-ndarray crate before 0.22.0-pre.3 for Rust (of the Burn deep learning framework) constructs tensors from serialized weight data using the unsafe ArrayD::from_shape_vec_unchecked(shape, vec), relying on the invariant bytes.len() == numel(shape) * dtype.size() documented on the TensorData type. Only the TensorData::new and TensorData::quantized constructors enforce that in…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
     <item>
       <title>MCP Registry 0.0.1: incorrect authorization (CVE-2026-163682)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163682</link>
@@ -468,15 +477,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;[Arka Dutta, Sivaji Bandyopadhyay] Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames. For LingualSafety 1.0 (ICON 2026) under the Qwen/Qwen3-8B backbone constraint across English, Hindi, Bengali, Marathi, and Punjabi, we present SafetyFusion, a three-part defense architecture: (i) a Contrastive Safety Encoder (XLM-RoBERTa with Supervised Contrastive Loss ove…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RedAmon 2.1.0: improper link resolution (CVE-2026-162457)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162457</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162457</guid>
-      <pubDate>Wed, 30 Dec 2026 12:19:36 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.0) · CWE-59. RedAmon 2.1.0 before 8.2.1 contains an improper link resolution vulnerability in the CodeFix navigation tools github_find_references, github_find_definition and github_repo_map that allows attackers to read files outside the repository. Attackers controlling a processed repository can commit symlinks to /proc/self/environ or other container files, leaking credentials like INTERNA…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
