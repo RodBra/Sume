@@ -28,3 +28,7 @@
 {"id":"f250388c6b9dec4c","discovered":"2027-01-01T14:17:33Z","group":"handsome boy hacking club","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2027-01-01"}
 {"id":"9baba837c1243573","discovered":"2027-01-01T14:17:32Z","group":"handsome boy hacking club","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2027-01-01"}
 {"id":"99ab92541f0a4a3b","discovered":"2027-01-01T14:17:31Z","group":"handsome boy hacking club","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"9b483efa7149bcea","discovered":"2027-01-01T16:18:41Z","group":"lockbit5","victim":null,"sector":"Saúde","country":null,"first_seen":"2027-01-01"}
+{"id":"3fdd97616351647c","discovered":"2027-01-01T16:18:39Z","group":"lockbit5","victim":null,"sector":null,"country":"China","first_seen":"2027-01-01"}
+{"id":"7598532cdbaf82fe","discovered":"2027-01-01T16:18:38Z","group":"lockbit5","victim":null,"sector":null,"country":"Itália","first_seen":"2027-01-01"}
+{"id":"eaf13094782579da","discovered":"2027-01-01T16:18:37Z","group":"lockbit5","victim":null,"sector":"Terceiro setor","country":"Egito","first_seen":"2027-01-01"}
