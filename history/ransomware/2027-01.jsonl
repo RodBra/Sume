@@ -35,3 +35,7 @@
 {"id":"f729a9baa79fdbfb","discovered":"2027-01-01T17:40:23Z","group":"wasp","victim":null,"sector":null,"country":"Turquia","first_seen":"2027-01-01"}
 {"id":"6ab2be448bdca30b","discovered":"2027-01-01T19:17:27Z","group":"kodot","victim":null,"sector":"Educação","country":null,"first_seen":"2027-01-01"}
 {"id":"6a1ad70b1f9d09be","discovered":"2027-01-01T19:17:26Z","group":"kodot","victim":null,"sector":"Governo","country":"França","first_seen":"2027-01-01"}
+{"id":"dc82b19b6792c72f","discovered":"2027-01-01T22:18:10Z","group":"payload","victim":null,"sector":"Construção","country":"Luxemburgo","first_seen":"2027-01-01"}
+{"id":"cb2e3bb081553b7f","discovered":"2027-01-01T22:18:09Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2027-01-01"}
+{"id":"1816e6c118adf349","discovered":"2027-01-01T22:18:08Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2027-01-01"}
+{"id":"a5654b2a4138a71f","discovered":"2027-01-01T22:18:07Z","group":"paradox","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
