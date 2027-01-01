@@ -9,3 +9,5 @@
 {"id":"75a56a95e0454aa8","discovered":"2027-01-01T09:39:49Z","group":"blackledger","victim":null,"sector":"Logística","country":null,"first_seen":"2027-01-01"}
 {"id":"a16e72ba42a66b7c","discovered":"2027-01-01T09:39:48Z","group":"blackledger","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
 {"id":"5081fdecd85946e7","discovered":"2027-01-01T09:39:47Z","group":"blackledger","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"1330597be4b8c6b9","discovered":"2027-01-01T11:14:50Z","group":"eclipse","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2027-01-01"}
+{"id":"f1c1f745a889cc15","discovered":"2027-01-01T11:14:49Z","group":"eclipse","victim":null,"sector":"Logística","country":"EUA","first_seen":"2027-01-01"}
