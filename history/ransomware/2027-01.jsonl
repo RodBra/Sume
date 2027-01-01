@@ -11,3 +11,20 @@
 {"id":"5081fdecd85946e7","discovered":"2027-01-01T09:39:47Z","group":"blackledger","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
 {"id":"1330597be4b8c6b9","discovered":"2027-01-01T11:14:50Z","group":"eclipse","victim":null,"sector":"Energia/Utilities","country":null,"first_seen":"2027-01-01"}
 {"id":"f1c1f745a889cc15","discovered":"2027-01-01T11:14:49Z","group":"eclipse","victim":null,"sector":"Logística","country":"EUA","first_seen":"2027-01-01"}
+{"id":"49da55558e55e35f","discovered":"2027-01-01T14:29:32Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"e67dc51811d3c3f2","discovered":"2027-01-01T14:29:31Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"0f8413c6b8173f7d","discovered":"2027-01-01T14:29:30Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"8d9e8b5f32f61dce","discovered":"2027-01-01T14:29:29Z","group":"redpipe","victim":null,"sector":null,"country":"Itália","first_seen":"2027-01-01"}
+{"id":"5001ed8d528994c3","discovered":"2027-01-01T14:29:28Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"7e6846b15cedf301","discovered":"2027-01-01T14:29:27Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"b5ea793645b5e7a8","discovered":"2027-01-01T14:29:26Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"f28725e6ae23faf1","discovered":"2027-01-01T14:29:25Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"51c9ecaf17b9adce","discovered":"2027-01-01T14:29:24Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"f5324f029c9d3faa","discovered":"2027-01-01T14:29:23Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"763237c71ff08ff4","discovered":"2027-01-01T14:29:22Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"cb9a5211ccc164fd","discovered":"2027-01-01T14:29:21Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"19c2c5ca6fa2eead","discovered":"2027-01-01T14:29:20Z","group":"redpipe","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"9f3230b2bad22a3d","discovered":"2027-01-01T14:17:34Z","group":"handsome boy hacking club","victim":null,"sector":"Governo","country":"Brasil","first_seen":"2027-01-01"}
+{"id":"f250388c6b9dec4c","discovered":"2027-01-01T14:17:33Z","group":"handsome boy hacking club","victim":null,"sector":"Tecnologia/TI","country":"EUA","first_seen":"2027-01-01"}
+{"id":"9baba837c1243573","discovered":"2027-01-01T14:17:32Z","group":"handsome boy hacking club","victim":null,"sector":"Financeiro","country":"EUA","first_seen":"2027-01-01"}
+{"id":"99ab92541f0a4a3b","discovered":"2027-01-01T14:17:31Z","group":"handsome boy hacking club","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
