@@ -33,3 +33,5 @@
 {"id":"7598532cdbaf82fe","discovered":"2027-01-01T16:18:38Z","group":"lockbit5","victim":null,"sector":null,"country":"Itália","first_seen":"2027-01-01"}
 {"id":"eaf13094782579da","discovered":"2027-01-01T16:18:37Z","group":"lockbit5","victim":null,"sector":"Terceiro setor","country":"Egito","first_seen":"2027-01-01"}
 {"id":"f729a9baa79fdbfb","discovered":"2027-01-01T17:40:23Z","group":"wasp","victim":null,"sector":null,"country":"Turquia","first_seen":"2027-01-01"}
+{"id":"6ab2be448bdca30b","discovered":"2027-01-01T19:17:27Z","group":"kodot","victim":null,"sector":"Educação","country":null,"first_seen":"2027-01-01"}
+{"id":"6a1ad70b1f9d09be","discovered":"2027-01-01T19:17:26Z","group":"kodot","victim":null,"sector":"Governo","country":"França","first_seen":"2027-01-01"}
