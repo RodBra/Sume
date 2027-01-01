@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:17:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:07:16 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1426</link>
+      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1426</guid>
+      <pubDate>Fri, 01 Jan 2027 06:07:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Posted by Aaron Rainbolt on Dec 31 I think most of us here who pay attention to Linux happenings in general already know what&amp;#39;s happening here, but in case some of us are living under a rock, I figured it was worth bringing here. Recently a largely LLM-vibe-coded web browser named Northstar [1] (previously also known as Nordstjernen but that name seems to have been dropped) has popped up. This in and of itself is no…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>dsh-rewind-plugin: improper link resolution (CVE-2026-163756)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163756</link>
@@ -466,15 +476,6 @@
       <category>LLM02 Sensitive Info Disclosure</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade crítica · CVE-2026-15978 · PyPI/sglang. SGLang&amp;#39;s weight-transfer endpoints let an HTTP caller do two things: - enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model weight to it; - push weights into the served model. Before 1.0.0 these endpoints needed no credential on servers started witho…&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Advisory / OSV&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)</title>
-      <link>https://osv.dev/vulnerability/GHSA-r8xv-p3w3-58q4</link>
-      <guid isPermaLink="true">https://osv.dev/vulnerability/GHSA-r8xv-p3w3-58q4</guid>
-      <pubDate>Wed, 30 Dec 2026 21:36:24 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade alta · CVE-2026-15977 · PyPI/sglang. SGLang&amp;#39;s `/server_info` and deprecated `/get_server_info` endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password. From 0.5.20, the response also included the original launch command, which could contain these credentials. Depending on the server configurati…&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Advisory / OSV&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
