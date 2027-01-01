@@ -5,9 +5,36 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:19:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:17:40 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>dsh-rewind-plugin: improper link resolution (CVE-2026-163756)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163756</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-163756</guid>
+      <pubDate>Fri, 01 Jan 2027 03:17:40 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM01 Prompt Injection</category>
+      <description>&lt;p&gt;Severidade média (CVSS 5.6) · CWE-59. dsh-rewind-plugin before 0.30.1 contains an improper link resolution vulnerability in parent_still_matches() that allows restores to write recorded file content outside the workspace. Attackers controlling session writes via prompt injection can replace a workspace folder with a symlink to the home directory, recreating files like ~/.ssh/authorized_keys on rewind.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Kensaku: improper link resolution (CVE-2026-163758)</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163758</link>
+      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-163758</guid>
+      <pubDate>Fri, 01 Jan 2027 03:17:40 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-59. Kensaku before 1.0.21 contains an improper link resolution vulnerability in agent_read_allowed() that allows MCP clients to read credential files via symbolic links. Attackers can request an indexed symlink with a harmless name like notes.txt that points to a private SSH key, bypassing the filename-only denylist and exposing the key&amp;#39;s contents.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Becoming an AI Hacker and Breaking the Frontier</title>
+      <link>https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/</link>
+      <guid isPermaLink="true">https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/</guid>
+      <pubDate>Fri, 01 Jan 2027 02:22:22 +0000</pubDate>
+      <category>Fontes primárias</category>
+      <description>&lt;p&gt;In November, I gave a keynote at Prompt2Pwn about how I got into hacking, how I use AI for security research, and what I learned from breaking agents powered by frontier models. NahamCon Live at Prompt2Pwn was the conference track at Prompt2Pwn in Oakland on November 20 and 21, 2026, alongside the live hacking and agent competitions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Embrace The Red&lt;/b&gt; · Fontes primárias&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The burn-ndarray crate before 0.22.0-pre.3 for Rust (of the Burn deep learning framework) constructs tensors from… (CVE-2026-163733)</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-163733</link>
@@ -126,6 +153,16 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-288. ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_login_status middleware in password.py that skips login checks for paths ending in .js, .css, .css.map or .ico. Unauthenticated attackers can call /userdata/{file} routes with such suffixed file names to read, rename, overwrite and delete user data files including saved workflows and comfy.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Arena-OM: Agent Harness for Ontology Matching Evaluation</title>
+      <link>https://arxiv.org/abs/2612.50420v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.50420v1</guid>
+      <pubDate>Thu, 31 Dec 2026 12:58:28 +0000</pubDate>
+      <category>Pesquisa</category>
+      <category>Purple team</category>
+      <category>LLM03 Excessive Agency</category>
+      <description>&lt;p&gt;[Zhangcheng Qiang] Ontology matching (OM) is a key technique for achieving ontology interoperability. While many OM systems have been developed over the years, OM evaluation has become critical. The variety of OM systems, with different programming languages and customised settings, makes it difficult to conduct fair comparisons. In this paper, we propose Arena-OM, an agentic platform for OM evaluation. Arena-OM adop…&lt;/p&gt;&lt;p&gt;&lt;b&gt;arXiv (cs.CR)&lt;/b&gt; · Pesquisa · Purple team · LLM03 Excessive Agency&lt;/p&gt;</description>
     </item>
     <item>
       <title>Improper Neutralization of Input During Web Page Generation (&#39;Cross-site Scripting&#39;) vulnerability in Gemini Labs Site… (CVE-2026-159971)</title>
@@ -438,45 +475,6 @@
       <category>Avisos</category>
       <category>Blue team</category>
       <description>&lt;p&gt;Severidade alta · CVE-2026-15977 · PyPI/sglang. SGLang&amp;#39;s `/server_info` and deprecated `/get_server_info` endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password. From 0.5.20, the response also included the original launch command, which could contain these credentials. Depending on the server configurati…&lt;/p&gt;&lt;p&gt;&lt;b&gt;GitHub Advisory / OSV&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/</link>
-      <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/</guid>
-      <pubDate>Wed, 30 Dec 2026 21:00:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>Blue team</category>
-      <category>LLM03 Excessive Agency</category>
-      <description>&lt;p&gt;Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks appeared first on Microsoft Security Blog .&lt;/p&gt;&lt;p&gt;&lt;b&gt;Microsoft Security Blog&lt;/b&gt; · Fontes primárias · Blue team · LLM03 Excessive Agency&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Infragate capa 2.1.0 before 3.1.1 contains a missing authorization vulnerability in capa install that allows attackers… (CVE-2026-162667)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162667</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162667</guid>
-      <pubDate>Wed, 30 Dec 2026 19:18:45 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>LLM02 Sensitive Info Disclosure</category>
-      <description>&lt;p&gt;Severidade média (CVSS 6.8) · CWE-862. Infragate capa 2.1.0 before 3.1.1 contains a missing authorization vulnerability in capa install that allows attackers to exfiltrate local secrets through remote MCP server headers sourced from fromFile or fromEnv values. Attackers controlling a project&amp;#39;s capabilities file can make capa install send single-line local files or environment variables, such as access tokens, to thei…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM02 Sensitive Info Disclosure&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A flaw has been found in artokun comfyui-mcp up to 1.0.1 (CVE-2026-162197)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162197</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162197</guid>
-      <pubDate>Wed, 30 Dec 2026 19:18:37 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade baixa (CVSS 2.1) · CWE-345, CWE-346. A flaw has been found in artokun comfyui-mcp up to 1.0.1. Affected by this vulnerability is the function attemptListen of the file src/services/ui-bridge.ts of the component Panel UI-bridge WebSocket Listener. This manipulation causes origin validation error. It is possible to initiate the attack remotely. The exploit has been published and may be used. Upgrading to ver…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ycode: missing authorization (CVE-2026-162585)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162585</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162585</guid>
-      <pubDate>Wed, 30 Dec 2026 16:19:26 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <category>Infra: Auth bypass</category>
-      <description>&lt;p&gt;Severidade crítica (CVSS 9.3) · CWE-862. Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/roles.ts assigns roleless Supabase accounts a default role. Attackers can self-register using the public Supabase anon key to read form submissions, modify and publish site custom code, and create API keys and MCP tokens…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
