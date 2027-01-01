@@ -5,9 +5,19 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:47:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:07:16 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>Northstar, abuse of supply chain infrastructure, and social engineering tactics against multiple Linux distributions</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1426</link>
+      <guid isPermaLink="true">https://seclists.org/oss-sec/2026/q4/1426</guid>
+      <pubDate>Fri, 01 Jan 2027 06:07:16 +0000</pubDate>
+      <category>Avisos</category>
+      <category>Blue team</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;Posted by Aaron Rainbolt on Dec 31 I think most of us here who pay attention to Linux happenings in general already know what&amp;#39;s happening here, but in case some of us are living under a rock, I figured it was worth bringing here. Recently a largely LLM-vibe-coded web browser named Northstar [1] (previously also known as Nordstjernen but that name seems to have been dropped) has popped up. This in and of itself is no…&lt;/p&gt;&lt;p&gt;&lt;b&gt;oss-security&lt;/b&gt; · Avisos · Blue team · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor</title>
       <link>https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/</link>
@@ -458,15 +468,6 @@
       <category>Blue team</category>
       <category>Infra: Auth bypass</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.9) · CWE-306. ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform. This security issue could enable an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers.…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · Infra: Auth bypass&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nineteen Fake Qwen Models on ModelScope Try to Root the Machine That Loads Them</title>
-      <link>https://www.knostic.ai/blog/fake-qwen-models-modelscope-mqtt-backdoor</link>
-      <guid isPermaLink="true">https://www.knostic.ai/blog/fake-qwen-models-modelscope-mqtt-backdoor</guid>
-      <pubDate>Thu, 17 Dec 2026 15:30:00 +0000</pubDate>
-      <category>Fontes primárias</category>
-      <category>LLM05 Data/Model Poisoning</category>
-      <description>&lt;p&gt;One account uploaded 19 model repositories in 83 minutes. None holds a model. Each holds a configuration file that runs shell commands as soon as it is imported, and the later ones install a backdoor controlled over MQTT. Executive summary On December 10, 2026, the ModelScope account JohnTitor2036 published 19 model repositories named qwen4-* , between 12:51 and 14:14 UTC. None contains model weights. Each holds a co…&lt;/p&gt;&lt;p&gt;&lt;b&gt;Knostic&lt;/b&gt; · Fontes primárias · LLM05 Data/Model Poisoning&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1,3 +1,4 @@
 {"id":"998790f2f5d90dab","discovered":"2027-01-01T00:40:16Z","group":"wasp","victim":null,"sector":"Varejo/Consumo","country":null,"first_seen":"2027-01-01"}
 {"id":"2e4637ef241a573c","discovered":"2027-01-01T00:40:13Z","group":"wasp","victim":null,"sector":"Saúde","country":"Austrália","first_seen":"2027-01-01"}
 {"id":"e99ca9f347a87039","discovered":"2027-01-01T05:20:36Z","group":"anubis","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"490619832208ef44","discovered":"2027-01-01T07:14:58Z","group":"inc ransom","victim":null,"sector":"Saúde","country":null,"first_seen":"2027-01-01"}
