@@ -39,3 +39,6 @@
 {"id":"cb2e3bb081553b7f","discovered":"2027-01-01T22:18:09Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2027-01-01"}
 {"id":"1816e6c118adf349","discovered":"2027-01-01T22:18:08Z","group":"payload","victim":null,"sector":"Indústria","country":"Alemanha","first_seen":"2027-01-01"}
 {"id":"a5654b2a4138a71f","discovered":"2027-01-01T22:18:07Z","group":"paradox","victim":null,"sector":null,"country":null,"first_seen":"2027-01-01"}
+{"id":"958a79550acb2b48","discovered":"2027-01-01T23:18:02Z","group":"h4x0r laab","victim":null,"sector":null,"country":"Reino Unido","first_seen":"2027-01-02"}
+{"id":"176ad2888b801f9d","discovered":"2027-01-01T23:18:00Z","group":"h4x0r laab","victim":null,"sector":null,"country":"Reino Unido","first_seen":"2027-01-02"}
+{"id":"f0c8a6dfb050f5ab","discovered":"2027-01-01T23:17:59Z","group":"h4x0r laab","victim":null,"sector":null,"country":"Itália","first_seen":"2027-01-02"}
