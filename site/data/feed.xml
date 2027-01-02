@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Newsletter diária de segurança em IA: pesquisa, exploração ativa (CISA KEV), avisos de pacotes de IA e notícias, classificadas em OWASP Top 10 for LLM Apps.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 02 Jan 2027 02:23:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:11:21 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The biggest cybersecurity and cyberattack stories of 2026</title>
+      <link>https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/</guid>
+      <pubDate>Sat, 02 Jan 2027 15:11:21 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful cybersecurity stories. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Re: LLMs reviewing LLM authored code and security gates (was: Northstar web browser)</title>
       <link>https://seclists.org/oss-sec/2027/q1/9</link>
@@ -467,15 +476,6 @@
       <category>Blue team</category>
       <category>LLM01 Prompt Injection</category>
       <description>&lt;p&gt;Severidade média (CVSS 6.3) · CWE-184. BaaRai ARTEX from 0.7.0 before 0.7.3 contains a rule bypass vulnerability that allows attackers to run operator-denied commands by sending them as shell_send hex bytes. Attackers using prompt injection from scanned targets can steer the agent to execute denied commands via hex input, Monitor, or shell_open, since argv and quote decoding apply only to Bash.&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team · LLM01 Prompt Injection&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BaaRai ARTEX: insufficiently protected credentials (CVE-2026-162830)</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162830</link>
-      <guid isPermaLink="true">https://nvd.nist.gov/vuln/detail/CVE-2026-162830</guid>
-      <pubDate>Thu, 31 Dec 2026 01:18:23 +0000</pubDate>
-      <category>Avisos</category>
-      <category>Blue team</category>
-      <description>&lt;p&gt;Severidade média (CVSS 5.1) · CWE-522. BaaRai ARTEX before 0.7.3 contains a credential exposure vulnerability in the setLLM handler behind POST /api/llm that allows authenticated operators to redirect the stored API key by switching the default profile to the ollama provider with a new base URL. Because ollama skips the api_key check and SaveProfile keeps the stored key on empty input, attackers can have later chats,…&lt;/p&gt;&lt;p&gt;&lt;b&gt;NVD — CVEs novos de IA&lt;/b&gt; · Avisos · Blue team&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
