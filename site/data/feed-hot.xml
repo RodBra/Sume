@@ -5,9 +5,18 @@
     <link>https://rodbra.github.io/Sume/#newsletter</link>
     <description>Alertas de alta prioridade em segurança de IA: exploração ativa (CISA KEV) e itens de alta relevância pelo destaque editorial. Subconjunto do feed principal.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:20:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:11:21 +0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://rodbra.github.io/Sume/data/feed-hot.xml" rel="self" type="application/rss+xml"></atom:link>
+    <item>
+      <title>The biggest cybersecurity and cyberattack stories of 2026</title>
+      <link>https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/</guid>
+      <pubDate>Sat, 02 Jan 2027 15:11:21 +0000</pubDate>
+      <category>Comunidade</category>
+      <category>LLM04 Supply Chain</category>
+      <description>&lt;p&gt;2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful cybersecurity stories. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade · LLM04 Supply Chain&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</title>
       <link>https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html</link>
@@ -461,14 +470,6 @@
       <pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
       <category>Comunidade</category>
       <description>&lt;p&gt;Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI&amp;#39;s Codex and Anthropic&amp;#39;s Claude Code repositories, among dozens of other projects. [...]&lt;/p&gt;&lt;p&gt;&lt;b&gt;BleepingComputer&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hackers Hit 2 Polish Energy Companies, Cause Disruption</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</link>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</guid>
-      <pubDate>Fri, 18 Dec 2026 21:36:22 +0000</pubDate>
-      <category>Comunidade</category>
-      <description>&lt;p&gt;Governments are warning that major attacks on critical infrastructure targets like Poland&amp;#39;s will grow more and more common in the AI era.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Dark Reading&lt;/b&gt; · Comunidade&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
